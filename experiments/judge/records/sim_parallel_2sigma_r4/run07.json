@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:parallel_2sigma_r4",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "03a7b218d019fc244497f4fc1e2e96a504da27ff35c45c25057b5733be6c6b26",
+ "blind_map": {
+  "sx": 3.76821511842164,
+  "tx": -99.46475767420613,
+  "sy": -0.2944274899442149,
+  "ty": -12.026111631285488
+ },
+ "box_data": [
+  -0.03862571220323764,
+  2.05299687085023,
+  -0.1379751644484279,
+  10.274094490372768
+ ],
+ "box_plot": [
+  -99.61030766689017,
+  -91.72862382739596,
+  -15.05108748353563,
+  -11.985487949942296
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "Only if the band counted as an elongated cloud, but it is about 6 units long and only about 0.25 units wide, so it is clearly a ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -98.7,
+            "y": -14.29
+           },
+           {
+            "x": -97.2,
+            "y": -13.93
+           },
+           {
+            "x": -96.0,
+            "y": -13.63
+           },
+           {
+            "x": -94.4,
+            "y": -13.25
+           },
+           {
+            "x": -92.75,
+            "y": -12.84
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single narrow, dense, straight band crosses from (-98.7,-14.29) to (-92.75,-12.84) with a steady slope of about 0.245, and it shows in every binning."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -98.8,
+        "x_hi": -98.3,
+        "note": "The lower-left end has a dense clump and looks slightly flatter there, but this is most likely the end of the line and not a change in slope."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:16+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "Only if the band counted as an elongated cloud, but it is about 6 units long and only about 0.25 units wide, so it is clearly a ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20294957962125335,
+        "y": 7.689120228357241
+       },
+       {
+        "x": 0.6010160256335745,
+        "y": 6.4664083135553705
+       },
+       {
+        "x": 0.9194691824434321,
+        "y": 5.447481717887148
+       },
+       {
+        "x": 1.3440733915232397,
+        "y": 4.156841363374057
+       },
+       {
+        "x": 1.7819464821367945,
+        "y": 2.7643083492941467
+       }
+      ],
+      "width_above": 0.44153485812289833,
+      "width_below": 0.44153485812289833
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single narrow, dense, straight band crosses from (-98.7,-14.29) to (-92.75,-12.84) with a steady slope of about 0.245, and it shows in every binning."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17641181655376678,
+    "x_hi": 0.3091006318912072,
+    "note": "The lower-left end has a dense clump and looks slightly flatter there, but this is most likely the end of the line and not a change in slope."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "60c0bf739ad3553d36fcf924fa1b6055f428b92af93a4b5af90af670074a5a81",
+  "a310a4c77f14cb18083cc5e89e6084eb9c67ae3eb365b836e0b20dacfbfbc4a7",
+  "0e3742c7cf1b298fd2601c58758b79e8f36f0d428f235c5225d539eaa6f05139",
+  "e44784f00f197092f045bf25b4a0c78f1eb143c6fb313ffcaa150a0f8c5094fa"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 634,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizhE8VtjWsnxstzwp4b"
+ ]
+}

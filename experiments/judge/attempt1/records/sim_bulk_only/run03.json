@@ -1,0 +1,343 @@
+{
+ "dataset": "sim:bulk_only",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "ff1ab6720da91a8cc234b7e1d46adbfb21cd4b974db2f47e5d05946b9d82b031",
+ "blind_map": {
+  "sx": 3.178793917911921,
+  "tx": -78.20694846147228,
+  "sy": -3.2687110866419324,
+  "ty": 52.383744615104604
+ },
+ "box_data": [
+  -0.39071714304506805,
+  2.3202301450533738,
+  2.059171364445154,
+  10.007442123726204
+ ],
+ "box_plot": [
+  -79.44895773940786,
+  -70.83141498822071,
+  19.672307596353278,
+  45.652908346847134
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part near y\u224840.5\u201341.5 for x from -77 to -73 could be read as a broad horizontal ridge. If a fit finds a crest clearly narrower than about \u00b11 in y over that range, count it as one line. If the density just falls off smoothly downward from the top edge, it is a cloud."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -77.5,
+        "x_hi": -72.5,
+        "note": "There is a dense blob centred near x\u2248-75, y\u224840.5\u201341, about 4 wide in x and 3\u20134 tall in y, with a fairly sharp upper edge near y\u224843.5\u201344. Below it, a long diffuse tail runs down to y\u224821. I found no narrow crest, so this looks like a cloud plus an edge rather than a line."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -77.5,
+        "x_hi": -72.5,
+        "note": "The upper boundary near y\u224844 is a cut-off edge, not a ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [
+     {
+      "panel": 0,
+      "x": -75.0,
+      "y": 29.0,
+      "note": "Possible ridge, worth checking: a narrow, near-vertical plume runs down from the main cloud at about (-75.2, 37) to about (-74.8, 23). It is about 2\u20133 units wide (x \u2248 -76.3 to -73.7) and stays denser than its flanks at x \u2248 -77 and -73 all the way down. It is visible at every binning, e.g. the darker cells near (-75, 26)."
+     }
+    ],
+    "comment": "No lines were proposed. The data hold one dense compact cloud centred near (-75, 40.5). It spans about x = -77 to -73 and y = 38 to 43, so it is roughly as wide as it is long and is not a ridge in itself. Below it a narrow, elongated tail extends straight down along x \u2248 -75 to y \u2248 22. This tail is not a smooth widening fall-off of the cloud; it is a band narrower than the cloud. I therefore flag it as a possible missing ridge rather than letting it pass. No other ridges are visible."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A near-vertical plume runs from about (-75.2, 37) down to (-74.8, 23). It is about 2\u20133 units wide in x and peaks broadly near x\u2248-75. If its x-profile shows a real crest that stays narrow (about \u00b11) all the way down, count it as one steep line. If it is just the main cloud thinning out downward, with its width matching the cloud's, it is not a line."
+       },
+       {
+        "n_lines": 2,
+        "reason": "This would count the broad horizontal dense band near y\u224841 (x -77 to -73) as a second line, alongside the vertical plume. That holds only if the band has a narrow crest and is not simply the bulk of the cloud under its top cut-off."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -76.3,
+        "x_hi": -73.7,
+        "note": "Possible near-vertical plume, low confidence: crest at x\u2248-75.2 (y 37) to x\u2248-74.8 (y 23), half-width about 1.2\u20131.5 in x. On zoom it is broad and sparse, and it looks more like the tail of the cloud than a narrow ridge. Because it is nearly vertical, widths in y are not meaningful for it."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -77.5,
+        "x_hi": -72.5,
+        "note": "There is a dense blob near x\u2248-75, y\u224840.5\u201341, about 4 wide by 3\u20134 tall. I see no narrow crest in it, so it reads as a cloud."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -77.5,
+        "x_hi": -72.5,
+        "note": "The upper boundary near y\u224844 is a cut-off edge, not a ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [
+     {
+      "panel": 0,
+      "x": -75.0,
+      "y": 29.0,
+      "note": "A faint, roughly vertical band hangs below the dense core. Its crest is near x\u2248-75 and it runs from about y\u224836 down to y\u224822. At fixed y (e.g. y=30) the points peak around x\u2248-75.2 to -74.8 and thin out by x\u2248-76.5 and x\u2248-73.5, so this is a crest across the band and not just a fall-off. Density drops steadily with decreasing y, so it is a low-contrast ridge."
+     }
+    ],
+    "comment": "No lines were proposed. The main concentration is a dense, roughly isotropic cloud centred near (-75, 40.5), spanning about x -77 to -73 and y 37 to 43. Being about as wide as it is long, it is not a ridge. Below it, a narrower vertical tail centred on x\u2248-75 extends to y\u224822 and has a peaked cross-profile in x. I count it as one missed ridge, though a weak one. Everything else is sparse background scatter."
+   },
+   "passed": false
+  },
+  {
+   "round": 2,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The vertical plume may just be the lower tail of the main cloud. If the x-profile of the tail matches the cloud's own width at every y, with no excess crest at x\u2248-75, there is no line."
+       },
+       {
+        "n_lines": 2,
+        "reason": "This would add the broad horizontal dense band near y\u224841 (x -77 to -73) as a second line. That holds only if a narrow crest in y shows up there and it is not simply the bulk of the cloud under its top cut-off."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -75.2,
+            "y": 36
+           },
+           {
+            "x": -75.0,
+            "y": 29
+           },
+           {
+            "x": -74.8,
+            "y": 23
+           }
+          ],
+          "width_above": null,
+          "width_below": null
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "Below the core, at each y the points peak near x\u2248-75 and thin out by x\u2248-76.5 and -73.5, a low-contrast crest about \u00b11.3 wide in x that I confirmed on zoom; since the band is nearly vertical, widths in y are not meaningful."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.85
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -77.5,
+        "x_hi": -72.5,
+        "note": "Above y\u224836 the vertical band merges into the dense core near (-75, 40.5), a cloud about 4 wide by 3\u20134 tall with a cut-off edge near y\u224844. Don't trust the line's trace there."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -76.5,
+        "x_hi": -73.5,
+        "note": "The line is nearly vertical, with x changing only about 0.4 over 13 units of y, so its half-width is best stated in x (about 1.3) rather than in y. Density along it falls steadily toward smaller y."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The crest is acceptable: it follows the narrow tail below the main cloud, from about (-75.2, 36) through (-75.0, 29) to about (-74.8, 23). Below y\u224825 the tail is sparse, so the end could be pulled back to about y=24.5. No dashed width curves are visible in any of the pictures. Add them at about \u00b11.0 in x around the crest, roughly x\u2248-76.2 to -74.2 at y=33 and x\u2248-76 to -74 at y=27, where the tail fades into the background."
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "The data are a dense, roughly round cloud centred near (-75, 40.5), with a narrower tail extending downward to y\u224823. Line A covers that tail. The main cloud is about as wide as it is long, so it is not a ridge. I see no other ridges."
+   },
+   "passed": false
+  }
+ ],
+ "started": "2026-12-04T16:36:19+00:00",
+ "status": "failed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "The vertical plume may just be the lower tail of the main cloud. If the x-profile of the tail matches the cloud's own width at every y, with no excess crest at x\u2248-75, there is no line."
+   },
+   {
+    "n_lines": 2,
+    "reason": "This would add the broad horizontal dense band near y\u224841 (x -77 to -73) as a second line. That holds only if a narrow crest in y shows up there and it is not simply the bulk of the cloud under its top cut-off."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.9459400449109562,
+        "y": 5.012295115973749
+       },
+       {
+        "x": 1.0088569892504553,
+        "y": 7.15381200579816
+       },
+       {
+        "x": 1.0717739335899545,
+        "y": 8.989397911361939
+       }
+      ],
+      "width_above": null,
+      "width_below": null
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "Below the core, at each y the points peak near x\u2248-75 and thin out by x\u2248-76.5 and -73.5, a low-contrast crest about \u00b11.3 wide in x that I confirmed on zoom; since the band is nearly vertical, widths in y are not meaningful."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.85
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.2223951850067268,
+    "x_hi": 1.7953187934941839,
+    "note": "Above y\u224836 the vertical band merges into the dense core near (-75, 40.5), a cloud about 4 wide by 3\u20134 tall with a cut-off edge near y\u224844. Don't trust the line's trace there."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5369799067042182,
+    "x_hi": 1.4807340717966924,
+    "note": "The line is nearly vertical, with x changing only about 0.4 over 13 units of y, so its half-width is best stated in x (about 1.3) rather than in y. Density along it falls steadily toward smaller y."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c2cca2cd892d7fc44ad4fd6462f63008a276e03e71ea5971715704327662d8e9",
+  "475c1791f906223a9823792974b66983c71b52a429e72a5bb80ddd1a09a9e325",
+  "38ae6bc71108cc15f2980ed8c03fed94399cf9432d2bdae7977b95ac979fa544",
+  "0b58da04a0b14428ce1cd1011a8ca9a6992689620217e020f7d767f6ec46d739",
+  "00ce7648f08984999c6eabad936e90be7913bcea7b06655ddd77eaad32aaebef",
+  "c2cca2cd892d7fc44ad4fd6462f63008a276e03e71ea5971715704327662d8e9",
+  "475c1791f906223a9823792974b66983c71b52a429e72a5bb80ddd1a09a9e325",
+  "38ae6bc71108cc15f2980ed8c03fed94399cf9432d2bdae7977b95ac979fa544",
+  "0b58da04a0b14428ce1cd1011a8ca9a6992689620217e020f7d767f6ec46d739",
+  "c2cca2cd892d7fc44ad4fd6462f63008a276e03e71ea5971715704327662d8e9",
+  "475c1791f906223a9823792974b66983c71b52a429e72a5bb80ddd1a09a9e325",
+  "38ae6bc71108cc15f2980ed8c03fed94399cf9432d2bdae7977b95ac979fa544",
+  "0b58da04a0b14428ce1cd1011a8ca9a6992689620217e020f7d767f6ec46d739",
+  "e44b2e90e36600bb339746f20e4d3157e596567ba2299497cc967b38468479da",
+  "c2cca2cd892d7fc44ad4fd6462f63008a276e03e71ea5971715704327662d8e9",
+  "475c1791f906223a9823792974b66983c71b52a429e72a5bb80ddd1a09a9e325",
+  "38ae6bc71108cc15f2980ed8c03fed94399cf9432d2bdae7977b95ac979fa544",
+  "0b58da04a0b14428ce1cd1011a8ca9a6992689620217e020f7d767f6ec46d739",
+  "c2cca2cd892d7fc44ad4fd6462f63008a276e03e71ea5971715704327662d8e9",
+  "475c1791f906223a9823792974b66983c71b52a429e72a5bb80ddd1a09a9e325",
+  "38ae6bc71108cc15f2980ed8c03fed94399cf9432d2bdae7977b95ac979fa544",
+  "0b58da04a0b14428ce1cd1011a8ca9a6992689620217e020f7d767f6ec46d739",
+  "c6bdf36d740d2f6a94dfb27e88f5d1a9e4fe82681a1b3a81ddc2ff236a24ec24",
+  "421934a73fa04c05a0dcd5b0febd5ee865db1453c746f4eff080b8a11e316f5f",
+  "588c0d61c008560177c09ecd912ab2f41e5c870f8def0144f6f9a7e2bf4c76ab",
+  "4883da8b6b9ab3f1a6fe132b1e1d20ec543071c698321a14fd7e09196151894c",
+  "c6bdf36d740d2f6a94dfb27e88f5d1a9e4fe82681a1b3a81ddc2ff236a24ec24",
+  "421934a73fa04c05a0dcd5b0febd5ee865db1453c746f4eff080b8a11e316f5f",
+  "588c0d61c008560177c09ecd912ab2f41e5c870f8def0144f6f9a7e2bf4c76ab",
+  "4883da8b6b9ab3f1a6fe132b1e1d20ec543071c698321a14fd7e09196151894c"
+ ],
+ "usage": {
+  "input_tokens": 63419,
+  "output_tokens": 5542,
+  "requests": 8
+ },
+ "request_ids": [
+  "req_011Chh1dPPccNB8S2w8y2A27",
+  "req_011Chh1doNm7EWWivBSXuMrQ",
+  "req_011Chh1f6wCyCd7X125m9sks",
+  "req_011Chh1fRCpQ5oAEn9Zz7LVW",
+  "req_011Chh1gnorJHz62A5THij2y",
+  "req_011Chh1eHGHwcZquzdcErBwE",
+  "req_011Chh1g4f4hSNiPNDcxsGiz",
+  "req_011Chh1hSGcpLgH2NXRZsPAW"
+ ]
+}

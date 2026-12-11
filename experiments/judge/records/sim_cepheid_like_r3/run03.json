@@ -1,0 +1,368 @@
+{
+ "dataset": "sim:cepheid_like_r3",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "63cbe798645674622e79e7676156150b358f25351e0381b39ff80d0ca8103bbd",
+ "blind_map": {
+  "sx": 5.366667397313474,
+  "tx": 43.29807104490088,
+  "sy": 2.642012384078162,
+  "ty": -70.66259843345917
+ },
+ "box_data": [
+  -0.45941934895166925,
+  1.6552563995583,
+  9.252712040649467,
+  18.224193275072928
+ ],
+ "box_plot": [
+  40.832520203186974,
+  52.1812815986049,
+  -46.21681863575415,
+  -22.514054110882533
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are broad and partly blend into one band. They would count as one line only if the zoomed view did not show two separate crests, but it does, and panel 0 clearly separates them."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper, long)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 43.4,
+            "y": -28.8
+           },
+           {
+            "x": 44.8,
+            "y": -31.0
+           },
+           {
+            "x": 46.4,
+            "y": -33.5
+           },
+           {
+            "x": 48.0,
+            "y": -36.0
+           },
+           {
+            "x": 50.4,
+            "y": -39.8
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 43.4,
+            "y": -27.3
+           },
+           {
+            "x": 44.8,
+            "y": -29.6
+           },
+           {
+            "x": 46.4,
+            "y": -32.1
+           },
+           {
+            "x": 48.0,
+            "y": -34.7
+           },
+           {
+            "x": 50.2,
+            "y": -38.3
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge in panel 0 that runs from x\u224843.4 down to x\u224850.4. Panel 1 shows the same ridge, broader and about 1.3 higher."
+       },
+       {
+        "label": "B (lower, short)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 41.8,
+            "y": -27.8
+           },
+           {
+            "x": 43.2,
+            "y": -30.1
+           },
+           {
+            "x": 44.8,
+            "y": -32.6
+           },
+           {
+            "x": 46.4,
+            "y": -35.1
+           },
+           {
+            "x": 47.1,
+            "y": -36.2
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 41.9,
+            "y": -26.5
+           },
+           {
+            "x": 43.2,
+            "y": -28.8
+           },
+           {
+            "x": 44.8,
+            "y": -31.3
+           },
+           {
+            "x": 46.4,
+            "y": -33.9
+           },
+           {
+            "x": 47.2,
+            "y": -35.1
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second parallel ridge, about 1.6 below A, starts further left and fades out near x\u224847. It is clear in panel 0 and visible but broader in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 41.8,
+        "x_hi": 47.5,
+        "note": "In panel 1 both ridges are wider than in panel 0 and the gap between them is only partly empty, so their widths overlap."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 46.8,
+        "x_hi": 47.3,
+        "note": "Line B ends here, while line A carries on to x\u224850.4."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:47:53+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are broad and partly blend into one band. They would count as one line only if the zoomed view did not show two separate crests, but it does, and panel 0 clearly separates them."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper, long)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.01899297041403088,
+        "y": 15.844966770685922
+       },
+       {
+        "x": 0.27986250011524383,
+        "y": 15.012268175759534
+       },
+       {
+        "x": 0.5779991054880592,
+        "y": 14.066019772434094
+       },
+       {
+        "x": 0.8761357108608746,
+        "y": 13.119771369108655
+       },
+       {
+        "x": 1.323340618920097,
+        "y": 11.681473796053986
+       }
+      ],
+      "width_above": 0.15139974453207042,
+      "width_below": 0.30279948906414084
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.01899297041403088,
+        "y": 16.412715812681185
+       },
+       {
+        "x": 0.27986250011524383,
+        "y": 15.54216728162178
+       },
+       {
+        "x": 0.5779991054880592,
+        "y": 14.59591887829634
+       },
+       {
+        "x": 0.8761357108608746,
+        "y": 13.611820538837883
+       },
+       {
+        "x": 1.286073543248496,
+        "y": 12.249222838049251
+       }
+      ],
+      "width_above": 0.2270996167981056,
+      "width_below": 0.30279948906414084
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear narrow ridge in panel 0 that runs from x\u224843.4 down to x\u224850.4. Panel 1 shows the same ridge, broader and about 1.3 higher."
+   },
+   {
+    "label": "B (lower, short)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.27914363495878447,
+        "y": 16.2234661320161
+       },
+       {
+        "x": -0.018274105257570214,
+        "y": 15.352917600956692
+       },
+       {
+        "x": 0.27986250011524383,
+        "y": 14.406669197631253
+       },
+       {
+        "x": 0.5779991054880592,
+        "y": 13.460420794305811
+       },
+       {
+        "x": 0.7084338703386663,
+        "y": 13.044071496842617
+       }
+      ],
+      "width_above": 0.30279948906414084,
+      "width_below": 0.15139974453207042
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2605100971229833,
+        "y": 16.715515301745327
+       },
+       {
+        "x": -0.018274105257570214,
+        "y": 15.844966770685922
+       },
+       {
+        "x": 0.27986250011524383,
+        "y": 14.898718367360482
+       },
+       {
+        "x": 0.5779991054880592,
+        "y": 13.914620027902025
+       },
+       {
+        "x": 0.7270674081744676,
+        "y": 13.460420794305811
+       }
+      ],
+      "width_above": 0.30279948906414084,
+      "width_below": 0.2649495529311232
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second parallel ridge, about 1.6 below A, starts further left and fades out near x\u224847. It is clear in panel 0 and visible but broader in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.27914363495878447,
+    "x_hi": 0.7829680216818699,
+    "note": "In panel 1 both ridges are wider than in panel 0 and the gap between them is only partly empty, so their widths overlap."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.6525332568312627,
+    "x_hi": 0.7457009460102675,
+    "note": "Line B ends here, while line A carries on to x\u224850.4."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0a7c8bbe65307dd434b0c120916ad416e37f1ce10f35d018eb35fe4ba9a25978",
+  "1db12e14598697ba81c8d650ddbfdb29ae0752ad0776ee528f35194bb5833fa3",
+  "bce0b22690afa3308b9c59fc120ac77ca8f93c00e67a8d9ea49641b454a6434c",
+  "8e00b58501f497c602ead16bfe455dd5c1316b9403f5ee82ec95c1c24090d120",
+  "c5ade23ebdd7524fbf607b40e145714038fb5255087a4aa263d11500d7a006b7"
+ ],
+ "usage": {
+  "input_tokens": 18698,
+  "output_tokens": 1852,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiztnCN7evBnHoD1GiTL",
+  "req_011ChizuLV5CEUbAikrFFnXf"
+ ]
+}

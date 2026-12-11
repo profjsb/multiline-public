@@ -1,0 +1,711 @@
+{
+ "dataset": "sim:lpv_like_r4",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ebfcfd73a43618dd3136ac45a4680fc21f873f99f6fcdd130b4c450fb89cddd4",
+ "blind_map": {
+  "sx": 1.0195204894184178,
+  "tx": 56.712533408404006,
+  "sy": 8.987937411613537,
+  "ty": -30.123739602778436
+ },
+ "box_data": [
+  0.3210562498185609,
+  2.9749082892792074,
+  9.067352785102743,
+  14.810864694893672
+ ],
+ "box_plot": [
+  57.039856833349866,
+  59.74551336346485,
+  51.373059718744706,
+  102.9953852868025
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "A faint sixth ridge may sit on the same spacing, either to the right of E at about x=59.15 where y=78 in panel 0, or to the left of A. It would only count if a fit found extra density there beyond the uniform background, which I could not see."
+       },
+       {
+        "n_lines": 4,
+        "reason": "Lines A and B run very close in the dense block, with a weak gap between them at about x 57.6-57.8. If the fit cannot separate them, they would collapse into one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57.25,
+            "y": 97
+           },
+           {
+            "x": 57.55,
+            "y": 89
+           },
+           {
+            "x": 57.9,
+            "y": 78
+           },
+           {
+            "x": 58.0,
+            "y": 76
+           }
+          ],
+          "width_above": 4,
+          "width_below": 3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 57.3,
+            "y": 99
+           },
+           {
+            "x": 57.6,
+            "y": 90
+           },
+           {
+            "x": 57.85,
+            "y": 83
+           },
+           {
+            "x": 57.95,
+            "y": 80
+           }
+          ],
+          "width_above": 4,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the leftmost ridge of the parallel family. It is clear in the dense upper block of both panels and fades below y of about 77 (panel 0) or 80 (panel 1)."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57.53,
+            "y": 97
+           },
+           {
+            "x": 57.8,
+            "y": 89
+           },
+           {
+            "x": 58.12,
+            "y": 79
+           },
+           {
+            "x": 58.5,
+            "y": 66.5
+           },
+           {
+            "x": 58.8,
+            "y": 57
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 57.55,
+            "y": 101
+           },
+           {
+            "x": 57.85,
+            "y": 92
+           },
+           {
+            "x": 58.15,
+            "y": 82
+           },
+           {
+            "x": 58.2,
+            "y": 80
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a strong ridge in the dense block. In panel 0 it continues faintly below y=77 on the same slope, down to about y=57."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57.8,
+            "y": 97
+           },
+           {
+            "x": 58.0,
+            "y": 91
+           },
+           {
+            "x": 58.4,
+            "y": 78
+           },
+           {
+            "x": 58.8,
+            "y": 65
+           },
+           {
+            "x": 59.05,
+            "y": 56
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 57.85,
+            "y": 101
+           },
+           {
+            "x": 58.1,
+            "y": 93
+           },
+           {
+            "x": 58.4,
+            "y": 82
+           },
+           {
+            "x": 58.95,
+            "y": 64
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge is strong in the dense block of both panels. Its continuation below the block is faint but follows the same slope."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.1,
+            "y": 97
+           },
+           {
+            "x": 58.35,
+            "y": 89
+           },
+           {
+            "x": 58.65,
+            "y": 79
+           },
+           {
+            "x": 58.95,
+            "y": 69
+           },
+           {
+            "x": 59.3,
+            "y": 57
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 58.35,
+            "y": 94
+           },
+           {
+            "x": 58.65,
+            "y": 84
+           },
+           {
+            "x": 58.95,
+            "y": 74
+           },
+           {
+            "x": 59.3,
+            "y": 62
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, moderately dense ridge that runs the full height of panel 0. It is visible but sparser in panel 1."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.45,
+            "y": 96
+           },
+           {
+            "x": 58.85,
+            "y": 82
+           },
+           {
+            "x": 59.1,
+            "y": 72.5
+           },
+           {
+            "x": 59.4,
+            "y": 62
+           },
+           {
+            "x": 59.62,
+            "y": 55
+           }
+          ],
+          "width_above": 3,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 58.85,
+            "y": 87
+           },
+           {
+            "x": 59.1,
+            "y": 77.5
+           },
+           {
+            "x": 59.4,
+            "y": 67
+           },
+           {
+            "x": 59.55,
+            "y": 61
+           }
+          ],
+          "width_above": 3,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost ridge. It is long, clean and densest in the lower right of both panels."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 57.2,
+        "x_hi": 58.5,
+        "note": "Points are much denser for y between about 77 and 97. The sharp lower and upper boundaries of this band look like a selection or cut-off edge, not a change in the lines, which carry on more faintly below it."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 57.2,
+        "x_hi": 58.5,
+        "note": "Panel 1 matches panel 0 shifted up by about 4-5 in y, and has the same dense band at about y 79-102. The panel 1 lines are sparser and their lower continuations are noisy."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 57.2,
+        "x_hi": 59.7,
+        "note": "All five lines are parallel, with a slope of about -32 to -35. At a fixed y they are evenly spaced, about 0.25 apart in x."
+       }
+      ]
+     },
+     "zooms": 3
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:59:55+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 6,
+    "reason": "A faint sixth ridge may sit on the same spacing, either to the right of E at about x=59.15 where y=78 in panel 0, or to the left of A. It would only count if a fit found extra density there beyond the uniform background, which I could not see."
+   },
+   {
+    "n_lines": 4,
+    "reason": "Lines A and B run very close in the dense block, with a weak gap between them at about x 57.6-57.8. If the fit cannot separate them, they would collapse into one."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.527175860783916,
+        "y": 14.143816738033657
+       },
+       {
+        "x": 0.8214318400542603,
+        "y": 13.253734883473454
+       },
+       {
+        "x": 1.1647304825363332,
+        "y": 12.029872333453177
+       },
+       {
+        "x": 1.2628158089597836,
+        "y": 11.807351869813127
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.3337806954600758
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.5762185239956378,
+        "y": 14.366337201673707
+       },
+       {
+        "x": 0.870474503265989,
+        "y": 13.36499511529348
+       },
+       {
+        "x": 1.1156878193246116,
+        "y": 12.586173492553304
+       },
+       {
+        "x": 1.2137731457480618,
+        "y": 12.252392797093227
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.3337806954600758
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the leftmost ridge of the parallel family. It is clear in the dense upper block of both panels and fades below y of about 77 (panel 0) or 80 (panel 1)."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8018147747695744,
+        "y": 14.143816738033657
+       },
+       {
+        "x": 1.066645156112883,
+        "y": 13.253734883473454
+       },
+       {
+        "x": 1.38051820066792,
+        "y": 12.141132565273201
+       },
+       {
+        "x": 1.7532424410770286,
+        "y": 10.750379667522886
+       },
+       {
+        "x": 2.047498420347373,
+        "y": 9.693407465232646
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.4450409272801011
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8214318400542603,
+        "y": 14.588857665313759
+       },
+       {
+        "x": 1.1156878193246116,
+        "y": 13.58751557893353
+       },
+       {
+        "x": 1.4099437985949557,
+        "y": 12.474913260733278
+       },
+       {
+        "x": 1.4589864618066843,
+        "y": 12.252392797093227
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.4450409272801011
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a strong ridge in the dense block. In panel 0 it continues faintly below y=77 on the same slope, down to about y=57."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.066645156112883,
+        "y": 14.143816738033657
+       },
+       {
+        "x": 1.2628158089597836,
+        "y": 13.476255347113506
+       },
+       {
+        "x": 1.6551571146535782,
+        "y": 12.029872333453177
+       },
+       {
+        "x": 2.047498420347373,
+        "y": 10.583489319792848
+       },
+       {
+        "x": 2.2927117364059955,
+        "y": 9.582147233412622
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.4450409272801011
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.1156878193246116,
+        "y": 14.588857665313759
+       },
+       {
+        "x": 1.360901135383234,
+        "y": 13.698775810753556
+       },
+       {
+        "x": 1.6551571146535782,
+        "y": 12.474913260733278
+       },
+       {
+        "x": 2.194626409982552,
+        "y": 10.472229087972822
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.4450409272801011
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge is strong in the dense block of both panels. Its continuation below the block is faint but follows the same slope."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.360901135383234,
+        "y": 14.143816738033657
+       },
+       {
+        "x": 1.6061144514418566,
+        "y": 13.253734883473454
+       },
+       {
+        "x": 1.9003704307122007,
+        "y": 12.141132565273201
+       },
+       {
+        "x": 2.194626409982552,
+        "y": 11.028530247072949
+       },
+       {
+        "x": 2.537925052464618,
+        "y": 9.693407465232646
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.4450409272801011
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.6061144514418566,
+        "y": 13.81003604257358
+       },
+       {
+        "x": 1.9003704307122007,
+        "y": 12.697433724373328
+       },
+       {
+        "x": 2.194626409982552,
+        "y": 11.584831406173075
+       },
+       {
+        "x": 2.537925052464618,
+        "y": 10.249708624332772
+       }
+      ],
+      "width_above": 0.4450409272801011,
+      "width_below": 0.4450409272801011
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, moderately dense ridge that runs the full height of panel 0. It is visible but sparser in panel 1."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.7041997778653069,
+        "y": 14.032556506213632
+       },
+       {
+        "x": 2.0965410835591016,
+        "y": 12.474913260733278
+       },
+       {
+        "x": 2.341754399617724,
+        "y": 11.417941058443038
+       },
+       {
+        "x": 2.636010378888068,
+        "y": 10.249708624332772
+       },
+       {
+        "x": 2.851798097019655,
+        "y": 9.470887001592596
+       }
+      ],
+      "width_above": 0.3337806954600758,
+      "width_below": 0.4450409272801011
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.0965410835591016,
+        "y": 13.031214419833404
+       },
+       {
+        "x": 2.341754399617724,
+        "y": 11.974242217543164
+       },
+       {
+        "x": 2.636010378888068,
+        "y": 10.806009783432899
+       },
+       {
+        "x": 2.7831383685232405,
+        "y": 10.138448392512748
+       }
+      ],
+      "width_above": 0.3337806954600758,
+      "width_below": 0.4450409272801011
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the rightmost ridge. It is long, clean and densest in the lower right of both panels."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4781331975721943,
+    "x_hi": 1.7532424410770286,
+    "note": "Points are much denser for y between about 77 and 97. The sharp lower and upper boundaries of this band look like a selection or cut-off edge, not a change in the lines, which carry on more faintly below it."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.4781331975721943,
+    "x_hi": 1.7532424410770286,
+    "note": "Panel 1 matches panel 0 shifted up by about 4-5 in y, and has the same dense band at about y 79-102. The panel 1 lines are sparser and their lower continuations are noisy."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4781331975721943,
+    "x_hi": 2.9302663581584194,
+    "note": "All five lines are parallel, with a slope of about -32 to -35. At a fixed y they are evenly spaced, about 0.25 apart in x."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a526a4071b818cc748e4ca5b0f4a98b4770f827c03d4e0d74f558acb8c9057e1",
+  "0fb9cc7e941ceebed822febda0e0e6d5419de63407797fa173bfe36f1df7d174",
+  "4a6350aede27fd8f497253ce539887b3fd5e08c461ace2e7eeba19a01860628c",
+  "bc28d690b3730c022448250b45f1ffbbec32d401c219184a300e8bed183dcb30",
+  "9f7f44733a03f12d247780a73a329b294d61dab2aa8291382485f0f0b6480d54",
+  "d10e78e5b3347cc57a886493db7decba16470d34153f9f8e790950d555b88ec5",
+  "20cf171e5cd5e65dba6e0bbb6c0974bf25fd5b992a5c1150b612fba85ceffcfa"
+ ],
+ "usage": {
+  "input_tokens": 35250,
+  "output_tokens": 6400,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chj1p4ZqwntPJJuAZqxk9",
+  "req_011Chj1ppkua3pKbVKunT19H",
+  "req_011Chj1r2AXpGxvW4bRuCjrT"
+ ]
+}

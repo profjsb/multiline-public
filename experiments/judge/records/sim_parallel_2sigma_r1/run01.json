@@ -1,0 +1,198 @@
+{
+ "dataset": "sim:parallel_2sigma_r1",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3c248071f4bd480c0e8f8e5e535a8a84120125b1e0b05c719d7bcd3df24452b2",
+ "blind_map": {
+  "sx": 21.178116553437103,
+  "tx": -42.058073303507754,
+  "sy": 0.22946110088015734,
+  "ty": -89.90275605844003
+ },
+ "box_data": [
+  -0.05352013058446344,
+  2.0364742425515576,
+  -0.10896160797615045,
+  10.2820584264317
+ ],
+ "box_plot": [
+  -43.1915288669807,
+  1.0706155633216738,
+  -89.92775850895991,
+  -87.54342361259691
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly wide (about \u00b10.13 in y), so it could hide two close parallel ridges. A zoom showing two separate crests across the band would support this, but none is visible at any bin size."
+       },
+       {
+        "n_lines": 0,
+        "reason": "Only if the band were a stretched cloud rather than a ridge. Its length-to-width ratio and sharp ends make that unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -37.5,
+            "y": -88.15
+           },
+           {
+            "x": -30,
+            "y": -88.42
+           },
+           {
+            "x": -20,
+            "y": -88.73
+           },
+           {
+            "x": -10,
+            "y": -89.05
+           },
+           {
+            "x": -4.5,
+            "y": -89.22
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, straight band runs from x\u2248-38 to x\u2248-4 with a slope of about -0.032. It looks the same at every bin size, with no sign of a second crest."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -38,
+        "x_hi": -37,
+        "note": "The band starts abruptly near x\u2248-38, which looks like a cut-off in the data rather than the ridge fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -5,
+        "x_hi": -4,
+        "note": "The band ends abruptly near x\u2248-4, which looks like a cut-off in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:09+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly wide (about \u00b10.13 in y), so it could hide two close parallel ridges. A zoom showing two separate crests across the band would support this, but none is visible at any bin size."
+   },
+   {
+    "n_lines": 0,
+    "reason": "Only if the band were a stretched cloud rather than a ridge. Its length-to-width ratio and sharp ends make that unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21522562178778837,
+        "y": 7.638576001408862
+       },
+       {
+        "x": 0.5693647625879549,
+        "y": 6.461905973398269
+       },
+       {
+        "x": 1.0415502836548436,
+        "y": 5.110914459756449
+       },
+       {
+        "x": 1.5137358047217324,
+        "y": 3.7163425747068675
+       },
+       {
+        "x": 1.7734378413085212,
+        "y": 2.975476260774254
+       }
+      ],
+      "width_above": 0.5665448283014045,
+      "width_below": 0.5665448283014045
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, straight band runs from x\u2248-38 to x\u2248-4 with a slope of about -0.032. It looks the same at every bin size, with no sign of a second crest."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19161634573444394,
+    "x_hi": 0.23883489784113282,
+    "note": "The band starts abruptly near x\u2248-38, which looks like a cut-off in the data rather than the ridge fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7498285652551766,
+    "x_hi": 1.7970471173618656,
+    "note": "The band ends abruptly near x\u2248-4, which looks like a cut-off in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7ff2ee4a4bba50ff20789fe208f79282e4d67a3da63ce90f6a1f451a3abfbf59",
+  "a6ffd9888a4ff47e6beb33bb8d3f67d33c8bc17021244cfa8a2f1de9a6cb8511",
+  "003c358940d737f44f915272dcd54b6e4010787c4f36cadfb4804f01e894c319",
+  "a5f053aba07d4ee5c904cbb503b1ff3de86746e860e472efc1bd4ef4181dc971"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 872,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizcJU411gywN17XPBHF"
+ ]
+}

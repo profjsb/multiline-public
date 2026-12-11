@@ -1,0 +1,194 @@
+{
+ "dataset": "sim:parallel_2sigma",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1cfed3ea246d1adfe0ecb82a0372445d79668086a99b7c8984ac09cce028816c",
+ "blind_map": {
+  "sx": 12.80745428636051,
+  "tx": -92.99377896840292,
+  "sy": 0.8860241759110887,
+  "ty": -97.06507150741136
+ },
+ "box_data": [
+  -0.0192184283288514,
+  2.053131702984489,
+  -0.23294934572112508,
+  10.207261116977369
+ ],
+ "box_plot": [
+  -93.23991811068038,
+  -66.69838853855157,
+  -97.27147025948295,
+  -88.02119138793219
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly wide (about 0.9 in y), so it could be two closely spaced parallel ridges. A zoom showing two separate crests across the band would support this, but none are visible at any bin size."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -90.3,
+            "y": -90.4
+           },
+           {
+            "x": -84,
+            "y": -91.75
+           },
+           {
+            "x": -78,
+            "y": -92.9
+           },
+           {
+            "x": -72,
+            "y": -94.15
+           },
+           {
+            "x": -70,
+            "y": -94.6
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, straight band with a slope of about -0.21 runs from x\u2248-90.3 to x\u2248-70 and has the same width along its whole length at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -90.5,
+        "x_hi": -69.8,
+        "note": "The ridge ends sharply at both ends (x\u2248-90.3 and x\u2248-70), which looks like a cutoff in the data rather than a gradual fade."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "A single straight band runs from about (-90.3,-90.3) to (-70,-94.7). Line A follows its crest over the whole length. The dashed curves, about \u00b10.45 in y, enclose the band's edges. The scattered points elsewhere are uniform background with no further ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:08:59+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly wide (about 0.9 in y), so it could be two closely spaced parallel ridges. A zoom showing two separate crests across the band would support this, but none are visible at any bin size."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21032899342625053,
+        "y": 7.522448809658875
+       },
+       {
+        "x": 0.7022300269290034,
+        "y": 5.99878835354118
+       },
+       {
+        "x": 1.1707072016935303,
+        "y": 4.700855372403872
+       },
+       {
+        "x": 1.639184376458057,
+        "y": 3.290058653776371
+       },
+       {
+        "x": 1.7953434347128991,
+        "y": 2.782171835070483
+       }
+      ],
+      "width_above": 0.5078868187059005,
+      "width_below": 0.5078868187059005
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, straight band with a slope of about -0.21 runs from x\u2248-90.3 to x\u2248-70 and has the same width along its whole length at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19471308760076608,
+    "x_hi": 1.8109593405383837,
+    "note": "The ridge ends sharply at both ends (x\u2248-90.3 and x\u2248-70), which looks like a cutoff in the data rather than a gradual fade."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "df2dbff10010e26bc13f4d81d8f0ecc27340ee560e410cff0aa0cbf7fc776662",
+  "cc16e26131598c929cdd5e3690199925fa36a267401e673a9acf267349b03d37",
+  "743b0110719de5a33da7f4ec3652e9cd30b1b08febb35dc560af7630d5409a95",
+  "5e1ab0c50e3712968753a190af5f02a3ed199f27c9c8983c08f9e38e86ec9f0e",
+  "958c3fe63de53b52e098ba2777762f6607c2ee9396a42e5a63e82a8f4a21011d",
+  "00bd398d56fbddeeeeafdea31a8938cb05ed82e69c7b6b4adfea861ddcc20ccf",
+  "eaa59c2719809766b98d86172d5c37955cfb2655a192836244100ffd276735b2",
+  "d682c6b4ef361808f525b134a3a6ec4eb727d1d45ee2cb11509d1687ebe767b5"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 890,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmJAwbzatSfczH9xRmE",
+  "req_011ChhmJp42EdJnBTzYutqZy"
+ ]
+}

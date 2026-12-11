@@ -1,0 +1,194 @@
+{
+ "dataset": "sim:parallel_2sigma",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1cfed3ea246d1adfe0ecb82a0372445d79668086a99b7c8984ac09cce028816c",
+ "blind_map": {
+  "sx": 1.0676705864792069,
+  "tx": 17.484104860727864,
+  "sy": -2.585426345787033,
+  "ty": -42.60335768814299
+ },
+ "box_data": [
+  -0.0192184283288514,
+  2.053131702984489,
+  -0.23294934572112508,
+  10.207261116977369
+ ],
+ "box_plot": [
+  17.46358591008279,
+  19.676173190172367,
+  -68.99347949830386,
+  -42.001084312481744
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band might be two parallel lines close together. A zoom showing two separate crests across the band would support this, but none of the views shows a split."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 17.72,
+            "y": -62.0
+           },
+           {
+            "x": 18.0,
+            "y": -60.0
+           },
+           {
+            "x": 18.5,
+            "y": -56.6
+           },
+           {
+            "x": 19.0,
+            "y": -53.0
+           },
+           {
+            "x": 19.4,
+            "y": -50.1
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, narrow, straight band (slope about 7.2) runs from x\u224817.7 to 19.4 and shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 17.7,
+        "x_hi": 17.75,
+        "note": "The ridge stops sharply at both ends (x\u224817.7 and x\u224819.4), which looks like a cut in the data rather than a gradual fade."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Line A follows the single dense diagonal band from about (17.72,-62) to (19.4,-50) along its whole length, in all four views. The dashed envelopes, about \u00b11.2 in y, match the visible edges of the band. The points outside the band are sparse, uniform background with no further ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:09:11+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band might be two parallel lines close together. A zoom showing two separate crests across the band would support this, but none of the views shows a split."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2209437463759601,
+        "y": 7.502299318433089
+       },
+       {
+        "x": 0.4831969202910909,
+        "y": 6.728732512610517
+       },
+       {
+        "x": 0.9515061594252512,
+        "y": 5.413668942712144
+       },
+       {
+        "x": 1.4198153985594113,
+        "y": 4.021248692231514
+       },
+       {
+        "x": 1.7944627898667382,
+        "y": 2.899576823788785
+       }
+      ],
+      "width_above": 0.4641400834935433,
+      "width_below": 0.4641400834935433
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, narrow, straight band (slope about 7.2) runs from x\u224817.7 to 19.4 and shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2022113768105941,
+    "x_hi": 0.2490423007240108,
+    "note": "The ridge stops sharply at both ends (x\u224817.7 and x\u224819.4), which looks like a cut in the data rather than a gradual fade."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a62f8d3df1a32af0783428bf133b2ac2b44eea0a6b0247d1f98382f18fee1814",
+  "4c61c2055b59b35ba914e3374e278c467e4fd7b2a6d45714ee4ad8542122420c",
+  "ee43b22e30d64139880e6fe1cfe681ecdc31d3d9584fe30a93bd6c7d15aefc46",
+  "212b4c959ac3cbcac2607072b282705d006a5df34d697c67bc5b00dea162e96a",
+  "2ffa5439b3bd51c1aac69ccfd1fcc441a76699f581cabef5cfd5fce9a10adb62",
+  "8a6e46374012e9d17489dbdf1ea9a0c0ee47e8d0fc3bc007deadbfb850bf92c9",
+  "f40d3ae27d9b2cf90a3fca1cb5af7748f241b2f83ec3f4cf6692255e473aac1f",
+  "ca248a3ffe0f08c3c41c6878924f94e74acaa48db1e9893265a18a050c91660f"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 807,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmK5TjAnydecArJ4j7i",
+  "req_011ChhmKUv7b3G7UpvD46ZDp"
+ ]
+}

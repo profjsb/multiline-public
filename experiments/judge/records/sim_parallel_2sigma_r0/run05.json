@@ -1,0 +1,274 @@
+{
+ "dataset": "sim:parallel_2sigma_r0",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e3549b6a7b82c613212e54be25a4e37550bb5c3b24dcb3026a4a8f0f26e22d3",
+ "blind_map": {
+  "sx": 59.059369410177084,
+  "tx": -10.806407444719452,
+  "sy": -0.8688241378152634,
+  "ty": -77.88693008350509
+ },
+ "box_data": [
+  -0.03470753772364074,
+  2.0565714041261756,
+  -0.25315973581536994,
+  10.285523258570993
+ ],
+ "box_plot": [
+  -12.856212736457607,
+  110.65340282997494,
+  -86.82324096061187,
+  -77.66697879430576
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is about 0.8 y-units wide. If a zoom showed two parallel crests inside it rather than one evenly filled band, it would be two lines; none of the panels shows such a split."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 1,
+            "y": -84.7
+           },
+           {
+            "x": 30,
+            "y": -83.3
+           },
+           {
+            "x": 60,
+            "y": -81.85
+           },
+           {
+            "x": 95,
+            "y": -80.2
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 1,
+            "y": -84.7
+           },
+           {
+            "x": 30,
+            "y": -83.3
+           },
+           {
+            "x": 60,
+            "y": -81.85
+           },
+           {
+            "x": 95,
+            "y": -80.2
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is one dense, straight band of steady width that runs from x\u22481 to x\u224895 with a slope of about 0.048 and is clear at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 0,
+        "x_hi": 5,
+        "note": "The left end is sharply cut off near x\u22481 and the points spread a little more vertically there (y about -84.1 to -85.1). This looks like the edge of the data, not a change in the line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 93,
+        "x_hi": 96,
+        "note": "The right end is sharply cut off near x\u224895."
+       }
+      ]
+     },
+     "zooms": 0,
+     "problems": [
+      "line 0 (A): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is about 0.8 y-units wide. If a zoom showed two parallel crests inside it rather than one evenly filled band, it would be two lines; none of the panels shows such a split."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 1,
+            "y": -84.7
+           },
+           {
+            "x": 30,
+            "y": -83.3
+           },
+           {
+            "x": 60,
+            "y": -81.85
+           },
+           {
+            "x": 95,
+            "y": -80.2
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is one dense, straight band of steady width that runs from x\u22481 to x\u224895 with a slope of about 0.048 and is clear at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 0,
+        "x_hi": 5,
+        "note": "The left end is sharply cut off near x\u22481 and the points spread a little more vertically there (y about -84.1 to -85.1). This looks like the edge of the data, not a change in the line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 93,
+        "x_hi": 96,
+        "note": "The right end is sharply cut off near x\u224895."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is about 0.8 y-units wide. If a zoom showed two parallel crests inside it rather than one evenly filled band, it would be two lines; none of the panels shows such a split."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.19990744165793578,
+        "y": 7.841713437689461
+       },
+       {
+        "x": 0.6909387596286748,
+        "y": 6.230340158488872
+       },
+       {
+        "x": 1.1989021920121978,
+        "y": 4.56141783360255
+       },
+       {
+        "x": 1.7915261964596416,
+        "y": 2.6622993259733017
+       }
+      ],
+      "width_above": 0.4603923654858808,
+      "width_below": 0.4603923654858808
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is one dense, straight band of steady width that runs from x\u22481 to x\u224895 with a slope of about 0.048 and is clear at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18297532724515167,
+    "x_hi": 0.2676358993090722,
+    "note": "The left end is sharply cut off near x\u22481 and the points spread a little more vertically there (y about -84.1 to -85.1). This looks like the edge of the data, not a change in the line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7576619676340732,
+    "x_hi": 1.8084583108724257,
+    "note": "The right end is sharply cut off near x\u224895."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "42bb401e8b8e203dc0df7df3ace45398cb2b84bb802bf1bdc81429b9bacaef97",
+  "e29540b0c24ad638f27a17b90611afd89c8f84f03fda8c55053b1ecc2354978c",
+  "4f34e17093df3768e67b131197edcdd0e542307027c95b171d54e6dd56519da1",
+  "6cfd3255e1112296c171b2ca3603e91ce0b0a1356d534f4e16dfc33d2bc30f94"
+ ],
+ "usage": {
+  "input_tokens": 12285,
+  "output_tokens": 1247,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizbZ5rLnW33DiGXQxdh",
+  "req_011ChizcEZQM89LVQ7pfiCwa"
+ ]
+}

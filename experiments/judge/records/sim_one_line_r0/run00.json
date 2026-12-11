@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b21457d534634b1350a44d7def5e562fc87e848e4bbde114de81a3eb413b8a93",
+ "blind_map": {
+  "sx": 22.644323508421316,
+  "tx": 49.735848175892244,
+  "sy": -2.0932752026569577,
+  "ty": 112.67994169813386
+ },
+ "box_data": [
+  -0.0019381610064056198,
+  2.050465141076395,
+  -0.18442490399274059,
+  10.215989704614534
+ ],
+ "box_plot": [
+  49.69195983105179,
+  96.16724417316689,
+  91.29506377886548,
+  113.06599377641426
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The left end (x 54\u201360) may be a little steeper than the rest. If a fit preferred two segments with different slopes rather than one straight line, a break near x\u224860 would be possible, but the plots show no gap or offset."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 54.5,
+            "y": 97.2
+           },
+           {
+            "x": 60,
+            "y": 99.0
+           },
+           {
+            "x": 70,
+            "y": 101.6
+           },
+           {
+            "x": 80,
+            "y": 104.2
+           },
+           {
+            "x": 90,
+            "y": 106.8
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "At every bin size there is one dense, narrow, straight ridge running from x\u224854.5 to x\u224890.5 with a slope of about 0.26, and it is much longer than it is wide."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 54,
+        "x_hi": 56,
+        "note": "The ridge starts abruptly at x\u224854.5, which may be a cutoff in the data rather than where the line naturally fades."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 89,
+        "x_hi": 91,
+        "note": "The ridge ends abruptly near x\u224890.5."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The left end (x 54\u201360) may be a little steeper than the rest. If a fit preferred two segments with different slopes rather than one straight line, a break near x\u224860 would be possible, but the plots show no gap or offset."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21039055648255472,
+        "y": 7.395081964610022
+       },
+       {
+        "x": 0.453277035204455,
+        "y": 6.535185474308466
+       },
+       {
+        "x": 0.8948888146988191,
+        "y": 5.293112766095107
+       },
+       {
+        "x": 1.3365005941931833,
+        "y": 4.051040057881742
+       },
+       {
+        "x": 1.7781123736875473,
+        "y": 2.808967349668383
+       }
+      ],
+      "width_above": 0.47772027238975434,
+      "width_below": 0.47772027238975434
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "At every bin size there is one dense, narrow, straight ridge running from x\u224854.5 to x\u224890.5 with a slope of about 0.26, and it is much longer than it is wide."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18830996750783652,
+    "x_hi": 0.27663232340670935,
+    "note": "The ridge starts abruptly at x\u224854.5, which may be a cutoff in the data rather than where the line naturally fades."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7339511957381109,
+    "x_hi": 1.8222735516369837,
+    "note": "The ridge ends abruptly near x\u224890.5."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "19e1caf26612d91ca9686e9480a7d8849f82363b6b62c431cbd788b0cad63148",
+  "1b405d52cab6f79cebc85974ab933cac4632566aab0db13a6884d7f781a26b08",
+  "f865a011a32b82ef6ff5256a87b1b5d2bdfe7991ca17a329fde76f68d9c72a36",
+  "6fde0a39e22203258ae3dc3195a17e32f90050f9110f4a99ab9a86120f24d162"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 696,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizAbke9h49cdCVTz8AM"
+ ]
+}

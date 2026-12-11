@@ -1,0 +1,228 @@
+{
+ "dataset": "sim:parallel_5sigma_r3",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0b21f8c0f8432693e778e47856123c8628a409339db0ebfa01aee83fb568e0a5",
+ "blind_map": {
+  "sx": 6.6887490056284244,
+  "tx": -69.95321402295471,
+  "sy": -0.1939752649865267,
+  "ty": 21.63062510904638
+ },
+ "box_data": [
+  -0.05853533127817176,
+  2.037200908258982,
+  -0.2110161704107134,
+  10.236138546220742
+ ],
+ "box_plot": [
+  -70.34474216183571,
+  -56.32688847357212,
+  19.64506742210441,
+  21.671557026618242
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Very unlikely. It would mean the whole band is one wide ridge, but every panel shows a clear empty gap down its middle along its full length, so two ridges fit much better."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -68.5,
+            "y": 20.26
+           },
+           {
+            "x": -65.0,
+            "y": 20.51
+           },
+           {
+            "x": -61.5,
+            "y": 20.8
+           },
+           {
+            "x": -58.0,
+            "y": 21.12
+           }
+          ],
+          "width_above": 0.08,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge running from about x=-68.5 to x=-58 that shows up clearly at every bin size and in the point plot."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -68.5,
+            "y": 19.99
+           },
+           {
+            "x": -65.0,
+            "y": 20.25
+           },
+           {
+            "x": -61.5,
+            "y": 20.56
+           },
+           {
+            "x": -58.0,
+            "y": 20.86
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.08
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow straight ridge parallel to the upper one, about 0.26 below it in y, covering the same x range and separated from it by a clear gap."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -69.0,
+        "x_hi": -57.5,
+        "note": "Both ridges start and stop sharply at about x=-68.7 and x=-58; these look like the ends of the data, not fade-outs."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Very unlikely. It would mean the whole band is one wide ridge, but every panel shows a clear empty gap down its middle along its full length, so two ridges fit much better."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2172624539703711,
+        "y": 7.0659787944693955
+       },
+       {
+        "x": 0.7405292108863254,
+        "y": 5.777154675490284
+       },
+       {
+        "x": 1.2637959678022797,
+        "y": 4.282118697474519
+       },
+       {
+        "x": 1.787062724718234,
+        "y": 2.632423825181254
+       }
+      ],
+      "width_above": 0.6701885418691381,
+      "width_below": 0.41242371807331574
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge running from about x=-68.5 to x=-58 that shows up clearly at every bin size and in the point plot."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2172624539703711,
+        "y": 8.457908842966852
+       },
+       {
+        "x": 0.7405292108863254,
+        "y": 7.117531759228568
+       },
+       {
+        "x": 1.2637959678022797,
+        "y": 5.519389851694476
+       },
+       {
+        "x": 1.787062724718234,
+        "y": 3.972800908919538
+       }
+      ],
+      "width_above": 0.41242371807331574,
+      "width_below": 0.6701885418691381
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow straight ridge parallel to the upper one, about 0.26 below it in y, covering the same x range and separated from it by a clear gap."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.14251006012523476,
+    "x_hi": 1.8618151185633705,
+    "note": "Both ridges start and stop sharply at about x=-68.7 and x=-58; these look like the ends of the data, not fade-outs."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d9f17c79d2245bacb64c68855c1c8e2f4628943e2c26d44673003c367db5e4ee",
+  "d74727d01d6802e0948b170797a5df706fcf404fbf6b79e92c8f5482f9fb2f7a",
+  "7be16f9c6bc1abd08a2ee3d75210755c8b72912879c0fa9ea85893550303168e",
+  "44e897d31fc50b7350fb64ce809e61afffd2ea0c72876479eb0098b97276e06f"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 905,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizYjmTqMbforzALedsM"
+ ]
+}

@@ -1,0 +1,204 @@
+{
+ "dataset": "sim:parallel_2sigma_r4",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "03a7b218d019fc244497f4fc1e2e96a504da27ff35c45c25057b5733be6c6b26",
+ "blind_map": {
+  "sx": 12.92817025551763,
+  "tx": -27.019742115223853,
+  "sy": -3.2131173645456217,
+  "ty": 0.8360290423097041
+ },
+ "box_data": [
+  -0.03862571220323764,
+  2.05299687085023,
+  -0.1379751644484279,
+  10.274094490372768
+ ],
+ "box_plot": [
+  -27.519101898827934,
+  -0.4782490348271402,
+  -32.17584236968953,
+  1.2793594390749854
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band looks wavy, which could mean two offset parallel segments. If so, there would be a gap running along the band in a zoom; none is visible at this resolution."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -24.2,
+            "y": -23.8
+           },
+           {
+            "x": -19,
+            "y": -19.6
+           },
+           {
+            "x": -15,
+            "y": -16.8
+           },
+           {
+            "x": -9,
+            "y": -12.6
+           },
+           {
+            "x": -3.8,
+            "y": -7.8
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, straight band about 2 to 3 units thick runs from x about -24 to x about -4 and shows clearly in every panel."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -24.5,
+        "x_hi": -23.8,
+        "note": "At the left end the ridge stops abruptly and looks cut off, so this may be a data edge rather than the true end of the line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -4.2,
+        "x_hi": -3.6,
+        "note": "The ridge also stops abruptly at the right end."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": -16,
+        "x_hi": -13,
+        "note": "There may be a slight change in slope: about 0.8 at the left and 0.85 to 0.9 at the right. This is uncertain."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:15+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band looks wavy, which could mean two offset parallel segments. If so, there would be a gap running along the band in a zoom; none is visible at this resolution."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2181083679664887,
+        "y": 7.667329340082656
+       },
+       {
+        "x": 0.6203307936636352,
+        "y": 6.3601875449076966
+       },
+       {
+        "x": 0.9297326595845171,
+        "y": 5.488759681457723
+       },
+       {
+        "x": 1.3938354584658401,
+        "y": 4.181617886282763
+       },
+       {
+        "x": 1.7960578841629866,
+        "y": 2.6877415489399517
+       }
+      ],
+      "width_above": 0.46683635541962853,
+      "width_below": 0.46683635541962853
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, straight band about 2 to 3 units thick runs from x about -24 to x about -4 and shows clearly in every panel."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1949032280224225,
+    "x_hi": 0.24904855455857677,
+    "note": "At the left end the ridge stops abruptly and looks cut off, so this may be a data edge rather than the true end of the line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7651176975708984,
+    "x_hi": 1.8115279774590307,
+    "note": "The ridge also stops abruptly at the right end."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 0.8523821931042966,
+    "x_hi": 1.0844335925449582,
+    "note": "There may be a slight change in slope: about 0.8 at the left and 0.85 to 0.9 at the right. This is uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "17445c3a9ca499f5700b1c66b77ef92fc8c2d394abb0ce24909af54b5be3d745",
+  "6812ff04de5e728365b2a2cedc90f9d8c92d963d6fab4c00eb4ad12870359c7c",
+  "f8722cdf85c38691ce4e489fa52d08206fdd0e5ac8426aef7b8b5237665e8c23",
+  "be3b15943db62269c580a6944d6605cbfdbaa2a6bc8eda7170889a142213fb94"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 518,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizh9QjVKS4UMWHWHHqG"
+ ]
+}

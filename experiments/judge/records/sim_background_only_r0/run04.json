@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r0",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "87e63d444d5695a324f8f3c50c44e109d21a089e939958932b6e7599caa8309e",
+ "blind_map": {
+  "sx": 10.457234327048615,
+  "tx": -25.506772295090062,
+  "sy": -11.487724685517865,
+  "ty": 159.38310809356562
+ },
+ "box_data": [
+  -0.05946116537571933,
+  2.0588015398066943,
+  -0.29303044796947214,
+  10.263341974313917
+ ],
+ "box_plot": [
+  -26.12857163478335,
+  -3.977402160442953,
+  41.48066113932798,
+  162.7493612043129
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "There may be a slight excess of points near x -15 to -12, y 75 to 90 in the 40-cell map. If it continued as a narrow straight band across a larger range of x, it could be a faint line. In the pictures it looks like a patch of chance clustering, not a ridge."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -15.5,
+        "x_hi": -12,
+        "note": "There is a small patch of slightly higher density near y 75 to 90. It is not elongated and is most likely noise."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:31+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "There may be a slight excess of points near x -15 to -12, y 75 to 90 in the 40-cell map. If it continued as a narrow straight band across a larger range of x, it could be a faint line. In the pictures it looks like a patch of chance clustering, not a ridge."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.9569234065269637,
+    "x_hi": 1.2916199324474857,
+    "note": "There is a small patch of slightly higher density near y 75 to 90. It is not elongated and is most likely noise."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "735d154617a03ee70a363abe079a10375d3a97fd4c76c63853cd3965ebff373e",
+  "7835712abc37122486f6c19425550970bd906477f9023ee022cba87d2c28c2a6",
+  "05615bb09a6663e18b5786ffd5b11cc80da653269cb8f2d43c8897d34a0514e7",
+  "609514d8e49f4c1c50e55d8f83ed84be580ffa0f3184a257469c38d47a85d35f"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 364,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyx8yjmY7UTB38UcWE7"
+ ]
+}

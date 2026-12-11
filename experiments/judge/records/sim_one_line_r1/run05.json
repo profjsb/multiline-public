@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r1",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "fe231174553b0fa509b59221f1fb02e2e55774cc1f1b2dbebe8790459cff09c3",
+ "blind_map": {
+  "sx": 80.48578543706674,
+  "tx": -35.281245441987295,
+  "sy": -13.396531500929001,
+  "ty": 175.35472752573207
+ },
+ "box_data": [
+  -0.05207209076932382,
+  2.027762539907226,
+  -0.2871350465747807,
+  10.271275797041929
+ ],
+ "box_plot": [
+  -39.472308566906555,
+  127.92481526230719,
+  37.755257755930245,
+  179.20134122219184
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge could be two parallel lines a few units apart, but no panel shows a gap or a double crest. A clear split in the 160-cell binning would support two lines."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -18,
+            "y": 75
+           },
+           {
+            "x": 0,
+            "y": 85
+           },
+           {
+            "x": 40,
+            "y": 106
+           },
+           {
+            "x": 80,
+            "y": 126
+           },
+           {
+            "x": 109,
+            "y": 142
+           }
+          ],
+          "width_above": 7,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One narrow, dense, straight ridge runs diagonally across the plot at every bin size, with a single crest and a fairly even width of about 7 on each side."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -20,
+        "x_hi": -15,
+        "note": "The ridge starts abruptly near x=-19, which looks like the data being cut off rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 105,
+        "x_hi": 111,
+        "note": "The ridge stops sharply near x=110."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:51+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge could be two parallel lines a few units apart, but no panel shows a gap or a double crest. A clear split in the 160-cell binning would support two lines."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21471176988761334,
+        "y": 7.491097790407378
+       },
+       {
+        "x": 0.4383537447065647,
+        "y": 6.744635917100355
+       },
+       {
+        "x": 0.935335910970901,
+        "y": 5.177065983155608
+       },
+       {
+        "x": 1.4323180772352373,
+        "y": 3.6841422365415633
+       },
+       {
+        "x": 1.7926301477768811,
+        "y": 2.4898032392503273
+       }
+      ],
+      "width_above": 0.5225233113149158,
+      "width_below": 0.5225233113149158
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One narrow, dense, straight ridge runs diagonally across the plot at every bin size, with a single crest and a fairly even width of about 7 on each side."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18986266157439652,
+    "x_hi": 0.2519854323574386,
+    "note": "The ridge starts abruptly near x=-19, which looks like the data being cut off rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7429319311504474,
+    "x_hi": 1.8174792560900979,
+    "note": "The ridge stops sharply near x=110."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "38f9eeaef1fe0366831d3cf8800bc1868c90400fc3563dd1bf6df57cf8e00fda",
+  "f18072beeb36e9628b8827096cc94892ccf5a865b18527906d8da1b5893d8461",
+  "da2e428278ee781694d1fe74d6f12bbeea9146325f0b019f921d7f4178d6043c",
+  "07c1aad8ff2e9e9a3bc39a4e1f8108405725f0a1cb2822dfaee0e58350a435e0"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 659,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizCp57ZRAtwATBC8tGR"
+ ]
+}

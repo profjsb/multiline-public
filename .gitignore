@@ -1,0 +1,26 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+.venv/
+.DS_Store
+
+# LaTeX byproducts (tectonic keeps none by default)
+writeup/*.aux
+writeup/*.log
+writeup/*.out
+writeup/*.bbl
+writeup/*.blg
+
+# Figure previews and render locks (the paper includes the PDFs)
+writeup/figures/*.png
+writeup/figures/.*.lock
+writeup/figures/sim_01_corner.pdf
+
+# Diagnostic plots written by the fit scripts
+experiments/*.png
+experiments/*.pdf
+experiments/regions/*_drawn.json
+experiments/regions/*_adjusted.json

@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 9.472952676548179,
+  "tx": -61.50693700157654,
+  "sy": -0.7872615089199714,
+  "ty": 34.052655941420426
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  -62.07212246698,
+  -42.09959125862332,
+  25.962426216553958,
+  34.24600706133752
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only at the coarsest binning (40 cells) do the two ridges blur into one broad band. The finer binnings and the scatter plot show a clear empty gap between them, so a single band is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -59.5,
+            "y": 28.55
+           },
+           {
+            "x": -56,
+            "y": 29.3
+           },
+           {
+            "x": -52,
+            "y": 30.1
+           },
+           {
+            "x": -48,
+            "y": 31.05
+           },
+           {
+            "x": -44.6,
+            "y": 31.85
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense ridge runs straight across the whole populated x range, clearly separated from a parallel ridge about 0.7 below it."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -59.5,
+            "y": 27.8
+           },
+           {
+            "x": -56,
+            "y": 28.65
+           },
+           {
+            "x": -52,
+            "y": 29.4
+           },
+           {
+            "x": -48,
+            "y": 30.4
+           },
+           {
+            "x": -44.6,
+            "y": 31.2
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge runs parallel to the upper one over the same x range, with a visible empty gap between the two."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -59.7,
+        "x_hi": -59.3,
+        "note": "Both ridges stop abruptly near x=-59.6. This looks like a cut in the data, not the natural end of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -44.8,
+        "x_hi": -44.4,
+        "note": "Both ridges stop abruptly near x=-44.5. This also looks like a cut in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only at the coarsest binning (40 cells) do the two ridges blur into one broad band. The finer binnings and the scatter plot show a clear empty gap between them, so a single band is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21185970943832905,
+        "y": 6.989616384229696
+       },
+       {
+        "x": 0.5813326836530968,
+        "y": 6.036946919887523
+       },
+       {
+        "x": 1.003587511327117,
+        "y": 5.020766157922537
+       },
+       {
+        "x": 1.4258423390011372,
+        "y": 3.8140515030891193
+       },
+       {
+        "x": 1.7847589425240542,
+        "y": 2.797870741124134
+       }
+      ],
+      "width_above": 0.4445790833596807,
+      "width_below": 0.3175564881140577
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense ridge runs straight across the whole populated x range, clearly separated from a parallel ridge about 0.7 below it."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21185970943832905,
+        "y": 7.942285848571869
+       },
+       {
+        "x": 0.5813326836530968,
+        "y": 6.862593788984076
+       },
+       {
+        "x": 1.003587511327117,
+        "y": 5.909924324641903
+       },
+       {
+        "x": 1.4258423390011372,
+        "y": 4.639698372185672
+       },
+       {
+        "x": 1.7847589425240542,
+        "y": 3.6235176102206865
+       }
+      ],
+      "width_above": 0.3175564881140577,
+      "width_below": 0.4445790833596807
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge runs parallel to the upper one over the same x range, with a visible empty gap between the two."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19074696805462774,
+    "x_hi": 0.23297245082203036,
+    "note": "Both ridges stop abruptly near x=-59.6. This looks like a cut in the data, not the natural end of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7636462011403538,
+    "x_hi": 1.8058716839077555,
+    "note": "Both ridges stop abruptly near x=-44.5. This also looks like a cut in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f47919d16521c6ff8b1c1ef904635486102e8ad2abe6b68fe053ff3238a7813c",
+  "45661fcfe6d96153dd4effbaec1eb03fc35e9851ba06b284f72fe5e5ac4d031a",
+  "e9cba3ae859ae9e260e1d960b739490eb588049b1d5d6e65e882d719e40064e9",
+  "f86e7bd18eadcacdb845c75ac5681df2f04660ea151db7624610749d195edf5e"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 991,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizSiXspNnJ3Dp6Cnss1"
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r2",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "7cac8147b1f0ae0f504aade9a1144dfaff55fc74584b3218a0d0cfa98920cf9b",
+ "blind_map": {
+  "sx": 2.2085706148963973,
+  "tx": -24.841172086413437,
+  "sy": 0.31474564459423826,
+  "ty": 47.05208592223995
+ },
+ "box_data": [
+  -0.05015325013854656,
+  2.0236641846839083,
+  -0.2586246949148732,
+  10.232869057685877
+ ],
+ "box_plot": [
+  -24.95193908091098,
+  -20.37176683370228,
+  46.970684925930975,
+  50.27283688984972
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge might be two segments with slightly different slopes that meet near x\u2248-23. A two-segment fit that clearly beats a single straight line would support this. In the pictures it looks like one continuous line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -24.4,
+            "y": 49.28
+           },
+           {
+            "x": -23.5,
+            "y": 48.97
+           },
+           {
+            "x": -22.5,
+            "y": 48.57
+           },
+           {
+            "x": -21.5,
+            "y": 48.18
+           },
+           {
+            "x": -20.9,
+            "y": 47.95
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "At every bin size there is a single dense, narrow ridge running diagonally from (-24.4, 49.3) to (-20.9, 47.95), and its crest is easy to follow."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -24.45,
+        "x_hi": -24.3,
+        "note": "The ridge starts abruptly at x\u2248-24.4, which may be a cut-off in the data rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -21.0,
+        "x_hi": -20.85,
+        "note": "The ridge ends abruptly near x\u2248-20.9 and is slightly wider at that end."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge might be two segments with slightly different slopes that meet near x\u2248-23. A two-segment fit that clearly beats a single straight line would support this. In the pictures it looks like one continuous line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.19975457585001563,
+        "y": 7.078458800064485
+       },
+       {
+        "x": 0.6072579601337992,
+        "y": 6.09353651337281
+       },
+       {
+        "x": 1.0600394982268926,
+        "y": 4.822669046673889
+       },
+       {
+        "x": 1.512821036319986,
+        "y": 3.5835732666424347
+       },
+       {
+        "x": 1.7844899591758427,
+        "y": 2.8528244732905623
+       }
+      ],
+      "width_above": 0.4130319266771509,
+      "width_below": 0.4130319266771509
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "At every bin size there is a single dense, narrow ridge running diagonally from (-24.4, 49.3) to (-20.9, 47.95), and its crest is easy to follow."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17711549894536066,
+    "x_hi": 0.24503272965932402,
+    "note": "The ridge starts abruptly at x\u2248-24.4, which may be a cut-off in the data rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7392118053665329,
+    "x_hi": 1.8071290360804961,
+    "note": "The ridge ends abruptly near x\u2248-20.9 and is slightly wider at that end."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d2966d93b26a3817453fd17330e52e8119a2a4ded7afdbc1ce08091c77d51a15",
+  "37f83ee64052131fcec6d5bc940fdcbcdf89aa4b1b8ce9ea31d37c07cbdb64ec",
+  "fc59d0aaaa7d560b2de5abb25aeb4b6d1a689be20c314096af2f5e385e7cb649",
+  "49463d14322fa96c57e660ebc035aee38a4f55741d7502ccce8276f7e1a10eaa"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 713,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizDSkEvfQFzd4xqZmik"
+ ]
+}

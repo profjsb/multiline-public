@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r3",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e03e82992777fe2ea8257be0a47e6a35b8fd9824525cb336ddff52582e08004",
+ "blind_map": {
+  "sx": 5.4688524521322,
+  "tx": -6.871070010265703,
+  "sy": 1.5719707463198211,
+  "ty": -84.42096416447569
+ },
+ "box_data": [
+  -0.05839874290604243,
+  2.0486742247855685,
+  -0.026780064416884186,
+  10.205919788170728
+ ],
+ "box_plot": [
+  -7.190444118608852,
+  4.332827047572887,
+  -84.4630616423236,
+  -68.37755681818473
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly thick (about 1.5 in y), so two closely spaced parallel ridges are possible, but no split crest is visible at any bin size; a zoom showing two separate crests would support this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -5.7,
+            "y": -72.9
+           },
+           {
+            "x": -3.0,
+            "y": -75.4
+           },
+           {
+            "x": 0.0,
+            "y": -77.7
+           },
+           {
+            "x": 1.5,
+            "y": -78.9
+           },
+           {
+            "x": 3.0,
+            "y": -80.0
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is one continuous, dense, narrow band that slopes downward from about (-5.7,-72.9) to (3.0,-80.0) and looks the same at all bin sizes, with a fairly sharp start and end."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -5.8,
+        "x_hi": -5.5,
+        "note": "The ridge begins abruptly near x=-5.7. This may be a cutoff in the data rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 2.8,
+        "x_hi": 3.1,
+        "note": "The ridge ends abruptly near x=3.0, which may also be a data cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:24+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly thick (about 1.5 in y), so two closely spaced parallel ridges are possible, but no split crest is visible at any bin size; a zoom showing two separate crests would support this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2141345045447561,
+        "y": 7.328993997787614
+       },
+       {
+        "x": 0.7078395411374552,
+        "y": 5.738633613631095
+       },
+       {
+        "x": 1.256400692907121,
+        "y": 4.2755020602071
+       },
+       {
+        "x": 1.5306812687919538,
+        "y": 3.51212907581197
+       },
+       {
+        "x": 1.8049618446767868,
+        "y": 2.8123705067831053
+       }
+      ],
+      "width_above": 0.508915322930086,
+      "width_below": 0.508915322930086
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is one continuous, dense, narrow band that slopes downward from about (-5.7,-72.9) to (3.0,-80.0) and looks the same at all bin sizes, with a fairly sharp start and end."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19584913281910066,
+    "x_hi": 0.2507052479960672,
+    "note": "The ridge begins abruptly near x=-5.7. This may be a cutoff in the data rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7683911012254754,
+    "x_hi": 1.8232472164024423,
+    "note": "The ridge ends abruptly near x=3.0, which may also be a data cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "02d271268743c7bc4bf371fe6612e58146106b0db299b96c7d1af6aa6519019d",
+  "960669b5c7a897b5903ade85a37fcf17767799a24f033b0b706f7643ad75888e",
+  "6e5584c412dc8239a64a61ba4bd6209c4c09372e86f16b92b2b1d6a6c125f86a",
+  "26da3dd98031e8a7ed1f9c2573529e7b08ec32ea3246348c16d56f473cb7ad71"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 787,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizFHc8FF3B57Sh6jW2C"
+ ]
+}

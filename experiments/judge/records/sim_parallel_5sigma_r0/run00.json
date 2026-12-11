@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 13.48239763251612,
+  "tx": -61.57046807256443,
+  "sy": -6.327314021878906,
+  "ty": 5.573228904095103
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  -62.37486934436143,
+  -33.94892690874234,
+  -59.44890592451462,
+  7.127214763096118
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two could be one broad band with a hollow centre, but the clear empty gap along the whole length, best seen at 160 cells, shows two separate crests."
+       },
+       {
+        "n_lines": 3,
+        "reason": "If either band split into two thinner crests in a zoom, there would be three lines, but nothing in these views suggests that."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -58.5,
+            "y": -39.3
+           },
+           {
+            "x": -54,
+            "y": -34
+           },
+           {
+            "x": -48,
+            "y": -26.3
+           },
+           {
+            "x": -42,
+            "y": -18.3
+           },
+           {
+            "x": -37.6,
+            "y": -12.3
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the upper of two parallel, well-defined ridges that runs the full x range and is visible at every bin size."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -58.5,
+            "y": -44.3
+           },
+           {
+            "x": -54,
+            "y": -38.7
+           },
+           {
+            "x": -48,
+            "y": -31.2
+           },
+           {
+            "x": -42,
+            "y": -23.5
+           },
+           {
+            "x": -37.6,
+            "y": -17.6
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the lower parallel ridge, offset about 5 units below A, with an equally clear crest over the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -58.8,
+        "x_hi": -58.2,
+        "note": "Both ridges stop abruptly here, which looks like the data being cut off rather than the lines fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -37.8,
+        "x_hi": -37.3,
+        "note": "Both ridges are cut off sharply at the right end too."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:44+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two could be one broad band with a hollow centre, but the clear empty gap along the whole length, best seen at 160 cells, shows two separate crests."
+   },
+   {
+    "n_lines": 3,
+    "reason": "If either band split into two thinner crests in a zoom, there would be three lines, but nothing in these views suggests that."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22773902359616227,
+        "y": 7.091987018335139
+       },
+       {
+        "x": 0.5615075507272077,
+        "y": 6.254348806975091
+       },
+       {
+        "x": 1.0065322535686017,
+        "y": 5.037402726319927
+       },
+       {
+        "x": 1.4515569564099957,
+        "y": 3.7730431620028733
+       },
+       {
+        "x": 1.777908405160351,
+        "y": 2.8247734887650826
+       }
+      ],
+      "width_above": 0.39511236384907933,
+      "width_below": 0.28448090197133713
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the upper of two parallel, well-defined ridges that runs the full x range and is visible at every bin size."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22773902359616227,
+        "y": 7.882211746033298
+       },
+       {
+        "x": 0.5615075507272077,
+        "y": 6.9971600510113605
+       },
+       {
+        "x": 1.0065322535686017,
+        "y": 5.811822959464123
+       },
+       {
+        "x": 1.4515569564099957,
+        "y": 4.594876878808958
+       },
+       {
+        "x": 1.777908405160351,
+        "y": 3.662411700125131
+       }
+      ],
+      "width_above": 0.28448090197133713,
+      "width_below": 0.39511236384907933
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the lower parallel ridge, offset about 5 units below A, with an equally clear crest over the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20548778845409277,
+    "x_hi": 0.24999025873823175,
+    "note": "Both ridges stop abruptly here, which looks like the data being cut off rather than the lines fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7630742483989716,
+    "x_hi": 1.8001596403024211,
+    "note": "Both ridges are cut off sharply at the right end too."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "20e141dc6a421eb26468db8eb7d602da99bfa6159efe4e18ac097729ffea6672",
+  "c8645cd544433438747eb4eabf16ac81bde3608fb0070019bd7b1fdf0db2b9fd",
+  "896ebe96bd7e10674c345cc53118f666f87c0efd658600fc8756138fc08eec56",
+  "7091567f6e1e1dd338dbd79c5853ad171463211c655165898491e19a80f36b50"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1160,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizRaX9BviPZGTXzWnaL"
+ ]
+}

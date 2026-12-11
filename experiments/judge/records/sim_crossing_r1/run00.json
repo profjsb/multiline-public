@@ -1,0 +1,242 @@
+{
+ "dataset": "sim:crossing_r1",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5e033948e2a53352103bc51a8b798c052cc383d4b24c05ddd97f66e06d107d5d",
+ "blind_map": {
+  "sx": 17.074077997134385,
+  "tx": 47.942325850259394,
+  "sy": -0.43403498892865594,
+  "ty": -72.58974813937556
+ },
+ "box_data": [
+  -0.0447611994268036,
+  2.0446253745607676,
+  -0.2633078710911747,
+  10.268420265932427
+ ],
+ "box_plot": [
+  47.178069640000864,
+  82.85241897043005,
+  -77.04660181581433,
+  -72.47546331046168
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Very unlikely. One line would only fit if the two arms were really a single bent ridge, but both arms run on past the crossing near x\u224864, so this is a crossing (an X), not a bend."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 51.5,
+            "y": -76.2
+           },
+           {
+            "x": 60,
+            "y": -75.28
+           },
+           {
+            "x": 72,
+            "y": -74.0
+           },
+           {
+            "x": 78.5,
+            "y": -73.32
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with slope about 0.107 is clearly visible from x\u224851.5 to 78.5 in every panel."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 51.5,
+            "y": -75.1
+           },
+           {
+            "x": 60,
+            "y": -74.9
+           },
+           {
+            "x": 72,
+            "y": -74.6
+           },
+           {
+            "x": 78.5,
+            "y": -74.45
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow, straight ridge with slope about 0.024 runs the same x range, sits well apart from the steep ridge at both ends and crosses it near x\u224864."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 62,
+        "x_hi": 67,
+        "note": "The two lines cross near x\u224864, y\u2248-74.85, so points here cannot be assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 51,
+        "x_hi": 79,
+        "note": "Both lines start and stop sharply at about x\u224851.5 and x\u224878.5, which looks like a common cut-off of the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:09+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Very unlikely. One line would only fit if the two arms were really a single bent ridge, but both arms run on past the crossing near x\u224864, so this is a crossing (an X), not a bend."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20836698475535287,
+        "y": 8.31788208949642
+       },
+       {
+        "x": 0.7061976729732813,
+        "y": 6.198237306316911
+       },
+       {
+        "x": 1.4090174681044745,
+        "y": 3.249166303632379
+       },
+       {
+        "x": 1.7897115238005372,
+        "y": 1.6824723334562073
+       }
+      ],
+      "width_above": 0.34559425812709327,
+      "width_below": 0.34559425812709327
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with slope about 0.107 is clearly visible from x\u224851.5 to 78.5 in every panel."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20836698475535287,
+        "y": 5.783524196564383
+       },
+       {
+        "x": 0.7061976729732813,
+        "y": 5.322731852394952
+       },
+       {
+        "x": 1.4090174681044745,
+        "y": 4.631543336140739
+       },
+       {
+        "x": 1.7897115238005372,
+        "y": 4.285949078013665
+       }
+      ],
+      "width_above": 0.34559425812709327,
+      "width_below": 0.34559425812709327
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow, straight ridge with slope about 0.024 runs the same x range, sits well apart from the steep ridge at both ends and crosses it near x\u224864."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8233343054951469,
+    "x_hi": 1.1161758867998106,
+    "note": "The two lines cross near x\u224864, y\u2248-74.85, so points here cannot be assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17908282662488648,
+    "x_hi": 1.8189956819310038,
+    "note": "Both lines start and stop sharply at about x\u224851.5 and x\u224878.5, which looks like a common cut-off of the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8d4f9b25d83615c46b5675c10fbb438ca658f18b0bd256d56015b3ab041dbd04",
+  "fd082ccb99e220ed82306e76c2bcfda4f45c8c65e07c1af623a9d273b25ad5be",
+  "dbdb64406d578b78b31ba6cd4be59fc73d31c567caa1b73a75c03350b41031ef",
+  "9bbca1654edece6c8bde5123fc46f64d2d1caf0363f0504f0a58dbe764c0faf6"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1018,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizJZSiDy3KYq3mBuwcb"
+ ]
+}

@@ -1,0 +1,124 @@
+{
+ "dataset": "sim:bulk_only_r4",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ce68eff42857286e1ee9a844640860e050bceb61d9dca441e1c8cec847ef0fa8",
+ "blind_map": {
+  "sx": 52.681387983534584,
+  "tx": -82.31545308957423,
+  "sy": -1.777103053679533,
+  "ty": 15.478201303765044
+ },
+ "box_data": [
+  -0.23758941013983226,
+  2.339712431156288,
+  1.8400968666380217,
+  11.173593250148253
+ ],
+ "box_plot": [
+  -94.83199298592986,
+  40.94384526606913,
+  -4.378425381646434,
+  12.208159542996475
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part of the cloud is a horizontal band at y\u22489.3, from about x=-50 to x=-10 and about 1\u20131.5 y-units thick. It could be a broad horizontal line sitting on a cloud that extends downward. It would count as a line if a fit found a narrow crest in y that stays at the same y across x, rather than a peak near an upper cutoff at y\u224810.8."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 0.3
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -55,
+        "x_hi": -5,
+        "note": "Most points form a broad cloud centred near x\u2248-30. It is densest at y\u22489\u201310, ends fairly sharply above at y\u224810.8 and thins out gradually down to y\u2248-4. A possible faint vertical concentration at x\u2248-30 to -25 for y between 0 and 8 looks like the cloud's central core, not a narrow ridge. No narrow straight ridge shows clearly at any bin size or in the zoomed scatter plot."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -50,
+        "x_hi": -10,
+        "note": "There is a possible horizontal band of extra density centred at y\u22489.3, but it could be the edge of the cloud rather than a line; see alternatives."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:02+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part of the cloud is a horizontal band at y\u22489.3, from about x=-50 to x=-10 and about 1\u20131.5 y-units thick. It could be a broad horizontal line sitting on a cloud that extends downward. It would count as a line if a fit found a narrow crest in y that stays at the same y across x, rather than a peak near an upper cutoff at y\u224810.8."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 0.3
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5185029122260711,
+    "x_hi": 1.4676047091572255,
+    "note": "Most points form a broad cloud centred near x\u2248-30. It is densest at y\u22489\u201310, ends fairly sharply above at y\u224810.8 and thins out gradually down to y\u2248-4. A possible faint vertical concentration at x\u2248-30 to -25 for y between 0 and 8 looks like the cloud's central core, not a narrow ridge. No narrow straight ridge shows clearly at any bin size or in the zoomed scatter plot."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.6134130919191866,
+    "x_hi": 1.3726945294641102,
+    "note": "There is a possible horizontal band of extra density centred at y\u22489.3, but it could be the edge of the cloud rather than a line; see alternatives."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "87a63969d55523bacccbbfc103b71747f01ff0c6a659eb9536d43c2767f12324",
+  "2a5995c9ed6f589fc7e095c357f1be9bfe1712ac868a1b197b84702e5efc143b",
+  "52b428e6d4a174ee3462e1409b1e951a5cdb2335f7d7247206367b231300d06e",
+  "94b6066426a20f07a6d4b50bf36b087497c515fd1b56101d0ded612e65a195b2",
+  "08ee75f8ebc30e232f3c4da3aab13b719f95cc2b209ef2f61493c9de4c40d2ee",
+  "58551f9f0e97fc192cd0ea6f402f93bf0c428aa1702a9dde31b9974ba2d4a8aa"
+ ],
+ "usage": {
+  "input_tokens": 20621,
+  "output_tokens": 1332,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chiz9GLZM8u3f2RSgTxdj",
+  "req_011Chiz9hSfkms4rWadbEdpm",
+  "req_011ChizA367Vozg3E1tLQf5v"
+ ]
+}

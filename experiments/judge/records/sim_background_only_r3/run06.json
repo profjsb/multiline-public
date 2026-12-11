@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r3",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a16e141fd752f7f717b9dbac25ef384b645fb98d21c8546b9c135db69982dd11",
+ "blind_map": {
+  "sx": 4.537236277337488,
+  "tx": -62.9327893798569,
+  "sy": 0.19480989131640888,
+  "ty": -98.2293532767392
+ },
+ "box_data": [
+  -0.0577215738980746,
+  2.058888082820036,
+  -0.29808667568373687,
+  10.299104097073386
+ ],
+ "box_plot": [
+  -63.19468579893226,
+  -53.591127679508,
+  -98.28742350963202,
+  -96.22298592693195
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If there is a faint ridge too weak to show at these bin sizes, it would turn up as a consistent excess of points along one straight track in a fit, which none of the panels shows."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -63,
+        "x_hi": -54,
+        "note": "The points look spread evenly over the whole box at every bin size, with no narrow ridge. The darker cells seen at the coarse binning are scattered at random and do not line up."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:12+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If there is a faint ridge too weak to show at these bin sizes, it would turn up as a consistent excess of points along one straight track in a fit, which none of the panels shows."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.014813118831567825,
+    "x_hi": 1.96877324297045,
+    "note": "The points look spread evenly over the whole box at every bin size, with no narrow ridge. The darker cells seen at the coarse binning are scattered at random and do not line up."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e50246dcfd6985d3f21f28a02a266b09e4bd93760ec2ade438796fd7a99ee525",
+  "734724e42f29e48e37128646a13085bab22f511d4e518be9a060fa50906600d5",
+  "5af33765215f5843d7c88c5567116f82d18eb6788b4d5f4a1414461e9481b8be",
+  "a88be6732d5f36494bf81366c8e5483b30ef3c807408983650295c5e94a24546"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 218,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz16yH4j8s6gLxeNNUY"
+ ]
+}

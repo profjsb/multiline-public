@@ -1,0 +1,269 @@
+{
+ "dataset": "sim:parallel_5sigma",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "9ead1979370797ac09edaeaead865f8999806dfa4ecd5e8fb316d43427a57dca",
+ "blind_map": {
+  "sx": 22.069547444882808,
+  "tx": -47.12807238725898,
+  "sy": -4.951223207985026,
+  "ty": 123.30699102889852
+ },
+ "box_data": [
+  -0.04943400022287153,
+  1.9526980207045845,
+  -0.26421881340706005,
+  10.16768183416142
+ ],
+ "box_plot": [
+  -48.219058400567995,
+  -4.032910773790398,
+  72.96452876019075,
+  124.61519734982582
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the two ridges were one broad band split by a statistical dip, the gap would come and go. It stays clear and steady from x=-42 to x=-8, so this is very unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -42,
+            "y": 87.3
+           },
+           {
+            "x": -35,
+            "y": 92
+           },
+           {
+            "x": -25,
+            "y": 99
+           },
+           {
+            "x": -15,
+            "y": 105.5
+           },
+           {
+            "x": -8,
+            "y": 110.5
+           }
+          ],
+          "width_above": 2,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a clear narrow ridge across the full x range, and a steady empty gap separates it from the lower ridge."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -42,
+            "y": 82
+           },
+           {
+            "x": -35,
+            "y": 86.5
+           },
+           {
+            "x": -25,
+            "y": 93
+           },
+           {
+            "x": -15,
+            "y": 99.5
+           },
+           {
+            "x": -8,
+            "y": 105
+           }
+          ],
+          "width_above": 3,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a clear narrow ridge parallel to the upper one, about 5.5 to 6 y-units below it, over the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -43,
+        "x_hi": -7.5,
+        "note": "Both ridges start and stop sharply at about the same x values, which suggests the data are cut off there rather than the ridges fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "upper",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "lower",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two parallel diagonal ridges, about 5.5 apart in y, from x\u2248-42 to x\u2248-8. Upper runs (-42,87.3) to (-8,110.5); lower runs (-42,82) to (-8,105). Both proposed crests follow the data. The inner dashed curves of the two lines sit near the gap midpoint and overlap only slightly, which is acceptable. No other ridges are present; the scattered background points are uniform."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:08:29+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If the two ridges were one broad band split by a statistical dip, the gap would come and go. It stays clear and steady from x=-42 to x=-8, so this is very unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23235965304979603,
+        "y": 7.272342513427526
+       },
+       {
+        "x": 0.5495387894812078,
+        "y": 6.323082138249907
+       },
+       {
+        "x": 1.0026518415260819,
+        "y": 4.909290090113028
+       },
+       {
+        "x": 1.455764893570956,
+        "y": 3.5964831882716397
+       },
+       {
+        "x": 1.7729440300023678,
+        "y": 2.586631725316726
+       }
+      ],
+      "width_above": 0.6059108777729483,
+      "width_below": 0.4039405851819655
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a clear narrow ridge across the full x range, and a steady empty gap separates it from the lower ridge."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23235965304979603,
+        "y": 8.342785064159735
+       },
+       {
+        "x": 0.5495387894812078,
+        "y": 7.433918747500312
+       },
+       {
+        "x": 1.0026518415260819,
+        "y": 6.121111845658924
+       },
+       {
+        "x": 1.455764893570956,
+        "y": 4.808304943817536
+       },
+       {
+        "x": 1.7729440300023678,
+        "y": 3.697468334567131
+       }
+      ],
+      "width_above": 0.4039405851819655,
+      "width_below": 0.6059108777729483
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a clear narrow ridge parallel to the upper one, about 5.5 to 6 y-units below it, over the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18704834784530863,
+    "x_hi": 1.7955996826046114,
+    "note": "Both ridges start and stop sharply at about the same x values, which suggests the data are cut off there rather than the ridges fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f171a9b8f536d3e2ddd929279fbbfe2eda8f61e0535e07e0390b193fa722d827",
+  "53ca24c9a774c594681b78d4484c2fc74bf34ea3eda5f82813abe39c98b2fec1",
+  "751a86c5feb63cfcf8cc9b83505dcd19d251ef78b278fa0a0878ef9164c3a4d0",
+  "e449d656fef20dcc0ac830b66380d0281892fcdef6b8d91c736eb9b6767ce34f",
+  "4d0330b93691a4400b44321c9ec65a9b3aa415fdf79685b8583256807e27fb17",
+  "441f9410e0256e843061158cff7585a5b0a5f29474fccd1fe0fb1d4840b55f3c",
+  "77a25eef7072126d6b5ec06bae05659af786ec743abca30fa5c73a401205075e",
+  "ea8e926a2d86cdde5148df85a6e22768314c5e1def02193eed1de51486ff09fe"
+ ],
+ "usage": {
+  "input_tokens": 9954,
+  "output_tokens": 1515,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmG2RqBgMMrygqr2Btp",
+  "req_011ChhmGjV8cZCzcbzLGWN36"
+ ]
+}

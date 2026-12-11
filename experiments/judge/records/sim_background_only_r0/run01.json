@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r0",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "87e63d444d5695a324f8f3c50c44e109d21a089e939958932b6e7599caa8309e",
+ "blind_map": {
+  "sx": 37.571583399864146,
+  "tx": -60.00798889880153,
+  "sy": -11.910039578661529,
+  "ty": 187.29656811473313
+ },
+ "box_data": [
+  -0.05946116537571933,
+  2.0588015398066943,
+  -0.29303044796947214,
+  10.263341974313917
+ ],
+ "box_plot": [
+  -62.24203903276848,
+  17.34444485781441,
+  65.05975899131623,
+  190.78657234780246
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "There may be a faint ridge too weak to make out, such as a slightly denser patch near x -24 to -16, y 105-112. A fit that finds a significant narrow linear excess above a flat background would support 1."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -60,
+        "x_hi": 15,
+        "note": "The points look evenly spread over the whole box at all three cell sizes, and the darker cells are scattered at random without lining up into any ridge. The sharp edges are where the data are cut off, not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:24+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "There may be a faint ridge too weak to make out, such as a slightly denser patch near x -24 to -16, y 105-112. A fit that finds a significant narrow linear excess above a flat background would support 1."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.0002126314112584701,
+    "x_hi": 1.9964021239273282,
+    "note": "The points look evenly spread over the whole box at all three cell sizes, and the darker cells are scattered at random without lining up into any ridge. The sharp edges are where the data are cut off, not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c2a8ffa5b59abd6943e09c12f24d8046504b1f335ebfc60c15224bdf6840713f",
+  "e9fb4eaf0ee473b9725e7498b4e05a21b9be6fd77c7beb42e40574e632425056",
+  "617437fade7f4583532a110127d608415b4083061750544851ff8a8ecc615616",
+  "23b916238475a22c7db3b7e8ef9308795cc6fa4b928c9feef861a355097d83e2"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 339,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiywc58QHUqSG1mBKE1A"
+ ]
+}

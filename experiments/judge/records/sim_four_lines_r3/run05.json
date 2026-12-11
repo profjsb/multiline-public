@@ -1,0 +1,374 @@
+{
+ "dataset": "sim:four_lines_r3",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6a69b7561b79734b600a2dca4b979a3eac6689b014c248fdd8289c00e785c8bf",
+ "blind_map": {
+  "sx": 28.6556060707127,
+  "tx": -26.792808383540546,
+  "sy": -1.7919670889942683,
+  "ty": -30.54374630097081
+ },
+ "box_data": [
+  1.25180743530731,
+  3.359211139534297,
+  -21.24979456570088,
+  -4.645143320536172
+ ],
+ "box_plot": [
+  9.078492359014902,
+  69.46742273930418,
+  -22.219802346908438,
+  7.535186208654423
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The faint lowest ridge (D) could be a spread-out tail of ridge C. It counts as its own line because it keeps a separate, flatter crest from x\u224820 to 67."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 12,
+            "y": -8.3
+           },
+           {
+            "x": 30,
+            "y": -4.3
+           },
+           {
+            "x": 48,
+            "y": 0.0
+           },
+           {
+            "x": 67,
+            "y": 4.6
+           }
+          ],
+          "width_above": null,
+          "width_below": 3.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow ridge that runs across the whole x range with a slope of about 0.23."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 12,
+            "y": -14.4
+           },
+           {
+            "x": 24,
+            "y": -11.5
+           },
+           {
+            "x": 40,
+            "y": -8.3
+           },
+           {
+            "x": 56,
+            "y": -5.2
+           },
+           {
+            "x": 67,
+            "y": -3.0
+           }
+          ],
+          "width_above": 3.0,
+          "width_below": 2.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow ridge that runs across the full x range, parallel to A."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 12,
+            "y": -19.3
+           },
+           {
+            "x": 24,
+            "y": -16.9
+           },
+           {
+            "x": 40,
+            "y": -13.8
+           },
+           {
+            "x": 56,
+            "y": -10.6
+           },
+           {
+            "x": 67,
+            "y": -8.4
+           }
+          ],
+          "width_above": 2.7,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge about 0.2 in slope. At small x it blends with ridge D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 14,
+            "y": -19.8
+           },
+           {
+            "x": 30,
+            "y": -18.7
+           },
+           {
+            "x": 45,
+            "y": -17.4
+           },
+           {
+            "x": 56,
+            "y": -16.6
+           },
+           {
+            "x": 67,
+            "y": -15.4
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparser, flatter ridge (slope about 0.09) below C. It is distinct for x>20 and merges with C at small x."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 11,
+        "x_hi": 19,
+        "note": "Ridges C and D converge here into a broad band around y from -18 to -20, so the points cannot be cleanly assigned to one or the other."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:35+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The faint lowest ridge (D) could be a spread-out tail of ridge C. It counts as its own line because it keeps a separate, flatter crest from x\u224820 to 67."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3537598293266782,
+        "y": -12.413032827212797
+       },
+       {
+        "x": 1.981909167909218,
+        "y": -14.64521667956523
+       },
+       {
+        "x": 2.610058506491758,
+        "y": -17.044814320844097
+       },
+       {
+        "x": 3.273105030551106,
+        "y": -19.611825751049395
+       }
+      ],
+      "width_above": 1.6741378892643244,
+      "width_below": null
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, narrow ridge that runs across the whole x range with a slope of about 0.23."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3537598293266782,
+        "y": -9.00895245237534
+       },
+       {
+        "x": 1.7725260550483715,
+        "y": -10.627285745330852
+       },
+       {
+        "x": 2.330881022677296,
+        "y": -12.413032827212797
+       },
+       {
+        "x": 2.8892359903062204,
+        "y": -14.142975312785934
+       },
+       {
+        "x": 3.273105030551106,
+        "y": -15.37067643157977
+       }
+      ],
+      "width_above": 1.506724100337892,
+      "width_below": 1.6741378892643244
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow ridge that runs across the full x range, parallel to A."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3537598293266782,
+        "y": -6.274527233243608
+       },
+       {
+        "x": 1.7725260550483715,
+        "y": -7.613837544655069
+       },
+       {
+        "x": 2.330881022677296,
+        "y": -9.343780030228203
+       },
+       {
+        "x": 2.8892359903062204,
+        "y": -11.129527112110148
+       },
+       {
+        "x": 3.273105030551106,
+        "y": -12.357228230903988
+       }
+      ],
+      "width_above": 0.4464367704704865,
+      "width_below": 1.506724100337892
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear ridge about 0.2 in slope. At small x it blends with ridge D."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4235542002802937,
+        "y": -5.995504251699554
+       },
+       {
+        "x": 1.981909167909218,
+        "y": -6.609354811096474
+       },
+       {
+        "x": 2.505366950061335,
+        "y": -7.334814563111015
+       },
+       {
+        "x": 2.8892359903062204,
+        "y": -7.7812513335815
+       },
+       {
+        "x": 3.273105030551106,
+        "y": -8.450906489287231
+       }
+      ],
+      "width_above": 0.4464367704704865,
+      "width_below": 0.4464367704704865
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparser, flatter ridge (slope about 0.09) below C. It is distinct for x>20 and merges with C at small x."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3188626438498703,
+    "x_hi": 1.5980401276643326,
+    "note": "Ridges C and D converge here into a broad band around y from -18 to -20, so the points cannot be cleanly assigned to one or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7de95f36598b90ee5a83abcc3489cc4b2cc6772d05df5e489a27bf4f24018b54",
+  "428cedabb0bb52f56cfeb8370874ebd4b3353231d0ed755bc22bef5af0cba71c",
+  "70eb9e2949bf1e361502ee867a233b881466f8a6cb75c95168769df66e866a68",
+  "5c798b5e788a0f87da86f5d6515fe43c2f036b79dfdee221d736ebbcd732c237",
+  "d050f2142863903e9be81995cac59bc3be9a375340af931cf9f78e94af64601f"
+ ],
+ "usage": {
+  "input_tokens": 12751,
+  "output_tokens": 1941,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyGc15J3KytHLfKG741",
+  "req_011ChiyH8QB81ikTjxr3as3Z"
+ ]
+}

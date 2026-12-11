@@ -1,0 +1,874 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 19.319140824424228,
+  "tx": 71.47155169658814,
+  "sy": -0.23751513146514733,
+  "ty": 29.19851577787549
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  95.61765741680281,
+  136.3413683628506,
+  29.849070421489078,
+  34.531547996681276
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest ridge (D) is sparse and shallow. Left of x\u2248105 it is a diffuse spread of points at y 30.6\u201330.9 rather than a sharp crest, so it could be read as background plus the end of C. A fit that shows a significant narrow crest for D over x 110\u2013135 would support 4 lines."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C has a gap near x\u2248114\u2013115. If the parts on either side were offset from each other, C could be two separate segments, but they look collinear."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 32.2
+           },
+           {
+            "x": 105,
+            "y": 32.53
+           },
+           {
+            "x": 115,
+            "y": 32.98
+           },
+           {
+            "x": 125,
+            "y": 33.38
+           },
+           {
+            "x": 135,
+            "y": 33.82
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.4
+         },
+         {
+          "panel": 0,
+          "anchors": [],
+          "width_above": null,
+          "width_below": null
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a sharp, dense, straight ridge across the full x range, and it is clear at every bin size."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 31.42
+           },
+           {
+            "x": 105,
+            "y": 31.72
+           },
+           {
+            "x": 115,
+            "y": 32.07
+           },
+           {
+            "x": 125,
+            "y": 32.45
+           },
+           {
+            "x": 135,
+            "y": 32.85
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.32
+         },
+         {
+          "panel": 0,
+          "anchors": [],
+          "width_above": null,
+          "width_below": null
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It is narrow, straight and continuous from x 97 to 135."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 98.5,
+            "y": 30.85
+           },
+           {
+            "x": 106,
+            "y": 31.1
+           },
+           {
+            "x": 113,
+            "y": 31.3
+           },
+           {
+            "x": 120,
+            "y": 31.6
+           },
+           {
+            "x": 135,
+            "y": 32.1
+           }
+          ],
+          "width_above": 0.32,
+          "width_below": 0.2
+         },
+         {
+          "panel": 0,
+          "anchors": [],
+          "width_above": null,
+          "width_below": null
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge runs from x\u224898 to 135, with a small thin patch near x\u2248114\u2013115. At the left end it runs into the D region."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 30.7
+           },
+           {
+            "x": 106,
+            "y": 30.8
+           },
+           {
+            "x": 115,
+            "y": 30.88
+           },
+           {
+            "x": 125,
+            "y": 31.05
+           },
+           {
+            "x": 135,
+            "y": 31.15
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         },
+         {
+          "panel": 0,
+          "anchors": [],
+          "width_above": null,
+          "width_below": null
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse, shallow band. It is fairly coherent from x 110 to 135, but left of x\u2248105 it is broad and diffuse, roughly y 30.55\u201330.9."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 96.5,
+        "x_hi": 101,
+        "note": "Lines C and D come within about 0.15 of each other here, and the points between y 30.55 and 30.95 are hard to assign to either line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 113.5,
+        "x_hi": 115.5,
+        "note": "Line C has few points here, but the parts on either side look collinear."
+       }
+      ]
+     },
+     "zooms": 1,
+     "problems": [
+      "line 0 (A): two traces in panel 0",
+      "line 1 (B): two traces in panel 0",
+      "line 2 (C): two traces in panel 0",
+      "line 3 (D): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest ridge (D) is sparse and shallow. Left of x\u2248105 it is a diffuse spread of points at y 30.6\u201330.9 rather than a sharp crest, so it could be read as background plus the end of C. A fit that shows a significant narrow crest for D over x 110\u2013135 would support 4 lines."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C has a gap near x\u2248114\u2013115. If the parts on either side were offset from each other, C could be two separate segments, but they look collinear."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 32.2
+           },
+           {
+            "x": 105,
+            "y": 32.53
+           },
+           {
+            "x": 115,
+            "y": 32.98
+           },
+           {
+            "x": 125,
+            "y": 33.38
+           },
+           {
+            "x": 135,
+            "y": 33.82
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a sharp, dense, straight ridge across the full x range, and it is clear at every bin size."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 31.42
+           },
+           {
+            "x": 105,
+            "y": 31.72
+           },
+           {
+            "x": 115,
+            "y": 32.07
+           },
+           {
+            "x": 125,
+            "y": 32.45
+           },
+           {
+            "x": 135,
+            "y": 32.85
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.32
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It is narrow, straight and continuous from x 97 to 135."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 98.5,
+            "y": 30.85
+           },
+           {
+            "x": 106,
+            "y": 31.1
+           },
+           {
+            "x": 113,
+            "y": 31.3
+           },
+           {
+            "x": 120,
+            "y": 31.6
+           },
+           {
+            "x": 135,
+            "y": 32.1
+           }
+          ],
+          "width_above": 0.32,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge runs from x\u224898 to 135, with a small thin patch near x\u2248114\u2013115. At the left end it runs into the D region."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 30.7
+           },
+           {
+            "x": 106,
+            "y": 30.8
+           },
+           {
+            "x": 115,
+            "y": 30.88
+           },
+           {
+            "x": 125,
+            "y": 31.05
+           },
+           {
+            "x": 135,
+            "y": 31.15
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse, shallow band. It is fairly coherent from x 110 to 135, but left of x\u2248105 it is broad and diffuse, roughly y 30.55\u201330.9."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 96.5,
+        "x_hi": 101,
+        "note": "Lines C and D come within about 0.15 of each other here, and the points between y 30.55 and 30.95 are hard to assign to either line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 113.5,
+        "x_hi": 115.5,
+        "note": "Line C has few points here, but the parts on either side look collinear."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "At the left end, x\u224897\u2013105, the lower dashed curve runs onto ridge D: it sits at y\u224830.65 at x=97, below D's crest at \u224830.70. Raise it to the C\u2013D midpoint, about y\u224830.78 at x=98 and \u224830.93 at x=105, then let it rejoin the current curve by x\u2248113."
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "At the left end, x\u224897\u2013100, the upper dashed curve (y\u224830.9) reaches C's crest (\u224830.85). Lower it to about y\u224830.78 at x=97\u201398 and \u224830.93 at x=105, the midpoint between C and D. The rest is fine."
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four lines follow real ridges. The only issue is that C and D lie close together (about 0.15\u20130.25 apart) at x<105, where their dashed widths overlap past each other's crests. No unlabelled ridge is visible; the remaining points are sparse background scatter."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest ridge (D) is sparse and shallow. Left of x\u2248105 it is a diffuse spread of points at y 30.6\u201330.9 rather than a sharp crest, so it could be read as background plus the end of C. A fit that shows a significant narrow crest for D over x 110\u2013135 would support 4 lines."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C has a gap near x\u2248114\u2013115. If the parts on either side were offset from each other, C could be two separate segments, but they look collinear."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 32.2
+           },
+           {
+            "x": 105,
+            "y": 32.53
+           },
+           {
+            "x": 115,
+            "y": 32.98
+           },
+           {
+            "x": 125,
+            "y": 33.38
+           },
+           {
+            "x": 135,
+            "y": 33.82
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a sharp, dense, straight ridge across the full x range, and it is clear at every bin size."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 31.42
+           },
+           {
+            "x": 105,
+            "y": 31.72
+           },
+           {
+            "x": 115,
+            "y": 32.07
+           },
+           {
+            "x": 125,
+            "y": 32.45
+           },
+           {
+            "x": 135,
+            "y": 32.85
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.32
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It is narrow, straight and continuous from x 97 to 135."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 98.5,
+            "y": 30.85
+           },
+           {
+            "x": 106,
+            "y": 31.1
+           },
+           {
+            "x": 113,
+            "y": 31.3
+           },
+           {
+            "x": 120,
+            "y": 31.6
+           },
+           {
+            "x": 135,
+            "y": 32.1
+           }
+          ],
+          "width_above": 0.32,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge runs from x\u224898 to 135, with a small thin patch near x\u2248114\u2013115. Its lower width is kept narrow so that it stays clear of D at the left end."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97,
+            "y": 30.7
+           },
+           {
+            "x": 106,
+            "y": 30.8
+           },
+           {
+            "x": 115,
+            "y": 30.88
+           },
+           {
+            "x": 125,
+            "y": 31.05
+           },
+           {
+            "x": 135,
+            "y": 31.15
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse, shallow band. It is fairly coherent from x 110 to 135, but left of x\u2248105 it is broad and diffuse, roughly y 30.55\u201330.9."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 96.5,
+        "x_hi": 103,
+        "note": "Lines C and D are only about 0.15 apart here, and their midpoint is about y\u224830.78 at x=98. Each width is a single number for the whole line, so the C-below and D-above widths (0.1) are a compromise: they slightly overlap at x<100 and are too narrow at x>115, where the C\u2013D gap widens to about 0.95."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 113.5,
+        "x_hi": 115.5,
+        "note": "Line C has few points here, but the parts on either side look collinear."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four lines follow the four narrow rising ridges over the full x range 97\u2013135. Ridge D is somewhat broader at x\u224897\u2013102, spanning y\u224830.6\u201330.85, and the line sits in its middle. C's lower and D's upper dashed curves leave a small gap around x\u2248110\u2013120, but both lie outside the dense cores. Apart from scattered isolated outliers, no unlabelled ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:13:00+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest ridge (D) is sparse and shallow. Left of x\u2248105 it is a diffuse spread of points at y 30.6\u201330.9 rather than a sharp crest, so it could be read as background plus the end of C. A fit that shows a significant narrow crest for D over x 110\u2013135 would support 4 lines."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line C has a gap near x\u2248114\u2013115. If the parts on either side were offset from each other, C could be two separate segments, but they look collinear."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3214070198783125,
+        "y": -12.637023180836577
+       },
+       {
+        "x": 1.735504110049424,
+        "y": -14.02640834532839
+       },
+       {
+        "x": 2.253125472763313,
+        "y": -15.92102447872631
+       },
+       {
+        "x": 2.7707468354772025,
+        "y": -17.605127708413388
+       },
+       {
+        "x": 3.288368198191092,
+        "y": -19.45764126106914
+       }
+      ],
+      "width_above": 1.6841032296870548,
+      "width_below": 0.6315387111326455
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a sharp, dense, straight ridge across the full x range, and it is clear at every bin size."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3214070198783125,
+        "y": -9.353021882946816
+       },
+       {
+        "x": 1.735504110049424,
+        "y": -10.616099305212096
+       },
+       {
+        "x": 2.253125472763313,
+        "y": -12.089689631188273
+       },
+       {
+        "x": 2.7707468354772025,
+        "y": -13.689587699390987
+       },
+       {
+        "x": 3.288368198191092,
+        "y": -15.373690929078036
+       }
+      ],
+      "width_above": 1.3472825837496438,
+      "width_below": 1.6841032296870548
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge. It is narrow, straight and continuous from x 97 to 135."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.399050224285396,
+        "y": -6.953174780642762
+       },
+       {
+        "x": 1.7872662463208129,
+        "y": -8.00573929919717
+       },
+       {
+        "x": 2.1496012002205354,
+        "y": -8.847790914040695
+       },
+       {
+        "x": 2.511936154120258,
+        "y": -10.11086833630599
+       },
+       {
+        "x": 3.288368198191092,
+        "y": -12.215997373414808
+       }
+      ],
+      "width_above": 0.4210258074217637,
+      "width_below": 1.3472825837496438
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear narrow ridge runs from x\u224898 to 135, with a small thin patch near x\u2248114\u2013115. Its lower width is kept narrow so that it stays clear of D at the left end."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3214070198783125,
+        "y": -6.321636069510108
+       },
+       {
+        "x": 1.7872662463208129,
+        "y": -6.742661876931877
+       },
+       {
+        "x": 2.253125472763313,
+        "y": -7.079482522869281
+       },
+       {
+        "x": 2.7707468354772025,
+        "y": -7.795226395486286
+       },
+       {
+        "x": 3.288368198191092,
+        "y": -8.216252202908041
+       }
+      ],
+      "width_above": 0.8420516148435274,
+      "width_below": 0.4210258074217637
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparse, shallow band. It is fairly coherent from x 110 to 135, but left of x\u2248105 it is broad and diffuse, roughly y 30.55\u201330.9."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.295525951742618,
+    "x_hi": 1.631979837506646,
+    "note": "Lines C and D are only about 0.15 apart here, and their midpoint is about y\u224830.78 at x=98. Each width is a single number for the whole line, so the C-below and D-above widths (0.1) are a compromise: they slightly overlap at x<100 and are too narrow at x>115, where the C\u2013D gap widens to about 0.95."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.17548226835623,
+    "x_hi": 2.2790065408990077,
+    "note": "Line C has few points here, but the parts on either side look collinear."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "16c231c0bc97b0b320dde5a06d5553622d11751cc1b3fd989c2f96d511b33691",
+  "d6a56471678708cded1965fe30050f234c5df05550fbddad5a5c8f214e3f545c",
+  "77217aecfe852d6cc88fdaca59604977a6f80081c566c60a373a5867419e4772",
+  "47d9a428bc4e417933aae2627594530df30005b6f12154772a5a165f1e271f15",
+  "e6d7bc18eb82638193bf8010085499b5939920a8cac78060983a7885f285dcfd",
+  "ed1ee8ae5049ed1d3dc724bf2885cc41cbc84439d9dd68706825b3b3751387ac",
+  "269a3754868a5a9c74167a707108a80cc2114082fba051a280213a6b370e8c09",
+  "54d758718ad2431ea427323f15106543c33c94c2127b940ac448eef6dade81b2",
+  "6b64725655b4bc1ff6d504973f013815b635bd322dfa2e74111961b2e8c0bab3",
+  "ed1ee8ae5049ed1d3dc724bf2885cc41cbc84439d9dd68706825b3b3751387ac",
+  "269a3754868a5a9c74167a707108a80cc2114082fba051a280213a6b370e8c09",
+  "54d758718ad2431ea427323f15106543c33c94c2127b940ac448eef6dade81b2",
+  "6b64725655b4bc1ff6d504973f013815b635bd322dfa2e74111961b2e8c0bab3",
+  "768109672c8fb8ce577e3ccb0de3669a8751cdbf2a7cb09c7a2fe6c1c1a404d7",
+  "93e12f42071325f0d37d5000777b2f81a76c4ab8a2a2a44e613b65fcd73601f8",
+  "0a289e8e879b33e3e7df60e9a55596c2a839588127f7a3135886f85f04fd908d",
+  "c9b00222da864b0a50b9e46d56498f9e1574ef3a991a0ec85fb34ea9bcb64208"
+ ],
+ "usage": {
+  "input_tokens": 44012,
+  "output_tokens": 8088,
+  "requests": 6
+ },
+ "request_ids": [
+  "req_011ChgyrEkqWeXG4wqgeiRip",
+  "req_011Chgys4LoBAxzqHgjo76JP",
+  "req_011Chgyt6fUn8pDD93UMhmY6",
+  "req_011Chgyv2gALufjYtRGFohrD",
+  "req_011ChgytpSwEymzHu3RMVuFQ",
+  "req_011Chgyw1BuXyX7q9zrCn5Hd"
+ ]
+}

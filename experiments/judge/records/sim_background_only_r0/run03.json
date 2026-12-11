@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r0",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "87e63d444d5695a324f8f3c50c44e109d21a089e939958932b6e7599caa8309e",
+ "blind_map": {
+  "sx": 3.9011536454481965,
+  "tx": -77.22783776116337,
+  "sy": -2.3798856523611716,
+  "ty": 82.9790843763453
+ },
+ "box_data": [
+  -0.05946116537571933,
+  2.0588015398066943,
+  -0.29303044796947214,
+  10.263341974313917
+ ],
+ "box_plot": [
+  -77.45980490323146,
+  -69.19613662889212,
+  58.55350406639943,
+  83.67646333517281
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge hidden in the uniform scatter could only be found by a fit or by a projection along a suspected direction; none can be seen at any binning."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -77.3,
+        "x_hi": -69.5,
+        "note": "The points look uniformly scattered over the whole rectangle (x about -77.3 to -69.5, y about 59.4 to 82.6). The edges are where the data stop, not ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:30+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge hidden in the uniform scatter could only be found by a fit or by a projection along a suspected direction; none can be seen at any binning."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.018497666432805943,
+    "x_hi": 1.9809108954680852,
+    "note": "The points look uniformly scattered over the whole rectangle (x about -77.3 to -69.5, y about 59.4 to 82.6). The edges are where the data stop, not ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "eb261abef383c8b5cf87e520a21a6e90df01e566a717e6bd8a5a69e1f2d2962d",
+  "c7de7933c463dfd7ce0ce8fbcb8f5b996a6377148cb3fe1ae34cda7089e06761",
+  "badecf614ad576678d05797d5811a5e46d4e0422892a62f77d4714ab8b92fb32",
+  "e4037686c4675443770b49bb43d4af233e68fb68c64148ec44d7f50a7a049dbc"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 220,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyx1z46SrS1DitAxHLD"
+ ]
+}

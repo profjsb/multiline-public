@@ -1,0 +1,404 @@
+{
+ "dataset": "sim:four_lines_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "595740082ea28682f700d0871ce2e177300518022b1202ec6e89b1de5be51675",
+ "blind_map": {
+  "sx": 44.20369496518125,
+  "tx": -26.848228054494577,
+  "sy": -7.477216528779236,
+  "ty": -67.06914356414362
+ },
+ "box_data": [
+  1.2549985408946576,
+  3.3594974943620906,
+  -20.81342709909626,
+  -4.873963147975431
+ ],
+ "box_plot": [
+  28.627344628960415,
+  121.65397442257799,
+  -30.62546575344085,
+  88.5573575617606
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest ridge (D) is sparse and has more scatter. If it is really diffuse background below line C, there are 3 lines; a clear crest at about y\u2248-13 for x=70\u201380 rules this out."
+       },
+       {
+        "n_lines": 5,
+        "reason": "D could be two separate pieces, a flat one for x<60 and a steeper one for x>65, rather than one line with a change in slope."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 31,
+            "y": 25
+           },
+           {
+            "x": 50,
+            "y": 38
+           },
+           {
+            "x": 75,
+            "y": 52
+           },
+           {
+            "x": 100,
+            "y": 67
+           },
+           {
+            "x": 119,
+            "y": 80
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, continuous narrow ridge runs across the whole x range with slope \u22480.62."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 32,
+            "y": 3
+           },
+           {
+            "x": 50,
+            "y": 12
+           },
+           {
+            "x": 75,
+            "y": 25
+           },
+           {
+            "x": 100,
+            "y": 38
+           },
+           {
+            "x": 119,
+            "y": 48
+           }
+          ],
+          "width_above": 7,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, continuous narrow ridge with slope \u22480.52 is visible at every bin size."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 33,
+            "y": -16
+           },
+           {
+            "x": 50,
+            "y": -8
+           },
+           {
+            "x": 70,
+            "y": 0
+           },
+           {
+            "x": 90,
+            "y": 9
+           },
+           {
+            "x": 119,
+            "y": 23
+           }
+          ],
+          "width_above": 5,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A continuous ridge with slope \u22480.48 is clear from x\u224840 onward; at the left end it is mixed with scattered points."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 32,
+            "y": -21
+           },
+           {
+            "x": 60,
+            "y": -18
+           },
+           {
+            "x": 75,
+            "y": -13
+           },
+           {
+            "x": 95,
+            "y": -9
+           },
+           {
+            "x": 117,
+            "y": -3
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "A sparser ridge with more scatter runs below C: it is flat for x<60 and steeper (\u22480.25) afterwards, and is clearest for x=65\u2013115."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 58,
+        "x_hi": 66,
+        "note": "D appears to steepen from slope \u22480.1 to \u22480.25 here."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 31,
+        "x_hi": 45,
+        "note": "At the bottom left, points from C and D overlap and are scattered between y=-22 and y=-12, so it is hard to tell which line they belong to."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:24:34+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest ridge (D) is sparse and has more scatter. If it is really diffuse background below line C, there are 3 lines; a clear crest at about y\u2248-13 for x=70\u201380 rules this out."
+   },
+   {
+    "n_lines": 5,
+    "reason": "D could be two separate pieces, a flat one for x<60 and a steeper one for x>65, rather than one line with a change in slope."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3086740395811023,
+        "y": -12.313291076937054
+       },
+       {
+        "x": 1.7385023608326646,
+        "y": -14.051905967914731
+       },
+       {
+        "x": 2.304065941426826,
+        "y": -15.924260465890692
+       },
+       {
+        "x": 2.8696295220209866,
+        "y": -17.930354570864935
+       },
+       {
+        "x": 3.2994578432725494,
+        "y": -19.668969461842615
+       }
+      ],
+      "width_above": 0.9361772489879803,
+      "width_below": 0.3343490174957072
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, continuous narrow ridge runs across the whole x range with slope \u22480.62."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3312965828048686,
+        "y": -9.37101972297483
+       },
+       {
+        "x": 1.7385023608326646,
+        "y": -10.574676185959376
+       },
+       {
+        "x": 2.304065941426826,
+        "y": -12.313291076937054
+       },
+       {
+        "x": 2.8696295220209866,
+        "y": -14.051905967914731
+       },
+       {
+        "x": 3.2994578432725494,
+        "y": -15.38930203789756
+       }
+      ],
+      "width_above": 0.6686980349914144,
+      "width_below": 0.9361772489879803
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, continuous narrow ridge with slope \u22480.52 is visible at every bin size."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3539191260286352,
+        "y": -6.829967190007455
+       },
+       {
+        "x": 1.7385023608326646,
+        "y": -7.899884045993718
+       },
+       {
+        "x": 2.1909532253079935,
+        "y": -8.969800901979982
+       },
+       {
+        "x": 2.6434040897833224,
+        "y": -10.173457364964527
+       },
+       {
+        "x": 3.2994578432725494,
+        "y": -12.045811862940488
+       }
+      ],
+      "width_above": 0.5349584279931315,
+      "width_below": 0.6686980349914144
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A continuous ridge with slope \u22480.48 is clear from x\u224840 onward; at the left end it is mixed with scattered points."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3312965828048686,
+        "y": -6.161269155016041
+       },
+       {
+        "x": 1.964727793070329,
+        "y": -6.56248797601089
+       },
+       {
+        "x": 2.304065941426826,
+        "y": -7.231186011002304
+       },
+       {
+        "x": 2.7565168059021548,
+        "y": -7.766144438995435
+       },
+       {
+        "x": 3.2542127568250163,
+        "y": -8.568582080985133
+       }
+      ],
+      "width_above": 0.4012188209948487,
+      "width_below": 0.4012188209948487
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "A sparser ridge with more scatter runs below C: it is flat for x<60 and steeper (\u22480.25) afterwards, and is clearest for x=65\u2013115."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 1.9194827066227962,
+    "x_hi": 2.1004630524129277,
+    "note": "D appears to steepen from slope \u22480.1 to \u22480.25 here."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3086740395811023,
+    "x_hi": 1.6253896447138323,
+    "note": "At the bottom left, points from C and D overlap and are scattered between y=-22 and y=-12, so it is hard to tell which line they belong to."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "cfd29434f71f45191c73c41a6cab1daff22b48aa95225542c4a0c9476f8f08e1",
+  "cd3fd068657106953e21a50e14c441d0014ad2f4c0a9cc917613cb0d650e1b5f",
+  "10bf2e998c2819731e699e4432c3e8b1beecced6368039769e78a57004344df9",
+  "530e89b565433e1fcb4950fe8e919976bbee09d0284345997e80cc532c630d56",
+  "584c34166b8031cf887c0cc8af105057ce839c1b1aa427fb0a080436d022996d"
+ ],
+ "usage": {
+  "input_tokens": 13211,
+  "output_tokens": 2249,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiy7hf9QU3NcPFgryVK4",
+  "req_011Chiy8YZyv3xJZhHtqhMba"
+ ]
+}

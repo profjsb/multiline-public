@@ -1,0 +1,116 @@
+{
+ "dataset": "sim:bulk_only_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "845b9f9980b81b08daa6954b330360e277dccfb2b2675cda480bed52916d2824",
+ "blind_map": {
+  "sx": 3.2422821288076626,
+  "tx": -74.60915663322032,
+  "sy": 1.8463700415109148,
+  "ty": -82.11536606564854
+ },
+ "box_data": [
+  -0.03815845198447481,
+  2.32661693008285,
+  2.1400786282929207,
+  8.3937698105371
+ ],
+ "box_plot": [
+  -74.73287710015255,
+  -67.06560814023135,
+  -78.16398899989072,
+  -66.61736095213409
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest points form a broad, roughly horizontal concentration near y\u2248-75.7 between x\u2248-72.8 and -70.0. A fit could treat it as a wide horizontal band, but it is only about 1.5\u20132 times as long as it is wide and has no narrow crest. A narrow ridge that stands out from the cloud in a residual map would support this reading."
+       },
+       {
+        "n_lines": 1,
+        "reason": "There is a faint vertical concentration near x\u2248-71.2 in the coarse binning. In the zoomed scatter it looks like part of the cloud's central peak, not a narrow ridge."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -73.0,
+        "x_hi": -69.8,
+        "note": "The data form one broad cloud whose density peaks around x\u2248-71.5 to -70.8, y\u2248-75.5 to -76.0 and falls off smoothly toward larger y. A zoom at higher magnification showed no narrow ridge; this is a cloud, not a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest points form a broad, roughly horizontal concentration near y\u2248-75.7 between x\u2248-72.8 and -70.0. A fit could treat it as a wide horizontal band, but it is only about 1.5\u20132 times as long as it is wide and has no narrow crest. A narrow ridge that stands out from the cloud in a residual map would support this reading."
+   },
+   {
+    "n_lines": 1,
+    "reason": "There is a faint vertical concentration near x\u2248-71.2 in the coarse binning. In the zoomed scatter it looks like part of the cloud's central peak, not a narrow ridge."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4963037050116562,
+    "x_hi": 1.4832628507220238,
+    "note": "The data form one broad cloud whose density peaks around x\u2248-71.5 to -70.8, y\u2248-75.5 to -76.0 and falls off smoothly toward larger y. A zoom at higher magnification showed no narrow ridge; this is a cloud, not a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8d497df7e296415d358dcb487e3bc528e78b52b59493bd08609c55361b2ae3a9",
+  "ce6efb5680d478941076f69d9b0e537f31858c1fc2e490b6bcd6442cca7d3200",
+  "5142be0281bb32593905a2972e44acf89262d0d48f1f4ea2f6bfafa6253d0ba8",
+  "4329e719535a33c5015875c45e5c5519c59c91d26ca452176ce5b901eccec2b4",
+  "410fa7ad0757e8826187ab9abdd4914ec83ec8ad51b68ce2e4058770645506c3"
+ ],
+ "usage": {
+  "input_tokens": 12476,
+  "output_tokens": 745,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz1tQFhzsvDsyYTMfm7",
+  "req_011Chiz2Emru3cdH3ynjMvLw"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:parallel_5sigma_r4",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a5c9570109e8b524293cc9c27c667905fcafe59cc717e85688edb65488b9011b",
+ "blind_map": {
+  "sx": 2.7756929510361803,
+  "tx": -20.56138069538358,
+  "sy": -0.30078312550010794,
+  "ty": -27.656204748608744
+ },
+ "box_data": [
+  -0.05231328457602683,
+  2.056946969241094,
+  -0.2502158516487779,
+  10.189209175854284
+ ],
+ "box_plot": [
+  -20.706586310626808,
+  -14.85192749220584,
+  -30.720946930896574,
+  -27.580944042700153
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two bands were really one wide band with a hollow middle. The clear empty gap along the whole length rules this out."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -20.0,
+            "y": -29.8
+           },
+           {
+            "x": -18.6,
+            "y": -29.4
+           },
+           {
+            "x": -17.4,
+            "y": -29.05
+           },
+           {
+            "x": -16.2,
+            "y": -28.7
+           },
+           {
+            "x": -15.65,
+            "y": -28.5
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.18
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow straight ridge runs the full x range from about -20.0 to -15.6, and a clear gap separates it from the lower band."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -20.0,
+            "y": -30.22
+           },
+           {
+            "x": -18.6,
+            "y": -29.77
+           },
+           {
+            "x": -17.4,
+            "y": -29.42
+           },
+           {
+            "x": -16.2,
+            "y": -29.05
+           },
+           {
+            "x": -15.65,
+            "y": -28.88
+           }
+          ],
+          "width_above": 0.18,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second dense ridge runs parallel to the upper one about 0.37 lower in y, over the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -20.1,
+        "x_hi": -19.9,
+        "note": "Both ridges start abruptly near x=-20.0, which looks like a cut-off edge in the data rather than the ridges fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -15.7,
+        "x_hi": -15.55,
+        "note": "Both ridges end sharply near x=-15.6, which also looks like a cut-off edge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:41+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two bands were really one wide band with a hollow middle. The clear empty gap along the whole length rules this out."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20224884570680396,
+        "y": 7.127378731193109
+       },
+       {
+        "x": 0.7066274007906332,
+        "y": 5.797516893581948
+       },
+       {
+        "x": 1.138951876576774,
+        "y": 4.6338877856721945
+       },
+       {
+        "x": 1.5712763523629136,
+        "y": 3.47025867776243
+       },
+       {
+        "x": 1.7694250704315606,
+        "y": 2.8053277589568553
+       }
+      ],
+      "width_above": 0.5984378269250195,
+      "width_below": 0.49869818910418284
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow straight ridge runs the full x range from about -20.0 to -15.6, and a clear gap separates it from the lower band."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20224884570680396,
+        "y": 8.523733660684815
+       },
+       {
+        "x": 0.7066274007906332,
+        "y": 7.027639093372269
+       },
+       {
+        "x": 1.138951876576774,
+        "y": 5.864009985462515
+       },
+       {
+        "x": 1.5712763523629136,
+        "y": 4.6338877856721945
+       },
+       {
+        "x": 1.7694250704315606,
+        "y": 4.068696504687448
+       }
+      ],
+      "width_above": 0.49869818910418284,
+      "width_below": 0.5984378269250195
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second dense ridge runs parallel to the upper one about 0.37 lower in y, over the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16622180605795847,
+    "x_hi": 0.23827588535564947,
+    "note": "Both ridges start abruptly near x=-20.0, which looks like a cut-off edge in the data rather than the ridges fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7514115506071384,
+    "x_hi": 1.8054521100804053,
+    "note": "Both ridges end sharply near x=-15.6, which also looks like a cut-off edge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "01c957da1ea24c0f5897859bb1ffc294625527951b188d001904304c7cc4563a",
+  "7debbe383f7aa7dea9d1d173c1660bfe577218843378c5218401bfe178f4c0bf",
+  "ac0fbd28d2422a1f36338d57c4ddb86a81045fd017e7a44e3a5938c9f85e70ad",
+  "2a4c88c6ab21afb0b6cbfba68482cefb1a1febbc0e1008abcf75d4d37ed5c8e0"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1022,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizaF2P1KgRrdDbqyJpi"
+ ]
+}

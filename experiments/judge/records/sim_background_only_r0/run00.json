@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "87e63d444d5695a324f8f3c50c44e109d21a089e939958932b6e7599caa8309e",
+ "blind_map": {
+  "sx": 5.130190905555709,
+  "tx": 43.35111703068796,
+  "sy": -0.2744997063086542,
+  "ty": -82.01079772717165
+ },
+ "box_data": [
+  -0.05946116537571933,
+  2.0588015398066943,
+  -0.29303044796947214,
+  10.263341974313917
+ ],
+ "box_plot": [
+  43.0460699008437,
+  53.91316196654835,
+  -84.8280820848661,
+  -81.93036095526453
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In the scatter plot, the points from about x=46.5 to 51 look a little denser in a band near y\u2248-83.9 to -84.0. If a narrow crest showed up there across the whole x range, that would count as a line, but at these bin sizes it looks like chance clustering."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 43.3,
+        "x_hi": 54.0,
+        "note": "The points look evenly spread over the whole box. No ridge holds its position across the 40-, 80- and 160-cell binnings, and the dark cells are isolated."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In the scatter plot, the points from about x=46.5 to 51 look a little denser in a band near y\u2248-83.9 to -84.0. If a narrow crest showed up there across the whole x range, that would count as a line, but at these bin sizes it looks like chance clustering."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.009963962672929998,
+    "x_hi": 2.075728401798829,
+    "note": "The points look evenly spread over the whole box. No ridge holds its position across the 40-, 80- and 160-cell binnings, and the dark cells are isolated."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b1b6e8c6af856d8ca0b5a097882aa20482e5a9fbd2ebaed9ccb60924b518309a",
+  "9457502fcbf71787f9fa65ac102644123716f2a8244ee28e931bc11d7ee0b742",
+  "ac76c6b0a92454b03d450fea66f405e1ab809da0e40d215258848c548d7a11de",
+  "4fe5c993d0c400a7a027920c594f6eb0fb1bef42dbb63c4ce19cc078075de0af"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 251,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiywSTBsEwFFBysVzsiH"
+ ]
+}

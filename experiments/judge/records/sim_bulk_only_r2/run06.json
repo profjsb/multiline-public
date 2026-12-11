@@ -1,0 +1,120 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 30.92400932634617,
+  "tx": 93.11849895903244,
+  "sy": -0.7966625449758764,
+  "ty": -82.80578895273474
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  81.4984194009384,
+  163.3552524461744,
+  -89.95951138300195,
+  -84.45213620343668
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The dense band near y\u2248-85.6, running from x\u2248105 to 145, could be read as a broad horizontal ridge. It would count as a line if a crest stood out from the cloud in a vertical profile. Here the density rises fairly sharply toward the top edge near -85.0 and then falls off smoothly downward, which looks like a cloud that is cut off at the top rather than a ridge."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 0.3
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 100,
+        "x_hi": 150,
+        "note": "There is one broad dense cloud centred near x\u2248125, y\u2248-85.6. It has a fairly sharp upper boundary near y\u2248-85.0 and a long, smoothly thinning tail down to y\u2248-89.6, which is mostly within x 110\u2013140. It is not a narrow ridge."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 115,
+        "x_hi": 135,
+        "note": "The faint vertical streaks near x\u2248120 and x\u2248130 in the 160-cell view look like binning or noise texture, not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:26+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The dense band near y\u2248-85.6, running from x\u2248105 to 145, could be read as a broad horizontal ridge. It would count as a line if a crest stood out from the cloud in a vertical profile. Here the density rises fairly sharply toward the top edge near -85.0 and then falls off smoothly downward, which looks like a cloud that is cut off at the top rather than a ridge."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 0.3
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2225293935319301,
+    "x_hi": 1.8393960640965958,
+    "note": "There is one broad dense cloud centred near x\u2248125, y\u2248-85.6. It has a fairly sharp upper boundary near y\u2248-85.0 and a long, smoothly thinning tail down to y\u2248-89.6, which is mostly within x 110\u2013140. It is not a narrow ridge."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.7075893947013298,
+    "x_hi": 1.354336062927196,
+    "note": "The faint vertical streaks near x\u2248120 and x\u2248130 in the 160-cell view look like binning or noise texture, not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4e7ac11843faa20841138b5065b9bf6117f8e2a7070f6df8b224d2d629158881",
+  "b924572bf1d02b7bc71c20d2ccf90081e23f2b35bdce7d941e7744d146bb7b9b",
+  "979563562bf64ba7740a544c25390ade473281f4bf298a7c84338c55305c49ba",
+  "004426a1c0593eea1a37e40c44bff2f3c7afbf4f0c51e6253c776e6692fc6bf4"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 643,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz6aNgcW76sLvgbui2M"
+ ]
+}

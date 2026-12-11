@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e3549b6a7b82c613212e54be25a4e37550bb5c3b24dcb3026a4a8f0f26e22d3",
+ "blind_map": {
+  "sx": 12.287491096442304,
+  "tx": 62.523923178730655,
+  "sy": 0.9201668903268788,
+  "ty": 33.67392455594281
+ },
+ "box_data": [
+  -0.03470753772364074,
+  2.0565714041261756,
+  -0.25315973581536994,
+  10.285523258570993
+ ],
+ "box_plot": [
+  62.097454617971984,
+  87.79402599612888,
+  33.44097534908161,
+  43.138322508166866
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band might hide two parallel lines very close together. Seeing two separate crests across the band in a zoom would support this, but the band looks evenly filled."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 65.1,
+            "y": 40.85
+           },
+           {
+            "x": 70,
+            "y": 39.6
+           },
+           {
+            "x": 75,
+            "y": 38.3
+           },
+           {
+            "x": 80,
+            "y": 37.2
+           },
+           {
+            "x": 84.4,
+            "y": 36.1
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One clear, narrow, straight band runs from x\u224865 to x\u224884.5 with a steady slope of about -0.25, and it stands out sharply against a sparse background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 65,
+        "x_hi": 65.3,
+        "note": "The band ends abruptly here, which looks like a cutoff in the data rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 84.3,
+        "x_hi": 84.6,
+        "note": "The band ends abruptly here, which looks like a cutoff in the data rather than the line fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:51+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band might hide two parallel lines very close together. Seeing two separate crests across the band in a zoom would support this, but the band looks evenly filled."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20965035099925414,
+        "y": 7.798667306436087
+       },
+       {
+        "x": 0.6084298871584902,
+        "y": 6.440218080387591
+       },
+       {
+        "x": 1.0153477811985268,
+        "y": 5.02743088529715
+       },
+       {
+        "x": 1.422265675238563,
+        "y": 3.8319955663744794
+       },
+       {
+        "x": 1.7803534219937955,
+        "y": 2.6365602474518015
+       }
+      ],
+      "width_above": 0.48904172137745866,
+      "width_below": 0.48904172137745866
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One clear, narrow, straight band runs from x\u224865 to x\u224884.5 with a steady slope of about -0.25, and it stands out sharply against a sparse background."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20151199311845389,
+    "x_hi": 0.22592706676085583,
+    "note": "The band ends abruptly here, which looks like a cutoff in the data rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7722150641129941,
+    "x_hi": 1.7966301377553962,
+    "note": "The band ends abruptly here, which looks like a cutoff in the data rather than the line fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "eb9c292b0122d27b17c69d28b16c9602fdf58ae0db71b3f0451fa8225cbb80a3",
+  "efe4bc2e3154a214a85b74bb6b8b31eb32097e1c93d53d339ad821bd1c7602db",
+  "41d982060fbc45261f916ccb06b70afdaa4a017a7d54ff0e428f97664dcaa129",
+  "c8fd9adec8663de947137a9c945fad33418d835349e9254d4c901c10d78814a0"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 438,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizawvGGGrfLHfH1ACEh"
+ ]
+}

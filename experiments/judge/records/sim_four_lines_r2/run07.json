@@ -1,0 +1,412 @@
+{
+ "dataset": "sim:four_lines_r2",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "edec989f0afcc9b8878719a059ab54685ddbd30381974d54e15407611065d0fb",
+ "blind_map": {
+  "sx": 6.921813661720688,
+  "tx": 52.32508194461123,
+  "sy": 0.535744117589038,
+  "ty": 25.19396393040894
+ },
+ "box_data": [
+  1.2516445526021607,
+  3.3587033713564383,
+  -20.48240314844463,
+  -5.06826472961073
+ ],
+ "box_plot": [
+  60.98873230843114,
+  75.57340082613356,
+  14.220636929542541,
+  22.478670915135996
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top line (D) is sparse and close to line B at the left. If its points are background rather than a ridge, there would be three lines. Its steady, shallow alignment across the full x range suggests it is real."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C may be two segments with slightly different slopes, since it pulls away from line A. Fitting C as two segments against one would tell these apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 61.5,
+            "y": 21.9
+           },
+           {
+            "x": 64.7,
+            "y": 21.67
+           },
+           {
+            "x": 67.5,
+            "y": 21.48
+           },
+           {
+            "x": 70.5,
+            "y": 21.17
+           },
+           {
+            "x": 74.7,
+            "y": 20.7
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse but steady row of points with a shallower slope than the others. It runs above line B and moves away from it as x increases."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 61.6,
+            "y": 21.6
+           },
+           {
+            "x": 64.5,
+            "y": 20.9
+           },
+           {
+            "x": 67.5,
+            "y": 20.3
+           },
+           {
+            "x": 70.5,
+            "y": 19.75
+           },
+           {
+            "x": 75.0,
+            "y": 18.85
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous ridge across the full x range, parallel to line A."
+       },
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 61.6,
+            "y": 19.97
+           },
+           {
+            "x": 64.5,
+            "y": 19.38
+           },
+           {
+            "x": 67.5,
+            "y": 18.75
+           },
+           {
+            "x": 70.5,
+            "y": 18.12
+           },
+           {
+            "x": 75.0,
+            "y": 17.2
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.95
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest and sharpest ridge, continuous from edge to edge."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 61.8,
+            "y": 18.12
+           },
+           {
+            "x": 63.0,
+            "y": 18.0
+           },
+           {
+            "x": 66.0,
+            "y": 17.2
+           },
+           {
+            "x": 69.0,
+            "y": 16.38
+           },
+           {
+            "x": 72.0,
+            "y": 15.65
+           },
+           {
+            "x": 75.0,
+            "y": 14.85
+           }
+          ],
+          "width_above": 0.95,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous ridge, a little steeper than lines A and B."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 61.3,
+        "x_hi": 63.0,
+        "note": "Lines D and B are only about 0.3 apart here and are hard to separate."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 61.3,
+        "x_hi": 75.3,
+        "note": "Line C is steeper than A and B, so it is not exactly parallel to them."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:00+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top line (D) is sparse and close to line B at the left. If its points are background rather than a ridge, there would be three lines. Its steady, shallow alignment across the full x range suggests it is real."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line C may be two segments with slightly different slopes, since it pulls away from line A. Fitting C as two segments against one would tell these apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3255078081815896,
+        "y": -6.148390289813126
+       },
+       {
+        "x": 1.7878143879869346,
+        "y": -6.577699716550363
+       },
+       {
+        "x": 2.1923326453166108,
+        "y": -6.932346634289828
+       },
+       {
+        "x": 2.6257450638841213,
+        "y": -7.51098107902263
+       },
+       {
+        "x": 3.2325224498786365,
+        "y": -8.388265559746566
+       }
+      ],
+      "width_above": 0.373312544988907,
+      "width_below": 0.6532969537305872
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a sparse but steady row of points with a shallower slope than the others. It runs above line B and moves away from it as x increases."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3399548888005068,
+        "y": -6.708359107296482
+       },
+       {
+        "x": 1.7589202267491002,
+        "y": -8.01495301475766
+       },
+       {
+        "x": 2.1923326453166108,
+        "y": -9.134890649724378
+       },
+       {
+        "x": 2.6257450638841213,
+        "y": -10.161500148443874
+       },
+       {
+        "x": 3.2758636917353874,
+        "y": -11.841406600893952
+       }
+      ],
+      "width_above": 0.6532969537305872,
+      "width_below": 1.493250179955628
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous ridge across the full x range, parallel to line A."
+   },
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3399548888005068,
+        "y": -9.750856348956077
+       },
+       {
+        "x": 1.7589202267491002,
+        "y": -10.852128356673353
+       },
+       {
+        "x": 2.1923326453166108,
+        "y": -12.028062873388409
+       },
+       {
+        "x": 2.6257450638841213,
+        "y": -13.203997390103464
+       },
+       {
+        "x": 3.2758636917353874,
+        "y": -14.921235097052438
+       }
+      ],
+      "width_above": 1.493250179955628,
+      "width_below": 1.773234588697308
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest and sharpest ridge, continuous from edge to edge."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3688490500383403,
+        "y": -13.203997390103464
+       },
+       {
+        "x": 1.542214017465345,
+        "y": -13.42798491709681
+       },
+       {
+        "x": 1.9756264360328555,
+        "y": -14.921235097052438
+       },
+       {
+        "x": 2.4090388546003663,
+        "y": -16.451816531506957
+       },
+       {
+        "x": 2.842451273167877,
+        "y": -17.814407320716466
+       },
+       {
+        "x": 3.2758636917353874,
+        "y": -19.307657500672097
+       }
+      ],
+      "width_above": 1.773234588697308,
+      "width_below": 0.5599688174833605
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous ridge, a little steeper than lines A and B."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2966136469437552,
+    "x_hi": 1.542214017465345,
+    "note": "Lines D and B are only about 0.3 apart here and are hard to separate."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.2966136469437552,
+    "x_hi": 3.319204933592138,
+    "note": "Line C is steeper than A and B, so it is not exactly parallel to them."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "838f356b743f06174d178de91b3b95ea1d2ebce1ee2bb141d708340a6bcfb7a8",
+  "7eccc46247005afeb669b64110488944017ccd837cfea2e2175ca60e2f3a5498",
+  "e82fe02540197c816800c3dc7e437c27cbb00b89398f6ce0621688e431fd1b80",
+  "08acebee32601ec3e9401e868af355c134e1405fb883135cc972c2d613ffec40",
+  "c402d0dc7011f339861a92f7260b457a1728f7fcdad97d6dd968c412b22f780f"
+ ],
+ "usage": {
+  "input_tokens": 13486,
+  "output_tokens": 2644,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyE3PUFQQvVf3fudxum",
+  "req_011ChiyF1arBvEAhEzjx9uWo"
+ ]
+}

@@ -1,0 +1,396 @@
+{
+ "dataset": "sim:four_lines_r4",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b057dbdc52ca6536d49786cd4a16e0de2532f31421c9e804502e020eca746829",
+ "blind_map": {
+  "sx": 4.657206511844748,
+  "tx": -60.26364695005647,
+  "sy": 0.16076887878169852,
+  "ty": -17.478241359391486
+ },
+ "box_data": [
+  1.252153121552431,
+  3.354240967238553,
+  -19.88874393019524,
+  -4.862395037007475
+ ],
+ "box_plot": [
+  -54.43211127853576,
+  -44.64225407513665,
+  -20.675732421425288,
+  -18.259963157684872
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The faint, shallow top ridge (D) has few points and might be structured background. Checking whether its points are significantly concentrated along y\u2248-18.6 to -18.83 would decide it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The cluster near x=-54 to -53.3, y\u2248-18.5 to -18.6, might be a separate short feature rather than the start of ridge D or ridge A."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -53.3,
+            "y": -18.62
+           },
+           {
+            "x": -51,
+            "y": -18.84
+           },
+           {
+            "x": -49,
+            "y": -19.03
+           },
+           {
+            "x": -47,
+            "y": -19.23
+           },
+           {
+            "x": -45,
+            "y": -19.42
+           }
+          ],
+          "width_above": 0.07,
+          "width_below": 0.06
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, continuous, narrow ridge runs across the full x range, parallel to B."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -54.1,
+            "y": -18.98
+           },
+           {
+            "x": -52,
+            "y": -19.2
+           },
+           {
+            "x": -50,
+            "y": -19.4
+           },
+           {
+            "x": -48,
+            "y": -19.61
+           },
+           {
+            "x": -45,
+            "y": -19.95
+           }
+          ],
+          "width_above": 0.06,
+          "width_below": 0.06
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge and is continuous from x=-54 to x=-45."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -53.5,
+            "y": -19.58
+           },
+           {
+            "x": -52,
+            "y": -19.75
+           },
+           {
+            "x": -50,
+            "y": -20.0
+           },
+           {
+            "x": -48,
+            "y": -20.23
+           },
+           {
+            "x": -45,
+            "y": -20.59
+           }
+          ],
+          "width_above": 0.05,
+          "width_below": 0.05
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clean, narrow ridge with no nearby confusion, slightly steeper than A and B."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -54,
+            "y": -18.53
+           },
+           {
+            "x": -51,
+            "y": -18.59
+           },
+           {
+            "x": -48,
+            "y": -18.72
+           },
+           {
+            "x": -45,
+            "y": -18.83
+           }
+          ],
+          "width_above": 0.06,
+          "width_below": 0.06
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse, shallow band of points lies above A, clearest from x=-49 to -45. On the left it is barely separable from the scatter, and near x\u2248-53 to -54 it may merge into A."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -54.2,
+        "x_hi": -52.8,
+        "note": "The left end of A and the possible line D overlap in a loose cluster at y\u2248-18.45 to -18.65, so their assignment there is ambiguous."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -54.2,
+        "x_hi": -45,
+        "note": "Line D is much shallower (slope about -0.04) than lines A, B and C (about -0.1 to -0.12)."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:47+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The faint, shallow top ridge (D) has few points and might be structured background. Checking whether its points are significantly concentrated along y\u2248-18.6 to -18.83 would decide it."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The cluster near x=-54 to -53.3, y\u2248-18.5 to -18.6, might be a separate short feature rather than the start of ridge D or ridge A."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4952411778059909,
+        "y": -7.101863552577625
+       },
+       {
+        "x": 1.9890994583332489,
+        "y": -8.470287601231519
+       },
+       {
+        "x": 2.4185414414004307,
+        "y": -9.65210837052353
+       },
+       {
+        "x": 2.847983424467612,
+        "y": -10.896130232936162
+       },
+       {
+        "x": 3.2774254075347935,
+        "y": -12.077951002228176
+       }
+      ],
+      "width_above": 0.43540765184442287,
+      "width_below": 0.37320655872379094
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, continuous, narrow ridge runs across the full x range, parallel to B."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3234643845791172,
+        "y": -9.341102904920367
+       },
+       {
+        "x": 1.7743784667996583,
+        "y": -10.70952695357426
+       },
+       {
+        "x": 2.2038204498668397,
+        "y": -11.953548815986892
+       },
+       {
+        "x": 2.6332624329340213,
+        "y": -13.259771771520166
+       },
+       {
+        "x": 3.2774254075347935,
+        "y": -15.374608937621648
+       }
+      ],
+      "width_above": 0.37320655872379094,
+      "width_below": 0.37320655872379094
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge and is continuous from x=-54 to x=-45."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.452296979499272,
+        "y": -13.073168492158263
+       },
+       {
+        "x": 1.7743784667996583,
+        "y": -14.130587075209016
+       },
+       {
+        "x": 2.2038204498668397,
+        "y": -15.685614403224811
+       },
+       {
+        "x": 2.6332624329340213,
+        "y": -17.116239544999345
+       },
+       {
+        "x": 3.2774254075347935,
+        "y": -19.35547889734209
+       }
+      ],
+      "width_above": 0.31100546560315917,
+      "width_below": 0.31100546560315917
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clean, narrow ridge with no nearby confusion, slightly steeper than A and B."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3449364837324767,
+        "y": -6.5420537144919395
+       },
+       {
+        "x": 1.9890994583332489,
+        "y": -6.915260273215722
+       },
+       {
+        "x": 2.6332624329340213,
+        "y": -7.72387448378393
+       },
+       {
+        "x": 3.2774254075347935,
+        "y": -8.408086508110877
+       }
+      ],
+      "width_above": 0.37320655872379094,
+      "width_below": 0.37320655872379094
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse, shallow band of points lies above A, clearest from x=-49 to -45. On the left it is barely separable from the scatter, and near x\u2248-53 to -54 it may merge into A."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.301992285425758,
+    "x_hi": 1.6026016735727862,
+    "note": "The left end of A and the possible line D overlap in a loose cluster at y\u2248-18.45 to -18.65, so their assignment there is ambiguous."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.301992285425758,
+    "x_hi": 3.2774254075347935,
+    "note": "Line D is much shallower (slope about -0.04) than lines A, B and C (about -0.1 to -0.12)."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4fcd387647599453bcb295a9850efd58bb4d9fc507c2708033222b6285860fdb",
+  "9b07c40779f9a0191cea5d7e6b93e67bbdefc5cda879680cc1ff8e225a6c18f1",
+  "c31126a754e7c852ebf44c4468a203e7be04fa64d296c361fbacadc6b6a08774",
+  "f509be514c510a282ae1df46ff171ffc9c63e020296a559b9a298dc7f2339437",
+  "cb7018530047a39deddeceed0a9ad1dfccfa6f1ec3cd7c30cd9cca1ab94f8789"
+ ],
+ "usage": {
+  "input_tokens": 13163,
+  "output_tokens": 2508,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyHVDKg3RWYTMAgdVLi",
+  "req_011ChiyJFEDkk3hcLFiZ8ysa"
+ ]
+}

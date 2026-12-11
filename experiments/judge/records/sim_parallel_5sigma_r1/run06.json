@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:parallel_5sigma_r1",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "54a570423d2a0a819e353f79417ae180e435528f557ea3b04046666f7ffd31a4",
+ "blind_map": {
+  "sx": 10.657176838997582,
+  "tx": 71.1869668326193,
+  "sy": 0.4612890476344979,
+  "ty": 98.03058586444139
+ },
+ "box_data": [
+  -0.049309984169728885,
+  2.0518238069471875,
+  -0.24711087254643388,
+  10.25481658587586
+ ],
+ "box_plot": [
+  70.66146161139433,
+  93.05361598572071,
+  97.91659632538432,
+  102.76102044100652
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two might be one wide band with a gap down the middle. The finer binnings and the scatter show a clear empty strip about 0.2 wide along the whole length, which argues against this."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Near x\u224874 the upper ridge looks a little doubled. A zoom showing a second crest there would support a third line, but at this resolution it looks like scatter."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 73.5,
+            "y": 101.93
+           },
+           {
+            "x": 77.5,
+            "y": 101.38
+           },
+           {
+            "x": 82.5,
+            "y": 100.7
+           },
+           {
+            "x": 87.5,
+            "y": 100.0
+           },
+           {
+            "x": 90.3,
+            "y": 99.65
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.23
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge with a slope of about -0.135 runs continuously from x\u224873.5 to 90.3 in all binnings and in the scatter."
+       },
+       {
+        "label": "B (lower)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 73.4,
+            "y": 101.45
+           },
+           {
+            "x": 77.5,
+            "y": 100.9
+           },
+           {
+            "x": 82.5,
+            "y": 100.22
+           },
+           {
+            "x": 87.5,
+            "y": 99.55
+           },
+           {
+            "x": 90.3,
+            "y": 99.2
+           }
+          ],
+          "width_above": 0.23,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second ridge of about the same density runs parallel to A, about 0.47 below it, and an empty strip separates the two along their whole length."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 89.8,
+        "x_hi": 90.5,
+        "note": "Both ridges stop abruptly at x\u224890.3, which looks like a data cutoff rather than the natural end of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 73.0,
+        "x_hi": 74.0,
+        "note": "Both ridges start abruptly near x\u224873.3\u201373.5, which is probably also a cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:29+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two might be one wide band with a gap down the middle. The finer binnings and the scatter show a clear empty strip about 0.2 wide along the whole length, which argues against this."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Near x\u224874 the upper ridge looks a little doubled. A zoom showing a second crest there would support a third line, but at this resolution it looks like scatter."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2170399536692177,
+        "y": 8.453298762576114
+       },
+       {
+        "x": 0.5923738775056773,
+        "y": 7.260987774876697
+       },
+       {
+        "x": 1.0615412823012518,
+        "y": 5.786857826448374
+       },
+       {
+        "x": 1.5307086870968263,
+        "y": 4.26937111483096
+       },
+       {
+        "x": 1.7934424337823478,
+        "y": 3.510627759022269
+       }
+      ],
+      "width_above": 0.433567631890688,
+      "width_below": 0.49860277667429115
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge with a slope of about -0.135 runs continuously from x\u224873.5 to 90.3 in all binnings and in the scatter."
+   },
+   {
+    "label": "B (lower)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20765660557330673,
+        "y": 7.412736446038454
+       },
+       {
+        "x": 0.5923738775056773,
+        "y": 6.220425458339069
+       },
+       {
+        "x": 1.0615412823012518,
+        "y": 4.7462955099107145
+       },
+       {
+        "x": 1.5307086870968263,
+        "y": 3.293843943076906
+       },
+       {
+        "x": 1.7934424337823478,
+        "y": 2.535100587268215
+       }
+      ],
+      "width_above": 0.49860277667429115,
+      "width_below": 0.433567631890688
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second ridge of about the same density runs parallel to A, about 0.47 below it, and an empty strip separates the two along their whole length."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7465256933027904,
+    "x_hi": 1.812209129974171,
+    "note": "Both ridges stop abruptly at x\u224890.3, which looks like a data cutoff rather than the natural end of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17012321318966023,
+    "x_hi": 0.26395669414877515,
+    "note": "Both ridges start abruptly near x\u224873.3\u201373.5, which is probably also a cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b9c4ded2ee4d67ebc741be47715abd6a30e6a369a6c0db4d8efe731fc8efc53b",
+  "95f3d0d2dd69552507da467cced43c08d5a31a67fa020f0787b03c41b98973a7",
+  "65ae71062c2d9572ec49bbbbc692112e9332becaa236ba951da06db117bb67c5",
+  "d74bad9c561c23ef32878b094b9f09022f39433967ac0aaa5cf62df3d765e93f"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1206,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizUvWG5ZXE5RKuQi2iy"
+ ]
+}

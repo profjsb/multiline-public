@@ -1,0 +1,269 @@
+{
+ "dataset": "sim:parallel_5sigma",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "9ead1979370797ac09edaeaead865f8999806dfa4ecd5e8fb316d43427a57dca",
+ "blind_map": {
+  "sx": 1.6600990714134465,
+  "tx": -14.413230260642065,
+  "sy": -4.675559357710025,
+  "ty": -35.5661500489777
+ },
+ "box_data": [
+  -0.04943400022287153,
+  1.9526980207045845,
+  -0.26421881340706005,
+  10.16768183416142
+ ],
+ "box_plot": [
+  -14.495295598508307,
+  -11.17155808971951,
+  -83.10574999490936,
+  -34.33077930346928
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "You would only get one line if the two ridges were the two edges of a single broad band. But there is a clear empty gap about 4.5 y-units wide between the crests along the whole length, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -14.0,
+            "y": -69.5
+           },
+           {
+            "x": -13.2,
+            "y": -63.0
+           },
+           {
+            "x": -12.4,
+            "y": -56.0
+           },
+           {
+            "x": -11.6,
+            "y": -49.5
+           },
+           {
+            "x": -11.48,
+            "y": -47.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This dense, narrow ridge is continuous and straight from x=-14.0 to x=-11.5, and it shows clearly at every bin size and in the scatter plot."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -14.03,
+            "y": -74.0
+           },
+           {
+            "x": -13.2,
+            "y": -67.5
+           },
+           {
+            "x": -12.4,
+            "y": -60.5
+           },
+           {
+            "x": -11.6,
+            "y": -54.0
+           },
+           {
+            "x": -11.45,
+            "y": -52.5
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This second dense, narrow ridge runs parallel to the upper one about 4.5 units lower, with a visible gap between them along its whole length."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -14.1,
+        "x_hi": -13.9,
+        "note": "At the left end both ridges stop sharply near x=-14.05, and the points there are spread vertically from -67 to -76. This looks like a cutoff in the data rather than part of either line."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "upper",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "lower",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two parallel diagonal ridges run from x\u2248-14 to x\u2248-11.45, and both are traced well. Upper runs (-14,-69.5)\u2192(-12.4,-56)\u2192(-11.45,-47.5); lower runs (-14,-74)\u2192(-12.4,-60.5/-61)\u2192(-11.45,-52.5). The inner dashed curves meet near the middle of the narrow gap between the ridges (about y\u2248-65 at x=-13.2). The outer dashed curves sit roughly at the ridge edges. The lower ridge's lower edge near x=-13.2 may reach slightly beyond its dash (about y\u2248-70), but this is minor. The remaining points are sparse uniform background with no other ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:08:06+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "You would only get one line if the two ridges were the two edges of a single broad band. But there is a clear empty gap about 4.5 y-units wide between the crests along the whole length, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.24891903607308874,
+        "y": 7.257709154106917
+       },
+       {
+        "x": 0.7308179864284204,
+        "y": 5.8675011591466
+       },
+       {
+        "x": 1.2127169367837511,
+        "y": 4.370354087650874
+       },
+       {
+        "x": 1.6946158871390828,
+        "y": 2.9801460926905574
+       },
+       {
+        "x": 1.766900729692382,
+        "y": 2.5523897865489213
+       }
+      ],
+      "width_above": 0.4705319367557995,
+      "width_below": 0.32081722960622694
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This dense, narrow ridge is continuous and straight from x=-14.0 to x=-11.5, and it shows clearly at every bin size and in the scatter plot."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2308478254347642,
+        "y": 8.220160842925598
+       },
+       {
+        "x": 0.7308179864284204,
+        "y": 6.829952847965281
+       },
+       {
+        "x": 1.2127169367837511,
+        "y": 5.332805776469555
+       },
+       {
+        "x": 1.6946158871390828,
+        "y": 3.9425977815092383
+       },
+       {
+        "x": 1.7849719403307076,
+        "y": 3.621780551903011
+       }
+      ],
+      "width_above": 0.32081722960622694,
+      "width_below": 0.4705319367557995
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This second dense, narrow ridge runs parallel to the upper one about 4.5 units lower, with a visible gap between them along its whole length."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18868166727867255,
+    "x_hi": 0.30915640486750495,
+    "note": "At the left end both ridges stop sharply near x=-14.05, and the points there are spread vertically from -67 to -76. This looks like a cutoff in the data rather than part of either line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "312918bc4b0f0ef78f08b208893c2d745b4a1d060e20febf84216b9ae57fde7c",
+  "9c8db25f1ea0ebfb41e0627ec05a58b47985f122ea176910c12a44f02f3435bc",
+  "14ae93429229ab086b5127ac559c2f979c50498f1bd2b430d1188ee1ef739982",
+  "0440a68e2abf80e06ad8adb76e23d298a41628342ecba29a9fa4b7cb4d9fb386",
+  "3e47b45ecda0b2658c0867978c2009729534ab50eeb0d80d5330bc38345296ee",
+  "e00b960be6793373a73b4ca85c30618460318249fe5d9bd718b401d7dd92044e",
+  "146aed77d7a9316f32d99f1ce7ae939c8b9f609f836f39c51e3e0e21c04cfef6",
+  "cae5a0711ad6108c482fe85e4118d3335bdc2489212a2b983629e0b34362de58"
+ ],
+ "usage": {
+  "input_tokens": 9954,
+  "output_tokens": 2103,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmEHiXrMQyfEt72aWyJ",
+  "req_011ChhmFE7GTGpunvgQgyB5u"
+ ]
+}

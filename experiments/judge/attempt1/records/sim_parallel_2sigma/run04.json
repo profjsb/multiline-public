@@ -1,0 +1,194 @@
+{
+ "dataset": "sim:parallel_2sigma",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1cfed3ea246d1adfe0ecb82a0372445d79668086a99b7c8984ac09cce028816c",
+ "blind_map": {
+  "sx": 1.7666889566588242,
+  "tx": 94.94799897683627,
+  "sy": 16.961323439248563,
+  "ty": 38.05559212008346
+ },
+ "box_data": [
+  -0.0192184283288514,
+  2.053131702984489,
+  -0.23294934572112508,
+  10.207261116977369
+ ],
+ "box_plot": [
+  94.91404599174335,
+  98.5752440830651,
+  34.10446292234612,
+  211.1842493540022
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is about 15 units thick, and near x=95.4\u201395.8 it may hold two closely spaced parallel tracks. A zoom showing two separate crests along its whole length would support two lines."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 95.3,
+            "y": 167
+           },
+           {
+            "x": 96.0,
+            "y": 147
+           },
+           {
+            "x": 96.8,
+            "y": 124
+           },
+           {
+            "x": 97.6,
+            "y": 101
+           },
+           {
+            "x": 98.1,
+            "y": 85
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, straight band of falling y runs from x\u224895.3 to x\u224898.1 and is clear at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 95.3,
+        "x_hi": 95.3,
+        "note": "The ridge starts abruptly at x\u224895.3 and stops sharply at x\u224898.15, so the data may be cut off at both ends."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "There is one dense, narrow diagonal band running from about (95.3, 167) to (98.1, 85). Line A follows its crest over the whole length. The dashed bounds sit about \u00b19 in y from the line, which matches where the band's density falls to background. The remaining points are sparse, uniform background scatter with no other ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:09:36+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is about 15 units thick, and near x=95.4\u201395.8 it may hold two closely spaced parallel tracks. A zoom showing two separate crests along its whole length would support two lines."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.19924334831946308,
+        "y": 7.602261011162532
+       },
+       {
+        "x": 0.5954647642974337,
+        "y": 6.4231077409808
+       },
+       {
+        "x": 1.0482892397008252,
+        "y": 5.067081480271809
+       },
+       {
+        "x": 1.5011137151042167,
+        "y": 3.7110552195628177
+       },
+       {
+        "x": 1.7841290122313374,
+        "y": 2.767732603417432
+       }
+      ],
+      "width_above": 0.4716613080726927,
+      "width_below": 0.4716613080726927
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, straight band of falling y runs from x\u224895.3 to x\u224898.1 and is clear at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19924334831946308,
+    "x_hi": 0.19924334831946308,
+    "note": "The ridge starts abruptly at x\u224895.3 and stops sharply at x\u224898.15, so the data may be cut off at both ends."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "3ebe7c08570a28ea0e1b2705ff2553302f908f1ded466f2ca059281897641631",
+  "6f1dc82cd396a6dfd02d155e7a0d567c5cf9be55837c4d134cba0b40c7e7bf9d",
+  "293a9652f09d346ce8c0bf03a31de218926f32c8ebf44583b2099e546d465d68",
+  "c1d1dce28ea2fc8baf8932e7bca468047e0f684343a6d4c5b08830c22d81710a",
+  "e2de26af230cb8122ddad1fd0d5b74ada2ff4170cf83b576abfb64d175afce8c",
+  "49ff93e2439b8fdb5d71936627165aa226b45cc7afcc9cf6a426440da0ba5b78",
+  "1e88fcaa0c35f4b23789ece5b076db3c6a8e887dfe9efea73f82c7e9c3236fe3",
+  "fcefa23997aa995a3512931128b6e0c6bda11bc2c9d2d10c8fd9a653d5e0fd1b"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 1013,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmLwvMYZJfSBH66cwSK",
+  "req_011ChhmMbw6nzrjQZbwiZx3T"
+ ]
+}

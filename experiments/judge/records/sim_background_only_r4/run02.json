@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r4",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "103ec251a73e718d178ab33efd3774502160cbc77ec817645f6c18d5738d48e7",
+ "blind_map": {
+  "sx": 19.26082758506543,
+  "tx": 53.68356660357506,
+  "sy": -5.950125321832787,
+  "ty": 89.41824856838119
+ },
+ "box_data": [
+  -0.05614222507250617,
+  2.0598665326193784,
+  -0.2909488727804687,
+  10.297290990678572
+ ],
+ "box_plot": [
+  52.60222088621158,
+  93.35830073660347,
+  28.14807669846399,
+  91.14943082367095
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge too weak to see by eye could be hidden in the uniform scatter. A fit that finds a significant narrow overdensity would show it, but no crest is visible at any bin size."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 53.5,
+        "x_hi": 92.5,
+        "note": "The points look uniformly scattered over the whole box at every bin size (40, 80 and 160 cells) and in the scatter plot. The darker cells are scattered at random and do not line up into a ridge. The edges of the box are sharp cutoffs of the data, not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:17+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge too weak to see by eye could be hidden in the uniform scatter. A fit that finds a significant narrow overdensity would show it, but no crest is visible at any bin size."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.009530566781948356,
+    "x_hi": 2.0153045462346926,
+    "note": "The points look uniformly scattered over the whole box at every bin size (40, 80 and 160 cells) and in the scatter plot. The darker cells are scattered at random and do not line up into a ridge. The edges of the box are sharp cutoffs of the data, not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "38477839d85650962e45cbbe41b0e931edf1ec66f6910cf65df2f0187c01b4e7",
+  "e617051be8382cbdefcf6d14377b6bddc51f06bf71b8c1ff9a4a58f62b1e8ed5",
+  "91cec68e9a2686d01162e758ddaba05dbefc9ce506a9bf57367508c515020449",
+  "3e1e45e9f50cf92fc18daa5212f804e1ca3085fb3ba93851c0eecdcb143456b9"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 259,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1Tr91MegxCPzuMa64"
+ ]
+}

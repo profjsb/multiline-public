@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "7cac8147b1f0ae0f504aade9a1144dfaff55fc74584b3218a0d0cfa98920cf9b",
+ "blind_map": {
+  "sx": 22.309367004235565,
+  "tx": 44.34710990130205,
+  "sy": 4.325782369049627,
+  "ty": -4.879138757368128
+ },
+ "box_data": [
+  -0.05015325013854656,
+  2.0236641846839083,
+  -0.2586246949148732,
+  10.232869057685877
+ ],
+ "box_plot": [
+  43.228222637505986,
+  89.4937768907425,
+  -5.997892902831726,
+  39.3860257971629
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band may run a little steeper near x\u224882\u201385 and look slightly doubled near x\u224855\u201360. If a fit finds a real offset or slope change there, two segments could be argued for, but at all three bin sizes it looks like one continuous band."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 49,
+            "y": 26
+           },
+           {
+            "x": 60,
+            "y": 20.3
+           },
+           {
+            "x": 70,
+            "y": 15
+           },
+           {
+            "x": 80,
+            "y": 9.8
+           },
+           {
+            "x": 84.5,
+            "y": 7
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow band falls steadily from (49,26) to (84.5,7) and shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 81,
+        "x_hi": 85,
+        "note": "Over the last few units the band seems to steepen a little and stop sharply at x\u224884.5. The slope change is weak."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 49,
+        "x_hi": 50,
+        "note": "At its left end the band begins abruptly at x\u224849, which looks like the data being cut off rather than fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:06+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band may run a little steeper near x\u224882\u201385 and look slightly doubled near x\u224855\u201360. If a fit finds a real offset or slope change there, two segments could be argued for, but at all three bin sizes it looks like one continuous band."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20856217470511706,
+        "y": 7.138393965055682
+       },
+       {
+        "x": 0.7016286072001128,
+        "y": 5.820713251207776
+       },
+       {
+        "x": 1.1498708185592,
+        "y": 4.595501359384284
+       },
+       {
+        "x": 1.5981130299182869,
+        "y": 3.393406673066896
+       },
+       {
+        "x": 1.799822025029876,
+        "y": 2.7461249188959944
+       }
+      ],
+      "width_above": 0.34675808259155433,
+      "width_below": 0.4161096991098652
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow band falls steadily from (49,26) to (84.5,7) and shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 1.6429372510541955,
+    "x_hi": 1.8222341355978304,
+    "note": "Over the last few units the band seems to steepen a little and stop sharply at x\u224884.5. The slope change is weak."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20856217470511706,
+    "x_hi": 0.2533863958410258,
+    "note": "At its left end the band begins abruptly at x\u224849, which looks like the data being cut off rather than fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1e23f757da5d826946c8fea91c09ffa0dd74568f87913d8fa1afbde0b43fa64f",
+  "72a92f30d5dda676880288e05ee82d4a69abf7c2dfe750f8ac9a19dbcc1f5786",
+  "2b0f44f988a064cd16bd6c336ff0f33f39548a02ac3de327c4c90040e9a98f88",
+  "40f796af76536a3ebce53e1bf567d641ee59e01b4951776b2b6c8c1540746455"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 449,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizDzH4Zh21Fd3moMYTt"
+ ]
+}

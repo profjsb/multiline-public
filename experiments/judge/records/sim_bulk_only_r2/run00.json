@@ -1,0 +1,122 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 26.996538923601147,
+  "tx": 39.23908180688212,
+  "sy": -13.33801294653944,
+  "ty": 50.72549925285958
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  29.094797901943426,
+  100.55549228175396,
+  -69.04471335798048,
+  23.161757135390115
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part sits in a horizontal band around y\u22483\u20137 across x\u224850\u201385. A fit could treat it as one broad, nearly flat line about 10 units thick, but it has no sharp crest and blends smoothly into the cloud and the tail below. A clear drop-off in density both above and below y\u22485 would support this reading."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 50,
+        "x_hi": 85,
+        "note": "I see no lines here. The points form one broad, dense cloud centred near x\u224866, y\u22485. It is about as wide as it is long and trails off smoothly downward to y\u2248-60. Zooming in showed no narrow straight ridge."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 50,
+        "x_hi": 85,
+        "note": "The possible horizontal band at y\u22483\u20137 is just the top of the cloud. I would not start a fit from it as a line without independent evidence."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:07+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part sits in a horizontal band around y\u22483\u20137 across x\u224850\u201385. A fit could treat it as one broad, nearly flat line about 10 units thick, but it has no sharp crest and blends smoothly into the cloud and the tail below. A clear drop-off in density both above and below y\u22485 would support this reading."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.39860362187800225,
+    "x_hi": 1.6950661091267658,
+    "note": "I see no lines here. The points form one broad, dense cloud centred near x\u224866, y\u22485. It is about as wide as it is long and trails off smoothly downward to y\u2248-60. Zooming in showed no narrow straight ridge."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.39860362187800225,
+    "x_hi": 1.6950661091267658,
+    "note": "The possible horizontal band at y\u22483\u20137 is just the top of the cloud. I would not start a fit from it as a line without independent evidence."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "5b2136538f806c1610c14e789e9a36050ff25d37064c5a240a36b7aae90995ed",
+  "1f960feb6a9a1695858c1dbf8e9b7431674bdec5118e023125626e5f36606ebd",
+  "cfa830b4591c426c0148a80be02f91b6643471409e23a40d6e5fe56741d8f36a",
+  "c7a58d4a8e596f5650eefe04f67c601a59fc5eff550fd1ed52188e5a0f738d6f",
+  "c41c5cbe0b54e7119d8934719711780607f308e6f2664b2a6a8f88238a3395a6"
+ ],
+ "usage": {
+  "input_tokens": 12494,
+  "output_tokens": 721,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz5AM3AxatgzYRMyMMR",
+  "req_011Chiz5TcrdSWFzyZaQEt7V"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:crossing_r4",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e4537a5400bb1a8e952448754f40ee667c6ca2f21f969029f574c13bf43c6d6a",
+ "blind_map": {
+  "sx": 1.631486420238072,
+  "tx": -5.01141605658423,
+  "sy": 0.6793865541316744,
+  "ty": 83.25560038277703
+ },
+ "box_data": [
+  -0.0567087453546211,
+  2.0237857975025157,
+  -0.23921200265446457,
+  10.272087549294575
+ ],
+ "box_plot": [
+  -5.103935604539034,
+  -1.709637010488199,
+  83.09308296458669,
+  90.23431854663114
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Very unlikely. It would require the two ridges to be one object, but they cross at clearly different slopes and both keep going on either side of the crossing."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -4.66,
+            "y": 89.0
+           },
+           {
+            "x": -4.0,
+            "y": 87.85
+           },
+           {
+            "x": -3.3,
+            "y": 86.55
+           },
+           {
+            "x": -2.8,
+            "y": 85.65
+           },
+           {
+            "x": -2.1,
+            "y": 84.3
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense ridge falling steeply (slope about -1.85) runs all the way from x=-4.66 to x=-2.1 and appears at every bin size."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -4.68,
+            "y": 87.15
+           },
+           {
+            "x": -4.0,
+            "y": 86.92
+           },
+           {
+            "x": -3.2,
+            "y": 86.6
+           },
+           {
+            "x": -2.4,
+            "y": 86.25
+           },
+           {
+            "x": -2.1,
+            "y": 86.12
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second clear ridge with a gentle slope (about -0.41) spans the same x range and crosses the steep line near x=-3.3."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -3.5,
+        "x_hi": -3.0,
+        "note": "The two lines cross here, so their points cannot be told apart in this range."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -4.7,
+        "x_hi": -4.6,
+        "note": "Both ridges start sharply near x=-4.68 and end near x=-2.1. These look like data cutoffs, not the lines fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Very unlikely. It would require the two ridges to be one object, but they cross at clearly different slopes and both keep going on either side of the crossing."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2153962498400387,
+        "y": 8.45527422096968
+       },
+       {
+        "x": 0.6199353203544538,
+        "y": 6.762570718072387
+       },
+       {
+        "x": 1.048991910293985,
+        "y": 4.849079801753723
+       },
+       {
+        "x": 1.3554609031079359,
+        "y": 3.524355321225427
+       },
+       {
+        "x": 1.7845174930474668,
+        "y": 1.5372686004329514
+       }
+      ],
+      "width_above": 0.3679790223689746,
+      "width_below": 0.3679790223689746
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense ridge falling steeply (slope about -1.85) runs all the way from x=-4.66 to x=-2.1 and appears at every bin size."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20313749012748092,
+        "y": 5.732229455439275
+       },
+       {
+        "x": 0.6199353203544538,
+        "y": 5.393688754859812
+       },
+       {
+        "x": 1.110285708856775,
+        "y": 4.922675606227513
+       },
+       {
+        "x": 1.6006360973590963,
+        "y": 4.407504974910958
+       },
+       {
+        "x": 1.7845174930474668,
+        "y": 4.2161558832790975
+       }
+      ],
+      "width_above": 0.3679790223689746,
+      "width_below": 0.3679790223689746
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second clear ridge with a gentle slope (about -0.41) spans the same x range and crosses the steep line near x=-3.3."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.9264043131684045,
+    "x_hi": 1.2328733059823553,
+    "note": "The two lines cross here, so their points cannot be told apart in this range."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19087873041492262,
+    "x_hi": 0.2521725289777131,
+    "note": "Both ridges start sharply near x=-4.68 and end near x=-2.1. These look like data cutoffs, not the lines fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1d60d57d50ff80fd8cc2f4210e67b541dbb52c267577ffd61ffd355dc37c7983",
+  "cea910607b08b487d462c16a8b8fef7c321323dd8bf9dada83aea3e4a5c156fe",
+  "2353683de3aec333c46954e5482aa256c61cc5ec8fe105941b3376c91e4a1600",
+  "beca06691eacad63792a07a6049c8531ee514cdab96bf6891b76fe7839ece33e"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1122,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizPsgDYwR3z6VaLjEsA"
+ ]
+}

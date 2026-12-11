@@ -1,0 +1,334 @@
+{
+ "dataset": "sim:cepheid_like_r2",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b5756b59c71daa6816501a9dde615c1671cb517d2ba1d1a0fee6c990d969c412",
+ "blind_map": {
+  "sx": 16.08236246958087,
+  "tx": 47.219713178707224,
+  "sy": -1.2419550956830758,
+  "ty": -34.36652640049288
+ },
+ "box_data": [
+  -0.45744825701105,
+  1.6474076088395098,
+  9.334331553008585,
+  18.226354576087022
+ ],
+ "box_plot": [
+  39.86286449837753,
+  73.71391947920972,
+  -57.002840341990705,
+  -45.95934703754721
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two parallel ridges are wider and close together, so they might be read as one broad band. Panel 0 clearly shows two separate crests with an empty gap between them, and the fine-binned panel 1 also shows a dip between them, so one line is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper-left, shorter ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 42.5,
+            "y": -54.6
+           },
+           {
+            "x": 48,
+            "y": -53.3
+           },
+           {
+            "x": 52,
+            "y": -52.35
+           },
+           {
+            "x": 58.5,
+            "y": -50.8
+           }
+          ],
+          "width_above": 0.12,
+          "width_below": 0.3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 42.7,
+            "y": -55.1
+           },
+           {
+            "x": 48,
+            "y": -53.85
+           },
+           {
+            "x": 52,
+            "y": -52.9
+           },
+           {
+            "x": 58,
+            "y": -51.3
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.28
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a sharp, narrow ridge running from x\u224842.5 to x\u224858.5, separated from line B by an empty gap. Panel 1 shows the same ridge, broader and shifted down by about 0.5."
+       },
+       {
+        "label": "B (lower-right, longer ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 47.5,
+            "y": -54.0
+           },
+           {
+            "x": 52,
+            "y": -52.92
+           },
+           {
+            "x": 60,
+            "y": -51.0
+           },
+           {
+            "x": 68.8,
+            "y": -48.9
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.12
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 47.5,
+            "y": -54.5
+           },
+           {
+            "x": 52,
+            "y": -53.4
+           },
+           {
+            "x": 60,
+            "y": -51.5
+           },
+           {
+            "x": 68,
+            "y": -49.5
+           }
+          ],
+          "width_above": 0.28,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow ridge parallel to A (slope \u22480.24) that runs from x\u224847.5 to x\u224869 and continues alone after A ends. Panel 1 shows the same ridge, broader and shifted down by about 0.5."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 47.5,
+        "x_hi": 58.5,
+        "note": "The two parallel lines overlap in x here, about 0.6 apart vertically. Outside this range only one line is present: A on the left, B on the right."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 47.5,
+        "x_hi": 58,
+        "note": "The lines are broader in panel 1 and only about 0.5 apart, so the gap between them is shallow. Panel 1 sits about 0.5 lower than panel 0."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:47:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two parallel ridges are wider and close together, so they might be read as one broad band. Panel 0 clearly shows two separate crests with an empty gap between them, and the fine-binned panel 1 also shows a dip between them, so one line is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper-left, shorter ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.29347138442093745,
+        "y": 16.291630566867397
+       },
+       {
+        "x": 0.04851817155400252,
+        "y": 15.244893849478268
+       },
+       {
+        "x": 0.2972378486266861,
+        "y": 14.47997086369391
+       },
+       {
+        "x": 0.701407323869797,
+        "y": 13.23193862372995
+       }
+      ],
+      "width_above": 0.24155462708979816,
+      "width_below": 0.09662185083591927
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2810354005673031,
+        "y": 16.69422161201706
+       },
+       {
+        "x": 0.04851817155400252,
+        "y": 15.687743999142901
+       },
+       {
+        "x": 0.2972378486266861,
+        "y": 14.922821013358538
+       },
+       {
+        "x": 0.6703173642357115,
+        "y": 13.634529668879614
+       }
+      ],
+      "width_above": 0.22545098528381166,
+      "width_below": 0.16103641805986546
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a sharp, narrow ridge running from x\u224842.5 to x\u224858.5, separated from line B by an empty gap. Panel 1 shows the same ridge, broader and shifted down by about 0.5."
+   },
+   {
+    "label": "B (lower-right, longer ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.017428211919917072,
+        "y": 15.8085213126878
+       },
+       {
+        "x": 0.2972378486266861,
+        "y": 14.938924655164527
+       },
+       {
+        "x": 0.7946772027720533,
+        "y": 13.392975041789818
+       },
+       {
+        "x": 1.341860492331957,
+        "y": 11.70209265216123
+       }
+      ],
+      "width_above": 0.09662185083591927,
+      "width_below": 0.24155462708979816
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.017428211919917072,
+        "y": 16.211112357837465
+       },
+       {
+        "x": 0.2972378486266861,
+        "y": 15.325412058508203
+       },
+       {
+        "x": 0.7946772027720533,
+        "y": 13.795566086939482
+       },
+       {
+        "x": 1.2921165569174207,
+        "y": 12.185201906340827
+       }
+      ],
+      "width_above": 0.16103641805986546,
+      "width_below": 0.22545098528381166
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow ridge parallel to A (slope \u22480.24) that runs from x\u224847.5 to x\u224869 and continues alone after A ends. Panel 1 shows the same ridge, broader and shifted down by about 0.5."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.017428211919917072,
+    "x_hi": 0.701407323869797,
+    "note": "The two parallel lines overlap in x here, about 0.6 apart vertically. Outside this range only one line is present: A on the left, B on the right."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.017428211919917072,
+    "x_hi": 0.6703173642357115,
+    "note": "The lines are broader in panel 1 and only about 0.5 apart, so the gap between them is shallow. Panel 1 sits about 0.5 lower than panel 0."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e98e0e1263d7a3166414eaf7d2991f7fa4403c24be8ef7e18b76906d82a7dc04",
+  "6ddc558251d138218959c28c038b0a23929ec79a3fe9f4d9a71703a86e75f409",
+  "afa9a50e05b2cf5a93e48075fc1101139573ebcd9baff2ebe8ca34d5bf23deaf",
+  "d0dd6a7962192508529cb1d0f144ab64ff3a34d536def5b84ed11b5ab687d504"
+ ],
+ "usage": {
+  "input_tokens": 8321,
+  "output_tokens": 1866,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizrTEnrn6nkyAwWL6eR"
+ ]
+}

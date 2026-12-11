@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "7cac8147b1f0ae0f504aade9a1144dfaff55fc74584b3218a0d0cfa98920cf9b",
+ "blind_map": {
+  "sx": 2.1363786754681593,
+  "tx": -45.032122831404386,
+  "sy": -3.610642879343812,
+  "ty": -33.47279477687991
+ },
+ "box_data": [
+  -0.05015325013854656,
+  2.0236641846839083,
+  -0.2586246949148732,
+  10.232869057685877
+ ],
+ "box_plot": [
+  -45.139269165505794,
+  -40.70880982093703,
+  -70.42003057527104,
+  -32.538993363763055
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The low-x part (x < -43.5) looks a little shallower than the upper part, so it could be two segments meeting near x\u2248-43.5. A break in a straight-line fit at that x would tell them apart, but the scatter looks consistent with one straight ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -44.55,
+            "y": -58.9
+           },
+           {
+            "x": -43.5,
+            "y": -54.2
+           },
+           {
+            "x": -42.5,
+            "y": -49.6
+           },
+           {
+            "x": -41.5,
+            "y": -45.1
+           },
+           {
+            "x": -41.2,
+            "y": -43.6
+           }
+          ],
+          "width_above": 1.6,
+          "width_below": 1.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is one dense, narrow, straight ridge running from about (-44.55,-59) to (-41.2,-43.6), and it shows clearly at every bin size and in the scatter plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -44.6,
+        "x_hi": -44.5,
+        "note": "The ridge starts abruptly at x\u2248-44.55, which is probably a cutoff in the data rather than the ridge fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -41.25,
+        "x_hi": -41.15,
+        "note": "The ridge ends abruptly at x\u2248-41.2, which looks like a cutoff in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:03+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The low-x part (x < -43.5) looks a little shallower than the upper part, so it could be two segments meeting near x\u2248-43.5. A break in a straight-line fit at that x would tell them apart, but the scatter looks consistent with one straight ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.225672928184765,
+        "y": 7.042293041105511
+       },
+       {
+        "x": 0.7171588300321533,
+        "y": 5.740585794762122
+       },
+       {
+        "x": 1.1852406413153815,
+        "y": 4.466574447277103
+       },
+       {
+        "x": 1.6533224525986097,
+        "y": 3.2202589986504533
+       },
+       {
+        "x": 1.7937469959835768,
+        "y": 2.8048205157749035
+       }
+      ],
+      "width_above": 0.4431343817339198,
+      "width_below": 0.4431343817339198
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is one dense, narrow, straight ridge running from about (-44.55,-59) to (-41.2,-43.6), and it shows clearly at every bin size and in the scatter plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20226883762060158,
+    "x_hi": 0.24907701874892507,
+    "note": "The ridge starts abruptly at x\u2248-44.55, which is probably a cutoff in the data rather than the ridge fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7703429054194169,
+    "x_hi": 1.8171510865477403,
+    "note": "The ridge ends abruptly at x\u2248-41.2, which looks like a cutoff in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "03470cec386ef0c84511f0e8f26b877fb1111a250e83780ff641509a93b42175",
+  "9140f3a25a9b5f8aacf30af91711e8d0e91b6793c36241a91223bbf905375bcc",
+  "21f62abe66a06b22a2ad5020cb3804d63b877ca87d991697cb91d16772d0aa79",
+  "768875d7e839493abf4e4fc10ed7ae7283828d2a93ccb5ba13a418c5e8e6c669"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 857,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizDi6UXvF2jT1usZ4bD"
+ ]
+}

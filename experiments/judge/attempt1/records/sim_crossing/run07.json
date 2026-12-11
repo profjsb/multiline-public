@@ -1,0 +1,305 @@
+{
+ "dataset": "sim:crossing",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "5dee73666cb1ac4a8b065cf785acca40ec6ef0604eaa5e0dbf7b7a1165f510a7",
+ "blind_map": {
+  "sx": 2.032135307410789,
+  "tx": 96.98336136399143,
+  "sy": 7.355479608588427,
+  "ty": -16.90081788805827
+ },
+ "box_data": [
+  -0.021691751737003814,
+  2.057186561566467,
+  -0.14438180391222816,
+  9.969984554481073
+ ],
+ "box_plot": [
+  96.93928078940708,
+  101.16384280968165,
+  -17.962815302585877,
+  56.43320020036883
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "At x 97.4\u201398.0 the shallow ridge spreads over y\u224822\u201327 and may hold two parallel strands near y\u224826 and y\u224823. A zoom on that region showing two separate crests would support three lines; it was not checked."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Only if the two ridges were one bent structure. That is unlikely, because both clearly continue past the point where they cross."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97.42,
+            "y": 43
+           },
+           {
+            "x": 98.0,
+            "y": 34
+           },
+           {
+            "x": 98.75,
+            "y": 23.5
+           },
+           {
+            "x": 99.5,
+            "y": 12.5
+           },
+           {
+            "x": 100.62,
+            "y": -3
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge runs steeply and nearly straight down from the upper left to the lower right across the whole data range."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 97.42,
+            "y": 25
+           },
+           {
+            "x": 98.0,
+            "y": 23.5
+           },
+           {
+            "x": 99.0,
+            "y": 19.5
+           },
+           {
+            "x": 100.0,
+            "y": 16
+           },
+           {
+            "x": 100.6,
+            "y": 14.5
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, gently falling ridge runs from y\u224825 to y\u224814.5 and crosses the steep line near x\u224899. On the left it is somewhat broader."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 98.8,
+        "x_hi": 99.3,
+        "note": "The two lines cross near y\u224820, so points here cannot be assigned to one line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 97.4,
+        "x_hi": 98.0,
+        "note": "The shallow line is broad here (y\u224822\u201327) and may contain two strands."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 97.35,
+        "x_hi": 100.7,
+        "note": "Both lines stop sharply at x\u224897.4 and x\u2248100.6. These edges look like the limits of the data, not the true ends of the lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_steep",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_shallow",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two crossing linear ridges, intersecting near (99.0, 19). Both proposed crests follow the data over their full length: A_steep runs from about (97.4, 43) to (100.6, -3), and B_shallow from about (97.4, 25) to (100.6, 14.5). The dashed width curves sit roughly 3 units either side of each crest, which matches the visible edges of the ridges. No other ridges are visible; the remaining points are sparse scattered background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:42:46+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "At x 97.4\u201398.0 the shallow ridge spreads over y\u224822\u201327 and may hold two parallel strands near y\u224826 and y\u224823. A zoom on that region showing two separate crests would support three lines; it was not checked."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Only if the two ridges were one bent structure. That is unlikely, because both clearly continue past the point where they cross."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21486691088739693,
+        "y": 8.14369980961088
+       },
+       {
+        "x": 0.5002809765181917,
+        "y": 6.920122221347104
+       },
+       {
+        "x": 0.8693508889718068,
+        "y": 5.492615035039367
+       },
+       {
+        "x": 1.2384208014254219,
+        "y": 3.997131316050309
+       },
+       {
+        "x": 1.7895652040228225,
+        "y": 1.889858802929364
+       }
+      ],
+      "width_above": 0.40785919608792487,
+      "width_below": 0.40785919608792487
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge runs steeply and nearly straight down from the upper left to the lower right across the whole data range."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21486691088739693,
+        "y": 5.696544633083329
+       },
+       {
+        "x": 0.5002809765181917,
+        "y": 5.492615035039367
+       },
+       {
+        "x": 0.9923741931230118,
+        "y": 4.948802773588801
+       },
+       {
+        "x": 1.4844674097278319,
+        "y": 4.472967044819555
+       },
+       {
+        "x": 1.779723339690721,
+        "y": 4.2690374467755925
+       }
+      ],
+      "width_above": 0.33988266340660406,
+      "width_below": 0.33988266340660406
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, gently falling ridge runs from y\u224825 to y\u224814.5 and crosses the steep line near x\u224899. On the left it is somewhat broader."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8939555498020464,
+    "x_hi": 1.1400021581044564,
+    "note": "The two lines cross near y\u224820, so points here cannot be assigned to one line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2050250465553025,
+    "x_hi": 0.5002809765181917,
+    "note": "The shallow line is broad here (y\u224822\u201327) and may contain two strands."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1804203857250559,
+    "x_hi": 1.8289326613512074,
+    "note": "Both lines stop sharply at x\u224897.4 and x\u2248100.6. These edges look like the limits of the data, not the true ends of the lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f926e664806b9250198d7f7fe606214fb1fadfc6a5638d87b19a4d74be530c81",
+  "3d0c88ee15647aab9737bcbb4761a458b646ab3b074338abb93ea3d31954e492",
+  "753e9d2fdb3f3d152a359e020461bdcc4973028bba992706c299291fbd7095e6",
+  "e74b22b26178412be59f3067c8667d0d8cc65904f07fbd73b3377cd17f6643b6",
+  "b6adf3f066a42546754a748267146486bc65e971ce1d160b60150fa9e8aa13f9",
+  "b635b3168ed7ac5f87985f6a653beeff29748d589b81b18799874b6d1f82b147",
+  "c48cf9870eae7749f438ecbfd6792fc08077732e5d3da3c4e432d5b908133d3a",
+  "14b38e6f4011c92a8cbcff1789a42069bf8943c765d91e435dd84a5e741f39d9"
+ ],
+ "usage": {
+  "input_tokens": 9959,
+  "output_tokens": 1812,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh27trh3C7KusVznWYdd",
+  "req_011Chh28vK2YCE28X9BcjT8S"
+ ]
+}

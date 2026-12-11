@@ -1,0 +1,645 @@
+{
+ "dataset": "sim:lpv_like_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3b4d639434471a7ca7326b538d98fd906e9f0a786841a5d54aeedcd4ea014109",
+ "blind_map": {
+  "sx": 1.5391085286624477,
+  "tx": -99.01570343563189,
+  "sy": 15.170619538748008,
+  "ty": -44.00602371791051
+ },
+ "box_data": [
+  0.3403671514767572,
+  2.988319450950042,
+  9.00194757318963,
+  14.814065406703483
+ ],
+ "box_plot": [
+  -98.49184144991747,
+  -94.4163554823068,
+  92.55909802270533,
+  180.73252638931632
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "In panel 0 the leftmost band (A) might be the broad left wing of B rather than its own ridge. A cut across them near y=150 would show whether there are two density peaks or one."
+       },
+       {
+        "n_lines": 6,
+        "reason": "There are faint diagonal streaks in panel 0 near (-96.3,120) to (-96.0,108) and (-95.8,110) to (-95.6,103). They could be separate weak lines rather than faint continuations of B and C below the y\u2248137 cutoff."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -98.2,
+            "y": 170
+           },
+           {
+            "x": -97.75,
+            "y": 155
+           },
+           {
+            "x": -97.4,
+            "y": 137
+           }
+          ],
+          "width_above": 6,
+          "width_below": 8.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -98.2,
+            "y": 176
+           },
+           {
+            "x": -97.75,
+            "y": 161
+           },
+           {
+            "x": -97.4,
+            "y": 143
+           }
+          ],
+          "width_above": 6,
+          "width_below": 8.5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "Leftmost band, parallel to the others (slope about -40), but less clearly separated from B than the other bands are from each other; in panel 1 it shows only as the left edge of the dense blob."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -97.7,
+            "y": 170
+           },
+           {
+            "x": -97.3,
+            "y": 155
+           },
+           {
+            "x": -96.9,
+            "y": 138
+           }
+          ],
+          "width_above": 8.5,
+          "width_below": 8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -97.7,
+            "y": 177
+           },
+           {
+            "x": -97.3,
+            "y": 161
+           },
+           {
+            "x": -96.9,
+            "y": 144
+           }
+          ],
+          "width_above": 8.5,
+          "width_below": 8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The densest ridge in panel 0, clearly resolved and ending sharply near y\u2248137; in panel 1 it shows as the main dense blob at about (-96.9,148)."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -97.3,
+            "y": 170
+           },
+           {
+            "x": -96.9,
+            "y": 155
+           },
+           {
+            "x": -96.5,
+            "y": 137
+           }
+          ],
+          "width_above": 8,
+          "width_below": 9.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -97.3,
+            "y": 177
+           },
+           {
+            "x": -96.9,
+            "y": 161
+           },
+           {
+            "x": -96.5,
+            "y": 143
+           }
+          ],
+          "width_above": 8,
+          "width_below": 9.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A distinct parallel ridge, separated from B by a clear gap in panel 0; it matches the dense patch at (-96.55,147) in panel 1."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -96.8,
+            "y": 168
+           },
+           {
+            "x": -96.4,
+            "y": 152
+           },
+           {
+            "x": -96.1,
+            "y": 139
+           },
+           {
+            "x": -95.75,
+            "y": 126
+           },
+           {
+            "x": -95.1,
+            "y": 101
+           }
+          ],
+          "width_above": 9.5,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -96.4,
+            "y": 158
+           },
+           {
+            "x": -96.1,
+            "y": 145
+           },
+           {
+            "x": -95.75,
+            "y": 132
+           }
+          ],
+          "width_above": 9.5,
+          "width_below": 9
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "In panel 0 it is a long, clear, lower-density ridge running all the way to y\u2248100; in panel 1 only a sparse, uncertain trace sits where a shift of about +6 in y would put it."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -96.1,
+            "y": 155
+           },
+           {
+            "x": -95.75,
+            "y": 144
+           },
+           {
+            "x": -95.5,
+            "y": 132
+           },
+           {
+            "x": -95.2,
+            "y": 121
+           },
+           {
+            "x": -94.7,
+            "y": 100
+           }
+          ],
+          "width_above": 9,
+          "width_below": 6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -95.75,
+            "y": 150
+           },
+           {
+            "x": -95.5,
+            "y": 138
+           },
+           {
+            "x": -95.2,
+            "y": 127
+           },
+           {
+            "x": -94.95,
+            "y": 118
+           },
+           {
+            "x": -94.7,
+            "y": 107
+           }
+          ],
+          "width_above": 9,
+          "width_below": 6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The rightmost ridge is clear in both panels, with panel 1 shifted up by about 6."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.2
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -98.3,
+        "x_hi": -96.4,
+        "note": "Lines A to C stop sharply near y\u2248137 (and near y\u2248143 in panel 1), and all points are cut off at y\u2248171 (y\u2248178 in panel 1). These are cutoffs, not real ends of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -96.6,
+        "x_hi": -95.5,
+        "note": "Faint streaks below the cutoff may be weak continuations of B and C down to y\u2248100."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -98.3,
+        "x_hi": -94.5,
+        "note": "Panel 1 sits about 6 to 7 higher in y than panel 0. It has fewer points and more background, so lines A, B and C merge into one blob there."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:54:46+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "In panel 0 the leftmost band (A) might be the broad left wing of B rather than its own ridge. A cut across them near y=150 would show whether there are two density peaks or one."
+   },
+   {
+    "n_lines": 6,
+    "reason": "There are faint diagonal streaks in panel 0 near (-96.3,120) to (-96.0,108) and (-95.8,110) to (-95.6,103). They could be separate weak lines rather than faint continuations of B and C below the y\u2248137 cutoff."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5299843516173421,
+        "y": 14.106610687276644
+       },
+       {
+        "x": 0.8223613943143068,
+        "y": 13.117857395976458
+       },
+       {
+        "x": 1.0497657608563853,
+        "y": 11.931353446416235
+       }
+      ],
+      "width_above": 0.3955013165200743,
+      "width_below": 0.560293531736772
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.5299843516173421,
+        "y": 14.502112003796718
+       },
+       {
+        "x": 0.8223613943143068,
+        "y": 13.513358712496533
+       },
+       {
+        "x": 1.0497657608563853,
+        "y": 12.326854762936309
+       }
+      ],
+      "width_above": 0.3955013165200743,
+      "width_below": 0.560293531736772
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "Leftmost band, parallel to the others (slope about -40), but less clearly separated from B than the other bands are from each other; in panel 1 it shows only as the left edge of the dense blob."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8548477323917453,
+        "y": 14.106610687276644
+       },
+       {
+        "x": 1.1147384370112714,
+        "y": 13.117857395976458
+       },
+       {
+        "x": 1.3746291416307883,
+        "y": 11.997270332502914
+       }
+      ],
+      "width_above": 0.560293531736772,
+      "width_below": 0.5273350886934325
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8548477323917453,
+        "y": 14.568028889883397
+       },
+       {
+        "x": 1.1147384370112714,
+        "y": 13.513358712496533
+       },
+       {
+        "x": 1.3746291416307883,
+        "y": 12.392771649022988
+       }
+      ],
+      "width_above": 0.560293531736772,
+      "width_below": 0.5273350886934325
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The densest ridge in panel 0, clearly resolved and ending sharply near y\u2248137; in panel 1 it shows as the main dense blob at about (-96.9,148)."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1147384370112714,
+        "y": 14.106610687276644
+       },
+       {
+        "x": 1.3746291416307883,
+        "y": 13.117857395976458
+       },
+       {
+        "x": 1.6345198462503143,
+        "y": 11.931353446416235
+       }
+      ],
+      "width_above": 0.5273350886934325,
+      "width_below": 0.626210417823451
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.1147384370112714,
+        "y": 14.568028889883397
+       },
+       {
+        "x": 1.3746291416307883,
+        "y": 13.513358712496533
+       },
+       {
+        "x": 1.6345198462503143,
+        "y": 12.326854762936309
+       }
+      ],
+      "width_above": 0.5273350886934325,
+      "width_below": 0.626210417823451
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A distinct parallel ridge, separated from B by a clear gap in panel 0; it matches the dense patch at (-96.55,147) in panel 1."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4396018177856744,
+        "y": 13.974776915103286
+       },
+       {
+        "x": 1.6994925224051913,
+        "y": 12.92010673771642
+       },
+       {
+        "x": 1.8944105508698406,
+        "y": 12.063187218589594
+       },
+       {
+        "x": 2.121814917411919,
+        "y": 11.206267699462765
+       },
+       {
+        "x": 2.5441373124186466,
+        "y": 9.558345547295788
+       }
+      ],
+      "width_above": 0.626210417823451,
+      "width_below": 0.5932519747801115
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.6994925224051913,
+        "y": 13.315608054236495
+       },
+       {
+        "x": 1.8944105508698406,
+        "y": 12.458688535109667
+       },
+       {
+        "x": 2.121814917411919,
+        "y": 11.601769015982839
+       }
+      ],
+      "width_above": 0.626210417823451,
+      "width_below": 0.5932519747801115
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "In panel 0 it is a long, clear, lower-density ridge running all the way to y\u2248100; in panel 1 only a sparse, uncertain trace sits where a shift of about +6 in y would put it."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.8944105508698406,
+        "y": 13.117857395976458
+       },
+       {
+        "x": 2.121814917411919,
+        "y": 12.392771649022988
+       },
+       {
+        "x": 2.2842466077991204,
+        "y": 11.601769015982839
+       },
+       {
+        "x": 2.4791646362637607,
+        "y": 10.87668326902937
+       },
+       {
+        "x": 2.8040280170381635,
+        "y": 9.49242866120911
+       }
+      ],
+      "width_above": 0.5932519747801115,
+      "width_below": 0.3955013165200743
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.121814917411919,
+        "y": 12.788272965543063
+       },
+       {
+        "x": 2.2842466077991204,
+        "y": 11.997270332502914
+       },
+       {
+        "x": 2.4791646362637607,
+        "y": 11.272184585549445
+       },
+       {
+        "x": 2.641596326650962,
+        "y": 10.678932610769333
+       },
+       {
+        "x": 2.8040280170381635,
+        "y": 9.953846863815864
+       }
+      ],
+      "width_above": 0.5932519747801115,
+      "width_below": 0.3955013165200743
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The rightmost ridge is clear in both panels, with panel 1 shifted up by about 6."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.2
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.46501167546246525,
+    "x_hi": 1.6994925224051913,
+    "note": "Lines A to C stop sharply near y\u2248137 (and near y\u2248143 in panel 1), and all points are cut off at y\u2248171 (y\u2248178 in panel 1). These are cutoffs, not real ends of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.5695471700954375,
+    "x_hi": 2.2842466077991204,
+    "note": "Faint streaks below the cutoff may be weak continuations of B and C down to y\u2248100."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.46501167546246525,
+    "x_hi": 2.9339733693479264,
+    "note": "Panel 1 sits about 6 to 7 higher in y than panel 0. It has fewer points and more background, so lines A, B and C merge into one blob there."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "71f5c6224cdbedbc4813af72d90f31a384c739b8de5b21cc5c3c1215ad42dfc0",
+  "f48c1dff7fd80a4d955c40b48d72269289f5e8025a3dc85a14717ed6a6899ac7",
+  "22133b098ebdf4b666922f4601ff28df042783d8f650f91cd2dd77d5861cfd14",
+  "7288ba283fde6f34659bf2cffdf94453621cf115a42b0d0b0b752e25236388ef",
+  "c50675a128c5a3f3e62b2460ac85aaada4473ef3b3eee04d2c764748cc0bf3b0",
+  "0121b889ef6c6c57b92113a669f5fc3c05b55a743c034f97385001f5dcc858bd"
+ ],
+ "usage": {
+  "input_tokens": 21338,
+  "output_tokens": 6034,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chj1RH5H8Ac6XxbzuyeHq",
+  "req_011Chj1SjSKRYU5EGRyYPCze"
+ ]
+}

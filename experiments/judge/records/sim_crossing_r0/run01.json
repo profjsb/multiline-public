@@ -1,0 +1,252 @@
+{
+ "dataset": "sim:crossing_r0",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "93bad53732bc1da7663e21b7bf7a613677a95874f9a73ac5e5bfb253d9b32643",
+ "blind_map": {
+  "sx": 1.2101280301519324,
+  "tx": 99.77796679121259,
+  "sy": 1.907458424156641,
+  "ty": 38.07010204659397
+ },
+ "box_data": [
+  -0.042297872276610735,
+  1.9951845887604083,
+  -0.16035610515461152,
+  10.02138928733255
+ ],
+ "box_plot": [
+  99.72678095035488,
+  102.19239558739872,
+  37.76422944295186,
+  57.185485464469565
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "Each ridge could be read as two segments that meet at the crossing near x\u2248101.0, y\u224847.6. Each set of segments is collinear across the crossing, so the reading of two straight lines crossing is favoured."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge could be split at the crossing if its slope differed on the two sides. The way it lines up on both sides suggests it does not."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 100.05,
+            "y": 53.9
+           },
+           {
+            "x": 100.5,
+            "y": 50.9
+           },
+           {
+            "x": 101.0,
+            "y": 47.5
+           },
+           {
+            "x": 101.5,
+            "y": 44.2
+           },
+           {
+            "x": 101.95,
+            "y": 41.1
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, continuous dense ridge with a slope of about -6.7 runs from x\u2248100.05 to x\u2248101.95 and is clear in every panel."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 100.02,
+            "y": 49.2
+           },
+           {
+            "x": 100.5,
+            "y": 48.4
+           },
+           {
+            "x": 101.0,
+            "y": 47.6
+           },
+           {
+            "x": 101.5,
+            "y": 46.8
+           },
+           {
+            "x": 101.95,
+            "y": 46.1
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second ridge with a slope of about -1.6 runs from x\u2248100.0 to x\u2248101.95 and crosses the steep line near x\u2248101.0."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 100.85,
+        "x_hi": 101.15,
+        "note": "The two lines cross here, so points cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:48+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "Each ridge could be read as two segments that meet at the crossing near x\u2248101.0, y\u224847.6. Each set of segments is collinear across the crossing, so the reading of two straight lines crossing is favoured."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge could be split at the crossing if its slope differed on the two sides. The way it lines up on both sides suggests it does not."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22479704792331073,
+        "y": 8.298947831801376
+       },
+       {
+        "x": 0.5966585276904599,
+        "y": 6.7261743642347565
+       },
+       {
+        "x": 1.0098379496539562,
+        "y": 4.943697767659255
+       },
+       {
+        "x": 1.4230173716174528,
+        "y": 3.213646953335975
+       },
+       {
+        "x": 1.794878851384602,
+        "y": 1.588447703517134
+       }
+      ],
+      "width_above": 0.26212891126110327,
+      "width_below": 0.26212891126110327
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, continuous dense ridge with a slope of about -6.7 runs from x\u2248100.05 to x\u2248101.95 and is clear in every panel."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20000628260550002,
+        "y": 5.834936065947008
+       },
+       {
+        "x": 0.5966585276904599,
+        "y": 5.41552980792924
+       },
+       {
+        "x": 1.0098379496539562,
+        "y": 4.996123549911476
+       },
+       {
+        "x": 1.4230173716174528,
+        "y": 4.576717291893709
+       },
+       {
+        "x": 1.794878851384602,
+        "y": 4.209736816128166
+       }
+      ],
+      "width_above": 0.26212891126110327,
+      "width_below": 0.26212891126110327
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second ridge with a slope of about -1.6 runs from x\u2248100.0 to x\u2248101.95 and crosses the steep line near x\u2248101.0."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8858841230649027,
+    "x_hi": 1.1337917762430099,
+    "note": "The two lines cross here, so points cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0ebf8f08a38c6a14e65d35748d852b09cb0a8d9c85ca4e08e1bdcea6d90706eb",
+  "6afbbc0a816d2a4c562c1f7de8f9498f8b38789c271cc3f3822b1c85d2df9550",
+  "9e8d24dee08bfa88219233990404f9576830ef1bc9c41253f0b63a019cd0b98c",
+  "6c29070c8fcdcdc07e94a2ff9c3233e9a73fe21924ba7487ee5b3b496ee1a04a"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1016,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizH2WLcvqjHWPr2zdPy"
+ ]
+}

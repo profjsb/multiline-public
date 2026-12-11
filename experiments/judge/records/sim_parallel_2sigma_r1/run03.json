@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3c248071f4bd480c0e8f8e5e535a8a84120125b1e0b05c719d7bcd3df24452b2",
+ "blind_map": {
+  "sx": 35.59267976729179,
+  "tx": 98.47103263634662,
+  "sy": -10.326346632621535,
+  "ty": 115.73597761876707
+ },
+ "box_data": [
+  -0.05352013058446344,
+  2.0364742425515576,
+  -0.10896160797615045,
+  10.2820584264317
+ ],
+ "box_plot": [
+  96.56610776735018,
+  170.95460820582232,
+  9.559878210566211,
+  116.86115295237661
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly wide (about \u00b16 in y). If it were two close parallel ridges a few units apart, a zoom would show two crests across the band, but none show at any bin size."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 106.5,
+            "y": 38.5
+           },
+           {
+            "x": 120,
+            "y": 50
+           },
+           {
+            "x": 136,
+            "y": 63
+           },
+           {
+            "x": 150,
+            "y": 75
+           },
+           {
+            "x": 161.5,
+            "y": 84.5
+           }
+          ],
+          "width_above": 6,
+          "width_below": 6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, straight band runs from about (106,38) to (162,85) with a steady slope of about 0.83, and every bin size shows a single crest."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 105.5,
+        "x_hi": 107,
+        "note": "The band starts abruptly at x\u2248106, which looks like a cut-off of the data rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 161.5,
+        "x_hi": 163,
+        "note": "The band also ends abruptly at x\u2248162, again more like a data cut-off than a fade."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:13+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly wide (about \u00b16 in y). If it were two close parallel ridges a few units apart, a zoom would show two crests across the band, but none show at any bin size."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22557917572229755,
+        "y": 7.47950658316796
+       },
+       {
+        "x": 0.6048706504936336,
+        "y": 6.365850378400359
+       },
+       {
+        "x": 1.0544012872596615,
+        "y": 5.10693466866307
+       },
+       {
+        "x": 1.4477405944299362,
+        "y": 3.944858628905573
+       },
+       {
+        "x": 1.7708407396055188,
+        "y": 3.0248817640975543
+       }
+      ],
+      "width_above": 0.5810380198787486,
+      "width_below": 0.5810380198787486
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, straight band runs from about (106,38) to (162,85) with a steady slope of about 0.83, and every bin size shows a single crest."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1974835109244208,
+    "x_hi": 0.2396270081212359,
+    "note": "The band starts abruptly at x\u2248106, which looks like a cut-off of the data rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7708407396055188,
+    "x_hi": 1.812984236802334,
+    "note": "The band also ends abruptly at x\u2248162, again more like a data cut-off than a fade."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "fe45393ad705e4376bc98a9a5b999221a5c93c6e8e8f98488f1f88ca8a856191",
+  "cca7cb712a37fd7c7f01cf99563e033a618edea7366e986027b590e139cf0f88",
+  "f9b91c880b8865c34c2d87c1d3a5ab863b159b8d8cccf1ea3cf3561f23717d2c",
+  "c440331f1792eeafc5c8a8e00737b7d00d27f20f7bd3385b5f8ac2cc9d085838"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 695,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizcae9FsZBErHjyvzsa"
+ ]
+}

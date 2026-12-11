@@ -1,0 +1,208 @@
+{
+ "dataset": "sim:one_line",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "8f8544e3d8be8f866ae34fbdfe11fbde8044eef96762fab866e80e0b4bc49e33",
+ "blind_map": {
+  "sx": 1.5788186760518954,
+  "tx": 45.47888273847953,
+  "sy": -3.5140873401149717,
+  "ty": 41.831163195986875
+ },
+ "box_data": [
+  -0.026945903786732166,
+  2.0576558299951406,
+  -0.2842680572400448,
+  10.229601555716437
+ ],
+ "box_plot": [
+  45.43634004233794,
+  48.72754819176292,
+  5.883449874623324,
+  42.830105977133194
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge could be read as two segments with slightly different slopes, steeper below about x=47.2 than above it. A clear break in slope would favour two; a constant slope within the scatter favours one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 45.82,
+            "y": 16.0
+           },
+           {
+            "x": 46.4,
+            "y": 20.0
+           },
+           {
+            "x": 47.2,
+            "y": 25.5
+           },
+           {
+            "x": 47.8,
+            "y": 29.0
+           },
+           {
+            "x": 48.3,
+            "y": 32.8
+           }
+          ],
+          "width_above": 2.0,
+          "width_below": 2.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single narrow, dense, straight ridge runs from about (45.8,16) to (48.3,33) and shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.08
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 45.78,
+        "x_hi": 45.85,
+        "note": "The ridge starts abruptly at x\u224845.8, which looks like a cut-off edge in the data rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 48.25,
+        "x_hi": 48.35,
+        "note": "The ridge ends abruptly near x\u224848.3."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Line A follows the single dense diagonal ridge from about (45.8,16) to (48.3,32.8) along its whole length. The dashed curves sit about \u00b12 in y, which matches where the ridge fades into the sparse background on both sides. The rest of the panel holds only scattered uniform background points, so no ridge is missing."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:38:57+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge could be read as two segments with slightly different slopes, steeper below about x=47.2 than above it. A clear break in slope would favour two; a constant slope within the scatter favours one."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.216058542183891,
+        "y": 7.350745925154423
+       },
+       {
+        "x": 0.5834218175223782,
+        "y": 6.21247028973179
+       },
+       {
+        "x": 1.0901297835065027,
+        "y": 4.64734129102567
+       },
+       {
+        "x": 1.4701607579945903,
+        "y": 3.651350110030866
+       },
+       {
+        "x": 1.7868532367346666,
+        "y": 2.5699882563793652
+       }
+      ],
+      "width_above": 0.5691378177113166,
+      "width_below": 0.5691378177113166
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single narrow, dense, straight ridge runs from about (45.8,16) to (48.3,33) and shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.08
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19072314388468545,
+    "x_hi": 0.2350600909082963,
+    "note": "The ridge starts abruptly at x\u224845.8, which looks like a cut-off edge in the data rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7551839888606606,
+    "x_hi": 1.818522484608677,
+    "note": "The ridge ends abruptly near x\u224848.3."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f7a0e39ac24fb98398a658414de2dc52a7848f564d76979c4f963bb9bd5c7dec",
+  "c13f7a8eabca9cfd3309472b18bd2be9a5e422a6a94542b9ac675575061e6a50",
+  "d052c1895e13332ec48133f7eeeb8ba09555a533c1c9e96fed7088d9dca77175",
+  "5f9b959d82308f7e80d1f0f64d75ed0d29e1fc9d4fbcc479f3ad1ebf6d68a805",
+  "a620d9325b20012b2ff12c58c988e7b4605eafa9f675ceac101062134e6ed488",
+  "155cb1bea55b14b4163e069d8f5fc85965149dec734b365f0d5b0ea84d815c34",
+  "7d194919c7f63077e9381b71854bb9b950fc4f91b014b066c7069dfa2c617404",
+  "04aa65d0a1a28e485b9ec71c645608fff411bacbd982c31e55a29c0c0cec5d31"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 1212,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1q1HR2jBbNHVhx3KLU",
+  "req_011Chh1qgsfz6122KM1QxeSE"
+ ]
+}

@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 12.72515382889341,
+  "tx": 83.10073816976688,
+  "sy": 0.4694342811338547,
+  "ty": 58.57802427936579
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  82.77145714019125,
+  109.05734918449534,
+  58.45051529731562,
+  63.344743054450916
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The slope might change slightly near x\u224896 (a little steeper at the left end than in the middle). A broken-line fit would show this, but it would still be one ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 85.8,
+            "y": 62.1
+           },
+           {
+            "x": 90,
+            "y": 61.65
+           },
+           {
+            "x": 96,
+            "y": 60.98
+           },
+           {
+            "x": 102,
+            "y": 60.3
+           },
+           {
+            "x": 105.9,
+            "y": 59.9
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One clear, narrow, straight ridge with a steady negative slope runs from x\u224885.8 to x\u2248106 and shows up at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 85.5,
+        "x_hi": 86.2,
+        "note": "The ridge stops sharply at its left end, which may be a cut in the data."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 105.5,
+        "x_hi": 106.2,
+        "note": "The ridge stops sharply at its right end, which may be a cut in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:55+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The slope might change slightly near x\u224896 (a little steeper at the left end than in the middle). A broken-line fit would show this, but it would still be one ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21212017288971685,
+        "y": 7.502595916359913
+       },
+       {
+        "x": 0.5421751220458984,
+        "y": 6.543995281329405
+       },
+       {
+        "x": 1.0136821922690145,
+        "y": 5.116745446950655
+       },
+       {
+        "x": 1.4851892624921306,
+        "y": 3.668193376237898
+       },
+       {
+        "x": 1.7916688581371565,
+        "y": 2.816103922877456
+       }
+      ],
+      "width_above": 0.4260447266802228,
+      "width_below": 0.4260447266802228
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One clear, narrow, straight ridge with a steady negative slope runs from x\u224885.8 to x\u2248106 and shows up at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18854481937856127,
+    "x_hi": 0.24355397757125838,
+    "note": "The ridge stops sharply at its left end, which may be a cut in the data."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.760235053455615,
+    "x_hi": 1.815244211648312,
+    "note": "The ridge stops sharply at its right end, which may be a cut in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8356fd169883802b5737b943fd7fdf6d2e633a0d7b6a7a77aa85c99e1f2cb368",
+  "e08301a9dfade5233b95257eac8514f44964d939c2c53a12466d24d697c8128a",
+  "55e002b3ac8a6deef02fd623ad7f090874ddd83591ab08ce0b4c526bd796a300",
+  "672daed6a28098925284b1ff9e8b384ec9bc60bf53e22d80aa7d8d2601a26b5b"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 422,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizfg986Noe5vpGARaLP"
+ ]
+}

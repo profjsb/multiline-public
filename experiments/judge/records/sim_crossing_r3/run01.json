@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:crossing_r3",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8c52fe5865e76e283e18ca28c21a6bec27d92529620b92bfae3fe13e89f7244f",
+ "blind_map": {
+  "sx": 40.91911309356003,
+  "tx": 85.50856784198021,
+  "sy": -0.42675339945917534,
+  "ty": -34.44419150416797
+ },
+ "box_data": [
+  -0.05886982448363655,
+  2.0482994566993993,
+  -0.23789371071929438,
+  10.202695515565377
+ ],
+ "box_plot": [
+  83.09966683613625,
+  169.3231649601405,
+  -38.798226499082375,
+  -34.34266955440855
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow line could be two pieces that meet at the crossing near x\u2248125 instead of one straight ridge. If its left part (x<120) and right part (x>130) are not collinear, it would count as two lines. From my reading they line up within the ridge width."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (steep)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 94,
+            "y": -37.85
+           },
+           {
+            "x": 110,
+            "y": -37.25
+           },
+           {
+            "x": 125,
+            "y": -36.62
+           },
+           {
+            "x": 140,
+            "y": -36.01
+           },
+           {
+            "x": 158,
+            "y": -35.3
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs from x\u224894 to x\u2248158 and is clear at every bin size."
+       },
+       {
+        "label": "B (shallow)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 94,
+            "y": -36.86
+           },
+           {
+            "x": 110,
+            "y": -36.72
+           },
+           {
+            "x": 125,
+            "y": -36.58
+           },
+           {
+            "x": 140,
+            "y": -36.43
+           },
+           {
+            "x": 159,
+            "y": -36.26
+           }
+          ],
+          "width_above": 0.12,
+          "width_below": 0.12
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow, straight ridge with a smaller slope runs from x\u224894 to x\u2248159 and crosses line A near x\u2248125."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 117,
+        "x_hi": 133,
+        "note": "The two lines cross and overlap here, so points in this range cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow line could be two pieces that meet at the crossing near x\u2248125 instead of one straight ridge. If its left part (x<120) and right part (x>130) are not collinear, it would count as two lines. From my reading they line up within the ridge width."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (steep)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2075175026057981,
+        "y": 7.980741337147438
+       },
+       {
+        "x": 0.5985328201523098,
+        "y": 6.574777141524435
+       },
+       {
+        "x": 0.9651096803521646,
+        "y": 5.098514736120279
+       },
+       {
+        "x": 1.3316865405520193,
+        "y": 3.669117803903565
+       },
+       {
+        "x": 1.771578772791845,
+        "y": 2.00539350574968
+       }
+      ],
+      "width_above": 0.30462557571831655,
+      "width_below": 0.30462557571831655
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs from x\u224894 to x\u2248158 and is clear at every bin size."
+   },
+   {
+    "label": "B (shallow)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2075175026057981,
+        "y": 5.660900414369484
+       },
+       {
+        "x": 0.5985328201523098,
+        "y": 5.332842102057449
+       },
+       {
+        "x": 0.9651096803521646,
+        "y": 5.004783789745415
+       },
+       {
+        "x": 1.3316865405520193,
+        "y": 4.653292740839668
+       },
+       {
+        "x": 1.796017230138502,
+        "y": 4.254936218746481
+       }
+      ],
+      "width_above": 0.28119283912459986,
+      "width_below": 0.28119283912459986
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow, straight ridge with a smaller slope runs from x\u224894 to x\u2248159 and crosses line A near x\u2248125."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.7696020215789087,
+    "x_hi": 1.1606173391254204,
+    "note": "The two lines cross and overlap here, so points in this range cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4fb20a479f5615fdd55a9b5ad9a45ab72befbdbdf398e98dfc169ac02b493cc4",
+  "8a388f30975203555ddb149d8fd12a85dc49eea849f05dfcabfa5468a27e7b7c",
+  "00d1502c1b24fdae36cd8325163e746af439aa12bef83e5082b279b01076b2ea",
+  "add9992f8a7b2af83221399bf9138048a73fcc375e4e2a1463ece1a46334cde4"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 861,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizNGHhNyo5kHsDT7jD9"
+ ]
+}

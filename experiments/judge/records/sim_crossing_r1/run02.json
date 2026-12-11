@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:crossing_r1",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5e033948e2a53352103bc51a8b798c052cc383d4b24c05ddd97f66e06d107d5d",
+ "blind_map": {
+  "sx": 59.379889648278,
+  "tx": 88.34567028921177,
+  "sy": 5.515583264938465,
+  "ty": -66.91402404510272
+ },
+ "box_data": [
+  -0.0447611994268036,
+  2.0446253745607676,
+  -0.2633078710911747,
+  10.268420265932427
+ ],
+ "box_plot": [
+  85.68775520672361,
+  209.75529940269922,
+  -68.36632053241978,
+  -10.277697068970838
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge might really be two pieces (x 100\u2013150 and x 150\u2013195) that meet where it crosses the steep ridge. A slope or offset change at x\u2248150 would favour this; the two halves look collinear here."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 101,
+            "y": -21.5
+           },
+           {
+            "x": 120,
+            "y": -29
+           },
+           {
+            "x": 150,
+            "y": -40
+           },
+           {
+            "x": 175,
+            "y": -49.3
+           },
+           {
+            "x": 195,
+            "y": -57
+           }
+          ],
+          "width_above": 2,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "I can see one clear, narrow, straight ridge running from x\u2248101 to x\u2248195 in every panel."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 101,
+            "y": -35.2
+           },
+           {
+            "x": 125,
+            "y": -37
+           },
+           {
+            "x": 150,
+            "y": -39.5
+           },
+           {
+            "x": 175,
+            "y": -41.6
+           },
+           {
+            "x": 195,
+            "y": -43.5
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "I can see one clear, shallow ridge across the whole x range. It crosses the steep ridge near x\u2248150 and looks the same on both sides of the crossing."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 142,
+        "x_hi": 158,
+        "note": "The two ridges cross here (near y\u2248-40), so points in this range can't be clearly assigned to either line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 100,
+        "x_hi": 196,
+        "note": "Both ridges start sharply near x\u2248100 and stop sharply near x\u2248195. This looks like the data being cut off, not the lines fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:11+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge might really be two pieces (x 100\u2013150 and x 150\u2013195) that meet where it crosses the steep ridge. A slope or offset change at x\u2248150 would favour this; the two halves look collinear here."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21310800315970618,
+        "y": 8.23376637857889
+       },
+       {
+        "x": 0.5330816526989992,
+        "y": 6.8739827184035285
+       },
+       {
+        "x": 1.0383032046031462,
+        "y": 4.879633350146331
+       },
+       {
+        "x": 1.4593211645232684,
+        "y": 3.1935016115288826
+       },
+       {
+        "x": 1.7961355324593664,
+        "y": 1.7974570537488435
+       }
+      ],
+      "width_above": 0.36260897604676323,
+      "width_below": 0.36260897604676323
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "I can see one clear, narrow, straight ridge running from x\u2248101 to x\u2248195 in every panel."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21310800315970618,
+        "y": 5.7498948926585625
+       },
+       {
+        "x": 0.6172852446830237,
+        "y": 5.4235468142164756
+       },
+       {
+        "x": 1.0383032046031462,
+        "y": 4.970285594158022
+       },
+       {
+        "x": 1.4593211645232684,
+        "y": 4.58954616930892
+       },
+       {
+        "x": 1.7961355324593664,
+        "y": 4.2450676420644955
+       }
+      ],
+      "width_above": 0.39886987365143955,
+      "width_below": 0.39886987365143955
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "I can see one clear, shallow ridge across the whole x range. It crosses the steep ridge near x\u2248150 and looks the same on both sides of the crossing."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.903577457428707,
+    "x_hi": 1.1730289517775854,
+    "note": "The two ridges cross here (near y\u2248-40), so points in this range can't be clearly assigned to either line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19626728476290128,
+    "x_hi": 1.8129762508561713,
+    "note": "Both ridges start sharply near x\u2248100 and stop sharply near x\u2248195. This looks like the data being cut off, not the lines fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "55844ecb2a0be9435b92b6fb1506ddd3b469a64c9023a7c973ecaf049299d597",
+  "3320bc7e3a10bc768efed8869d22b32d336f8b49d25b8375c69343d2ea380d70",
+  "4e9d5bc52159188d35f43918063fd0660c620bcb1640d74a3a0be6d421b31dc9",
+  "6e358870cd2c2efe17dc90b80ccfad437177eaccd8df5d8099f63c8e1caa3494"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 943,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizJmHMPc1kH17tc1LZh"
+ ]
+}

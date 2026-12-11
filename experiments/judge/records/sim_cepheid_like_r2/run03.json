@@ -1,0 +1,350 @@
+{
+ "dataset": "sim:cepheid_like_r2",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b5756b59c71daa6816501a9dde615c1671cb517d2ba1d1a0fee6c990d969c412",
+ "blind_map": {
+  "sx": 25.252437734271105,
+  "tx": 46.020704874922906,
+  "sy": -0.3947136462908101,
+  "ty": -80.89032484718683
+ },
+ "box_data": [
+  -0.45744825701105,
+  1.6474076088395098,
+  9.334331553008585,
+  18.226354576087022
+ ],
+ "box_plot": [
+  34.46902124810052,
+  87.62176294010708,
+  -88.08451572050333,
+  -84.57471289016222
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are wider and nearly touch near x 50\u201358. Treating them as one broad band would only hold up if the gap between them disappeared, and it is clearly visible in panel 0 and at the ends in panel 1."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper, shorter)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39,
+            "y": -87.3
+           },
+           {
+            "x": 48,
+            "y": -86.84
+           },
+           {
+            "x": 56,
+            "y": -86.43
+           },
+           {
+            "x": 65,
+            "y": -86.0
+           }
+          ],
+          "width_above": 0.04,
+          "width_below": 0.11
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 39,
+            "y": -87.5
+           },
+           {
+            "x": 47,
+            "y": -87.1
+           },
+           {
+            "x": 54,
+            "y": -86.75
+           },
+           {
+            "x": 63,
+            "y": -86.27
+           }
+          ],
+          "width_above": 0.07,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "I see a narrow, well-defined straight ridge in both panels, clearly separate from the lower ridge, and it ends near x\u224865 in panel 0 and x\u224863 in panel 1."
+       },
+       {
+        "label": "B (lower, longer)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 46.5,
+            "y": -87.1
+           },
+           {
+            "x": 54,
+            "y": -86.75
+           },
+           {
+            "x": 62,
+            "y": -86.35
+           },
+           {
+            "x": 70,
+            "y": -85.97
+           },
+           {
+            "x": 80,
+            "y": -85.5
+           }
+          ],
+          "width_above": 0.11,
+          "width_below": 0.04
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 46.5,
+            "y": -87.3
+           },
+           {
+            "x": 54,
+            "y": -86.95
+           },
+           {
+            "x": 62,
+            "y": -86.55
+           },
+           {
+            "x": 72,
+            "y": -86.05
+           },
+           {
+            "x": 78,
+            "y": -85.75
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.07
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "I see a dense straight ridge parallel to A, about 0.22 lower in y, that starts sharply at x\u224846.5 and continues to x\u224878\u201380 in both panels."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 36,
+        "x_hi": 86,
+        "note": "Panel 1 sits about 0.2 lower in y than panel 0, and both of its ridges are about twice as wide."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 50,
+        "x_hi": 58,
+        "note": "In panel 1 the two widened ridges nearly touch here, so assigning points to one line or the other is uncertain."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:47:14+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are wider and nearly touch near x 50\u201358. Treating them as one broad band would only hold up if the gap between them disappeared, and it is clearly visible in panel 0 and at the ends in panel 1."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper, shorter)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2780208765902558,
+        "y": 16.238797956559015
+       },
+       {
+        "x": 0.07838035859765383,
+        "y": 15.07339614103353
+       },
+       {
+        "x": 0.3951814565424624,
+        "y": 14.034668435891245
+       },
+       {
+        "x": 0.7515826917303721,
+        "y": 12.945271086595653
+       }
+      ],
+      "width_above": 0.27868304284305423,
+      "width_below": 0.10133928830656519
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2780208765902558,
+        "y": 16.745494398091846
+       },
+       {
+        "x": 0.03878022135455275,
+        "y": 15.73210151502618
+       },
+       {
+        "x": 0.31598118205626025,
+        "y": 14.84538274234375
+       },
+       {
+        "x": 0.6723824172441699,
+        "y": 13.629311282664958
+       }
+      ],
+      "width_above": 0.25334822076641295,
+      "width_below": 0.1773437545364891
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "I see a narrow, well-defined straight ridge in both panels, clearly separate from the lower ridge, and it ends near x\u224865 in panel 0 and x\u224863 in panel 1."
+   },
+   {
+    "label": "B (lower, longer)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.018980152733002218,
+        "y": 15.73210151502618
+       },
+       {
+        "x": 0.31598118205626025,
+        "y": 14.84538274234375
+       },
+       {
+        "x": 0.6327822800010688,
+        "y": 13.831989859278083
+       },
+       {
+        "x": 0.9495833779458773,
+        "y": 12.869266620365726
+       },
+       {
+        "x": 1.345584750376888,
+        "y": 11.678529982763587
+       }
+      ],
+      "width_above": 0.10133928830656519,
+      "width_below": 0.27868304284305423
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.018980152733002218,
+        "y": 16.238797956559015
+       },
+       {
+        "x": 0.31598118205626025,
+        "y": 15.352079183876583
+       },
+       {
+        "x": 0.6327822800010688,
+        "y": 14.338686300810917
+       },
+       {
+        "x": 1.0287836524320795,
+        "y": 13.071945196978852
+       },
+       {
+        "x": 1.266384475890686,
+        "y": 12.31190053467962
+       }
+      ],
+      "width_above": 0.1773437545364891,
+      "width_below": 0.25334822076641295
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "I see a dense straight ridge parallel to A, about 0.22 lower in y, that starts sharply at x\u224846.5 and continues to x\u224878\u201380 in both panels."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.39682128831955904,
+    "x_hi": 1.5831855738354945,
+    "note": "Panel 1 sits about 0.2 lower in y than panel 0, and both of its ridges are about twice as wide."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.15758063308385598,
+    "x_hi": 0.47438173102866454,
+    "note": "In panel 1 the two widened ridges nearly touch here, so assigning points to one line or the other is uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "dc049d805a851aee5d85242c9cf7f953c217dfef1bfa8ce834b004d7f9cdbbca",
+  "706a73a12a7490f2c074d3da7fa174b517217270af4fcd371bdcad7c83d5f5c1",
+  "a1a6de2022b62a31008fc0c85b30a7d607864ff16fbec9ef0a531b7bf72900aa",
+  "41f058a114c4ef128b8d0d2758a0b8e2ff4d4e67bf7104308834f49e53f2954d"
+ ],
+ "usage": {
+  "input_tokens": 8321,
+  "output_tokens": 1510,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizqxcqwUFp6xNCgsJxA"
+ ]
+}

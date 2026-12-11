@@ -1,0 +1,585 @@
+{
+ "model": "claude-opus-5-5",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "simulations": {
+  "v7_four_lines": {
+   "k_true": 4,
+   "separable": true,
+   "n_panels": 1,
+   "n_points": [
+    1000
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 282167,
+    "output_tokens": 54998,
+    "requests": 39
+   },
+   "k_votes": {
+    "4": 8
+   },
+   "k_correct_rate": 1.0,
+   "confidence": {
+    "low": 0,
+    "medium": 8,
+    "high": 0
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "line_error_median": 0.27995644946474113,
+   "line_error_max": 0.680991290835154,
+   "lines_found_rate": 1.0,
+   "consensus": {
+    "k": 4,
+    "k_modal": 4,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {
+     "A": 1.0,
+     "B": 1.0,
+     "C": 1.0,
+     "D": 1.0
+    },
+    "dropped": [],
+    "line_error_max": 0.3424357542904575,
+    "offset_error": null,
+    "em": {
+     "truth": {
+      "log_lik": -1235.8753812325103,
+      "d": []
+     },
+     "judge": {
+      "log_lik": -1235.875376448069,
+      "d": []
+     },
+     "log_lik_gap": 4.784441443916876e-06
+    }
+   },
+   "meets_bar": true
+  },
+  "v8_pair": {
+   "k_true": 4,
+   "separable": true,
+   "n_panels": 2,
+   "n_points": [
+    368,
+    263
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 325081,
+    "output_tokens": 84840,
+    "requests": 29
+   },
+   "k_votes": {
+    "4": 8
+   },
+   "k_correct_rate": 1.0,
+   "confidence": {
+    "low": 0,
+    "medium": 8,
+    "high": 0
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "line_error_median": 0.3983764775489701,
+   "line_error_max": 1.368839621162702,
+   "lines_found_rate": 1.0,
+   "offset_error_median": 0.013211939087968805,
+   "offset_error_sd": 0.031425793442470214,
+   "consensus": {
+    "k": 4,
+    "k_modal": 4,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {
+     "A": 1.0,
+     "B": 1.0,
+     "C": 1.0,
+     "D": 1.0
+    },
+    "dropped": [],
+    "line_error_max": 0.4188562795135219,
+    "offset_error": 0.026409422801040527,
+    "em": {
+     "truth": {
+      "log_lik": -756.9275246899354,
+      "d": [
+       2.011606463595092
+      ]
+     },
+     "judge": {
+      "log_lik": -756.9275247718326,
+      "d": [
+       2.0116062865983584
+      ]
+     },
+     "log_lik_gap": -8.189726941054687e-08
+    }
+   },
+   "meets_bar": true
+  },
+  "background_only": {
+   "k_true": 0,
+   "separable": true,
+   "n_panels": 1,
+   "n_points": [
+    1500
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 79600,
+    "output_tokens": 3245,
+    "requests": 16
+   },
+   "k_votes": {
+    "0": 8
+   },
+   "k_correct_rate": 1.0,
+   "confidence": {
+    "low": 0,
+    "medium": 8,
+    "high": 0
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "consensus": {
+    "k": 0,
+    "k_modal": 0,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {},
+    "dropped": []
+   },
+   "meets_bar": true
+  },
+  "bulk_only": {
+   "k_true": 0,
+   "separable": true,
+   "n_panels": 1,
+   "n_points": [
+    4000
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 6,
+    "failed": 1,
+    "invalid": 1
+   },
+   "tokens": {
+    "input_tokens": 225730,
+    "output_tokens": 52167,
+    "requests": 34
+   },
+   "k_votes": {
+    "0": 3,
+    "1": 3
+   },
+   "k_correct_rate": 0.375,
+   "confidence": {
+    "low": 3,
+    "medium": 3,
+    "high": 0
+   },
+   "n_usable": 7,
+   "n_overconfident": 0,
+   "consensus": {
+    "k": 0,
+    "k_modal": 0,
+    "k_tied": true,
+    "n_extra": 3,
+    "support": {},
+    "dropped": []
+   },
+   "meets_bar": false
+  },
+  "one_line": {
+   "k_true": 1,
+   "separable": true,
+   "n_panels": 1,
+   "n_points": [
+    1200
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 79600,
+    "output_tokens": 7284,
+    "requests": 16
+   },
+   "k_votes": {
+    "1": 8
+   },
+   "k_correct_rate": 1.0,
+   "confidence": {
+    "low": 0,
+    "medium": 0,
+    "high": 8
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "line_error_median": 0.09911438367723482,
+   "line_error_max": 0.22834122657681763,
+   "lines_found_rate": 1.0,
+   "consensus": {
+    "k": 1,
+    "k_modal": 1,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {
+     "A": 1.0
+    },
+    "dropped": [],
+    "line_error_max": 0.06599548798648414,
+    "offset_error": null,
+    "em": {
+     "truth": {
+      "log_lik": -594.4589015151008,
+      "d": []
+     },
+     "judge": {
+      "log_lik": -594.458904787655,
+      "d": []
+     },
+     "log_lik_gap": -3.272554181421583e-06
+    }
+   },
+   "meets_bar": true
+  },
+  "crossing": {
+   "k_true": 2,
+   "separable": true,
+   "n_panels": 1,
+   "n_points": [
+    1895
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 86708,
+    "output_tokens": 14110,
+    "requests": 17
+   },
+   "k_votes": {
+    "2": 8
+   },
+   "k_correct_rate": 1.0,
+   "confidence": {
+    "low": 0,
+    "medium": 2,
+    "high": 6
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "line_error_median": 0.1991324229441193,
+   "line_error_max": 0.4262547857591394,
+   "lines_found_rate": 1.0,
+   "consensus": {
+    "k": 2,
+    "k_modal": 2,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {
+     "A_steep": 1.0,
+     "B_shallow": 1.0
+    },
+    "dropped": [],
+    "line_error_max": 0.15185620705467573,
+    "offset_error": null,
+    "em": {
+     "truth": {
+      "log_lik": -1229.2476336680904,
+      "d": []
+     },
+     "judge": {
+      "log_lik": -1229.2475442645455,
+      "d": []
+     },
+     "log_lik_gap": 8.940354496189684e-05
+    }
+   },
+   "meets_bar": true
+  },
+  "parallel_5sigma": {
+   "k_true": 2,
+   "separable": true,
+   "n_panels": 1,
+   "n_points": [
+    2000
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 79644,
+    "output_tokens": 15001,
+    "requests": 16
+   },
+   "k_votes": {
+    "2": 8
+   },
+   "k_correct_rate": 1.0,
+   "confidence": {
+    "low": 0,
+    "medium": 0,
+    "high": 8
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "line_error_median": 0.2663992187232205,
+   "line_error_max": 0.6008266575472241,
+   "lines_found_rate": 1.0,
+   "consensus": {
+    "k": 2,
+    "k_modal": 2,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {
+     "A (upper)": 1.0,
+     "B (lower)": 1.0
+    },
+    "dropped": [],
+    "line_error_max": 0.3196487488437902,
+    "offset_error": null,
+    "em": {
+     "truth": {
+      "log_lik": -1450.227771692668,
+      "d": []
+     },
+     "judge": {
+      "log_lik": -1450.2275883837226,
+      "d": []
+     },
+     "log_lik_gap": 0.00018330894545215415
+    }
+   },
+   "meets_bar": true
+  },
+  "parallel_2sigma": {
+   "k_true": 2,
+   "separable": false,
+   "n_panels": 1,
+   "n_points": [
+    2000
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 79600,
+    "output_tokens": 7487,
+    "requests": 16
+   },
+   "k_votes": {
+    "1": 8
+   },
+   "k_correct_rate": 0.0,
+   "confidence": {
+    "low": 0,
+    "medium": 0,
+    "high": 8
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "consensus": {
+    "k": 1,
+    "k_modal": 1,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {
+     "A": 1.0
+    },
+    "dropped": []
+   },
+   "meets_bar": true
+  },
+  "cepheid_like": {
+   "k_true": 2,
+   "separable": true,
+   "n_panels": 2,
+   "n_points": [
+    4500,
+    4800
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 8,
+    "failed": 0,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 205495,
+    "output_tokens": 26830,
+    "requests": 24
+   },
+   "k_votes": {
+    "2": 8
+   },
+   "k_correct_rate": 1.0,
+   "confidence": {
+    "low": 0,
+    "medium": 1,
+    "high": 7
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "line_error_median": 0.33400782781070515,
+   "line_error_max": 0.5659844123593389,
+   "lines_found_rate": 1.0,
+   "offset_error_median": 0.009083507490885268,
+   "offset_error_sd": 0.03169337681152663,
+   "consensus": {
+    "k": 2,
+    "k_modal": 2,
+    "k_tied": false,
+    "n_extra": 0,
+    "support": {
+     "A_lower": 1.0,
+     "B_upper": 1.0
+    },
+    "dropped": [],
+    "line_error_max": 0.2133197853628332,
+    "offset_error": 0.008144757907679434,
+    "em": {
+     "truth": {
+      "log_lik": 206.96677765345828,
+      "d": [
+       0.4829275893509692
+      ]
+     },
+     "judge": {
+      "log_lik": 206.96677719484148,
+      "d": [
+       0.4829282477672933
+      ]
+     },
+     "log_lik_gap": -4.5861679609515704e-07
+    }
+   },
+   "meets_bar": true
+  },
+  "lpv_like": {
+   "k_true": 5,
+   "separable": true,
+   "n_panels": 2,
+   "n_points": [
+    28650,
+    7611
+   ],
+   "n_runs": 8,
+   "n_runs_required": 8,
+   "complete": true,
+   "status": {
+    "passed": 6,
+    "failed": 2,
+    "invalid": 0
+   },
+   "tokens": {
+    "input_tokens": 596194,
+    "output_tokens": 93945,
+    "requests": 46
+   },
+   "k_votes": {
+    "5": 3,
+    "7": 2,
+    "8": 1
+   },
+   "k_correct_rate": 0.375,
+   "confidence": {
+    "low": 1,
+    "medium": 5,
+    "high": 0
+   },
+   "n_usable": 8,
+   "n_overconfident": 0,
+   "line_error_median": 0.4347769846280781,
+   "line_error_max": 1.4351282944095005,
+   "lines_found_rate": 1.0,
+   "offset_error_median": -0.033540871769553615,
+   "offset_error_sd": 0.06254192978878846,
+   "consensus": {
+    "k": 5,
+    "k_modal": 5,
+    "k_tied": false,
+    "n_extra": 9,
+    "support": {
+     "L1": 1.0,
+     "L2": 1.0,
+     "L3": 0.8333333333333334,
+     "L4": 1.0,
+     "L5": 0.8333333333333334
+    },
+    "dropped": [],
+    "line_error_max": 0.5161257103967607,
+    "offset_error": -0.03547053096508429,
+    "em": {
+     "truth": {
+      "log_lik": -34095.92434256631,
+      "d": [
+       0.45072351017672974
+      ]
+     },
+     "judge": {
+      "log_lik": -34097.22328976625,
+      "d": [
+       0.4476791906575417
+      ]
+     },
+     "log_lik_gap": -1.2989471999389934
+    }
+   },
+   "meets_bar": false
+  }
+ },
+ "n_simulations": 10,
+ "n_simulations_scored": 10,
+ "complete": true,
+ "meets_bar": false
+}

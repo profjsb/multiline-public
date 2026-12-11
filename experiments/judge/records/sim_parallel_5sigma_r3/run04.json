@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:parallel_5sigma_r3",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0b21f8c0f8432693e778e47856123c8628a409339db0ebfa01aee83fb568e0a5",
+ "blind_map": {
+  "sx": 18.797300405916204,
+  "tx": 12.762621341405742,
+  "sy": -4.501005759750305,
+  "ty": 37.45481082281395
+ },
+ "box_data": [
+  -0.05853533127817176,
+  2.037200908258982,
+  -0.2110161704107134,
+  10.236138546220742
+ ],
+ "box_plot": [
+  11.662315135010125,
+  51.056498801155165,
+  -8.618107731327719,
+  38.404595821233016
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two bands were the edges of one broad band, but there is a clear empty gap between them along their whole length, so this is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The density along each band is clumpy. A third line would need a separate crest inside one of the bands, and none shows at any bin size."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 16.8,
+            "y": 5.2
+           },
+           {
+            "x": 24,
+            "y": 9.8
+           },
+           {
+            "x": 32,
+            "y": 15
+           },
+           {
+            "x": 40,
+            "y": 20.5
+           },
+           {
+            "x": 46.5,
+            "y": 25.3
+           }
+          ],
+          "width_above": 2.8,
+          "width_below": 3.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A continuous, well-populated straight band with slope of about 0.69 runs from x\u224817 to x\u224846.5, clearly separated from the band below it at every bin size."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 16.8,
+            "y": -1.2
+           },
+           {
+            "x": 24,
+            "y": 3.8
+           },
+           {
+            "x": 32,
+            "y": 9
+           },
+           {
+            "x": 40,
+            "y": 15
+           },
+           {
+            "x": 46.5,
+            "y": 19.6
+           }
+          ],
+          "width_above": 3.2,
+          "width_below": 2.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second band parallel to the upper one sits about 6.3 lower in y and covers the same x range, with a clear low-density gap between the two."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 16,
+        "x_hi": 17.5,
+        "note": "Both bands start abruptly at x\u224816.5, which looks like a cutoff in the data rather than a gradual fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 45.5,
+        "x_hi": 47,
+        "note": "Both bands end abruptly at x\u224846.5, which looks like a cutoff in the data rather than a gradual fade."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:20+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two bands were the edges of one broad band, but there is a clear empty gap between them along their whole length, so this is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The density along each band is clumpy. A third line would need a separate crest inside one of the bands, and none shows at any bin size."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21478502611596006,
+        "y": 7.166134091906448
+       },
+       {
+        "x": 0.5978187514126997,
+        "y": 6.144140287513898
+       },
+       {
+        "x": 1.0234117795201882,
+        "y": 4.98884294341797
+       },
+       {
+        "x": 1.4490048076276767,
+        "y": 3.7668938294703542
+       },
+       {
+        "x": 1.7947991429650112,
+        "y": 2.700465511843344
+       }
+      ],
+      "width_above": 0.7109522117513402,
+      "width_below": 0.6220831852824226
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A continuous, well-populated straight band with slope of about 0.69 runs from x\u224817 to x\u224846.5, clearly separated from the band below it at every bin size."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21478502611596006,
+        "y": 8.58803851540913
+       },
+       {
+        "x": 0.5978187514126997,
+        "y": 7.477175684547661
+       },
+       {
+        "x": 1.0234117795201882,
+        "y": 6.321878340451733
+       },
+       {
+        "x": 1.4490048076276767,
+        "y": 4.98884294341797
+       },
+       {
+        "x": 1.7947991429650112,
+        "y": 3.9668491390254186
+       }
+      ],
+      "width_above": 0.6220831852824226,
+      "width_below": 0.7109522117513402
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second band parallel to the upper one sits about 6.3 lower in y and covers the same x range, with a clear low-density gap between the two."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1722257233052112,
+    "x_hi": 0.2520244160753653,
+    "note": "Both bands start abruptly at x\u224816.5, which looks like a cutoff in the data rather than a gradual fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.741600014451575,
+    "x_hi": 1.8213987072217293,
+    "note": "Both bands end abruptly at x\u224846.5, which looks like a cutoff in the data rather than a gradual fade."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e6cf960c5c8c25196c7a38347568a96fcba3bccd035566ca6f71dff622bec68c",
+  "19c18668764ec73cb6e3d2d6b6a661be08f5e98f355bf6216306005af516f884",
+  "ffe8553ab5fc8a792af7ec4c5131723217b0d3db6854399c151fc2c7b1df5af3",
+  "19c9a833f9813141e89438ad39249b5e0c7ed8fb1cbd4c9d2b8363c95edccb4a"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1027,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizYggg6vEZshzsvCCz8"
+ ]
+}

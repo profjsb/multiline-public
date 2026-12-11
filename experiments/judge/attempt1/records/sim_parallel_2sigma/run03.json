@@ -1,0 +1,208 @@
+{
+ "dataset": "sim:parallel_2sigma",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1cfed3ea246d1adfe0ecb82a0372445d79668086a99b7c8984ac09cce028816c",
+ "blind_map": {
+  "sx": 29.326620525207964,
+  "tx": 73.74613608722112,
+  "sy": -3.5899749436156982,
+  "ty": -26.612746567445434
+ },
+ "box_data": [
+  -0.0192184283288514,
+  2.053131702984489,
+  -0.23294934572112508,
+  10.207261116977369
+ ],
+ "box_plot": [
+  73.18252453252998,
+  133.9575504289212,
+  -63.25655822033698,
+  -25.776464253174925
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly wide (about \u00b12 in y), so two closely spaced parallel ridges are possible. That would show up as a dip in density across the band, but none is visible at any of the bin sizes."
+       },
+       {
+        "n_lines": 0,
+        "reason": "Only if the band counts as a broad cloud. It is about 50 units long and about 4 thick, so it is clearly a ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 80,
+            "y": -53.5
+           },
+           {
+            "x": 96,
+            "y": -47.8
+           },
+           {
+            "x": 112,
+            "y": -42.1
+           },
+           {
+            "x": 126,
+            "y": -37
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense straight band runs from x\u224880 to x\u2248126 with slope \u22480.36, and it appears at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 79,
+        "x_hi": 81,
+        "note": "The ridge stops sharply at x\u224880. This looks like a cut in the data, not a fade-out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 125,
+        "x_hi": 127,
+        "note": "The ridge also stops sharply at x\u2248126, which looks like a data cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "A single straight band runs from about (80,-53.5) to (126,-37). Line A follows its crest over the whole length. The dashed curves sit near the band edges, roughly \u00b12 in y. Everything else is sparse uniform background, and there is no other ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:09:22+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly wide (about \u00b12 in y), so two closely spaced parallel ridges are possible. That would show up as a dip in density across the band, but none is visible at any of the bin sizes."
+   },
+   {
+    "n_lines": 0,
+    "reason": "Only if the band counts as a broad cloud. It is about 50 units long and about 4 thick, so it is clearly a ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2132487071738565,
+        "y": 7.489537908995726
+       },
+       {
+        "x": 0.7588281061450763,
+        "y": 5.901783094679623
+       },
+       {
+        "x": 1.3044075051162962,
+        "y": 4.314028280363523
+       },
+       {
+        "x": 1.7817894792161135,
+        "y": 2.8934055517649058
+       }
+      ],
+      "width_above": 0.6128176476307761,
+      "width_below": 0.6128176476307761
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense straight band runs from x\u224880 to x\u2248126 with slope \u22480.36, and it appears at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17914999473815527,
+    "x_hi": 0.24734741960955772,
+    "note": "The ridge stops sharply at x\u224880. This looks like a cut in the data, not a fade-out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7476907667804122,
+    "x_hi": 1.8158881916518148,
+    "note": "The ridge also stops sharply at x\u2248126, which looks like a data cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "173c6c67f5b2804802caa786069f49a0ade4881b7189de12ba59d53f500f2c95",
+  "fa75567c556105fb8c8683c15185148cd3b002a56195204698d62660e39ad218",
+  "bd7ebafaa00a358d79e838aad97fd2d90a1497671c460c3dda04a0d19af06d0d",
+  "b126251bfaf7c5152782a72a05cdc2bbd76ab0202c80f2d3e8af63a16adc4973",
+  "a0b53d179a33455d5d05dc7d8193465bb9e2aef694680dbb21c7103cfab93cea",
+  "c8dc12c28da5210a8abd3fd3c6688f159e46456669fa6d0331a2cc309dc504bc",
+  "5cef70134b3c38eb7b39fcc15f06c79fc472d8abf9f59d2326fa27b4ca476cce",
+  "b78bfd6bef6b4feff4dea865621e4bb45390c3e56aa8eeefed54331b2e0c2580"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 978,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmKur4Sn6JLGo2CAgWH",
+  "req_011ChhmLfA3fLa1fDhtoGkTX"
+ ]
+}

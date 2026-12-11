@@ -1,0 +1,178 @@
+{
+ "dataset": "sim:bulk_only_r3",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a62d8a98a85db070d4f53a37bd6a4f47f9e816ebae67f1961d5f8bd4991b5318",
+ "blind_map": {
+  "sx": 34.70959149593117,
+  "tx": -48.82485456713171,
+  "sy": 0.5861055636693819,
+  "ty": -23.76356930409433
+ },
+ "box_data": [
+  -0.38717830258487074,
+  2.436558457719499,
+  1.9033771239257664,
+  10.536547890098188
+ ],
+ "box_plot": [
+  -62.2636552859406,
+  35.74709415626819,
+  -22.64798938200041,
+  -17.588039963838895
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The densest part near y\u2248-21.8 may just be the lower core of one broad cloud, with a steep edge below and a slow fade above rather than a real crest. A fit that finds no narrow component beyond a smooth asymmetric cloud would favour 0."
+       },
+       {
+        "n_lines": 2,
+        "reason": "Panel 0 hints at a weaker concentration near y\u2248-21.3 around x\u2248-12 to -8. If it turns out to be a separate horizontal band rather than noise, the count would be 2."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -32,
+            "y": -21.78
+           },
+           {
+            "x": -16,
+            "y": -21.8
+           },
+           {
+            "x": 0,
+            "y": -21.75
+           },
+           {
+            "x": 8,
+            "y": -21.72
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "In panel 0 there is a horizontal band of higher density at y\u2248-21.8 between x\u2248-32 and x\u22488, but it sits inside a broad cloud and could be the cloud's dense core above a sharp lower edge rather than a separate ridge."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.7
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -40,
+        "x_hi": 15,
+        "note": "Most points form a broad cloud spread from y\u2248-22.4 to y\u2248-18.2. It is densest at the bottom, cut off steeply below y\u2248-22.1, and fades slowly upward; this cloud is not a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:51+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "The densest part near y\u2248-21.8 may just be the lower core of one broad cloud, with a steep edge below and a slow fade above rather than a real crest. A fit that finds no narrow component beyond a smooth asymmetric cloud would favour 0."
+   },
+   {
+    "n_lines": 2,
+    "reason": "Panel 0 hints at a weaker concentration near y\u2248-21.3 around x\u2248-12 to -8. If it turns out to be a separate horizontal band rather than noise, the count would be 2."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.48473214008018506,
+        "y": 3.384320892086336
+       },
+       {
+        "x": 0.9456998239515322,
+        "y": 3.35019734636398
+       },
+       {
+        "x": 1.4066675078228794,
+        "y": 3.4355062106698737
+       },
+       {
+        "x": 1.637151349758553,
+        "y": 3.4866915292534113
+       }
+      ],
+      "width_above": 0.5118531858353556,
+      "width_below": 0.42654432152946303
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "In panel 0 there is a horizontal band of higher density at y\u2248-21.8 between x\u2248-32 and x\u22488, but it sits inside a broad cloud and could be the cloud's dense core above a sharp lower edge rather than a separate ridge."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.7
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2542482981445115,
+    "x_hi": 1.8388247114522673,
+    "note": "Most points form a broad cloud spread from y\u2248-22.4 to y\u2248-18.2. It is densest at the bottom, cut off steeply below y\u2248-22.1, and fades slowly upward; this cloud is not a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "32aa8ff0e849d8769a3b7bd3256e453cac8937b614e293e7a71dcaafbc83b9a1",
+  "4947685837715450f16bb11ce7ce6e6117e3b1317fc7ec5c72f704e27bc0c4b0",
+  "9e25922084dc731f657c7fc47b11fd57ffbee989887dddf49c44a87d0ec3fc17",
+  "6d7b1d77a93b3f9c07b28bcbfff25317fc1b16e6168e069f28a9bbc90066b697",
+  "8d5436aa1b47f291d91ba52d95d3df1928ff772c1b9e45ca40795cf71155e639"
+ ],
+ "usage": {
+  "input_tokens": 12455,
+  "output_tokens": 896,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz8SQ2Csq1Wavw6RTuZ",
+  "req_011Chiz8wLZU9G7YFJQxkFFB"
+ ]
+}

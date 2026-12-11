@@ -1,0 +1,685 @@
+{
+ "dataset": "sim:lpv_like_r0",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6137f433568344fd9cb91d955933ced451aaac9e0649fccdb1e3dee67d061d6c",
+ "blind_map": {
+  "sx": 2.156454603864761,
+  "tx": 68.62870980975198,
+  "sy": -7.734682614782929,
+  "ty": 99.91670738496794
+ },
+ "box_data": [
+  0.33561083832039507,
+  2.9745943623742006,
+  8.869831972227516,
+  14.818042868089208
+ ],
+ "box_plot": [
+  69.35243934715491,
+  75.04328751712399,
+  -14.696151171949822,
+  31.311372233333984
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The left blob (x 70.6\u201371.2, y 0\u20138) is broad. If ridges A and B are really one wide structure, the count drops to 4. A clear valley between them at y\u2248-5 to 0 would separate them."
+       },
+       {
+        "n_lines": 6,
+        "reason": "The left blob may hide one more ridge between A and B. Faint ridges continue above y\u22489 toward (72.95,25) and (73.45,25). If they turn out to be separate lines rather than continuations of B and C, the count rises."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 69.9,
+            "y": -9
+           },
+           {
+            "x": 70.4,
+            "y": -2.5
+           },
+           {
+            "x": 70.8,
+            "y": 3
+           },
+           {
+            "x": 71.1,
+            "y": 8
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 70.4,
+            "y": -11
+           },
+           {
+            "x": 70.8,
+            "y": -5
+           },
+           {
+            "x": 71.1,
+            "y": 0
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3.5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "Panel 0 shows a broad leftmost ridge parallel to the others, but it partly blends with B; in panel 1 it is barely separable."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 70.45,
+            "y": -9.5
+           },
+           {
+            "x": 70.9,
+            "y": -3.5
+           },
+           {
+            "x": 71.3,
+            "y": 2.5
+           },
+           {
+            "x": 71.7,
+            "y": 8.5
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 71.0,
+            "y": -6
+           },
+           {
+            "x": 71.3,
+            "y": -1
+           },
+           {
+            "x": 71.6,
+            "y": 3
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest, narrowest ridge in panel 0 and is continuous from the bottom cut-off to y\u22489."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 71.2,
+            "y": -8
+           },
+           {
+            "x": 71.7,
+            "y": -1
+           },
+           {
+            "x": 72.1,
+            "y": 5.5
+           },
+           {
+            "x": 72.25,
+            "y": 8
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 71.8,
+            "y": -3
+           },
+           {
+            "x": 72.05,
+            "y": 2.5
+           },
+           {
+            "x": 72.2,
+            "y": 5
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear separate dense ridge with a visible gap from B in panel 0; panel 1 shows a matching blob at x\u224872.05."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.2,
+            "y": -2
+           },
+           {
+            "x": 72.6,
+            "y": 5
+           },
+           {
+            "x": 73.2,
+            "y": 14
+           },
+           {
+            "x": 73.8,
+            "y": 22
+           },
+           {
+            "x": 74.05,
+            "y": 27
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 72.5,
+            "y": -1
+           },
+           {
+            "x": 72.7,
+            "y": 2
+           },
+           {
+            "x": 73.2,
+            "y": 9
+           },
+           {
+            "x": 73.5,
+            "y": 14
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 a long, clean, narrow ridge runs from y\u2248-2 to y\u224827; in panel 1 it is weaker and about 3 units lower."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.75,
+            "y": -3
+           },
+           {
+            "x": 73.3,
+            "y": 6
+           },
+           {
+            "x": 73.8,
+            "y": 13
+           },
+           {
+            "x": 74.2,
+            "y": 19
+           },
+           {
+            "x": 74.65,
+            "y": 27
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 73.4,
+            "y": 4
+           },
+           {
+            "x": 73.8,
+            "y": 10
+           },
+           {
+            "x": 74.2,
+            "y": 17
+           },
+           {
+            "x": 74.6,
+            "y": 23
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This rightmost ridge is clear in both panels; in panel 1 it is the clearest feature, about 3 units lower than in panel 0."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.2
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 69.6,
+        "x_hi": 72.6,
+        "note": "The data are sharply cut off at y\u2248-10 in panel 0 (\u2248-13.5 in panel 1). This is an edge, not a ridge."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 70.8,
+        "x_hi": 72.3,
+        "note": "Ridges A, B and C fade abruptly above y\u22489 (\u22485.5 in panel 1). Faint continuations of B and C may reach about (72.95,25) and (73.45,25)."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 70.2,
+        "x_hi": 72.3,
+        "note": "In panel 1, lines A, B and C merge into a broad cloud, so the traces there are uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 69.6,
+        "x_hi": 75,
+        "note": "Panel 1 appears shifted down by about 3 units relative to panel 0."
+       }
+      ]
+     },
+     "zooms": 3
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:50:27+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The left blob (x 70.6\u201371.2, y 0\u20138) is broad. If ridges A and B are really one wide structure, the count drops to 4. A clear valley between them at y\u2248-5 to 0 would separate them."
+   },
+   {
+    "n_lines": 6,
+    "reason": "The left blob may hide one more ridge between A and B. Faint ridges continue above y\u22489 toward (72.95,25) and (73.45,25). If they turn out to be separate lines rather than continuations of B and C, the count rises."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5895279167804597,
+        "y": 14.081600087481371
+       },
+       {
+        "x": 0.8213899736509863,
+        "y": 13.241229470647417
+       },
+       {
+        "x": 1.0068796191474036,
+        "y": 12.530146641018685
+       },
+       {
+        "x": 1.1459968532697182,
+        "y": 11.883707704992565
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.38786336161567164
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8213899736509863,
+        "y": 14.34017566189182
+       },
+       {
+        "x": 1.0068796191474036,
+        "y": 13.564448938660476
+       },
+       {
+        "x": 1.1459968532697182,
+        "y": 12.918010002634357
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.38786336161567164
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "Panel 0 shows a broad leftmost ridge parallel to the others, but it partly blends with B; in panel 1 it is barely separable."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8445761793380376,
+        "y": 14.146243981083984
+       },
+       {
+        "x": 1.0532520305215127,
+        "y": 13.37051725785264
+       },
+       {
+        "x": 1.2387416760179302,
+        "y": 12.594790534621296
+       },
+       {
+        "x": 1.424231321514354,
+        "y": 11.819063811389954
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.4525072552182836
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.0996244418956156,
+        "y": 13.6937367258657
+       },
+       {
+        "x": 1.2387416760179302,
+        "y": 13.04729778983958
+       },
+       {
+        "x": 1.3778589101402448,
+        "y": 12.530146641018685
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.4525072552182836
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest, narrowest ridge in panel 0 and is continuous from the bottom cut-off to y\u22489."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1923692646438275,
+        "y": 13.952312300276148
+       },
+       {
+        "x": 1.424231321514354,
+        "y": 13.04729778983958
+       },
+       {
+        "x": 1.6097209670107713,
+        "y": 12.206927173005626
+       },
+       {
+        "x": 1.679279584071932,
+        "y": 11.883707704992565
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.4525072552182836
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.4706037328884567,
+        "y": 13.305873364250028
+       },
+       {
+        "x": 1.58653476132372,
+        "y": 12.594790534621296
+       },
+       {
+        "x": 1.6560933783848806,
+        "y": 12.271571066608237
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.4525072552182836
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear separate dense ridge with a visible gap from B in panel 0; panel 1 shows a matching blob at x\u224872.05."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.6560933783848806,
+        "y": 13.176585577044804
+       },
+       {
+        "x": 1.8415830238812978,
+        "y": 12.271571066608237
+       },
+       {
+        "x": 2.1198174921259336,
+        "y": 11.107980981761223
+       },
+       {
+        "x": 2.398051960370563,
+        "y": 10.07367868411943
+       },
+       {
+        "x": 2.513982988805826,
+        "y": 9.427239748093312
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.4525072552182836
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.7952106125071952,
+        "y": 13.04729778983958
+       },
+       {
+        "x": 1.887955435255407,
+        "y": 12.659434428223909
+       },
+       {
+        "x": 2.1198174921259336,
+        "y": 11.754419917787342
+       },
+       {
+        "x": 2.258934726248248,
+        "y": 11.107980981761223
+       }
+      ],
+      "width_above": 0.4525072552182836,
+      "width_below": 0.4525072552182836
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 a long, clean, narrow ridge runs from y\u2248-2 to y\u224827; in panel 1 it is weaker and about 3 units lower."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.9111416409424584,
+        "y": 13.305873364250028
+       },
+       {
+        "x": 2.1661899035000363,
+        "y": 12.142283279403014
+       },
+       {
+        "x": 2.398051960370563,
+        "y": 11.237268768966446
+       },
+       {
+        "x": 2.5835416058669867,
+        "y": 10.461542045735102
+       },
+       {
+        "x": 2.792217457050462,
+        "y": 9.427239748093312
+       }
+      ],
+      "width_above": 0.38786336161567164,
+      "width_below": 0.4525072552182836
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.2125623148741456,
+        "y": 12.40085885381346
+       },
+       {
+        "x": 2.398051960370563,
+        "y": 11.625132130582118
+       },
+       {
+        "x": 2.5835416058669867,
+        "y": 10.720117620145551
+       },
+       {
+        "x": 2.769031251363404,
+        "y": 9.944390896914207
+       }
+      ],
+      "width_above": 0.38786336161567164,
+      "width_below": 0.4525072552182836
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This rightmost ridge is clear in both panels; in panel 1 it is the clearest feature, about 3 units lower than in panel 0."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.2
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4504106826581385,
+    "x_hi": 1.8415830238812978,
+    "note": "The data are sharply cut off at y\u2248-10 in panel 0 (\u2248-13.5 in panel 1). This is an edge, not a ridge."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.0068796191474036,
+    "x_hi": 1.7024657897589832,
+    "note": "Ridges A, B and C fade abruptly above y\u22489 (\u22485.5 in panel 1). Faint continuations of B and C may reach about (72.95,25) and (73.45,25)."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.7286451509027744,
+    "x_hi": 1.7024657897589832,
+    "note": "In panel 1, lines A, B and C merge into a broad cloud, so the traces there are uncertain."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.4504106826581385,
+    "x_hi": 2.9545208968598278,
+    "note": "Panel 1 appears shifted down by about 3 units relative to panel 0."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b8282052c8cd38131b76b8321d61555a73771f5d2cc870c1db2c275d0db25692",
+  "f380b20f9ef9bd0e4325b155b2979370d2b0af27d96c91e9e99ea0d6fd48e46c",
+  "9b610f7d5c679c437d09085e9e8da6bc26cd4bc22ebc9f4a774529c40a5eb180",
+  "74c9b5b58c10066ccffa560066c29e8380d91f02b1184f8f5c159c9b4d1b3fe3",
+  "f85478efc755d23b1e6b12a109376672127f36e8f982ccc7acc1c50a6c2ae849",
+  "169fb39a4fc454b04373de2eb1cf03938e71861d1773ca2135dae3168c66c619",
+  "54263b2288c2dd70b4be938b97b606c5d737f1ae314bb82bd155de47af91e9de"
+ ],
+ "usage": {
+  "input_tokens": 35374,
+  "output_tokens": 5891,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chj16Ad3r72LXMXqiTrQ9",
+  "req_011Chj16ujdfKvjZ88pLod51",
+  "req_011Chj18QS4ngqp838w7HKWH"
+ ]
+}

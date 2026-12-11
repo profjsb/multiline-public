@@ -1,0 +1,283 @@
+{
+ "dataset": "sim:crossing",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "5dee73666cb1ac4a8b065cf785acca40ec6ef0604eaa5e0dbf7b7a1165f510a7",
+ "blind_map": {
+  "sx": 14.249611807097715,
+  "tx": 2.996484016709749,
+  "sy": 1.9870155914301821,
+  "ty": 39.11918025452342
+ },
+ "box_data": [
+  -0.021691751737003814,
+  2.057186561566467,
+  -0.14438180391222816,
+  9.969984554481073
+ ],
+ "box_plot": [
+  2.687384975041507,
+  32.310593933810026,
+  38.83229135903101,
+  58.92969501059541
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The steep ridge might be two collinear segments joined at the crossing. A visible offset or a change of slope near x\u224816\u201318 would favour three lines, but none is seen."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.0,
+            "y": 55.3
+           },
+           {
+            "x": 12.0,
+            "y": 52.0
+           },
+           {
+            "x": 18.0,
+            "y": 48.6
+           },
+           {
+            "x": 24.0,
+            "y": 45.5
+           },
+           {
+            "x": 28.5,
+            "y": 42.8
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs continuously from upper left to lower right in every binning, with a slope of about -0.55."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.0,
+            "y": 50.6
+           },
+           {
+            "x": 12.0,
+            "y": 49.8
+           },
+           {
+            "x": 18.0,
+            "y": 48.8
+           },
+           {
+            "x": 24.0,
+            "y": 48.0
+           },
+           {
+            "x": 28.3,
+            "y": 47.5
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow, nearly flat ridge with a slope of about -0.14 crosses the steep one near x\u224816\u201317 and continues clearly to x\u224828."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 14.5,
+        "x_hi": 19.0,
+        "note": "The two ridges cross and overlap here, so it is unclear which line each point belongs to."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 5.8,
+        "x_hi": 6.2,
+        "note": "Both ridges begin abruptly at x\u22486, which looks like a cut-off in the data rather than the ridges fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_steep",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_shallow",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Both lines follow the two crossing ridges over their full length. A_steep runs from about (6,55.3) to (28.5,42.8) and B_shallow from about (6,50.6) to (28.3,47.5); they cross near (17,49). The dashed widths of about \u00b10.7 match the visible ridge thickness. The remaining points are sparse scattered background, and no further ridge is seen."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:42:05+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The steep ridge might be two collinear segments joined at the crossing. A visible offset or a change of slope near x\u224816\u201318 would favour three lines, but none is seen."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21077879341205655,
+        "y": 8.143277695083512
+       },
+       {
+        "x": 0.6318428954538685,
+        "y": 6.4824955581779955
+       },
+       {
+        "x": 1.0529069974956804,
+        "y": 4.771386689851099
+       },
+       {
+        "x": 1.4739710995374922,
+        "y": 3.2112580157883386
+       },
+       {
+        "x": 1.7897691760688512,
+        "y": 1.852436267411095
+       }
+      ],
+      "width_above": 0.35228711994965534,
+      "width_below": 0.35228711994965534
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs continuously from upper left to lower right in every binning, with a slope of about -0.55."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21077879341205655,
+        "y": 5.777921318278686
+       },
+       {
+        "x": 0.6318428954538685,
+        "y": 5.375307466907649
+       },
+       {
+        "x": 1.0529069974956804,
+        "y": 4.872040152693855
+       },
+       {
+        "x": 1.4739710995374922,
+        "y": 4.469426301322822
+       },
+       {
+        "x": 1.775733706000791,
+        "y": 4.217792644215925
+       }
+      ],
+      "width_above": 0.35228711994965534,
+      "width_below": 0.35228711994965534
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow, nearly flat ridge with a slope of about -0.14 crosses the steep one near x\u224816\u201317 and continues clearly to x\u224828."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8072862713046235,
+    "x_hi": 1.1230843478359822,
+    "note": "The two ridges cross and overlap here, so it is unclear which line each point belongs to."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19674332334399616,
+    "x_hi": 0.22481426348011696,
+    "note": "Both ridges begin abruptly at x\u22486, which looks like a cut-off in the data rather than the ridges fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "ef58f8b0f7f665473bf6dd9f1888586c10173dbf68997d8c085167f02cda9beb",
+  "037fe52c915ef0c552fde114366b1253de4a1f58a102bb927cb50bad848a15ea",
+  "a7909d02428ac564d06089631ea3062bcf08efb4e0880bfe3dbd9b55b8902d77",
+  "c6b439fa6056ecb435a8321c76a195cc68f924d87df5eab164a12eede79700fa",
+  "60d0db69d94e8e08ceb9f88916456f06dbd06d7e4fa56b08af0b644760ee21c0",
+  "826687fba77e8cff6b4c224f87b9c3b384fcf0d2976151d59467bb2a81e898ae",
+  "1fffd8625005b69d0334e289f3eae13dcdafb4aa23c8a801699cf0466942eb9c",
+  "1f64d119662499d4428da3c3193b5fe5ca6e3cd4bb92f4a7a35e37d0fc51bbac"
+ ],
+ "usage": {
+  "input_tokens": 9959,
+  "output_tokens": 1575,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh24sSXGxSpK8HBGjD9k",
+  "req_011Chh25krRHkfa7N3VZ1h6L"
+ ]
+}

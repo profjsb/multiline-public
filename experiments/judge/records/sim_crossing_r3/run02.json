@@ -1,0 +1,228 @@
+{
+ "dataset": "sim:crossing_r3",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8c52fe5865e76e283e18ca28c21a6bec27d92529620b92bfae3fe13e89f7244f",
+ "blind_map": {
+  "sx": 10.595698489237556,
+  "tx": 1.989628210927418,
+  "sy": 2.0599984371405937,
+  "ty": -67.13367325805523
+ },
+ "box_data": [
+  -0.05886982448363655,
+  2.0482994566993993,
+  -0.23789371071929438,
+  10.202695515565377
+ ],
+ "box_plot": [
+  1.36586130058447,
+  23.69279166978335,
+  -67.62373393034255,
+  -46.11613644136921
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge might be two segments that meet at the crossing near x\u224812.5. Its slope and offset match on both sides, so this is unlikely. A separate fit on each side of the crossing would settle it."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 4.3,
+            "y": -50.5
+           },
+           {
+            "x": 10.0,
+            "y": -54.8
+           },
+           {
+            "x": 15.0,
+            "y": -58.7
+           },
+           {
+            "x": 21.0,
+            "y": -63.0
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge, slope about -0.75, can be traced continuously from x\u22484.3 to x\u224821 in every panel."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 4.3,
+            "y": -55.3
+           },
+           {
+            "x": 10.0,
+            "y": -56.3
+           },
+           {
+            "x": 15.0,
+            "y": -57.2
+           },
+           {
+            "x": 21.0,
+            "y": -58.3
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge, slope about -0.18, runs from x\u22484.3 to x\u224821 and crosses line A near x\u224812.5."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 11.0,
+        "x_hi": 14.0,
+        "note": "The two lines cross near (12.5, -56.8), so points in this range cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:00+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge might be two segments that meet at the crossing near x\u224812.5. Its slope and offset match on both sides, so this is unlikely. A separate fit on each side of the crossing would settle it."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21804808728931954,
+        "y": 8.074604794916155
+       },
+       {
+        "x": 0.7560022397021786,
+        "y": 5.987224570507507
+       },
+       {
+        "x": 1.2278918470818796,
+        "y": 4.094019250695008
+       },
+       {
+        "x": 1.7941593759375205,
+        "y": 2.0066390262863605
+       }
+      ],
+      "width_above": 0.2912623568942302,
+      "width_below": 0.2912623568942302
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear narrow ridge, slope about -0.75, can be traced continuously from x\u22484.3 to x\u224821 in every panel."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21804808728931954,
+        "y": 5.744505939762315
+       },
+       {
+        "x": 0.7560022397021786,
+        "y": 5.259068678271932
+       },
+       {
+        "x": 1.2278918470818796,
+        "y": 4.822175142930584
+       },
+       {
+        "x": 1.7941593759375205,
+        "y": 4.288194155291165
+       }
+      ],
+      "width_above": 0.33980608304326854,
+      "width_below": 0.33980608304326854
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear narrow ridge, slope about -0.18, runs from x\u22484.3 to x\u224821 and crosses line A near x\u224812.5."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8503801611781188,
+    "x_hi": 1.1335139256059392,
+    "note": "The two lines cross near (12.5, -56.8), so points in this range cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2adfc82ecfdd8b99e2ce2f07e98a51a808e7c099d50b29677ca265692ea66b58",
+  "aaf771c4d3a431ec85a3fda7e6a15f20bee237cda4e1f21da64f498afa7db70c",
+  "64149d879e8a797f2f34bdef33b0844fd8af9a1a9e1c7b6156ba77a923a49cd2",
+  "7757996efcc0da46839bf5c001ee4c88c9e5aa4265bf311461b39a7b0d21eb93"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 987,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizNKTCiCV8KJbBsWJKL"
+ ]
+}

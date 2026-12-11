@@ -1,0 +1,272 @@
+{
+ "dataset": "sim:parallel_5sigma_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "54a570423d2a0a819e353f79417ae180e435528f557ea3b04046666f7ffd31a4",
+ "blind_map": {
+  "sx": 68.61482251290582,
+  "tx": 42.666580147410976,
+  "sy": -4.575684272642819,
+  "ty": -23.965823447297687
+ },
+ "box_data": [
+  -0.049309984169728885,
+  2.0518238069471875,
+  -0.24711087254643388,
+  10.25481658587586
+ ],
+ "box_plot": [
+  39.28318433549083,
+  183.45210648884697,
+  -70.88862641812659,
+  -22.835122114187925
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two ridges were one wide band with a gap cut out of it. The empty gap about 4 units wide runs the full length at every bin size, so this is very unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -57
+           },
+           {
+            "x": 90,
+            "y": -51
+           },
+           {
+            "x": 120,
+            "y": -45
+           },
+           {
+            "x": 150,
+            "y": -39
+           },
+           {
+            "x": 165,
+            "y": -35.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge with slope about 0.2 that runs continuously from x\u224857 to x\u2248165 and is clearly separated from the lower ridge in every panel."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -62
+           },
+           {
+            "x": 90,
+            "y": -55.5
+           },
+           {
+            "x": 120,
+            "y": -49
+           },
+           {
+            "x": 150,
+            "y": -43
+           },
+           {
+            "x": 165,
+            "y": -40
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second dense, narrow ridge running parallel to the upper one about 4\u20134.5 units lower in y, over the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 163,
+        "x_hi": 167,
+        "note": "Both ridges stop abruptly at x\u2248165. This looks like the data being cut off, not where the lines naturally end."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 55,
+        "x_hi": 59,
+        "note": "Both ridges start abruptly at x\u224857. This also looks like a cut-off edge."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 150,
+        "x_hi": 165,
+        "note": "The upper ridge may get slightly steeper near its right end. The change is too small to call a break."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:18+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two ridges were one wide band with a gap cut out of it. The empty gap about 4 units wide runs the full length at every bin size, so this is very unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2088968436797026,
+        "y": 7.219505233393751
+       },
+       {
+        "x": 0.6898424876590775,
+        "y": 5.908225948703392
+       },
+       {
+        "x": 1.1270658003676002,
+        "y": 4.596946664013034
+       },
+       {
+        "x": 1.564289113076123,
+        "y": 3.285667379322675
+       },
+       {
+        "x": 1.7829007694303842,
+        "y": 2.5207544632532994
+       }
+      ],
+      "width_above": 0.4808024043864649,
+      "width_below": 0.3278198211725897
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge with slope about 0.2 that runs continuously from x\u224857 to x\u2248165 and is clearly separated from the lower ridge in every panel."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2088968436797026,
+        "y": 8.312237970635717
+       },
+       {
+        "x": 0.6898424876590775,
+        "y": 6.891685412221161
+       },
+       {
+        "x": 1.1270658003676002,
+        "y": 5.471132853806606
+       },
+       {
+        "x": 1.564289113076123,
+        "y": 4.1598535691162475
+       },
+       {
+        "x": 1.7829007694303842,
+        "y": 3.5042139267710684
+       }
+      ],
+      "width_above": 0.3278198211725897,
+      "width_below": 0.4808024043864649
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second dense, narrow ridge running parallel to the upper one about 4\u20134.5 units lower in y, over the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7537525485831493,
+    "x_hi": 1.8120489902776191,
+    "note": "Both ridges stop abruptly at x\u2248165. This looks like the data being cut off, not where the lines naturally end."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17974862283246773,
+    "x_hi": 0.23804506452693744,
+    "note": "Both ridges start abruptly at x\u224857. This also looks like a cut-off edge."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.564289113076123,
+    "x_hi": 1.7829007694303842,
+    "note": "The upper ridge may get slightly steeper near its right end. The change is too small to call a break."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9f8976b39df5f7e21afce8fb44dd2c3be811d9ca800946275e71d9261d76566b",
+  "6bb128440e4adbc2ffcb3c1e4479f87323cbbfa7c8dd470279a075ed0dfdabea",
+  "2110f1492f73eaf7c3ab11ad0f9b50abf1b1508d3fe0c3c45da8408c48089042",
+  "1217465413497307a44708eaeb7a4e22a2c4c29bd1a5eaff6ac33e793dd7ad0c"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1150,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizU6cCkdUoBJgLV8bBn"
+ ]
+}

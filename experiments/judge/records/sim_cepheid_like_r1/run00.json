@@ -1,0 +1,376 @@
+{
+ "dataset": "sim:cepheid_like_r1",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8af7a72f8b798083fe27ae071e07740ce106abaa0077708ce0e706a669a412d3",
+ "blind_map": {
+  "sx": 1.2076576061794282,
+  "tx": -12.952256719505126,
+  "sy": 11.784152029408686,
+  "ty": -38.12842451627998
+ },
+ "box_data": [
+  -0.45797782525991054,
+  1.6510522765097855,
+  9.278771185301228,
+  18.25243891239729
+ ],
+ "box_plot": [
+  -13.50533712364177,
+  -10.958350879578223,
+  71.21402577740632,
+  176.96109053490463
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Panel 1 alone looks like one broad band. Panel 0 clearly shows two separate parallel ridges, so a single line is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Would require a third parallel ridge hidden inside the broad panel 1 band. Nothing in panel 0 points to one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (lower-left ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -13.27,
+            "y": 153
+           },
+           {
+            "x": -13.0,
+            "y": 144
+           },
+           {
+            "x": -12.75,
+            "y": 136
+           },
+           {
+            "x": -12.5,
+            "y": 128
+           },
+           {
+            "x": -12.1,
+            "y": 116
+           }
+          ],
+          "width_above": 3.2,
+          "width_below": 2.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -13.27,
+            "y": 158.5
+           },
+           {
+            "x": -13.0,
+            "y": 150
+           },
+           {
+            "x": -12.75,
+            "y": 142
+           },
+           {
+            "x": -12.5,
+            "y": 134
+           },
+           {
+            "x": -12.1,
+            "y": 121
+           }
+          ],
+          "width_above": 3.2,
+          "width_below": 4.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a clean narrow ridge that ends near x=-12.1. In panel 1 it shows as the lower, fainter half of the broad band, shifted up by about 6, which makes that trace less certain."
+       },
+       {
+        "label": "B (upper-right ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -12.92,
+            "y": 148
+           },
+           {
+            "x": -12.5,
+            "y": 134.5
+           },
+           {
+            "x": -12.0,
+            "y": 120
+           },
+           {
+            "x": -11.5,
+            "y": 105
+           },
+           {
+            "x": -11.38,
+            "y": 101
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 3.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -12.9,
+            "y": 153
+           },
+           {
+            "x": -12.5,
+            "y": 140.5
+           },
+           {
+            "x": -12.0,
+            "y": 125
+           },
+           {
+            "x": -11.5,
+            "y": 109
+           },
+           {
+            "x": -11.28,
+            "y": 103
+           }
+          ],
+          "width_above": 4.5,
+          "width_below": 3.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "Panel 0 shows a dense narrow ridge parallel to A and about 6.5 higher. In panel 1 it is the dominant crest of the band and stands alone on the right, beyond x=-12.0."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -13.0,
+        "x_hi": -12.1,
+        "note": "In panel 1 the ridges are broad and largely overlap, so splitting points between A and B here is unreliable."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -13.4,
+        "x_hi": -11.2,
+        "note": "Panel 1 appears shifted up by about 6 in y from panel 0, and its ridges are about 1.5 to 2 times wider."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:46:16+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Panel 1 alone looks like one broad band. Panel 0 clearly shows two separate parallel ridges, so a single line is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Would require a third parallel ridge hidden inside the broad panel 1 band. Nothing in panel 0 points to one."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (lower-left ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2631070916698759,
+        "y": 16.219107156738758
+       },
+       {
+        "x": -0.039533788592543015,
+        "y": 15.455369555803241
+       },
+       {
+        "x": 0.1674785290716544,
+        "y": 14.776491688305002
+       },
+       {
+        "x": 0.3744908467358518,
+        "y": 14.097613820806766
+       },
+       {
+        "x": 0.7057105549985679,
+        "y": 13.079297019559409
+       }
+      ],
+      "width_above": 0.2715511469992951,
+      "width_below": 0.21214933359319932
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2631070916698759,
+        "y": 16.685835690643795
+       },
+       {
+        "x": -0.039533788592543015,
+        "y": 15.964527956426918
+       },
+       {
+        "x": 0.1674785290716544,
+        "y": 15.285650088928682
+       },
+       {
+        "x": 0.3744908467358518,
+        "y": 14.606772221430443
+       },
+       {
+        "x": 0.7057105549985679,
+        "y": 13.503595686745808
+       }
+      ],
+      "width_above": 0.2715511469992951,
+      "width_below": 0.3818688004677588
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a clean narrow ridge that ends near x=-12.1. In panel 1 it shows as the lower, fainter half of the broad band, shifted up by about 6, which makes that trace less certain."
+   },
+   {
+    "label": "B (upper-right ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.026710153060000213,
+        "y": 15.79480848955236
+       },
+       {
+        "x": 0.3744908467358518,
+        "y": 14.649202088149083
+       },
+       {
+        "x": 0.7885154820642466,
+        "y": 13.418735953308527
+       },
+       {
+        "x": 1.2025401173926413,
+        "y": 12.14583995174933
+       },
+       {
+        "x": 1.3019060298714555,
+        "y": 11.806401018000212
+       }
+      ],
+      "width_above": 0.21214933359319932,
+      "width_below": 0.2715511469992951
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.04327113847313565,
+        "y": 16.219107156738758
+       },
+       {
+        "x": 0.3744908467358518,
+        "y": 15.158360488772761
+       },
+       {
+        "x": 0.7885154820642466,
+        "y": 13.843034620494926
+       },
+       {
+        "x": 1.2025401173926413,
+        "y": 12.48527888549845
+       },
+       {
+        "x": 1.3847109569371356,
+        "y": 11.976120484874771
+       }
+      ],
+      "width_above": 0.3818688004677588,
+      "width_below": 0.2715511469992951
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "Panel 0 shows a dense narrow ridge parallel to A and about 6.5 higher. In panel 1 it is the dominant crest of the band and stands alone on the right, beyond x=-12.0."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": -0.039533788592543015,
+    "x_hi": 0.7057105549985679,
+    "note": "In panel 1 the ridges are broad and largely overlap, so splitting points between A and B here is unreliable."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.37075349685525916,
+    "x_hi": 1.450954898589679,
+    "note": "Panel 1 appears shifted up by about 6 in y from panel 0, and its ridges are about 1.5 to 2 times wider."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "fef8d29b6951054bab5ad4c9afae0db890b9f46cdafcaf83047494318d715e3b",
+  "07529d1b08bedcd7c1c26c6a476b7bb0df03de01c747d2be91aa002658ad26fb",
+  "414c526c3605a9fbe12ebd37102bd59ce9330482bf9509d220cf8ec0329288c9",
+  "5dfdaa48910fd0fd9e5c8e9c423cf95d9d76636d4dc23873133c3c6fa0a328a2",
+  "e5f5e69145633568987b9a0ed179df423985016d157551cc3f18d9a331e7ef4a"
+ ],
+ "usage": {
+  "input_tokens": 18808,
+  "output_tokens": 2115,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizmeZ3YFqvYe3kUxjLG",
+  "req_011ChiznKeXaeKsrvgZ8dBYt"
+ ]
+}

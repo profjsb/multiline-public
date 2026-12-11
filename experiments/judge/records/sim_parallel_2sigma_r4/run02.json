@@ -1,0 +1,182 @@
+{
+ "dataset": "sim:parallel_2sigma_r4",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "03a7b218d019fc244497f4fc1e2e96a504da27ff35c45c25057b5733be6c6b26",
+ "blind_map": {
+  "sx": 3.816758038370117,
+  "tx": 5.393641430243942,
+  "sy": -0.20461039654420982,
+  "ty": 58.48361193453527
+ },
+ "box_data": [
+  -0.03862571220323764,
+  2.05299687085023,
+  -0.1379751644484279,
+  10.274094490372768
+ ],
+ "box_plot": [
+  5.246216432704465,
+  13.229433739810254,
+  56.381425386727415,
+  58.51184308764631
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge looks a little lumpy, with denser clumps near x\u22486.3, 8.9 and 11.3. If the clumps were offset from each other in y, it could be two parallel ridges. All panels show a single continuous band with one crest, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.2,
+            "y": 56.92
+           },
+           {
+            "x": 8.0,
+            "y": 57.22
+           },
+           {
+            "x": 10.4,
+            "y": 57.62
+           },
+           {
+            "x": 12.3,
+            "y": 57.93
+           }
+          ],
+          "width_above": 0.11,
+          "width_below": 0.11
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In every binning and in the scatter plot there is one dense, narrow, straight band running from x\u22486.2 to 12.3, about 0.2 thick in y, with a clear crest."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 6.1,
+        "x_hi": 6.3,
+        "note": "The ridge starts abruptly at x\u22486.2 with a dense clump. This is a cut-off edge in x, not a fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 12.2,
+        "x_hi": 12.35,
+        "note": "The ridge ends abruptly at x\u224812.3."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:07+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge looks a little lumpy, with denser clumps near x\u22486.3, 8.9 and 11.3. If the clumps were offset from each other in y, it could be two parallel ridges. All panels show a single continuous band with one crest, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21126792991582977,
+        "y": 7.641898754628628
+       },
+       {
+        "x": 0.6828723601428661,
+        "y": 6.175697598348788
+       },
+       {
+        "x": 1.311678267112248,
+        "y": 4.220762723308988
+       },
+       {
+        "x": 1.8094829434630086,
+        "y": 2.7056881951531278
+       }
+      ],
+      "width_above": 0.5376070906359467,
+      "width_below": 0.5376070906359467
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In every binning and in the scatter plot there is one dense, narrow, straight band running from x\u22486.2 to 12.3, about 0.2 thick in y, with a clear crest."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1850676837921054,
+    "x_hi": 0.23746817603955392,
+    "note": "The ridge starts abruptly at x\u22486.2 with a dense clump. This is a cut-off edge in x, not a fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7832826973392841,
+    "x_hi": 1.8225830665248706,
+    "note": "The ridge ends abruptly at x\u224812.3."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a8b960df852cefcfa6075d882ecf1d59b227365de32ccc2e5c753e5e4a836816",
+  "2e8b3f2b46c8d49bdb6411690be75e2f946db805cdd64b804467a5c5f72dffd4",
+  "4857a26b6e22189a4f97295d8ab196fa573961635c2ad4c0b04a069b7c5ec549",
+  "202324375eaf8be00d32ca86abecc4406f229e644a598009387b668ef8d7199d"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 707,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizgYF9LKF5kAXdYyJq4"
+ ]
+}

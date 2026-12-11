@@ -1,0 +1,404 @@
+{
+ "dataset": "sim:four_lines_r3",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6a69b7561b79734b600a2dca4b979a3eac6689b014c248fdd8289c00e785c8bf",
+ "blind_map": {
+  "sx": 14.34581254516446,
+  "tx": -37.266808127433215,
+  "sy": 0.1534587517866798,
+  "ty": -87.03140306267004
+ },
+ "box_data": [
+  1.25180743530731,
+  3.359211139534297,
+  -21.24979456570088,
+  -4.645143320536172
+ ],
+ "box_plot": [
+  -19.30861331787146,
+  10.923805179954108,
+  -90.29237001244587,
+  -87.74424095850975
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The faint shallow ridge at the top could be loose scatter around the upper steep line rather than a line of its own. It stays separate from x=-12 to 10 and has a clearly flatter slope, so I think it is real, but it is sparse."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The top-left patch (x<-15, y\u2248-87.95 to -88.1) is wider than a single ridge. Two lines may be passing through each other there instead of one blob."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_shallow_top",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -17,
+            "y": -87.96
+           },
+           {
+            "x": -12,
+            "y": -88.02
+           },
+           {
+            "x": -4,
+            "y": -88.13
+           },
+           {
+            "x": 2,
+            "y": -88.21
+           },
+           {
+            "x": 9.8,
+            "y": -88.34
+           }
+          ],
+          "width_above": 0.04,
+          "width_below": 0.05
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse but continuous run of points with a flatter slope (about -0.014 per x unit) than the other ridges. It separates from line B at x\u2248-14 and runs to the right edge."
+       },
+       {
+        "label": "B_upper_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -17,
+            "y": -88.02
+           },
+           {
+            "x": -12,
+            "y": -88.2
+           },
+           {
+            "x": -6,
+            "y": -88.42
+           },
+           {
+            "x": 0,
+            "y": -88.6
+           },
+           {
+            "x": 9.5,
+            "y": -88.92
+           }
+          ],
+          "width_above": 0.05,
+          "width_below": 0.05
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, dense narrow ridge across the whole x range. On the left it merges with line A."
+       },
+       {
+        "label": "C_middle",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -18,
+            "y": -88.42
+           },
+           {
+            "x": -12,
+            "y": -88.65
+           },
+           {
+            "x": -6,
+            "y": -88.86
+           },
+           {
+            "x": 0,
+            "y": -89.03
+           },
+           {
+            "x": 9.5,
+            "y": -89.4
+           }
+          ],
+          "width_above": 0.05,
+          "width_below": 0.05
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The densest ridge, narrow and continuous from edge to edge."
+       },
+       {
+        "label": "D_bottom",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -18,
+            "y": -88.94
+           },
+           {
+            "x": -12,
+            "y": -89.15
+           },
+           {
+            "x": -6,
+            "y": -89.39
+           },
+           {
+            "x": 0,
+            "y": -89.62
+           },
+           {
+            "x": 9.5,
+            "y": -90.05
+           }
+          ],
+          "width_above": 0.05,
+          "width_below": 0.05
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge parallel to C, about 0.5 lower in y, across the full range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -18.5,
+        "x_hi": -14,
+        "note": "Lines A and B overlap at the top left and cannot be separated."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -8,
+        "x_hi": -4,
+        "note": "Line D has a small gap or offset near x\u2248-6.5 to -5.5."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:20+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The faint shallow ridge at the top could be loose scatter around the upper steep line rather than a line of its own. It stays separate from x=-12 to 10 and has a clearly flatter slope, so I think it is real, but it is sparse."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The top-left patch (x<-15, y\u2248-87.95 to -88.1) is wider than a single ridge. Two lines may be passing through each other there instead of one blob."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_shallow_top",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4127333717506676,
+        "y": -6.051117492606626
+       },
+       {
+        "x": 1.7612671326832507,
+        "y": -6.442102036019355
+       },
+       {
+        "x": 2.3189211501753837,
+        "y": -7.158907032275994
+       },
+       {
+        "x": 2.7371616632944833,
+        "y": -7.680219756826268
+       },
+       {
+        "x": 3.280874330349313,
+        "y": -8.527352934220543
+       }
+      ],
+      "width_above": 0.2606563622751426,
+      "width_below": 0.3258204528439283
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse but continuous run of points with a flatter slope (about -0.014 per x unit) than the other ridges. It separates from line B at x\u2248-14 and runs to the right edge."
+   },
+   {
+    "label": "B_upper_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4127333717506676,
+        "y": -6.442102036019355
+       },
+       {
+        "x": 1.7612671326832507,
+        "y": -7.615055666257541
+       },
+       {
+        "x": 2.1795076458023503,
+        "y": -9.048665658770817
+       },
+       {
+        "x": 2.59774815892145,
+        "y": -10.221619289008911
+       },
+       {
+        "x": 3.2599623046933575,
+        "y": -12.3068701872101
+       }
+      ],
+      "width_above": 0.3258204528439283,
+      "width_below": 0.3258204528439283
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, dense narrow ridge across the whole x range. On the left it merges with line A."
+   },
+   {
+    "label": "C_middle",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3430266195641511,
+        "y": -9.048665658770817
+       },
+       {
+        "x": 1.7612671326832507,
+        "y": -10.547439741852914
+       },
+       {
+        "x": 2.1795076458023503,
+        "y": -11.915885643797372
+       },
+       {
+        "x": 2.59774815892145,
+        "y": -13.02367518346674
+       },
+       {
+        "x": 3.2599623046933575,
+        "y": -15.434746534511838
+       }
+      ],
+      "width_above": 0.3258204528439283,
+      "width_below": 0.3258204528439283
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The densest ridge, narrow and continuous from edge to edge."
+   },
+   {
+    "label": "D_bottom",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3430266195641511,
+        "y": -12.437198368347646
+       },
+       {
+        "x": 1.7612671326832507,
+        "y": -13.805644270292197
+       },
+       {
+        "x": 2.1795076458023503,
+        "y": -15.369582443943019
+       },
+       {
+        "x": 2.59774815892145,
+        "y": -16.868356527025114
+       },
+       {
+        "x": 3.2599623046933575,
+        "y": -19.67041242148285
+       }
+      ],
+      "width_above": 0.3258204528439283,
+      "width_below": 0.3258204528439283
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear narrow ridge parallel to C, about 0.5 lower in y, across the full range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3081732434708928,
+    "x_hi": 1.6218536283102176,
+    "note": "Lines A and B overlap at the top left and cannot be separated."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.040094141429317,
+    "x_hi": 2.3189211501753837,
+    "note": "Line D has a small gap or offset near x\u2248-6.5 to -5.5."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7b015e4506663fe6cc47992e4f0b043ef1a1e0221a75e675cc7df7d7aa9114d5",
+  "ba5aeabce36d6feee54c7c8ac878fdecc21c12b98312c03745f4467874e636be",
+  "0f59981b8ec3f188037edc91c4275e46e56190d91a6c6f54fa371e50a392435c",
+  "983693f543a85b07e75c4203d5525cd9e9cf90110f662212330c0d658401dfb6",
+  "c7cb4e689bf5f1826697bfc84b82ca2cb2ab79b55119cf980a8506a5352fefca"
+ ],
+ "usage": {
+  "input_tokens": 13066,
+  "output_tokens": 2494,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyFUb4QBFyjFiHEnN3J",
+  "req_011ChiyGDvHRzzc56T13R2iG"
+ ]
+}

@@ -1,0 +1,198 @@
+{
+ "dataset": "sim:parallel_2sigma_r1",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3c248071f4bd480c0e8f8e5e535a8a84120125b1e0b05c719d7bcd3df24452b2",
+ "blind_map": {
+  "sx": 3.354015897331188,
+  "tx": -64.20050205845342,
+  "sy": -1.0728541218290006,
+  "ty": -33.49611550293391
+ },
+ "box_data": [
+  -0.05352013058446344,
+  2.0364742425515576,
+  -0.10896160797615045,
+  10.2820584264317
+ ],
+ "box_plot": [
+  -64.38000942726096,
+  -57.37013507443001,
+  -44.52726426661777,
+  -33.37921559269558
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "Very unlikely. This would only hold if the band were a long cloud with no crest across its width. Every panel shows a dense core along the middle of the band, so it is a ridge."
+       },
+       {
+        "n_lines": 2,
+        "reason": "Very unlikely. It would need the band to split into two parallel crests. No panel, binned or unbinned, shows a gap inside the band."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -63.4,
+            "y": -41.6
+           },
+           {
+            "x": -62.4,
+            "y": -40.6
+           },
+           {
+            "x": -61.0,
+            "y": -39.3
+           },
+           {
+            "x": -59.6,
+            "y": -37.9
+           },
+           {
+            "x": -58.3,
+            "y": -36.8
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense straight ridge with a slope of about 0.9 runs from x\u2248-63.4 to x\u2248-58.3 at all bin sizes, with no sign of a split or a change in slope."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.08
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -63.5,
+        "x_hi": -63.3,
+        "note": "The ridge stops abruptly at the left end, which looks like a cut-off in the data rather than a gradual fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -58.4,
+        "x_hi": -58.2,
+        "note": "The ridge also stops abruptly at the right end, near x\u2248-58.25."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "Very unlikely. This would only hold if the band were a long cloud with no crest across its width. Every panel shows a dense core along the middle of the band, so it is a ridge."
+   },
+   {
+    "n_lines": 2,
+    "reason": "Very unlikely. It would need the band to split into two parallel crests. No panel, binned or unbinned, shows a gap inside the band."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2386697269653342,
+        "y": 7.553575394994612
+       },
+       {
+        "x": 0.5368197747321639,
+        "y": 6.621482224401016
+       },
+       {
+        "x": 0.9542298416057251,
+        "y": 5.409761102629339
+       },
+       {
+        "x": 1.3716399084792863,
+        "y": 4.104830663798308
+       },
+       {
+        "x": 1.7592349705761663,
+        "y": 3.0795281761453523
+       }
+      ],
+      "width_above": 0.4660465852967974,
+      "width_below": 0.4660465852967974
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense straight ridge with a slope of about 0.9 runs from x\u2248-63.4 to x\u2248-58.3 at all bin sizes, with no sign of a split or a change in slope."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.08
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2088547221886508,
+    "x_hi": 0.2684847317420176,
+    "note": "The ridge stops abruptly at the left end, which looks like a cut-off in the data rather than a gradual fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7294199657994829,
+    "x_hi": 1.7890499753528475,
+    "note": "The ridge also stops abruptly at the right end, near x\u2248-58.25."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "eb1c5b2848c5cc7f7866f5d4ada34fd5a4719bb9eaaddbb774d76103ef86a69a",
+  "2867b3795b43acd1c9d3b348f76da4bfcb256ee70106502e75920ef2e1bf2601",
+  "17ccd656c49bcfa1c614a02c3c793bec26f2e8ee90cc69a9f1423b762a0e9a5a",
+  "735640f2e8c05e8cedeb6d8d2912366c3f4a1de8747d981bcda169f3e0eeef8b"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 835,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizdDSiKeCCL1BwauonB"
+ ]
+}

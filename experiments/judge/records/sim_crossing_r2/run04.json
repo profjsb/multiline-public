@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:crossing_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "364ed1a70e7141d3e34ef09b693fef1dcdc1d95490b9ea1418391f4df6f0ed2d",
+ "blind_map": {
+  "sx": 6.447155684088479,
+  "tx": 26.337876393575648,
+  "sy": 0.8512120497141583,
+  "ty": -55.705091077708325
+ },
+ "box_data": [
+  -0.03436285322377988,
+  1.9735546725428108,
+  -0.2722884902772526,
+  10.124483614071895
+ ],
+ "box_plot": [
+  26.116333729092457,
+  39.06169061851941,
+  -55.936866321630795,
+  -47.08700862827678
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The steep ridge might really be two segments with slightly different slopes that meet near the crossing. A zoom around x=31\u201335 showing a kink would favour this, but the ridge looks straight across its whole length."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 27.8,
+            "y": -48.6
+           },
+           {
+            "x": 30.0,
+            "y": -49.85
+           },
+           {
+            "x": 33.0,
+            "y": -51.5
+           },
+           {
+            "x": 35.0,
+            "y": -52.65
+           },
+           {
+            "x": 37.9,
+            "y": -54.3
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight ridge running from x\u224827.8 to x\u224837.9 with a slope of about -0.56, and it is clear in every panel."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 27.8,
+            "y": -50.7
+           },
+           {
+            "x": 30.0,
+            "y": -51.0
+           },
+           {
+            "x": 33.0,
+            "y": -51.42
+           },
+           {
+            "x": 35.0,
+            "y": -51.7
+           },
+           {
+            "x": 37.9,
+            "y": -52.1
+           }
+          ],
+          "width_above": 0.22,
+          "width_below": 0.22
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, straight ridge with a slope of about -0.14 over the same x range, crossing line A near x\u224833, and it is clear in every panel."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 32.0,
+        "x_hi": 34.0,
+        "note": "The two lines cross near (33, -51.5), and in this range points cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:47+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The steep ridge might really be two segments with slightly different slopes that meet near the crossing. A zoom around x=31\u201335 showing a kink would favour this, but the ridge looks straight across its whole length."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2267858382934447,
+        "y": 8.34702831109387
+       },
+       {
+        "x": 0.5680215874827468,
+        "y": 6.878534061723509
+       },
+       {
+        "x": 1.033343063649977,
+        "y": 4.940121652554634
+       },
+       {
+        "x": 1.3435573810947972,
+        "y": 3.589106943133902
+       },
+       {
+        "x": 1.7933681413897862,
+        "y": 1.6506945339650263
+       }
+      ],
+      "width_above": 0.29369884987407235,
+      "width_below": 0.29369884987407235
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow, straight ridge running from x\u224827.8 to x\u224837.9 with a slope of about -0.56, and it is clear in every panel."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2267858382934447,
+        "y": 5.8799579721516615
+       },
+       {
+        "x": 0.5680215874827468,
+        "y": 5.527519352302778
+       },
+       {
+        "x": 1.033343063649977,
+        "y": 5.034105284514335
+       },
+       {
+        "x": 1.3435573810947972,
+        "y": 4.7051625726553725
+       },
+       {
+        "x": 1.7933681413897862,
+        "y": 4.235244412856858
+       }
+      ],
+      "width_above": 0.2584549878891837,
+      "width_below": 0.2584549878891837
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a narrow, straight ridge with a slope of about -0.14 over the same x range, crossing line A near x\u224833, and it is clear in every panel."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8782359049275669,
+    "x_hi": 1.1884502223723872,
+    "note": "The two lines cross near (33, -51.5), and in this range points cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "947175f5d5bcb009383e70f637e901c3f9f57955b776dda05898839e2b9d9f65",
+  "b879d6b3c945e6f117dedd18e34768900e82387d9bbf547065cd70f18f973792",
+  "c25dc40d2ff5347d4c4f3b50a0ac1a214c1f60bfb54f52b105d8e5642db3e74a",
+  "5a7bb89090d710c0cd9aa7b1bad1f18aa2d5c5df9393861886e910077d7ddeb5"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 971,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizMN7ARNiApVg7XMTHn"
+ ]
+}

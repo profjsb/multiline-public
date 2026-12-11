@@ -1,0 +1,696 @@
+{
+ "dataset": "sim:lpv_like_r2",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3b4d639434471a7ca7326b538d98fd906e9f0a786841a5d54aeedcd4ea014109",
+ "blind_map": {
+  "sx": 41.38836044835077,
+  "tx": -4.279110417345537,
+  "sy": -1.8162721917769125,
+  "ty": -69.44654147611828
+ },
+ "box_data": [
+  0.3403671514767572,
+  2.988319450950042,
+  9.00194757318963,
+  14.814065406703483
+ ],
+ "box_plot": [
+  9.808127932752896,
+  119.40253215339246,
+  -96.35291652147816,
+  -85.79652852513627
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 6,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 5,
+        "reason": "The faint ridge near (78,-88.4) to (90,-86.6) may just be a sparse upward continuation of L3, or a loose clump. If a fit finds no crest there, it is five lines."
+       },
+       {
+        "n_lines": 7,
+        "reason": "The leftmost band (L1) is wide and may hide a weaker parallel line on its left side. If a fit splits its width, it is seven lines."
+       },
+       {
+        "n_lines": 4,
+        "reason": "L4 and L5 are much sparser in their lower parts. If L4 below y=-92 belongs to the same feature as L3, the count drops, but the lines look separated in panel 0."
+       }
+      ],
+      "lines": [
+       {
+        "label": "L1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 19,
+            "y": -95.0
+           },
+           {
+            "x": 30,
+            "y": -93.3
+           },
+           {
+            "x": 42,
+            "y": -91.2
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 20,
+            "y": -95.9
+           },
+           {
+            "x": 31,
+            "y": -94.2
+           },
+           {
+            "x": 43,
+            "y": -92.1
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a clear, broad, dense band in panel 0. Its top is cut off sharply near y=-91.1. In panel 1 it is blurred but still present about 0.9 lower."
+       },
+       {
+        "label": "L2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 30,
+            "y": -95.0
+           },
+           {
+            "x": 41,
+            "y": -93.2
+           },
+           {
+            "x": 53,
+            "y": -91.2
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 31,
+            "y": -95.9
+           },
+           {
+            "x": 42,
+            "y": -94.1
+           },
+           {
+            "x": 53,
+            "y": -92.1
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest and sharpest ridge in panel 0, and it matches the density maximum in panel 1."
+       },
+       {
+        "label": "L3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 42,
+            "y": -95.0
+           },
+           {
+            "x": 52,
+            "y": -93.3
+           },
+           {
+            "x": 63,
+            "y": -91.2
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 44,
+            "y": -95.8
+           },
+           {
+            "x": 53,
+            "y": -94.2
+           },
+           {
+            "x": 63,
+            "y": -92.1
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a clear dense ridge in panel 0 that is clipped at the top. Panel 1 shows a matching clump near (62,-92.3)."
+       },
+       {
+        "label": "L4",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 55,
+            "y": -94.7
+           },
+           {
+            "x": 64,
+            "y": -93.0
+           },
+           {
+            "x": 76,
+            "y": -91.1
+           },
+           {
+            "x": 88,
+            "y": -89.0
+           },
+           {
+            "x": 100,
+            "y": -87.0
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 68,
+            "y": -93.4
+           },
+           {
+            "x": 88,
+            "y": -89.9
+           },
+           {
+            "x": 100,
+            "y": -87.9
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a long ridge that is well defined from x of about 64 to 100 in panel 0. In panel 1 it is only suggested by a loose band, which is weak and sparse."
+       },
+       {
+        "label": "L5",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 80,
+            "y": -92.8
+           },
+           {
+            "x": 92,
+            "y": -90.4
+           },
+           {
+            "x": 104,
+            "y": -88.2
+           },
+           {
+            "x": 113,
+            "y": -86.7
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 85,
+            "y": -92.6
+           },
+           {
+            "x": 104,
+            "y": -89.1
+           },
+           {
+            "x": 113,
+            "y": -87.6
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sharp, isolated ridge on the right of panel 0. Panel 1 shows a matching sparse ridge near (104,-89) to (112,-88)."
+       },
+       {
+        "label": "L6",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 70,
+            "y": -89.6
+           },
+           {
+            "x": 80,
+            "y": -88.2
+           },
+           {
+            "x": 90,
+            "y": -86.6
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a faint, sparse ridge above and to the left of L4 in panel 0. It may be the upper continuation of L3 and is not visible in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.2
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 40,
+        "x_hi": 66,
+        "note": "The dense lines L1 to L3 end abruptly at y of about -91.1. This looks like a cut, not the real end of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 15,
+        "x_hi": 120,
+        "note": "The data are sharply cut off at the bottom, at y of about -95.2. This is an edge, not a ridge."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 15,
+        "x_hi": 120,
+        "note": "Panel 1 is shifted about 0.9 lower in y than panel 0, so its bottom cut is at about -96.0. Its ridges are blurred and the lower-left lines overlap."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 15,
+        "x_hi": 65,
+        "note": "L1 to L3 are blended in panel 1, so the line assignment there is uncertain."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:54:26+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 6,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 5,
+    "reason": "The faint ridge near (78,-88.4) to (90,-86.6) may just be a sparse upward continuation of L3, or a loose clump. If a fit finds no crest there, it is five lines."
+   },
+   {
+    "n_lines": 7,
+    "reason": "The leftmost band (L1) is wide and may hide a weaker parallel line on its left side. If a fit splits its width, it is seven lines."
+   },
+   {
+    "n_lines": 4,
+    "reason": "L4 and L5 are much sparser in their lower parts. If L4 below y=-92 belongs to the same feature as L3, the count drops, but the lines look separated in panel 0."
+   }
+  ],
+  "lines": [
+   {
+    "label": "L1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5624554866433022,
+        "y": 14.069178969745728
+       },
+       {
+        "x": 0.8282306920594986,
+        "y": 13.133195911866697
+       },
+       {
+        "x": 1.1181672797862583,
+        "y": 11.97698154625143
+       }
+      ],
+      "width_above": 0.44046261547248405,
+      "width_below": 0.4955204424065446
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.5866168689538656,
+        "y": 14.564699412152276
+       },
+       {
+        "x": 0.8523920743700619,
+        "y": 13.628716354273244
+       },
+       {
+        "x": 1.1423286620968216,
+        "y": 12.472501988657969
+       }
+      ],
+      "width_above": 0.44046261547248405,
+      "width_below": 0.4955204424065446
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a clear, broad, dense band in panel 0. Its top is cut off sharply near y=-91.1. In panel 1 it is blurred but still present about 0.9 lower."
+   },
+   {
+    "label": "L2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8282306920594986,
+        "y": 14.069178969745728
+       },
+       {
+        "x": 1.094005897475695,
+        "y": 13.07813808493264
+       },
+       {
+        "x": 1.3839424852024544,
+        "y": 11.97698154625143
+       }
+      ],
+      "width_above": 0.4955204424065446,
+      "width_below": 0.4955204424065446
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8523920743700619,
+        "y": 14.564699412152276
+       },
+       {
+        "x": 1.1181672797862583,
+        "y": 13.57365852733918
+       },
+       {
+        "x": 1.3839424852024544,
+        "y": 12.472501988657969
+       }
+      ],
+      "width_above": 0.4955204424065446,
+      "width_below": 0.4955204424065446
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest and sharpest ridge in panel 0, and it matches the density maximum in panel 1."
+   },
+   {
+    "label": "L3",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1181672797862583,
+        "y": 14.069178969745728
+       },
+       {
+        "x": 1.3597811028918911,
+        "y": 13.133195911866697
+       },
+       {
+        "x": 1.6255563083080875,
+        "y": 11.97698154625143
+       }
+      ],
+      "width_above": 0.4955204424065446,
+      "width_below": 0.4955204424065446
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.166490044407385,
+        "y": 14.50964158521821
+       },
+       {
+        "x": 1.3839424852024544,
+        "y": 13.628716354273244
+       },
+       {
+        "x": 1.6255563083080875,
+        "y": 12.472501988657969
+       }
+      ],
+      "width_above": 0.4955204424065446,
+      "width_below": 0.4955204424065446
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a clear dense ridge in panel 0 that is clipped at the top. Panel 1 shows a matching clump near (62,-92.3)."
+   },
+   {
+    "label": "L4",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.432265249823581,
+        "y": 13.904005488943548
+       },
+       {
+        "x": 1.6497176906186508,
+        "y": 12.968022431064517
+       },
+       {
+        "x": 1.9396542783454105,
+        "y": 11.921923719317364
+       },
+       {
+        "x": 2.22959086607217,
+        "y": 10.765709353702098
+       },
+       {
+        "x": 2.5195274537989296,
+        "y": 9.664552815020887
+       }
+      ],
+      "width_above": 0.4955204424065446,
+      "width_below": 0.330346961604363
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.746363219860904,
+        "y": 13.188253738800762
+       },
+       {
+        "x": 2.22959086607217,
+        "y": 11.261229796108644
+       },
+       {
+        "x": 2.5195274537989296,
+        "y": 10.160073257427435
+       }
+      ],
+      "width_above": 0.4955204424065446,
+      "width_below": 0.330346961604363
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a long ridge that is well defined from x of about 64 to 100 in panel 0. In panel 1 it is only suggested by a loose band, which is weak and sparse."
+   },
+   {
+    "label": "L5",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 2.0362998075876635,
+        "y": 12.857906777196394
+       },
+       {
+        "x": 2.326236395314423,
+        "y": 11.536518930778948
+       },
+       {
+        "x": 2.616172983041183,
+        "y": 10.325246738229614
+       },
+       {
+        "x": 2.833625423836253,
+        "y": 9.499379334218707
+       }
+      ],
+      "width_above": 0.330346961604363,
+      "width_below": 0.4955204424065446
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.1571067191404802,
+        "y": 12.747791123328271
+       },
+       {
+        "x": 2.616172983041183,
+        "y": 10.820767180636155
+       },
+       {
+        "x": 2.833625423836253,
+        "y": 9.994899776625248
+       }
+      ],
+      "width_above": 0.330346961604363,
+      "width_below": 0.4955204424065446
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sharp, isolated ridge on the right of panel 0. Panel 1 shows a matching sparse ridge near (104,-89) to (112,-88)."
+   },
+   {
+    "label": "L6",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.7946859844820306,
+        "y": 11.096056315306457
+       },
+       {
+        "x": 2.0362998075876635,
+        "y": 10.325246738229614
+       },
+       {
+        "x": 2.2779136306932966,
+        "y": 9.444321507284641
+       }
+      ],
+      "width_above": 0.330346961604363,
+      "width_below": 0.2752891346703025
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a faint, sparse ridge above and to the left of L4 in panel 0. It may be the upper continuation of L3 and is not visible in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.2
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.0698445151651317,
+    "x_hi": 1.6980404552397774,
+    "note": "The dense lines L1 to L3 end abruptly at y of about -91.1. This looks like a cut, not the real end of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4658099574010491,
+    "x_hi": 3.0027551000101957,
+    "note": "The data are sharply cut off at the bottom, at y of about -95.2. This is an edge, not a ridge."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.4658099574010491,
+    "x_hi": 3.0027551000101957,
+    "note": "Panel 1 is shifted about 0.9 lower in y than panel 0, so its bottom cut is at about -96.0. Its ridges are blurred and the lower-left lines overlap."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.4658099574010491,
+    "x_hi": 1.6738790729292141,
+    "note": "L1 to L3 are blended in panel 1, so the line assignment there is uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "aeece084afb87acd289727a0ff3be6b42f1da9b60bd04cdeee252e465abf8a85",
+  "26f7e3eb70090caae0969349e239d468cb3f0bd945faf687349781f4ed08ab16",
+  "d3b97d7971b66ccda18b7525752a3950acf558237a039b0451a5d0d04658e7bc",
+  "89376f636f2d4dfa1838a82ad479c02847181696462c22cdf0222a491814dd1c",
+  "23a46596a0e2e6fb07e216b98169fa98d4d73f010a0e9f3387622a6f0071f869",
+  "bb113cf686af97ffd58506213b5bedebeececc9ca711cb622c227457f3b43e61"
+ ],
+ "usage": {
+  "input_tokens": 32741,
+  "output_tokens": 5365,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chj1Po2HeUa5YUb9DQk9v",
+  "req_011Chj1QxzqQDSFdhuEHSWzR",
+  "req_011Chj1Rr6PXEs22CarzaA1N"
+ ]
+}

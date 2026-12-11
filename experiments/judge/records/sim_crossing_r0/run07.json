@@ -1,0 +1,236 @@
+{
+ "dataset": "sim:crossing_r0",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "93bad53732bc1da7663e21b7bf7a613677a95874f9a73ac5e5bfb253d9b32643",
+ "blind_map": {
+  "sx": 22.208559250452083,
+  "tx": 18.424826404498365,
+  "sy": 3.833953157566877,
+  "ty": -88.1825322356735
+ },
+ "box_data": [
+  -0.042297872276610735,
+  1.9951845887604083,
+  -0.16035610515461152,
+  10.02138928733255
+ ],
+ "box_plot": [
+  17.4854516018752,
+  62.735001559572765,
+  -88.79733003136616,
+  -49.760995134298
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge could be two segments that meet at the crossing near x\u224840. If the parts on either side of x\u224840 have clearly different slopes or offsets, they would count as separate lines. To my eye they line up as one straight ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 23.5,
+            "y": -56.4
+           },
+           {
+            "x": 35,
+            "y": -64.6
+           },
+           {
+            "x": 45,
+            "y": -72.2
+           },
+           {
+            "x": 58,
+            "y": -81.8
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge runs straight from (23.5,-56) to (58,-82) and is clear at every bin size."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 23,
+            "y": -66
+           },
+           {
+            "x": 30,
+            "y": -67.1
+           },
+           {
+            "x": 40,
+            "y": -68.8
+           },
+           {
+            "x": 50,
+            "y": -70.5
+           },
+           {
+            "x": 58.5,
+            "y": -71.9
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow, straight ridge with a gentle slope runs from x\u224823 to 58.5 and crosses the steep ridge near x\u224840, keeping a constant slope on both sides of the crossing."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 37,
+        "x_hi": 44,
+        "note": "The two ridges cross near (40,-69), so points here can't be assigned to one ridge or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:02+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge could be two segments that meet at the crossing near x\u224840. If the parts on either side of x\u224840 have clearly different slopes or offsets, they would count as separate lines. To my eye they line up as one straight ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22852331564004197,
+        "y": 8.289754968170634
+       },
+       {
+        "x": 0.7463416878411069,
+        "y": 6.150970360482854
+       },
+       {
+        "x": 1.1966185332333372,
+        "y": 4.168682187503934
+       },
+       {
+        "x": 1.7819784322432368,
+        "y": 1.6647392321621435
+       }
+      ],
+      "width_above": 0.28691013029958035,
+      "width_below": 0.28691013029958035
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge runs straight from (23.5,-56) to (58,-82) and is clear at every bin size."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20600947337043043,
+        "y": 5.785812012828842
+       },
+       {
+        "x": 0.5212032651449917,
+        "y": 5.498901882529263
+       },
+       {
+        "x": 0.971480110537222,
+        "y": 5.05549531752082
+       },
+       {
+        "x": 1.4217569559294525,
+        "y": 4.612088752512377
+       },
+       {
+        "x": 1.8044922745128484,
+        "y": 4.246930404858364
+       }
+      ],
+      "width_above": 0.28691013029958035,
+      "width_below": 0.28691013029958035
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow, straight ridge with a gentle slope runs from x\u224823 to 58.5 and crosses the steep ridge near x\u224840, keeping a constant slope on both sides of the crossing."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8363970569195529,
+    "x_hi": 1.1515908486941142,
+    "note": "The two ridges cross near (40,-69), so points here can't be assigned to one ridge or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "beba425a5354b58c0563c0e5a33bbe2b6b4f6351208a1cdb5ac41932004ff075",
+  "51027c2e1bddacc8cbb26bd168ff50b79871155e4a4ac44d065f8bcb7ba3a01b",
+  "9a0d53432a8ce6eeb65e7fa43ae7b06e4af81a158f1bea531683752132a33391",
+  "17536d691997f0fdccc8a22b6142a654324542bc02f6ea11ef96fe09c4b23f63"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 919,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizJ7C9Y6CXcq8mvJ2Sv"
+ ]
+}

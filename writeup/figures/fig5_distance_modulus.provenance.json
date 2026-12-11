@@ -1,0 +1,10 @@
+{
+  "inputs": {
+    "data/sim_4line_v8a_data.txt": "a15876f7ecaf64ec841b4a859d09c716967f7c53bcc8ab22747b2cca0351e88a",
+    "data/sim_4line_v8a_pars.txt": "5a0a9a2a6ddbc9aa28cb2b8d6db82b30fbbec32360c662a8cc3f0d5fc39f82a3",
+    "data/sim_4line_v8b_data.txt": "1667073cfc56453d53e984e2f616fff71406aa047b365cf6e5f5fed3bc0abe01",
+    "data/sim_4line_v8b_pars.txt": "601b3d5a1d701453a78b5d48704ccabfbf4f386cd104afe5ba0e920108f01cff",
+    "results/joint_v8.nc": "fabd0ae9ff968fe13c4c26a1d50e3620e898f4e054479adcd0b29f13322b9b38"
+  },
+  "output": "562b8c8f9d0d9cbc9fbcf56ae6e448ca8640debb3ea5473662dac9bbbd8b65c3"
+}

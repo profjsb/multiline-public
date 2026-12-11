@@ -1,0 +1,274 @@
+{
+ "dataset": "sim:crossing_r0",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "93bad53732bc1da7663e21b7bf7a613677a95874f9a73ac5e5bfb253d9b32643",
+ "blind_map": {
+  "sx": 16.631103997321883,
+  "tx": -89.04993498872017,
+  "sy": -4.725173707264327,
+  "ty": 33.67269920383043
+ },
+ "box_data": [
+  -0.042297872276610735,
+  1.9951845887604083,
+  -0.16035610515461152,
+  10.02138928733255
+ ],
+ "box_plot": [
+  -89.75339530141792,
+  -55.86781259919192,
+  -13.680105966933723,
+  34.43040965570632
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "Each line could be two separate segments that meet near x=-72 (a bend or a pairing of a different kind) instead of two straight lines crossing. A fit that compares straight lines through the crossing with segments that bend there would tell these apart. Both arms keep the same slope on either side, so straight lines crossing are favoured."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -85.5,
+            "y": -5.3
+           },
+           {
+            "x": -80,
+            "y": 1
+           },
+           {
+            "x": -76,
+            "y": 5.5
+           },
+           {
+            "x": -72,
+            "y": 10.3
+           },
+           {
+            "x": -68,
+            "y": 15
+           },
+           {
+            "x": -64,
+            "y": 20
+           },
+           {
+            "x": -59.3,
+            "y": 26
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense ridge with a slope of about 1.17 runs continuously from (-85.5,-5) to (-59,26) and passes through the crossing."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -85.5,
+            "y": 6.3
+           },
+           {
+            "x": -80,
+            "y": 7.8
+           },
+           {
+            "x": -72,
+            "y": 10.1
+           },
+           {
+            "x": -64,
+            "y": 12.3
+           },
+           {
+            "x": -59.2,
+            "y": 13.6
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear ridge with a slope of about 0.27 runs from x=-85.5 to x=-59 and crosses the steep ridge near (-72,10)."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -75,
+        "x_hi": -69,
+        "note": "The two lines cross here, so their points cannot be told apart."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -86,
+        "x_hi": -85,
+        "note": "Both lines stop sharply at about x=-85.5 and x=-59, which looks like where the data were cut off, not where the ridges naturally fade."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "Each line could be two separate segments that meet near x=-72 (a bend or a pairing of a different kind) instead of two straight lines crossing. A fit that compares straight lines through the crossing with segments that bend there would tell these apart. Both arms keep the same slope on either side, so straight lines crossing are favoured."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2134515537448275,
+        "y": 8.247887086968905
+       },
+       {
+        "x": 0.5441572002783149,
+        "y": 6.914602769756485
+       },
+       {
+        "x": 0.7846703977572148,
+        "y": 5.96225682889047
+       },
+       {
+        "x": 1.0251835952361148,
+        "y": 4.946421158633388
+       },
+       {
+        "x": 1.2656967927150147,
+        "y": 3.9517487315066617
+       },
+       {
+        "x": 1.5062099901939145,
+        "y": 2.8935865749888676
+       },
+       {
+        "x": 1.7888129972316222,
+        "y": 1.6237919871675146
+       }
+      ],
+      "width_above": 0.27512216069462647,
+      "width_below": 0.27512216069462647
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense ridge with a slope of about 1.17 runs continuously from (-85.5,-5) to (-59,26) and passes through the crossing."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2134515537448275,
+        "y": 5.792950883847623
+       },
+       {
+        "x": 0.5441572002783149,
+        "y": 5.475502236892285
+       },
+       {
+        "x": 1.0251835952361148,
+        "y": 4.988747644894099
+       },
+       {
+        "x": 1.5062099901939145,
+        "y": 4.52315629602627
+       },
+       {
+        "x": 1.7948258271685944,
+        "y": 4.248034135331643
+       }
+      ],
+      "width_above": 0.27512216069462647,
+      "width_below": 0.27512216069462647
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear ridge with a slope of about 0.27 runs from x=-85.5 to x=-59 and crosses the steep ridge near (-72,10)."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8447986971269398,
+    "x_hi": 1.2055684933452897,
+    "note": "The two lines cross here, so their points cannot be told apart."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.183387404059965,
+    "x_hi": 0.24351570342968998,
+    "note": "Both lines stop sharply at about x=-85.5 and x=-59, which looks like where the data were cut off, not where the ridges naturally fade."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2397289d8f58f96a70bebc468e6c4698edb9e76360d2701e60a4aeff106fe409",
+  "efc724cce18caec8f64a8762fe4fbde06aa264b9ab3c5ea566902fd177fd86e6",
+  "b3ff02bd77a308e6e8c648ec349fe50ef4241ddf51f9aa013e621bd6d295b251",
+  "9cbb5de5a00a40e46674381930a77fc41bd8a878cfee725193a2867ebdcaaf3a"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1124,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizHswBANNcW5QCyRo9X"
+ ]
+}

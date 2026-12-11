@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:parallel_5sigma_r2",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5830d23099e0c72cfda0f33ffa33e5665ee3a4c4ce2f6c522b3dfee557c11d76",
+ "blind_map": {
+  "sx": 0.9909403050046623,
+  "tx": 72.04283438448638,
+  "sy": -2.5217824244985403,
+  "ty": 56.90967815057071
+ },
+ "box_data": [
+  -0.022937652927303778,
+  2.05891437958866,
+  -0.10141090564415267,
+  10.256052962821526
+ ],
+ "box_plot": [
+  72.02010453969851,
+  74.08309562777445,
+  31.046144044201206,
+  57.16541439007662
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two ridges could be the edges of one broad band, but there is a clear empty gap between the crests along the whole x range, so this is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Each ridge looks slightly wavy, and a second weak sub-ridge could be hiding inside one of them. A finer zoom showing two separate crests within one ridge would support this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.25,
+            "y": 38.0
+           },
+           {
+            "x": 72.5,
+            "y": 40.0
+           },
+           {
+            "x": 73.0,
+            "y": 44.1
+           },
+           {
+            "x": 73.5,
+            "y": 48.3
+           },
+           {
+            "x": 73.81,
+            "y": 51.0
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 1.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a dense, narrow, straight ridge from x=72.25 to 73.8, it shows at every bin size, and an empty gap separates it from the lower ridge."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.25,
+            "y": 35.6
+           },
+           {
+            "x": 72.5,
+            "y": 37.8
+           },
+           {
+            "x": 73.0,
+            "y": 42.0
+           },
+           {
+            "x": 73.5,
+            "y": 46.2
+           },
+           {
+            "x": 73.81,
+            "y": 48.7
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge runs parallel to the upper one, about 2.2 lower in y, and is equally dense and narrow along the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 72.2,
+        "x_hi": 72.27,
+        "note": "Both ridges stop sharply at x\u224872.23, which looks like a cutoff in the data, not the ridges fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 73.78,
+        "x_hi": 73.83,
+        "note": "Both ridges stop sharply at x\u224873.82. Near this end the lower ridge levels off slightly around y\u224848."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:34+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two ridges could be the edges of one broad band, but there is a clear empty gap between the crests along the whole x range, so this is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Each ridge looks slightly wavy, and a second weak sub-ridge could be hiding inside one of them. A finer zoom showing two separate crests within one ridge would support this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2090596320155149,
+        "y": 7.498536736106774
+       },
+       {
+        "x": 0.4613452628828795,
+        "y": 6.7054469038633355
+       },
+       {
+        "x": 0.9659165246176089,
+        "y": 5.079612747764285
+       },
+       {
+        "x": 1.4704877863523382,
+        "y": 3.414124100053065
+       },
+       {
+        "x": 1.7833219686278727,
+        "y": 2.3434528265244214
+       }
+      ],
+      "width_above": 0.43619940773389143,
+      "width_below": 0.3568904245095475
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a dense, narrow, straight ridge from x=72.25 to 73.8, it shows at every bin size, and an empty gap separates it from the lower ridge."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2090596320155149,
+        "y": 8.4502445347989
+       },
+       {
+        "x": 0.4613452628828795,
+        "y": 7.57784571933112
+       },
+       {
+        "x": 0.9659165246176089,
+        "y": 5.912357071619897
+       },
+       {
+        "x": 1.4704877863523382,
+        "y": 4.246868423908674
+       },
+       {
+        "x": 1.7833219686278727,
+        "y": 3.255506133604375
+       }
+      ],
+      "width_above": 0.3568904245095475,
+      "width_below": 0.43619940773389143
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge runs parallel to the upper one, about 2.2 lower in y, and is equally dense and narrow along the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1586025058420448,
+    "x_hi": 0.22924248248490003,
+    "note": "Both ridges stop sharply at x\u224872.23, which looks like a cutoff in the data, not the ridges fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7530476929237877,
+    "x_hi": 1.8035048190972578,
+    "note": "Both ridges stop sharply at x\u224873.82. Near this end the lower ridge levels off slightly around y\u224848."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c756f3612f9dd506e9df9a1a842154e187068e44fc3b46be1cd01f438fb09aae",
+  "e668d4d790e6546952e71d1d12ca63891965ac7c6f5a7a058537ea2b55c371e6",
+  "81eb117847e8e74fd357c96ab16c10a867b62a3abfba7efd67a6c331e9b1585d",
+  "ba49198ee09948cbb423c2d3f4a2b9e8eb08da21f9a563d3262c654dc359ed17"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1246,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizVH9yip16WuDKjFmJA"
+ ]
+}

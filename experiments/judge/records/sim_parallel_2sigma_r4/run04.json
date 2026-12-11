@@ -1,0 +1,200 @@
+{
+ "dataset": "sim:parallel_2sigma_r4",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "03a7b218d019fc244497f4fc1e2e96a504da27ff35c45c25057b5733be6c6b26",
+ "blind_map": {
+  "sx": 40.15432125825595,
+  "tx": 51.10019408630066,
+  "sy": 14.032915575366,
+  "ty": 97.61309774468923
+ },
+ "box_data": [
+  -0.03862571220323764,
+  2.05299687085023,
+  -0.1379751644484279,
+  10.274094490372768
+ ],
+ "box_plot": [
+  49.54920482966292,
+  133.536889980615,
+  95.6769039104872,
+  241.78859834142327
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly wide (about \u00b17 in y), so it could be two close parallel ridges. The zoom shows no gap or second crest across its width, so this is unlikely."
+       },
+       {
+        "n_lines": 0,
+        "reason": "Only if the band were judged a broad elongated cloud. But it is about 10 times longer than it is wide and has a clear crest, so it counts as a line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 205
+           },
+           {
+            "x": 76,
+            "y": 187
+           },
+           {
+            "x": 88,
+            "y": 174
+           },
+           {
+            "x": 100,
+            "y": 161.5
+           },
+           {
+            "x": 123,
+            "y": 135.5
+           }
+          ],
+          "width_above": 7,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, straight band with a slope of about -1.1 runs from x\u224860 to x\u2248123 and shows the same single crest in all binnings and in the zoom."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 59,
+        "x_hi": 61,
+        "note": "The ridge starts abruptly at x\u224860, which looks like a cutoff edge in the data rather than a gradual fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 122,
+        "x_hi": 124,
+        "note": "The ridge ends abruptly at x\u2248123.5, which also looks like a cutoff edge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:12+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly wide (about \u00b17 in y), so it could be two close parallel ridges. The zoom shows no gap or second crest across its width, so this is unlikely."
+   },
+   {
+    "n_lines": 0,
+    "reason": "Only if the band were judged a broad elongated cloud. But it is about 10 times longer than it is wide and has a clear crest, so it counts as a line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22164005354391317,
+        "y": 7.652501126980518
+       },
+       {
+        "x": 0.620102771842515,
+        "y": 6.369802609817199
+       },
+       {
+        "x": 0.9189498105664664,
+        "y": 5.443409236310359
+       },
+       {
+        "x": 1.2177968492904179,
+        "y": 4.552646377169165
+       },
+       {
+        "x": 1.790587006844658,
+        "y": 2.699859630155484
+       }
+      ],
+      "width_above": 0.4988272011190682,
+      "width_below": 0.4988272011190682
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, straight band with a slope of about -1.1 runs from x\u224860 to x\u2248123 and shows the same single crest in all binnings and in the zoom."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19673613365025056,
+    "x_hi": 0.24654397343757578,
+    "note": "The ridge starts abruptly at x\u224860, which looks like a cutoff edge in the data rather than a gradual fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7656830869509954,
+    "x_hi": 1.8154909267383206,
+    "note": "The ridge ends abruptly at x\u2248123.5, which also looks like a cutoff edge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "187acb675d306a2f7e88ea190ff4f3454a0fed96e8ce0f78350358639b364d48",
+  "bca275ebac724e98c57912e51db7973115eef1927682ef59fb624368bf99ceb3",
+  "fc78e7c59129fcb9a9a2816900a25929e71c42f9b1f580097bd9f4c0a498a307",
+  "746bc95307d784ab9b5406382b4bf868dc329c5964044ccc58118a3bac8ee952",
+  "d5f93a87aeaf7951868c43da85649bdaf62ddd87d2019876d4d57f7b9134acf8"
+ ],
+ "usage": {
+  "input_tokens": 12447,
+  "output_tokens": 901,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chizgv4Js4yFGfAUMHiS2",
+  "req_011ChizhEFSebURfqwnAF7u7"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r1",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "021e482a44efb03e139f00bdca38b0a0f13b24347e900dfa9e29979b6c2fb81f",
+ "blind_map": {
+  "sx": 40.643906458626155,
+  "tx": -61.95706208791618,
+  "sy": 0.31987772296390715,
+  "ty": 92.49909879948143
+ },
+ "box_data": [
+  -0.05968824867662123,
+  2.0597477635236285,
+  -0.28084691292492375,
+  10.297368272855213
+ ],
+ "box_plot": [
+  -64.38302568380799,
+  21.759133341102604,
+  92.40926212847356,
+  95.79299751512313
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge too weak to see at these bin sizes could be hidden in the uniform field. The only hint is a slight excess near y\u224893.2 in the coarse binning, which looks like noise. A fit that finds a significant narrow excess would support one line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -62,
+        "x_hi": 19,
+        "note": "The points look uniformly scattered over the whole plotted rectangle, with no ridge at any bin size. The sharp edges at the borders are where the data are cut off, not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:50+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge too weak to see at these bin sizes could be hidden in the uniform field. The only hint is a slight excess near y\u224893.2 in the coarse binning, which looks like noise. A fit that finds a significant narrow excess would support one line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.001056441563448904,
+    "x_hi": 1.9918622283595493,
+    "note": "The points look uniformly scattered over the whole plotted rectangle, with no ridge at any bin size. The sharp edges at the borders are where the data are cut off, not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "87f773a301f225e73e755724f799947b8c18c7983b3a586263340442bd0a6422",
+  "3ff428479633ae619494a5cd07798149a8ab0ba622dc1a40e7537a7f9f04cc65",
+  "d74184d87ed10bd2d8cdc682fa97ef19cc1b65d2d895a56442ae09c4a6857e37",
+  "506d4aa548af528160d650b66f0d5862890e428e0385cc43297968803c5dbd8b"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 245,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyyWM9R7Uw7JTSKJNJo"
+ ]
+}

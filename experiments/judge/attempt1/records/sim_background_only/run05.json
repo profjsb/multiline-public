@@ -1,0 +1,116 @@
+{
+ "dataset": "sim:background_only",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "72a05a95072b9ee849dcbd75b1ce5847af8d7da4b45943fa5c10f0a0605db189",
+ "blind_map": {
+  "sx": 14.311600220195453,
+  "tx": -83.45541356224481,
+  "sy": 2.6666223947251426,
+  "ty": 91.70677631423551
+ },
+ "box_data": [
+  -0.0589037919756401,
+  2.059749108100918,
+  -0.2977255114536527,
+  10.299026716857385
+ ],
+ "box_plot": [
+  -84.29842108445374,
+  -53.97710777320033,
+  90.9128547979122,
+  119.17039160127997
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A slightly denser patch near x=-76 to -72, y=102 to 108 in the 40-cell map could be a faint, short ridge. It would count as a line only if a narrow, consistent crest held up across the binnings, and it does not."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -84,
+        "x_hi": -55,
+        "note": "The points look uniformly scattered over the whole box. No narrow ridge appears in any of the binnings, and the darker cells look like Poisson fluctuations."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [],
+    "comment": "No lines proposed. In every binning and in the scatter of individual points the data look like uniform background over the whole field (x about -83 to -55, y about 92 to 118). There is no elongated concentration that could be called a ridge, so no ridge has been missed."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:30:37+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A slightly denser patch near x=-76 to -72, y=102 to 108 in the 40-cell map could be a faint, short ridge. It would count as a line only if a narrow, consistent crest held up across the binnings, and it does not."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.03805209965177103,
+    "x_hi": 1.9882761623043854,
+    "note": "The points look uniformly scattered over the whole box. No narrow ridge appears in any of the binnings, and the darker cells look like Poisson fluctuations."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "89e7372292eb72b481a7ddcd13feeb9b3a497508f464e4ba769d6d825f242611",
+  "efc79ee73923564a91bd2b8338c108c8cd5d6f2f4582544d3661b8b45d1affbb",
+  "0e64e16d74053f169e7019ceae63faa5d0c7b5abf6e0dc0b992cc3d8d9cf7c0b",
+  "0015da90fc95b1a0a4e251d2389bb2b8bf6960ab082798461923da9508b7f186",
+  "89e7372292eb72b481a7ddcd13feeb9b3a497508f464e4ba769d6d825f242611",
+  "efc79ee73923564a91bd2b8338c108c8cd5d6f2f4582544d3661b8b45d1affbb",
+  "0e64e16d74053f169e7019ceae63faa5d0c7b5abf6e0dc0b992cc3d8d9cf7c0b",
+  "0015da90fc95b1a0a4e251d2389bb2b8bf6960ab082798461923da9508b7f186"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 427,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1C8cvDA4CzeR3PhjaZ",
+  "req_011Chh1CbRxfGXjabTcYzL2T"
+ ]
+}

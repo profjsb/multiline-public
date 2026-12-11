@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r3",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a16e141fd752f7f717b9dbac25ef384b645fb98d21c8546b9c135db69982dd11",
+ "blind_map": {
+  "sx": 36.288029285719446,
+  "tx": -87.33059906895339,
+  "sy": 0.699159576528691,
+  "ty": 81.96398163955016
+ },
+ "box_data": [
+  -0.0577215738980746,
+  2.058888082820036,
+  -0.29808667568373687,
+  10.299104097073386
+ ],
+ "box_plot": [
+  -89.42520123298453,
+  -12.617608023561147,
+  81.75557148561028,
+  89.16469889868489
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint narrow ridge hidden in the uniform scatter would show up as a consistent row of darker cells across x at all three bin sizes; none is visible, so this is unlikely."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -88,
+        "x_hi": -16,
+        "note": "The points look uniformly random over the whole box (x about -87 to -16, y about 82 to 89), with no ridge, cloud or density gradient at any bin size. The sharp edges are only the limits of the sampled area."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:13+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint narrow ridge hidden in the uniform scatter would show up as a consistent row of darker cells across x at all three bin sizes; none is visible, so this is unlikely."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.01844688025838983,
+    "x_hi": 1.9656785026081416,
+    "note": "The points look uniformly random over the whole box (x about -87 to -16, y about 82 to 89), with no ridge, cloud or density gradient at any bin size. The sharp edges are only the limits of the sampled area."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2c45e2706e96e3cc83337eacfb7caf1511def705ff8faa573ac8e208f1f51c9b",
+  "78377a6371ef2d7c3b5257ca40c38773f009cdffceb0b2cb2466a4335d06f549",
+  "ba9e439de9afaffe12824d66b249c7c0a2e27ac0d09233e2d697a9976c1ce022",
+  "4eff1119e522c0a2870ab6b8b559e98a2a0d3355e4162eb57543cc46482a7565"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 236,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1CHG8tcb6gdCWDzau"
+ ]
+}

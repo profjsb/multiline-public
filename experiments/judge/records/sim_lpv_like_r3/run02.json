@@ -1,0 +1,735 @@
+{
+ "dataset": "sim:lpv_like_r3",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b263018534a50f0d5e524bc73671fc2edd3a3f2cfe0755ebefce2f4d91b48e81",
+ "blind_map": {
+  "sx": 30.22777020396941,
+  "tx": -55.05218330504287,
+  "sy": -11.500038949353199,
+  "ty": 75.25634504840957
+ },
+ "box_data": [
+  0.3188457819182863,
+  3.0054875525914846,
+  8.854186947822527,
+  14.815641057330666
+ ],
+ "box_plot": [
+  -45.414186278711966,
+  35.79700378558295,
+  -95.1241041705295,
+  -26.567149716404202
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The lowest ridge (D) and the upper ridge running from (2,-63) to (21,-36) may be two lines rather than one. If they are separate, D stops near y=-62 and the upper ridge counts as a sixth line. Fitting slope and intercept separately on each side of y=-62 would show which is right. If C's faint upper part turns out to be background, the count stays the same."
+       },
+       {
+        "n_lines": 6,
+        "reason": "B may have its own faint upper extension near (-4,-50) to (7,-35). If that turns out to be a separate line, or if the upper part of D is split from D, the count becomes 6."
+       },
+       {
+        "n_lines": 7,
+        "reason": "A, B and C may each continue faintly above y=-60. Counted separately, these upper parts would give more lines. That only applies if they are not straight continuations of the dense lower parts."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -39,
+            "y": -87
+           },
+           {
+            "x": -33,
+            "y": -80
+           },
+           {
+            "x": -27,
+            "y": -72
+           },
+           {
+            "x": -21,
+            "y": -63
+           }
+          ],
+          "width_above": 4,
+          "width_below": 5.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -41,
+            "y": -93
+           },
+           {
+            "x": -33,
+            "y": -85
+           },
+           {
+            "x": -21,
+            "y": -70
+           }
+          ],
+          "width_above": 4,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a clear upper-left ridge with a dense clump at y\u2248-64. In panel 1 it is smeared and sits about 6\u20137 units lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -29.5,
+            "y": -87
+           },
+           {
+            "x": -24.5,
+            "y": -80
+           },
+           {
+            "x": -19,
+            "y": -72
+           },
+           {
+            "x": -13.5,
+            "y": -63
+           }
+          ],
+          "width_above": 5.5,
+          "width_below": 5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -31,
+            "y": -93
+           },
+           {
+            "x": -24,
+            "y": -84
+           },
+           {
+            "x": -14,
+            "y": -69
+           }
+          ],
+          "width_above": 5,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge in panel 0 and is well separated from its neighbours. In panel 1 it shows as the dark clump near (-14,-70) with a tail running down and to the left."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -21,
+            "y": -86
+           },
+           {
+            "x": -16,
+            "y": -78
+           },
+           {
+            "x": -11,
+            "y": -72
+           },
+           {
+            "x": -6,
+            "y": -63
+           },
+           {
+            "x": 2,
+            "y": -52
+           },
+           {
+            "x": 12,
+            "y": -38
+           }
+          ],
+          "width_above": 5,
+          "width_below": 5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -20,
+            "y": -88
+           },
+           {
+            "x": -15,
+            "y": -80
+           },
+           {
+            "x": -7,
+            "y": -71
+           }
+          ],
+          "width_above": 5,
+          "width_below": 5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "Below y=-62 the ridge is clear, with a clump near (-6,-64). Above that, only a faint band continues it to about (12,-38). In panel 1 the ridge is mostly blended."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -12,
+            "y": -84
+           },
+           {
+            "x": -5,
+            "y": -74
+           },
+           {
+            "x": 2,
+            "y": -63
+           },
+           {
+            "x": 10.5,
+            "y": -52
+           },
+           {
+            "x": 16,
+            "y": -44
+           },
+           {
+            "x": 21,
+            "y": -36
+           }
+          ],
+          "width_above": 5,
+          "width_below": 6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -6,
+            "y": -80
+           },
+           {
+            "x": 1,
+            "y": -72
+           },
+           {
+            "x": 10,
+            "y": -59
+           },
+           {
+            "x": 20,
+            "y": -43
+           }
+          ],
+          "width_above": 5,
+          "width_below": 6
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "There is a moderate clump near (1,-65), and a well-defined ridge carries on along the same slope up to (21,-36). In panel 1 the ridge is diffuse."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6,
+            "y": -71
+           },
+           {
+            "x": 10,
+            "y": -65
+           },
+           {
+            "x": 16,
+            "y": -56
+           },
+           {
+            "x": 20.5,
+            "y": -48
+           },
+           {
+            "x": 25,
+            "y": -42
+           },
+           {
+            "x": 30,
+            "y": -35
+           }
+          ],
+          "width_above": 6,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 10,
+            "y": -68
+           },
+           {
+            "x": 16,
+            "y": -61
+           },
+           {
+            "x": 20,
+            "y": -55
+           },
+           {
+            "x": 25,
+            "y": -47
+           },
+           {
+            "x": 29,
+            "y": -41
+           }
+          ],
+          "width_above": 5,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost ridge and is clearly visible above y=-66 in both panels. In panel 1 it sits about 5\u20136 units lower."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -45,
+        "x_hi": 35,
+        "note": "Data are cut off sharply at y=-88 in panel 0. This is an edge of the data, not a ridge end."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -45,
+        "x_hi": 35,
+        "note": "Panel 1 sits about 6\u20137 units lower than panel 0 and has fewer, more smeared points. Its lower-left ridges A, B and C mostly blend together."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -35,
+        "x_hi": -5,
+        "note": "Ridges A, B and C overlap heavily here, so it is hard to tell which ridge a point belongs to."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -25,
+        "x_hi": 5,
+        "note": "Each lower ridge has a dense clump between y=-68 and y=-60. Above it the ridge is much fainter."
+       }
+      ]
+     },
+     "zooms": 4
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:56:16+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The lowest ridge (D) and the upper ridge running from (2,-63) to (21,-36) may be two lines rather than one. If they are separate, D stops near y=-62 and the upper ridge counts as a sixth line. Fitting slope and intercept separately on each side of y=-62 would show which is right. If C's faint upper part turns out to be background, the count stays the same."
+   },
+   {
+    "n_lines": 6,
+    "reason": "B may have its own faint upper extension near (-4,-50) to (7,-35). If that turns out to be a separate line, or if the upper part of D is split from D, the count becomes 6."
+   },
+   {
+    "n_lines": 7,
+    "reason": "A, B and C may each continue faintly above y=-60. Counted separately, these upper parts would give more lines. That only applies if they are not straight continuations of the dense lower parts."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.531040933443875,
+        "y": 14.109199609061795
+       },
+       {
+        "x": 0.7295339072726922,
+        "y": 13.500506018472374
+       },
+       {
+        "x": 0.9280268811015093,
+        "y": 12.804856200655891
+       },
+       {
+        "x": 1.1265198549303266,
+        "y": 12.02225015561235
+       }
+      ],
+      "width_above": 0.4782592497488314,
+      "width_below": 0.347824908908241
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.46487660883426923,
+        "y": 14.630936972424157
+       },
+       {
+        "x": 0.7295339072726922,
+        "y": 13.935287154607675
+       },
+       {
+        "x": 1.1265198549303266,
+        "y": 12.63094374620177
+       }
+      ],
+      "width_above": 0.4347811361353013,
+      "width_below": 0.347824908908241
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a clear upper-left ridge with a dense clump at y\u2248-64. In panel 1 it is smeared and sits about 6\u20137 units lower."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8453214753395022,
+        "y": 14.109199609061795
+       },
+       {
+        "x": 1.0107322868635165,
+        "y": 13.500506018472374
+       },
+       {
+        "x": 1.1926841795399323,
+        "y": 12.804856200655891
+       },
+       {
+        "x": 1.374636072216348,
+        "y": 12.02225015561235
+       }
+      ],
+      "width_above": 0.4347811361353013,
+      "width_below": 0.4782592497488314
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.7956982318822979,
+        "y": 14.630936972424157
+       },
+       {
+        "x": 1.0272733680159178,
+        "y": 13.848330927380614
+       },
+       {
+        "x": 1.3580949910639466,
+        "y": 12.543987518974712
+       }
+      ],
+      "width_above": 0.4347811361353013,
+      "width_below": 0.4347811361353013
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge in panel 0 and is well separated from its neighbours. In panel 1 it shows as the dark clump near (-14,-70) with a tail running down and to the left."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1265198549303266,
+        "y": 14.022243381834736
+       },
+       {
+        "x": 1.2919306664543408,
+        "y": 13.326593564018253
+       },
+       {
+        "x": 1.4573414779783551,
+        "y": 12.804856200655891
+       },
+       {
+        "x": 1.6227522895023696,
+        "y": 12.02225015561235
+       },
+       {
+        "x": 1.8874095879407924,
+        "y": 11.065731656114686
+       },
+       {
+        "x": 2.218231210988821,
+        "y": 9.848344474935843
+       }
+      ],
+      "width_above": 0.4347811361353013,
+      "width_below": 0.4347811361353013
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.1596020172351293,
+        "y": 14.196155836288856
+       },
+       {
+        "x": 1.3250128287591438,
+        "y": 13.500506018472374
+       },
+       {
+        "x": 1.5896701271975666,
+        "y": 12.717899973428832
+       }
+      ],
+      "width_above": 0.4347811361353013,
+      "width_below": 0.4347811361353013
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "Below y=-62 the ridge is clear, with a clump near (-6,-64). Above that, only a faint band continues it to about (12,-38). In panel 1 the ridge is mostly blended."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4242593156735524,
+        "y": 13.848330927380614
+       },
+       {
+        "x": 1.6558344518071724,
+        "y": 12.978768655110011
+       },
+       {
+        "x": 1.8874095879407924,
+        "y": 12.02225015561235
+       },
+       {
+        "x": 2.1686079675316163,
+        "y": 11.065731656114686
+       },
+       {
+        "x": 2.3505598602080324,
+        "y": 10.370081838298205
+       },
+       {
+        "x": 2.5159706717320467,
+        "y": 9.674432020481722
+       }
+      ],
+      "width_above": 0.5217373633623615,
+      "width_below": 0.4347811361353013
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.6227522895023696,
+        "y": 13.500506018472374
+       },
+       {
+        "x": 1.8543274256359896,
+        "y": 12.804856200655891
+       },
+       {
+        "x": 2.152066886379215,
+        "y": 11.674425246704109
+       },
+       {
+        "x": 2.482888509427244,
+        "y": 10.283125611071144
+       }
+      ],
+      "width_above": 0.5217373633623615,
+      "width_below": 0.4347811361353013
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "There is a moderate clump near (1,-65), and a well-defined ridge carries on along the same slope up to (21,-36). In panel 1 the ridge is diffuse."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 2.019738237160004,
+        "y": 12.717899973428832
+       },
+       {
+        "x": 2.152066886379215,
+        "y": 12.19616261006647
+       },
+       {
+        "x": 2.3505598602080324,
+        "y": 11.413556565022928
+       },
+       {
+        "x": 2.4994295905796453,
+        "y": 10.717906747206445
+       },
+       {
+        "x": 2.648299320951258,
+        "y": 10.196169383844085
+       },
+       {
+        "x": 2.8137101324752725,
+        "y": 9.587475793254661
+       }
+      ],
+      "width_above": 0.347824908908241,
+      "width_below": 0.5217373633623615
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.152066886379215,
+        "y": 12.45703129174765
+       },
+       {
+        "x": 2.3505598602080324,
+        "y": 11.84833770115823
+       },
+       {
+        "x": 2.482888509427244,
+        "y": 11.326600337795867
+       },
+       {
+        "x": 2.648299320951258,
+        "y": 10.630950519979386
+       },
+       {
+        "x": 2.7806279701704697,
+        "y": 10.109213156617024
+       }
+      ],
+      "width_above": 0.347824908908241,
+      "width_below": 0.4347811361353013
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the rightmost ridge and is clearly visible above y=-66 in both panels. In panel 1 it sits about 5\u20136 units lower."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.15
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.3325479596150578,
+    "x_hi": 2.9791209439992867,
+    "note": "Data are cut off sharply at y=-88 in panel 0. This is an edge of the data, not a ridge end."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.3325479596150578,
+    "x_hi": 2.9791209439992867,
+    "note": "Panel 1 sits about 6\u20137 units lower than panel 0 and has fewer, more smeared points. Its lower-left ridges A, B and C mostly blend together."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.6633695826630864,
+    "x_hi": 1.6558344518071724,
+    "note": "Ridges A, B and C overlap heavily here, so it is hard to tell which ridge a point belongs to."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.9941912057111151,
+    "x_hi": 1.9866560748552011,
+    "note": "Each lower ridge has a dense clump between y=-68 and y=-60. Above it the ridge is much fainter."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e9c8b00691e29c3dea9a3cec66c05da70a00952cfd160e7774872b4d9cbd2320",
+  "85d5ce5658f0a8c672a70afe62fabd40d43f6e5a157f4f01ca4c8937f5016973",
+  "705f3e46cc342e68907e7aaa6b17a9195fb0f03439a6c9e18c13951806eb5c36",
+  "81f50da90f514df3cd5a1a36dfbb29a9c4a03ff1f8d7e570b220598eb4ac1a44",
+  "e1b7cca90554850fa74168840218e43ebe9797bfc812f3a72f3918e2dc5cf681",
+  "5626b9cafc77fa602d75061cfe137f1debcbb80b57795baf58ce6f1158ceb830",
+  "46ba3e8c863cc0730b8faca7b396539d034bc6bd6f296f583a5d1f39355a0263",
+  "c520fa4a557780ede4baaf86770e8a3623929c9560e93a3e75caec746e3ec676"
+ ],
+ "usage": {
+  "input_tokens": 52812,
+  "output_tokens": 7047,
+  "requests": 4
+ },
+ "request_ids": [
+  "req_011Chj1Xv79dYh3KsfdVnugw",
+  "req_011Chj1YotczxzcW8gZFjHJg",
+  "req_011Chj1a5bTygQwfJ74KxPX5",
+  "req_011Chj1bEm9fg2R4iqjUrc1L"
+ ]
+}

@@ -1,0 +1,415 @@
+{
+ "dataset": "sim:cepheid_like",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "d20baf0fec4e9d0071d8884ad50aef9ea7adc7f1ff3ab96504cec3c178657831",
+ "blind_map": {
+  "sx": 37.22773295707611,
+  "tx": -81.67293976451383,
+  "sy": -9.53965378084946,
+  "ty": 248.4005089617276
+ },
+ "box_data": [
+  -0.4587560887948855,
+  1.6551291556613696,
+  9.513505392683244,
+  18.160158655180343
+ ],
+ "box_plot": [
+  -98.75138893060252,
+  -20.056233548081508,
+  75.15888278601042,
+  157.64496127328516
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Panel 1 alone could pass for one broad band, but at x=-80 to -60 it has two crests about 5 apart in y, and panel 0 clearly shows two separate ridges, so a single line is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Only if the lower ridge to the right of x=-57 is a separate line from its left part rather than one continuous ridge. The crest keeps the same slope and offset across x=-57, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -91,
+            "y": 92.8
+           },
+           {
+            "x": -80,
+            "y": 103.3
+           },
+           {
+            "x": -70,
+            "y": 111.8
+           },
+           {
+            "x": -60,
+            "y": 120.5
+           },
+           {
+            "x": -57,
+            "y": 122.8
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 2.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -91,
+            "y": 88.5
+           },
+           {
+            "x": -80,
+            "y": 98.5
+           },
+           {
+            "x": -70,
+            "y": 106.8
+           },
+           {
+            "x": -60,
+            "y": 115.5
+           },
+           {
+            "x": -57,
+            "y": 118
+           }
+          ],
+          "width_above": 3,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow ridge running from x=-91 to about x=-57. In panel 0 it is clearly separate from the lower ridge across x=-80 to -57. In panel 1 it is broader but has its own crest, about 4.5 lower in y."
+       },
+       {
+        "label": "B_lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -80.5,
+            "y": 97.3
+           },
+           {
+            "x": -70,
+            "y": 106.5
+           },
+           {
+            "x": -60,
+            "y": 115
+           },
+           {
+            "x": -48,
+            "y": 125
+           },
+           {
+            "x": -33,
+            "y": 136.5
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 1.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -80,
+            "y": 92.8
+           },
+           {
+            "x": -70,
+            "y": 101.7
+           },
+           {
+            "x": -60,
+            "y": 110.2
+           },
+           {
+            "x": -48,
+            "y": 120.3
+           },
+           {
+            "x": -33,
+            "y": 132
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A parallel ridge that starts sharply at x\u2248-80 and continues alone to about x=-33. It sits about 5 below line A where they overlap and appears in both panels, with panel 1 about 4.5 lower in y."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -81,
+        "x_hi": -79,
+        "note": "The lower ridge starts abruptly here. To the left of this point only the upper ridge exists."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -59,
+        "x_hi": -55,
+        "note": "The upper ridge fades out here. To the right only the lower ridge continues."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -80,
+        "x_hi": -57,
+        "note": "In panel 1 the two ridges are broad and partly blend into one band, so assigning points to one line or the other is uncertain here."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_upper",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_lower",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Both panels show two parallel diagonal ridges. In panel 0 they are narrow and clearly separated: the upper runs from about (-90,92) to (-56,123), the lower from about (-80,97) to (-33,137). In panel 1 they are broader, run closer together and partly merge, but the proposed crests still follow the two density bands. The dashed widths reach roughly the midpoint of the gap between the ridges, or the fade-out on the outer sides. No further ridges are visible; the remaining points are sparse background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:10:30+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Panel 1 alone could pass for one broad band, but at x=-80 to -60 it has two crests about 5 apart in y, and panel 0 clearly shows two separate ridges, so a single line is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Only if the lower ridge to the right of x=-57 is a separate line from its left part rather than one continuous ridge. The crest keeps the same slope and offset across x=-57, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2505406452291992,
+        "y": 16.310917831639813
+       },
+       {
+        "x": 0.04493799733770363,
+        "y": 15.2102489561007
+       },
+       {
+        "x": 0.3135549451257971,
+        "y": 14.319231294949994
+       },
+       {
+        "x": 0.5821718929138906,
+        "y": 13.407248512360445
+       },
+       {
+        "x": 0.6627569772503187,
+        "y": 13.166149615813783
+       }
+      ],
+      "width_above": 0.26206401798550255,
+      "width_below": 0.18868609294956185
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2505406452291992,
+        "y": 16.761667942574878
+       },
+       {
+        "x": 0.04493799733770363,
+        "y": 15.713411870632868
+       },
+       {
+        "x": 0.3135549451257971,
+        "y": 14.843359330920999
+       },
+       {
+        "x": 0.5821718929138906,
+        "y": 13.93137654833145
+       },
+       {
+        "x": 0.6627569772503187,
+        "y": 13.669312530345948
+       }
+      ],
+      "width_above": 0.26206401798550255,
+      "width_below": 0.31447682158260304
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow ridge running from x=-91 to about x=-57. In panel 0 it is clearly separate from the lower ridge across x=-80 to -57. In panel 1 it is broader but has its own crest, about 4.5 lower in y."
+   },
+   {
+    "label": "B_lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.03150714994829895,
+        "y": 15.839202599265908
+       },
+       {
+        "x": 0.3135549451257971,
+        "y": 14.87480701307926
+       },
+       {
+        "x": 0.5821718929138906,
+        "y": 13.98378935192855
+       },
+       {
+        "x": 0.9045122302596028,
+        "y": 12.93553327998654
+       },
+       {
+        "x": 1.307437651941743,
+        "y": 11.73003879725323
+       }
+      ],
+      "width_above": 0.18868609294956185,
+      "width_below": 0.26206401798550255
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.04493799733770363,
+        "y": 16.310917831639813
+       },
+       {
+        "x": 0.3135549451257971,
+        "y": 15.377969927611426
+       },
+       {
+        "x": 0.5821718929138906,
+        "y": 14.486952266460717
+       },
+       {
+        "x": 0.9045122302596028,
+        "y": 13.428213633799285
+       },
+       {
+        "x": 1.307437651941743,
+        "y": 12.201754029627134
+       }
+      ],
+      "width_above": 0.31447682158260304,
+      "width_below": 0.26206401798550255
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A parallel ridge that starts sharply at x\u2248-80 and continues alone to about x=-33. It sits about 5 below line A where they overlap and appears in both panels, with panel 1 about 4.5 lower in y."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.01807630255889428,
+    "x_hi": 0.07179969211651298,
+    "note": "The lower ridge starts abruptly here. To the left of this point only the upper ridge exists."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.6090335876927,
+    "x_hi": 0.7164803668079374,
+    "note": "The upper ridge fades out here. To the right only the lower ridge continues."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.04493799733770363,
+    "x_hi": 0.6627569772503187,
+    "note": "In panel 1 the two ridges are broad and partly blend into one band, so assigning points to one line or the other is uncertain here."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "fb7af6e87268bb1b897437cb1f19e354b42f844be3086cd24fba4ead364ad192",
+  "aee423006a342ec587f66b8598dfafcf1f076c9d7c84ce0e694f0bb9e9b3912a",
+  "2c005e8e69970a085bb527248bc7132445407a50fb1ea7f3e3759b0f709f2308",
+  "9d0e9d34094fa2d0ac19a4a8ffbd3ee3cc3d98c4c4c7bbc73b03826db355c71b",
+  "2418e6d8cdf5df1f00bc120763fced8f5cfe9494fd07a0d85f710aabe1d3bf6f",
+  "c706dce17e85500696a8823f56fc250962eaf25f1ce672d84e2bf1b5a048281a",
+  "d8e9a4aa05c87c894333227ba9d08b17a94234e48118ae9e3221dc25997cc87c",
+  "5b0f36f550e3036f0148b047dda6fc5f9ab9da907c4e471aa123d6443bda5907",
+  "7c56b07ae5cbe772a3411e6f9f94610fafd9080b28bf28805aa52d2685934f59"
+ ],
+ "usage": {
+  "input_tokens": 25720,
+  "output_tokens": 3156,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChhmQw95uZCpxK6DrRCco",
+  "req_011ChhmRhxc5icf7gyMpWjqK",
+  "req_011ChhmSic5aknDPV6fRZqiw"
+ ]
+}

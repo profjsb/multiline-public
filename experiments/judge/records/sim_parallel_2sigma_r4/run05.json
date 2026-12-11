@@ -1,0 +1,204 @@
+{
+ "dataset": "sim:parallel_2sigma_r4",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "03a7b218d019fc244497f4fc1e2e96a504da27ff35c45c25057b5733be6c6b26",
+ "blind_map": {
+  "sx": 4.75827881868046,
+  "tx": -27.654199770150385,
+  "sy": 14.055406932154298,
+  "ty": -0.44829636517507265
+ },
+ "box_data": [
+  -0.03862571220323764,
+  2.05299687085023,
+  -0.1379751644484279,
+  10.274094490372768
+ ],
+ "box_plot": [
+  -27.8379916783835,
+  -17.88546824476647,
+  -2.3875934480286354,
+  143.9582825564186
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "Near x\u2248-22 to -21 the ridge looks slightly steeper on the right than on the left. If a fit preferred two offset segments over one band, that would count as two lines, but no gap or parallel crest is visible."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -26.6,
+            "y": 108
+           },
+           {
+            "x": -24.5,
+            "y": 87.5
+           },
+           {
+            "x": -23,
+            "y": 75
+           },
+           {
+            "x": -21,
+            "y": 57
+           },
+           {
+            "x": -19.2,
+            "y": 38
+           }
+          ],
+          "width_above": 7,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow band runs straight and descends steadily from about x=-26.7 to x=-19.1, and it shows clearly at every bin size and in the scatter plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -26.8,
+        "x_hi": -26.5,
+        "note": "The ridge ends abruptly near x=-26.7, so the data may be cut off at this end."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -19.2,
+        "x_hi": -19.0,
+        "note": "The ridge ends abruptly near x=-19.1, so the data may be cut off at this end."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": -22,
+        "x_hi": -21,
+        "note": "The slope may steepen slightly here, from about -9 to about -10.5, but the change is weak."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:14+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "Near x\u2248-22 to -21 the ridge looks slightly steeper on the right than on the left. If a fit preferred two offset segments over one band, that would count as two lines, but no gap or parallel crest is visible."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22155065104880256,
+        "y": 7.715770655994305
+       },
+       {
+        "x": 0.6628867055388508,
+        "y": 6.257257209962193
+       },
+       {
+        "x": 0.9781267444603134,
+        "y": 5.367919742869441
+       },
+       {
+        "x": 1.398446796355597,
+        "y": 4.08727379025588
+       },
+       {
+        "x": 1.7767348430613525,
+        "y": 2.7354808402748985
+       }
+      ],
+      "width_above": 0.49802898157194064,
+      "width_below": 0.49802898157194064
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow band runs straight and descends steadily from about x=-26.7 to x=-19.1, and it shows clearly at every bin size and in the scatter plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17951864585927435,
+    "x_hi": 0.24256665364356705,
+    "note": "The ridge ends abruptly near x=-26.7, so the data may be cut off at this end."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7767348430613525,
+    "x_hi": 1.8187668482508808,
+    "note": "The ridge ends abruptly near x=-19.1, so the data may be cut off at this end."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 1.1882867704079554,
+    "x_hi": 1.398446796355597,
+    "note": "The slope may steepen slightly here, from about -9 to about -10.5, but the change is weak."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "99bfdcb7dded368a7e088cb3e79de93a5e980e969e663f6ea640a86739fdb5ff",
+  "32c70bc3a4ccf6de14c0737bb6d2197c2f6d8b5f7cde9f64f6cfbd82a393d927",
+  "b7ba4618e24a6043e864d16ffc0e16bbc26420fc03744c9c67107cfb14a5ff5b",
+  "763745da5f988985bdd132730827f326856478499ad211086ab1c6d776614b43"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 856,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizh5gWDMqR32LgtGAFD"
+ ]
+}

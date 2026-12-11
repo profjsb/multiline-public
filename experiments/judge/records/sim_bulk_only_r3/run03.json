@@ -1,0 +1,192 @@
+{
+ "dataset": "sim:bulk_only_r3",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a62d8a98a85db070d4f53a37bd6a4f47f9e816ebae67f1961d5f8bd4991b5318",
+ "blind_map": {
+  "sx": 25.6867645662957,
+  "tx": -45.1909634969569,
+  "sy": -0.5798746045702202,
+  "ty": 49.41235276964521
+ },
+ "box_data": [
+  -0.38717830258487074,
+  2.436558457719499,
+  1.9033771239257664,
+  10.536547890098188
+ ],
+ "box_plot": [
+  -55.13632140063247,
+  17.396339958500427,
+  43.30247622833934,
+  48.30863271256075
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The dense band near y\u224847.5 may just be the top of an asymmetric cloud: density drops quickly above it and slowly below, with no separate ridge. If a fit finds no narrow component distinct from the broad cloud, this is the answer."
+       },
+       {
+        "n_lines": 2,
+        "reason": "There is a weaker, slightly sloping concentration near y\u224847.1 (x\u2248-32 to -10) under the main band. If the fit resolves two crests about 0.4 apart in y, this is the answer."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -34,
+            "y": 47.48
+           },
+           {
+            "x": -22,
+            "y": 47.5
+           },
+           {
+            "x": -12,
+            "y": 47.45
+           },
+           {
+            "x": -5,
+            "y": 47.4
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "There is a narrow horizontal concentration of points at y\u224847.5 that is densest around x\u2248-24 to -16, but it sits on top of a broad cloud that tails down to y\u224844, so it may be a cloud edge rather than a true ridge."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.7
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -34,
+        "x_hi": -8,
+        "note": "There is a possible second weak band near y\u224847.1 (maybe dipping slightly to 47.0 toward x\u2248-10). It is not clearly separated from line A or from the broad cloud."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -36,
+        "x_hi": -4,
+        "note": "A broad dense cloud covers y\u224844 to 48 and takes up most of the points. Its density falls off smoothly toward lower y."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:37+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "The dense band near y\u224847.5 may just be the top of an asymmetric cloud: density drops quickly above it and slowly below, with no separate ridge. If a fit finds no narrow component distinct from the broad cloud, this is the answer."
+   },
+   {
+    "n_lines": 2,
+    "reason": "There is a weaker, slightly sloping concentration near y\u224847.1 (x\u2248-32 to -10) under the main band. If the fit resolves two crests about 0.4 apart in y, this is the answer."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.4356704196074917,
+        "y": 3.332363159923852
+       },
+       {
+        "x": 0.9028370792710262,
+        "y": 3.2978729445525024
+       },
+       {
+        "x": 1.2921426289906381,
+        "y": 3.3840984829808582
+       },
+       {
+        "x": 1.5646565137943667,
+        "y": 3.470324021409226
+       }
+      ],
+      "width_above": 0.4311276921418036,
+      "width_below": 0.4311276921418036
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "There is a narrow horizontal concentration of points at y\u224847.5 that is densest around x\u2248-24 to -16, but it sits on top of a broad cloud that tails down to y\u224844, so it may be a cloud edge rather than a true ridge."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.7
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4356704196074917,
+    "x_hi": 1.447864848878483,
+    "note": "There is a possible second weak band near y\u224847.1 (maybe dipping slightly to 47.0 toward x\u2248-10). It is not clearly separated from line A or from the broad cloud."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.3578093096635693,
+    "x_hi": 1.6035870687663278,
+    "note": "A broad dense cloud covers y\u224844 to 48 and takes up most of the points. Its density falls off smoothly toward lower y."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "23511cb178aff1ea5b0ac73373252bedf1b60694b1fa9dbb90e2d2d6e6f056ed",
+  "1e5f1537cc479ac0beaf8b815c04f6e7df443d24609c080d3c6dd4c8bd49c20b",
+  "3c6c9def8a04146c45bc881e13c56eaf1cd86aaa86af412a576646214f7a1f06",
+  "1a630d3cfde6afb0defa2397e036085e7a8ae347f3be97ffae57560f3d51a21b",
+  "25b29eda43412602ea17b80ee529d65e0ad3783c00cd93000c6f5b8ffdc79d9e"
+ ],
+ "usage": {
+  "input_tokens": 12492,
+  "output_tokens": 1098,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz7RYeWJ38XEUPNcdVV",
+  "req_011Chiz7jQS9E1NPfMDeAK8g"
+ ]
+}

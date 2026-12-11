@@ -1,0 +1,59 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+env:
+  UV_PYTHON: "3.13"
+  MPLBACKEND: Agg
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --dev
+
+      - name: Lint
+        run: |
+          uv run ruff check .
+          uv run ruff format --check .
+
+      # pytest.ini runs the suite in parallel (pytest-xdist, -n auto).
+      - name: Run tests
+        run: uv run pytest tests/ -q
+
+  reproduce:
+    # Regenerates every number, table row and provenance entry from the
+    # committed caches, checks the figures against their inputs, and builds
+    # the paper.
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v4
+        with:
+          enable-cache: true
+
+      - name: Install dependencies
+        run: uv sync --dev
+
+      - name: Check paper numbers, figures and provenance against the caches
+        run: uv run python scripts/check_paper_consistency.py
+
+      - name: Install tectonic
+        uses: wtfjoke/setup-tectonic@v3
+
+      - name: Build the paper (fails on undefined macros)
+        working-directory: writeup
+        run: tectonic Distance.tex

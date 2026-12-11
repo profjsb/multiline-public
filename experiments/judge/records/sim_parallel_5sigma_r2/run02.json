@@ -1,0 +1,283 @@
+{
+ "dataset": "sim:parallel_5sigma_r2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5830d23099e0c72cfda0f33ffa33e5665ee3a4c4ce2f6c522b3dfee557c11d76",
+ "blind_map": {
+  "sx": 28.6617244707173,
+  "tx": 82.15035588947401,
+  "sy": -16.789833735636982,
+  "ty": 148.71012020096504
+ },
+ "box_data": [
+  -0.022937652927303778,
+  2.05891437958866,
+  -0.10141090564415267,
+  10.256052962821526
+ ],
+ "box_plot": [
+  81.49292320126669,
+  141.16239254604204,
+  -23.487303828695445,
+  150.41279244571072
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "Each band looks a bit lumpy and staircase-like, as if made of short offset segments, for example near x 96\u201399 and x 118\u2013124. A zoom did not show a clean split into sub-ridges. A fit preferring two narrow lines within each band would support this."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Only if the two bands were one broad structure. The clear empty gap between them along the whole length argues against this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 88,
+            "y": 22
+           },
+           {
+            "x": 99,
+            "y": 44
+           },
+           {
+            "x": 111,
+            "y": 66
+           },
+           {
+            "x": 123,
+            "y": 90
+           },
+           {
+            "x": 133.5,
+            "y": 110
+           }
+          ],
+          "width_above": 5,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A continuous dense straight ridge with slope about 1.95 runs from x\u224888 to x\u2248134 and is clear at every bin size."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 88,
+            "y": 5
+           },
+           {
+            "x": 99,
+            "y": 29
+           },
+           {
+            "x": 111,
+            "y": 52
+           },
+           {
+            "x": 123,
+            "y": 74
+           },
+           {
+            "x": 133.5,
+            "y": 94
+           }
+          ],
+          "width_above": 7,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second parallel ridge about 15 to 17 units below the upper one covers the same x range and is separated from it by a clear gap."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 87.5,
+        "x_hi": 88.5,
+        "note": "Both lines start abruptly near x\u224888, which looks like a cutoff in the data rather than the lines fading."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 133.5,
+        "x_hi": 134.5,
+        "note": "Both lines end abruptly near x\u2248134, again more like a data cutoff."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 94,
+        "x_hi": 126,
+        "note": "Density along the bands is clumpy, with a slight staircase look such as dense knots near (96,23) and (99,30). These are probably fluctuations, not separate ridges."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:42+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "Each band looks a bit lumpy and staircase-like, as if made of short offset segments, for example near x 96\u201399 and x 118\u2013124. A zoom did not show a clean split into sub-ridges. A fit preferring two narrow lines within each band would support this."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Only if the two bands were one broad structure. The clear empty gap between them along the whole length argues against this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20409253869223282,
+        "y": 7.546835912497369
+       },
+       {
+        "x": 0.5878796346584341,
+        "y": 6.236519184744178
+       },
+       {
+        "x": 1.0065564666215627,
+        "y": 4.9262024569909855
+       },
+       {
+        "x": 1.4252332985846914,
+        "y": 3.496766026714776
+       },
+       {
+        "x": 1.7915755265524291,
+        "y": 2.3055690014846015
+       }
+      ],
+      "width_above": 0.41691895883056107,
+      "width_below": 0.2977992563075436
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A continuous dense straight ridge with slope about 1.95 runs from x\u224888 to x\u2248134 and is clear at every bin size."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20409253869223282,
+        "y": 8.559353383943018
+       },
+       {
+        "x": 0.5878796346584341,
+        "y": 7.129916953666808
+       },
+       {
+        "x": 1.0065564666215627,
+        "y": 5.760040374652108
+       },
+       {
+        "x": 1.4252332985846914,
+        "y": 4.449723646898915
+       },
+       {
+        "x": 1.7915755265524291,
+        "y": 3.258526621668741
+       }
+      ],
+      "width_above": 0.2977992563075436,
+      "width_below": 0.41691895883056107
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second parallel ridge about 15 to 17 units below the upper one covers the same x range and is separated from it by a clear gap."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1866476706937691,
+    "x_hi": 0.2215374066906965,
+    "note": "Both lines start abruptly near x\u224888, which looks like a cutoff in the data rather than the lines fading."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7915755265524291,
+    "x_hi": 1.8264652625493565,
+    "note": "Both lines end abruptly near x\u2248134, again more like a data cutoff."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.41343095467379715,
+    "x_hi": 1.5299025065754737,
+    "note": "Density along the bands is clumpy, with a slight staircase look such as dense knots near (96,23) and (99,30). These are probably fluctuations, not separate ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a524a538f5c3fcb84f773fc3e3ce268a0a5175122d915d9660c42b73b8ce7c35",
+  "b8ea87e4c2eec39272f9445092e0524ceb308ac213d568fb1f8b1ca82ce66192",
+  "97a54b45368af24f5b3fcface9e5c070b4bac818d13a56f027682134f1baafe9",
+  "244c902a41730a7b61743a7212f0d4a95394e90781466850b446861a32d97afa",
+  "c2d093692701c89b02cad952d14e73203240ba4e565457ce55fd20645ed00aad",
+  "0d1b3f35763c9d0e379095bfb81cc2ed1cdb9b03e886aecdacc339bf96c8ac6e"
+ ],
+ "usage": {
+  "input_tokens": 13869,
+  "output_tokens": 2371,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizVtFrq5ktPPVh4hYWB",
+  "req_011ChizWadjJjiGfPc71emMb"
+ ]
+}

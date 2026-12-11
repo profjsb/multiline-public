@@ -1,0 +1,194 @@
+{
+ "dataset": "sim:one_line",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "8f8544e3d8be8f866ae34fbdfe11fbde8044eef96762fab866e80e0b4bc49e33",
+ "blind_map": {
+  "sx": 2.055403171594276,
+  "tx": -48.56436382762031,
+  "sy": -13.316058586618418,
+  "ty": 136.64270282529426
+ },
+ "box_data": [
+  -0.026945903786732166,
+  2.0576558299951406,
+  -0.2842680572400448,
+  10.229601555716437
+ ],
+ "box_plot": [
+  -48.619748523725036,
+  -44.335051508598845,
+  0.4247291916112772,
+  140.4280329298069
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "Only if the band counted as an elongated cloud. It is far longer than it is wide and has a clear crest, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -48.1,
+            "y": 40
+           },
+           {
+            "x": -47.5,
+            "y": 52
+           },
+           {
+            "x": -46.5,
+            "y": 71
+           },
+           {
+            "x": -45.5,
+            "y": 88
+           },
+           {
+            "x": -44.9,
+            "y": 100
+           }
+          ],
+          "width_above": 7,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, narrow, straight band with a clear crest runs from about x=-48.1 to x=-44.9, and it looks the same at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.08
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -48.2,
+        "x_hi": -48.05,
+        "note": "The ridge stops abruptly at its left end and spreads vertically there (y about 33 to 47), which looks like the data are cut off at that x."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Line A follows the single diagonal band's crest from about (-48.1,40) to (-44.9,100), and its ends match where the band starts and stops. The dashed curves sit at about \u00b17 in y, which is roughly where the band's density falls to background. No other ridges are visible; the remaining points are sparse uniform background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:39:48+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "Only if the band counted as an elongated cloud. It is far longer than it is wide and has a clear crest, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22592347527620393,
+        "y": 7.257605709426099
+       },
+       {
+        "x": 0.5178370075174774,
+        "y": 6.356438151327561
+       },
+       {
+        "x": 1.004359561252932,
+        "y": 4.929589517671541
+       },
+       {
+        "x": 1.4908821149883864,
+        "y": 3.652935477031944
+       },
+       {
+        "x": 1.78279564722966,
+        "y": 2.7517679189334054
+       }
+      ],
+      "width_above": 0.525681075557481,
+      "width_below": 0.525681075557481
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, narrow, straight band with a clear crest runs from about x=-48.1 to x=-44.9, and it looks the same at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.08
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17727121990265776,
+    "x_hi": 0.2502496029629787,
+    "note": "The ridge stops abruptly at its left end and spreads vertically there (y about 33 to 47), which looks like the data are cut off at that x."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0ab37c50a388ff37fd4e4a871a80ac5abf4ddd77a76ee0ef5db9a09d16c08f39",
+  "28f7be31a65d78c86c102c803a96fc6116072747b414d42f2553fc77a6b88104",
+  "6a790ce09301459a301a180580cf6e8366366cb9dc2e0da99208e717ba8e50dc",
+  "0d71a2ccb5ed3e6845a5761dfa86a6677f3b0cf81cb310e20a1001ea594cc148",
+  "2c5412a607f643f4a2dc821c5b766af49c97db902c89d5577ebe2f8d03805f9d",
+  "29cbf6ec88d00d88d876fd4d197ab211650d7081c139734a6196387497e4b195",
+  "646455032e853b49bcfbf2f550b17570e7c478ad8c5bee725fe0b6839a3d90db",
+  "e97181fc97c812febcc8ef641ab7cef993c1e55a11935fc6a7651bba7da773cc"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 1003,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1tkJdZ6VPbzfovEUFw",
+  "req_011Chh1uFaG74SmPE8M3iys1"
+ ]
+}

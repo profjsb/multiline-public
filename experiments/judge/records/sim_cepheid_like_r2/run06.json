@@ -1,0 +1,336 @@
+{
+ "dataset": "sim:cepheid_like_r2",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b5756b59c71daa6816501a9dde615c1671cb517d2ba1d1a0fee6c990d969c412",
+ "blind_map": {
+  "sx": 7.973619228609375,
+  "tx": 42.98751105597504,
+  "sy": 1.330684004442968,
+  "ty": -99.97844435478001
+ },
+ "box_data": [
+  -0.45744825701105,
+  1.6474076088395098,
+  9.334331553008585,
+  18.226354576087022
+ ],
+ "box_plot": [
+  39.33999283777789,
+  56.12331204317515,
+  -87.5573986650242,
+  -75.72492586107512
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the broader ridges partly blur together around x=44\u201348. Still, the zoom shows two separate crests with a lower-density gap between them, as in panel 0, so a single line is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper, long line)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 43.0,
+            "y": -78.95
+           },
+           {
+            "x": 46.0,
+            "y": -80.5
+           },
+           {
+            "x": 50.0,
+            "y": -82.6
+           },
+           {
+            "x": 53.7,
+            "y": -84.4
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 43.0,
+            "y": -78.4
+           },
+           {
+            "x": 46.0,
+            "y": -79.85
+           },
+           {
+            "x": 50.0,
+            "y": -81.85
+           },
+           {
+            "x": 54.0,
+            "y": -84.0
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a clear, narrow ridge in both panels from about x=43 to x=54. In panel 1 it sits about 0.6 higher in y and is broader."
+       },
+       {
+        "label": "B (lower-left, shorter line)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 40.7,
+            "y": -78.45
+           },
+           {
+            "x": 44.0,
+            "y": -80.2
+           },
+           {
+            "x": 46.0,
+            "y": -81.25
+           },
+           {
+            "x": 48.6,
+            "y": -82.6
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.15
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 40.7,
+            "y": -77.9
+           },
+           {
+            "x": 44.0,
+            "y": -79.6
+           },
+           {
+            "x": 46.0,
+            "y": -80.7
+           },
+           {
+            "x": 48.5,
+            "y": -81.95
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A distinct, roughly parallel ridge starts further left and ends near x=48.6. It is clearly separated from A in panel 0 and visible as a second crest in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 43.0,
+        "x_hi": 48.5,
+        "note": "The lines are broader in panel 1 and the gap between them is only partly empty, so their wings overlap."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 40.0,
+        "x_hi": 56.0,
+        "note": "Panel 1 is shifted about +0.6 in y relative to panel 0."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:47:28+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the broader ridges partly blur together around x=44\u201348. Still, the zoom shows two separate crests with a lower-density gap between them, as in panel 0, so a single line is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper, long line)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.001566282972247853,
+        "y": 15.802733244383317
+       },
+       {
+        "x": 0.37780697292593773,
+        "y": 14.637918761888026
+       },
+       {
+        "x": 0.8794612261975243,
+        "y": 13.059783011410536
+       },
+       {
+        "x": 1.343491410473742,
+        "y": 11.707095225286961
+       }
+      ],
+      "width_above": 0.11272398217696385,
+      "width_below": 0.2254479643539277
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.001566282972247853,
+        "y": 16.216054512365513
+       },
+       {
+        "x": 0.37780697292593773,
+        "y": 15.12638935132154
+       },
+       {
+        "x": 0.8794612261975243,
+        "y": 13.623402922295355
+       },
+       {
+        "x": 1.3811154794691107,
+        "y": 12.007692511092202
+       }
+      ],
+      "width_above": 0.18787330362827306,
+      "width_below": 0.3005972858052369
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a clear, narrow ridge in both panels from about x=43 to x=54. In panel 1 it sits about 0.6 higher in y and is broader."
+   },
+   {
+    "label": "B (lower-left, shorter line)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.286884912658914,
+        "y": 16.178479851639864
+       },
+       {
+        "x": 0.1269798462901445,
+        "y": 14.863366726241951
+       },
+       {
+        "x": 0.37780697292593773,
+        "y": 14.074298851003206
+       },
+       {
+        "x": 0.7038822375524691,
+        "y": 13.059783011410536
+       }
+      ],
+      "width_above": 0.2254479643539277,
+      "width_below": 0.11272398217696385
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.286884912658914,
+        "y": 16.591801119622062
+       },
+       {
+        "x": 0.1269798462901445,
+        "y": 15.314262654949813
+       },
+       {
+        "x": 0.37780697292593773,
+        "y": 14.487620118985404
+       },
+       {
+        "x": 0.6913408812206794,
+        "y": 13.54825360084404
+       }
+      ],
+      "width_above": 0.3005972858052369,
+      "width_below": 0.2254479643539277
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A distinct, roughly parallel ridge starts further left and ends near x=48.6. It is clearly separated from A in panel 0 and visible as a second crest in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.001566282972247853,
+    "x_hi": 0.6913408812206794,
+    "note": "The lines are broader in panel 1 and the gap between them is only partly empty, so their wings overlap."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.37467440698144205,
+    "x_hi": 1.631942606104904,
+    "note": "Panel 1 is shifted about +0.6 in y relative to panel 0."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "df54981adc6a9314da8397281524310b3b6dc51cc25f214a55495cb7d913dd12",
+  "754017cb7e4647b263bca3c09ca5e8f0c6c23737748aa38f546c8f9d57bc9357",
+  "d5400f14c2ec9f38c584fb6958f5142b9af7e263ba3f071a53f3a22753486c7a",
+  "5e9b73398e4ab463f59536b5c0974f33383a98b545ef3db50bb9c16ed949f070",
+  "85f5472a6efd49eff9f56c71aec07ee92c733f9166341c699584e1e9f028cbff"
+ ],
+ "usage": {
+  "input_tokens": 19046,
+  "output_tokens": 2363,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chizry4fMaUhoEMukNsYi",
+  "req_011ChizsmmYD7TvUDW1mdQ8X"
+ ]
+}

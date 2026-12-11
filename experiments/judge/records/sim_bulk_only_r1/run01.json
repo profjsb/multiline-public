@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:bulk_only_r1",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3531188ab3b1c392cdfff02e2997aaa7ea3629169082dda5b208492b0ae4a544",
+ "blind_map": {
+  "sx": 23.42510374079047,
+  "tx": 75.84539456545957,
+  "sy": 21.643214466931695,
+  "ty": 2.09581831429864
+ },
+ "box_data": [
+  -0.458125061483494,
+  2.6160292259535076,
+  1.9339401097429036,
+  8.419051138689934
+ ],
+ "box_plot": [
+  65.11376747395272,
+  137.12615057236027,
+  43.952498875665725,
+  184.31114771703037
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The dense core near y\u224875\u201385, x\u224892\u2013108, could be read as a weak horizontal ridge with an upward tail, but it looks like the peak of a broad cloud. A crest that stays narrow and level across a wider x range would support one line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 85,
+        "x_hi": 115,
+        "note": "The data form one broad cloud, densest near (100, 80), that thins out upward toward y\u2248160. It is about as wide as it is tall and has no narrow straight crest at any of the three bin sizes."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:50+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The dense core near y\u224875\u201385, x\u224892\u2013108, could be read as a weak horizontal ridge with an upward tail, but it looks like the peak of a broad cloud. A crest that stays narrow and level across a wider x range would support one line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.39080319711026007,
+    "x_hi": 1.6714805564066704,
+    "note": "The data form one broad cloud, densest near (100, 80), that thins out upward toward y\u2248160. It is about as wide as it is tall and has no narrow straight crest at any of the three bin sizes."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "10a7f96b93801e97c6f0bffc9e5e9c1a205bd153313f463f07cfc2b5a5e2aeb5",
+  "fb956bbc812d06c1c35ff2ac7de91aaa48eacc4883fd623c72e30adae65312bb",
+  "f9de18109ce04521be5b6051ff8c7aa50c79eae107777b629e526e587d5e4f0c",
+  "2f1dc99f9bcf107c2de0258a1a5c787c42733a651266cbbd6ade075d7ff4026b"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 249,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz3v8FCWnKeoZyq34Fz"
+ ]
+}

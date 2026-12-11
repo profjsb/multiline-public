@@ -1,0 +1,1776 @@
+{
+ "dataset": "sim:lpv_like",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "389392240fb95923ad88332727439d5b26f40d6b4cf323e6f0dc4f4f3f639411",
+ "blind_map": {
+  "sx": 29.399293853524235,
+  "tx": 9.764409043970623,
+  "sy": -4.500928552532147,
+  "ty": 60.4610266939902
+ },
+ "box_data": [
+  0.42193410257664177,
+  2.9720779595784146,
+  8.728817202995657,
+  14.82176024923523
+ ],
+ "box_plot": [
+  22.16897371244435,
+  97.14140233319915,
+  -6.250657210578645,
+  21.17324411519325
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "In panel 0 there is a faint streak above D, from about (60,11) to (70,18). If a fit finds it as a real ridge rather than a scatter of sparse points, it counts as a sixth line."
+       },
+       {
+        "n_lines": 7,
+        "reason": "Panel 0 also has a second faint upper-left streak, from about (71,14) to (77,18.5). It would add a seventh line if it is real."
+       },
+       {
+        "n_lines": 4,
+        "reason": "D and E could be one continuation of the A\u2013C family that is offset, but they are clearly separate and parallel between x=70 and x=85, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 26,
+            "y": -3
+           },
+           {
+            "x": 32,
+            "y": 0
+           },
+           {
+            "x": 40,
+            "y": 4
+           },
+           {
+            "x": 44.5,
+            "y": 7
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 28,
+            "y": -5
+           },
+           {
+            "x": 36,
+            "y": -1
+           },
+           {
+            "x": 44.5,
+            "y": 5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 28,
+            "y": -5
+           },
+           {
+            "x": 36,
+            "y": -1
+           },
+           {
+            "x": 44.5,
+            "y": 5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense diagonal ridge with a sharp right-hand cutoff at x\u224844.5 in both panels; in panel 1 it sits about 2 lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36,
+            "y": -3
+           },
+           {
+            "x": 40,
+            "y": -0.5
+           },
+           {
+            "x": 44,
+            "y": 2
+           },
+           {
+            "x": 48,
+            "y": 4.5
+           },
+           {
+            "x": 51,
+            "y": 6.3
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 38,
+            "y": -4
+           },
+           {
+            "x": 44,
+            "y": -0.5
+           },
+           {
+            "x": 48,
+            "y": 2
+           },
+           {
+            "x": 51,
+            "y": 4.2
+           }
+          ],
+          "width_above": 2,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, parallel to A and cut off sharply at x\u224851."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 44,
+            "y": -3
+           },
+           {
+            "x": 48,
+            "y": -1
+           },
+           {
+            "x": 52,
+            "y": 1.5
+           },
+           {
+            "x": 56,
+            "y": 4.5
+           },
+           {
+            "x": 58.5,
+            "y": 6
+           }
+          ],
+          "width_above": 2,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 46,
+            "y": -4
+           },
+           {
+            "x": 52,
+            "y": 0
+           },
+           {
+            "x": 58.5,
+            "y": 3.8
+           }
+          ],
+          "width_above": 2,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge is parallel to B and cut off sharply at x\u224858.5 in both panels."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 55,
+            "y": -1
+           },
+           {
+            "x": 60,
+            "y": 2
+           },
+           {
+            "x": 65,
+            "y": 6
+           },
+           {
+            "x": 75,
+            "y": 12
+           },
+           {
+            "x": 84,
+            "y": 17.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 0
+           },
+           {
+            "x": 65,
+            "y": 4
+           },
+           {
+            "x": 76,
+            "y": 11
+           },
+           {
+            "x": 83,
+            "y": 15.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a long, narrow ridge, clear in panel 0 and visible but sparse in panel 1."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 65,
+            "y": -1
+           },
+           {
+            "x": 70,
+            "y": 3
+           },
+           {
+            "x": 75,
+            "y": 6.5
+           },
+           {
+            "x": 80,
+            "y": 10
+           },
+           {
+            "x": 85,
+            "y": 13
+           },
+           {
+            "x": 91,
+            "y": 18.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 72,
+            "y": 1.5
+           },
+           {
+            "x": 75,
+            "y": 4
+           },
+           {
+            "x": 80,
+            "y": 8
+           },
+           {
+            "x": 85,
+            "y": 11
+           },
+           {
+            "x": 90,
+            "y": 15
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost long ridge, parallel to D; it is clear in panel 0 and sparser in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 24,
+        "x_hi": 96,
+        "note": "There is a sharp lower edge at y\u2248-3.3 in panel 0 (\u2248-5.5 in panel 1), and ridges A, B and C end abruptly at x\u224844.5, 51 and 58.5. These are truncations of the data, not where the lines naturally end."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 24,
+        "x_hi": 96,
+        "note": "Panel 1 looks shifted down by about 2 relative to panel 0 and is much sparser."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 58,
+        "x_hi": 78,
+        "note": "There are faint streaks in the upper left of the right half, near (60\u201370, 11\u201318) and (71\u201377, 14\u201318.5). They may be weak extra ridges and were not counted."
+       }
+      ]
+     },
+     "zooms": 2,
+     "problems": [
+      "line 0 (A): two traces in panel 1"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "In panel 0 there is a faint streak above D, from about (60,11) to (70,18). If a fit finds it as a real ridge rather than a scatter of sparse points, it counts as a sixth line."
+       },
+       {
+        "n_lines": 7,
+        "reason": "Panel 0 also has a second faint upper-left streak, from about (71,14) to (77,18.5). It would add a seventh line if it is real."
+       },
+       {
+        "n_lines": 4,
+        "reason": "D and E could be one continuation of the A\u2013C family that is offset, but they are clearly separate and parallel between x=70 and x=85, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 26,
+            "y": -3
+           },
+           {
+            "x": 32,
+            "y": 0
+           },
+           {
+            "x": 40,
+            "y": 4
+           },
+           {
+            "x": 44.5,
+            "y": 7
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 28,
+            "y": -5
+           },
+           {
+            "x": 36,
+            "y": -1
+           },
+           {
+            "x": 44.5,
+            "y": 5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense diagonal ridge with a sharp right-hand cutoff at x\u224844.5 in both panels; in panel 1 it sits about 2 lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36,
+            "y": -3
+           },
+           {
+            "x": 40,
+            "y": -0.5
+           },
+           {
+            "x": 44,
+            "y": 2
+           },
+           {
+            "x": 48,
+            "y": 4.5
+           },
+           {
+            "x": 51,
+            "y": 6.3
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 38,
+            "y": -4
+           },
+           {
+            "x": 44,
+            "y": -0.5
+           },
+           {
+            "x": 48,
+            "y": 2
+           },
+           {
+            "x": 51,
+            "y": 4.2
+           }
+          ],
+          "width_above": 2,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, parallel to A and cut off sharply at x\u224851."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 44,
+            "y": -3
+           },
+           {
+            "x": 48,
+            "y": -1
+           },
+           {
+            "x": 52,
+            "y": 1.5
+           },
+           {
+            "x": 56,
+            "y": 4.5
+           },
+           {
+            "x": 58.5,
+            "y": 6
+           }
+          ],
+          "width_above": 2,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 46,
+            "y": -4
+           },
+           {
+            "x": 52,
+            "y": 0
+           },
+           {
+            "x": 58.5,
+            "y": 3.8
+           }
+          ],
+          "width_above": 2,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge is parallel to B and cut off sharply at x\u224858.5 in both panels."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 55,
+            "y": -1
+           },
+           {
+            "x": 60,
+            "y": 2
+           },
+           {
+            "x": 65,
+            "y": 6
+           },
+           {
+            "x": 75,
+            "y": 12
+           },
+           {
+            "x": 84,
+            "y": 17.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 0
+           },
+           {
+            "x": 65,
+            "y": 4
+           },
+           {
+            "x": 76,
+            "y": 11
+           },
+           {
+            "x": 83,
+            "y": 15.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a long, narrow ridge, clear in panel 0 and visible but sparse in panel 1."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 65,
+            "y": -1
+           },
+           {
+            "x": 70,
+            "y": 3
+           },
+           {
+            "x": 75,
+            "y": 6.5
+           },
+           {
+            "x": 80,
+            "y": 10
+           },
+           {
+            "x": 85,
+            "y": 13
+           },
+           {
+            "x": 91,
+            "y": 18.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 72,
+            "y": 1.5
+           },
+           {
+            "x": 75,
+            "y": 4
+           },
+           {
+            "x": 80,
+            "y": 8
+           },
+           {
+            "x": 85,
+            "y": 11
+           },
+           {
+            "x": 90,
+            "y": 15
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost long ridge, parallel to D; it is clear in panel 0 and sparser in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 24,
+        "x_hi": 96,
+        "note": "There is a sharp lower edge at y\u2248-3.3 in panel 0 (\u2248-5.5 in panel 1), and ridges A, B and C end abruptly at x\u224844.5, 51 and 58.5. These are truncations of the data, not where the lines naturally end."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 24,
+        "x_hi": 96,
+        "note": "Panel 1 looks shifted down by about 2 relative to panel 0 and is much sparser."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 58,
+        "x_hi": 78,
+        "note": "There are faint streaks in the upper left of the right half, near (60\u201370, 11\u201318) and (71\u201377, 14\u201318.5). They may be weak extra ridges and were not counted."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "E",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [
+     {
+      "panel": 0,
+      "x": 61,
+      "y": 11,
+      "note": "faint narrow streak, roughly (59,8) to (63,13), up-left of D"
+     },
+     {
+      "panel": 0,
+      "x": 67,
+      "y": 15,
+      "note": "faint elongated streak, roughly (64,12) to (70,18)"
+     },
+     {
+      "panel": 0,
+      "x": 75,
+      "y": 16,
+      "note": "faint elongated streak, roughly (72,13) to (77,18)"
+     },
+     {
+      "panel": 1,
+      "x": 66,
+      "y": 13,
+      "note": "faint streak, roughly (64,11) to (68,15), up-left of D"
+     },
+     {
+      "panel": 1,
+      "x": 75,
+      "y": 15,
+      "note": "faint streak, roughly (74,13) to (76,16)"
+     }
+    ],
+    "comment": "The five main ridges are traced well in both panels, and their widths stop at about the midpoints of the gaps between them. The lowest segments of D (around (55,-1)) and E (around (65,-1)) in panel 0 run where these ridges become faint, but they are still close to the data. In the upper-left of D in both panels there is a set of fainter streaks with no lines; they appear to be a weaker second family of ridges."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 8,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 5,
+        "reason": "The three faint upper-left streaks (F, G, H) may be patchy background or shoulders of D rather than true ridges. If a fit gives them negligible weight, only the five clear ridges A\u2013E remain."
+       },
+       {
+        "n_lines": 7,
+        "reason": "F is the weakest of the three streaks and is not seen in panel 1, so it may not be real."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 26,
+            "y": -3
+           },
+           {
+            "x": 32,
+            "y": 0
+           },
+           {
+            "x": 40,
+            "y": 4
+           },
+           {
+            "x": 44.5,
+            "y": 7
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 28,
+            "y": -5
+           },
+           {
+            "x": 36,
+            "y": -1
+           },
+           {
+            "x": 44.5,
+            "y": 5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense diagonal ridge with a sharp right-hand cutoff at x\u224844.5 in both panels; in panel 1 it sits about 2 lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36,
+            "y": -3
+           },
+           {
+            "x": 40,
+            "y": -0.5
+           },
+           {
+            "x": 44,
+            "y": 2
+           },
+           {
+            "x": 48,
+            "y": 4.5
+           },
+           {
+            "x": 51,
+            "y": 6.3
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 38,
+            "y": -4
+           },
+           {
+            "x": 44,
+            "y": -0.5
+           },
+           {
+            "x": 48,
+            "y": 2
+           },
+           {
+            "x": 51,
+            "y": 4.2
+           }
+          ],
+          "width_above": 2,
+          "width_below": 2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, parallel to A and cut off sharply at x\u224851."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 44,
+            "y": -3
+           },
+           {
+            "x": 48,
+            "y": -1
+           },
+           {
+            "x": 52,
+            "y": 1.5
+           },
+           {
+            "x": 56,
+            "y": 4.5
+           },
+           {
+            "x": 58.5,
+            "y": 6
+           }
+          ],
+          "width_above": 2,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 46,
+            "y": -4
+           },
+           {
+            "x": 52,
+            "y": 0
+           },
+           {
+            "x": 58.5,
+            "y": 3.8
+           }
+          ],
+          "width_above": 2,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge is parallel to B and cut off sharply at x\u224858.5 in both panels."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 55,
+            "y": -1
+           },
+           {
+            "x": 60,
+            "y": 2
+           },
+           {
+            "x": 65,
+            "y": 6
+           },
+           {
+            "x": 75,
+            "y": 12
+           },
+           {
+            "x": 84,
+            "y": 17.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 0
+           },
+           {
+            "x": 65,
+            "y": 4
+           },
+           {
+            "x": 76,
+            "y": 11
+           },
+           {
+            "x": 83,
+            "y": 15.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a long, narrow ridge, clear in panel 0 and visible but sparse in panel 1."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 65,
+            "y": -1
+           },
+           {
+            "x": 70,
+            "y": 3
+           },
+           {
+            "x": 75,
+            "y": 6.5
+           },
+           {
+            "x": 80,
+            "y": 10
+           },
+           {
+            "x": 85,
+            "y": 13
+           },
+           {
+            "x": 91,
+            "y": 18.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 72,
+            "y": 1.5
+           },
+           {
+            "x": 75,
+            "y": 4
+           },
+           {
+            "x": 80,
+            "y": 8
+           },
+           {
+            "x": 85,
+            "y": 11
+           },
+           {
+            "x": 90,
+            "y": 15
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost long ridge, parallel to D; it is clear in panel 0 and sparser in panel 1."
+       },
+       {
+        "label": "F",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 59,
+            "y": 8.5
+           },
+           {
+            "x": 61,
+            "y": 11
+           },
+           {
+            "x": 63.5,
+            "y": 13.5
+           }
+          ],
+          "width_above": 1,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "In panel 0 there is a faint, short, steep streak up-left of D that stands only slightly above the background, and I cannot see it in panel 1."
+       },
+       {
+        "label": "G",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 64.5,
+            "y": 12
+           },
+           {
+            "x": 67,
+            "y": 15
+           },
+           {
+            "x": 70.5,
+            "y": 18.5
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 64,
+            "y": 11
+           },
+           {
+            "x": 66,
+            "y": 13
+           },
+           {
+            "x": 68,
+            "y": 15
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a faint elongated streak with what looks like a cutoff near x\u224870.5 in panel 0. In panel 1 it appears about 2 lower, as expected from the shift between panels, but there it is barely visible."
+       },
+       {
+        "label": "H",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.5,
+            "y": 13
+           },
+           {
+            "x": 75,
+            "y": 15.5
+           },
+           {
+            "x": 77,
+            "y": 18.5
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 74,
+            "y": 13
+           },
+           {
+            "x": 76,
+            "y": 15.5
+           }
+          ],
+          "width_above": 1,
+          "width_below": 1
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a faint streak between D and the top edge, with an apparent right-hand cutoff near x\u224877 in panel 0 and a sparse counterpart in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 24,
+        "x_hi": 96,
+        "note": "There is a sharp lower edge at y\u2248-3.3 in panel 0 (\u2248-5.5 in panel 1), and ridges A, B and C end abruptly at x\u224844.5, 51 and 58.5. These are truncations of the data, not where the lines naturally end."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 24,
+        "x_hi": 96,
+        "note": "Panel 1 looks shifted down by about 2 relative to panel 0 and is much sparser."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 58,
+        "x_hi": 78,
+        "note": "F, G and H are faint and steeper than the main ridges, and they sit in diffuse background, so their positions and slopes are uncertain."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "E",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "F",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "G",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "H",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All proposed lines follow visible ridges. A, B and C end at sharp cut-offs near x\u224844, 51 and 58.5 in panel 0, and at x\u224845, 51 and 58.5 in panel 1. D and E track the long diagonal bands. F, G and H sit on fainter upper bands that are weaker but real in panel 0. In panel 1, G and H rest on sparse data; there is no clear F-band there, so leaving F out of panel 1 is acceptable. I see no unclaimed ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:17:19+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 8,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 5,
+    "reason": "The three faint upper-left streaks (F, G, H) may be patchy background or shoulders of D rather than true ridges. If a fit gives them negligible weight, only the five clear ridges A\u2013E remain."
+   },
+   {
+    "n_lines": 7,
+    "reason": "F is the weakest of the three streaks and is not seen in panel 1, so it may not be real."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5522442490258364,
+        "y": 14.099541006552545
+       },
+       {
+        "x": 0.7563307835492072,
+        "y": 13.433011874844322
+       },
+       {
+        "x": 1.0284461629137018,
+        "y": 12.544306365900026
+       },
+       {
+        "x": 1.18151106380623,
+        "y": 11.877777234191802
+       }
+      ],
+      "width_above": 0.48878802991936343,
+      "width_below": 0.3332645658541114
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.62027309386696,
+        "y": 14.543893761024691
+       },
+       {
+        "x": 0.8923884732314545,
+        "y": 13.655188252080396
+       },
+       {
+        "x": 1.18151106380623,
+        "y": 12.322129988663951
+       }
+      ],
+      "width_above": 0.4443527544721485,
+      "width_below": 0.3332645658541114
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense diagonal ridge with a sharp right-hand cutoff at x\u224844.5 in both panels; in panel 1 it sits about 2 lower."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8923884732314545,
+        "y": 14.099541006552545
+       },
+       {
+        "x": 1.0284461629137018,
+        "y": 13.54410006346236
+       },
+       {
+        "x": 1.164503852595949,
+        "y": 12.988659120372173
+       },
+       {
+        "x": 1.3005615422781964,
+        "y": 12.433218177281988
+       },
+       {
+        "x": 1.4026048095398818,
+        "y": 12.033300698257055
+       }
+      ],
+      "width_above": 0.4443527544721485,
+      "width_below": 0.48878802991936343
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.9604173180725781,
+        "y": 14.321717383788618
+       },
+       {
+        "x": 1.164503852595949,
+        "y": 13.54410006346236
+       },
+       {
+        "x": 1.3005615422781964,
+        "y": 12.988659120372173
+       },
+       {
+        "x": 1.4026048095398818,
+        "y": 12.49987109045281
+       }
+      ],
+      "width_above": 0.4443527544721485,
+      "width_below": 0.4443527544721485
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, parallel to A and cut off sharply at x\u224851."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.164503852595949,
+        "y": 14.099541006552545
+       },
+       {
+        "x": 1.3005615422781964,
+        "y": 13.655188252080396
+       },
+       {
+        "x": 1.4366192319604436,
+        "y": 13.09974730899021
+       },
+       {
+        "x": 1.5726769216426908,
+        "y": 12.433218177281988
+       },
+       {
+        "x": 1.6577129776940955,
+        "y": 12.099953611427877
+       }
+      ],
+      "width_above": 0.3332645658541114,
+      "width_below": 0.4443527544721485
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.2325326974370727,
+        "y": 14.321717383788618
+       },
+       {
+        "x": 1.4366192319604436,
+        "y": 13.433011874844322
+       },
+       {
+        "x": 1.6577129776940955,
+        "y": 12.58874164134724
+       }
+      ],
+      "width_above": 0.3332645658541114,
+      "width_below": 0.4443527544721485
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge is parallel to B and cut off sharply at x\u224858.5 in both panels."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5386624992221292,
+        "y": 13.655188252080396
+       },
+       {
+        "x": 1.7087346113249382,
+        "y": 12.988659120372173
+       },
+       {
+        "x": 1.8788067234277472,
+        "y": 12.099953611427877
+       },
+       {
+        "x": 2.218950947633365,
+        "y": 10.766895348011431
+       },
+       {
+        "x": 2.5250807494184215,
+        "y": 9.544925273213023
+       }
+      ],
+      "width_above": 0.3332645658541114,
+      "width_below": 0.3332645658541114
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.7087346113249382,
+        "y": 13.433011874844322
+       },
+       {
+        "x": 1.8788067234277472,
+        "y": 12.544306365900026
+       },
+       {
+        "x": 2.252965370053927,
+        "y": 10.989071725247506
+       },
+       {
+        "x": 2.49106632699786,
+        "y": 9.98927802768517
+       }
+      ],
+      "width_above": 0.3332645658541114,
+      "width_below": 0.3332645658541114
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a long, narrow ridge, clear in panel 0 and visible but sparse in panel 1."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.8788067234277472,
+        "y": 13.655188252080396
+       },
+       {
+        "x": 2.0488788355305565,
+        "y": 12.7664827431361
+       },
+       {
+        "x": 2.218950947633365,
+        "y": 11.98886542280984
+       },
+       {
+        "x": 2.389023059736174,
+        "y": 11.21124810248358
+       },
+       {
+        "x": 2.5590951718389836,
+        "y": 10.544718970775357
+       },
+       {
+        "x": 2.7631817063623543,
+        "y": 9.322748895976948
+       }
+      ],
+      "width_above": 0.3332645658541114,
+      "width_below": 0.3332645658541114
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.11690768037168,
+        "y": 13.09974730899021
+       },
+       {
+        "x": 2.218950947633365,
+        "y": 12.544306365900026
+       },
+       {
+        "x": 2.389023059736174,
+        "y": 11.655600856955727
+       },
+       {
+        "x": 2.5590951718389836,
+        "y": 10.989071725247506
+       },
+       {
+        "x": 2.7291672839417926,
+        "y": 10.100366216303208
+       }
+      ],
+      "width_above": 0.3332645658541114,
+      "width_below": 0.3332645658541114
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the rightmost long ridge, parallel to D; it is clear in panel 0 and sparser in panel 1."
+   },
+   {
+    "label": "F",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.6747201889043764,
+        "y": 11.54451266833769
+       },
+       {
+        "x": 1.7427490337455,
+        "y": 10.989071725247506
+       },
+       {
+        "x": 1.8277850897969046,
+        "y": 10.43363078215732
+       }
+      ],
+      "width_above": 0.2666116526832891,
+      "width_below": 0.22217637723607425
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "In panel 0 there is a faint, short, steep streak up-left of D that stands only slightly above the background, and I cannot see it in panel 1."
+   },
+   {
+    "label": "G",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.8617995122174664,
+        "y": 10.766895348011431
+       },
+       {
+        "x": 1.946835568268871,
+        "y": 10.100366216303208
+       },
+       {
+        "x": 2.0658860467408373,
+        "y": 9.322748895976948
+       }
+      ],
+      "width_above": 0.2666116526832891,
+      "width_below": 0.2666116526832891
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.8447923010071854,
+        "y": 10.989071725247506
+       },
+       {
+        "x": 1.912821145848309,
+        "y": 10.544718970775357
+       },
+       {
+        "x": 1.9808499906894328,
+        "y": 10.100366216303208
+       }
+      ],
+      "width_above": 0.2666116526832891,
+      "width_below": 0.2666116526832891
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a faint elongated streak with what looks like a cutoff near x\u224870.5 in panel 0. In panel 1 it appears about 2 lower, as expected from the shift between panels, but there it is barely visible."
+   },
+   {
+    "label": "H",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 2.133914891581961,
+        "y": 10.544718970775357
+       },
+       {
+        "x": 2.218950947633365,
+        "y": 9.98927802768517
+       },
+       {
+        "x": 2.286979792474489,
+        "y": 9.322748895976948
+       }
+      ],
+      "width_above": 0.2666116526832891,
+      "width_below": 0.2666116526832891
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.1849365252128035,
+        "y": 10.544718970775357
+       },
+       {
+        "x": 2.252965370053927,
+        "y": 9.98927802768517
+       }
+      ],
+      "width_above": 0.22217637723607425,
+      "width_below": 0.22217637723607425
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a faint streak between D and the top edge, with an apparent right-hand cutoff near x\u224877 in panel 0 and a sparse counterpart in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.15
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4842154041847127,
+    "x_hi": 2.9332538184651633,
+    "note": "There is a sharp lower edge at y\u2248-3.3 in panel 0 (\u2248-5.5 in panel 1), and ridges A, B and C end abruptly at x\u224844.5, 51 and 58.5. These are truncations of the data, not where the lines naturally end."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.4842154041847127,
+    "x_hi": 2.9332538184651633,
+    "note": "Panel 1 looks shifted down by about 2 relative to panel 0 and is much sparser."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.6407057664838145,
+    "x_hi": 2.320994214895051,
+    "note": "F, G and H are faint and steeper than the main ridges, and they sit in diffuse background, so their positions and slopes are uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "dbd3624b1cfcc0a91cafeb0f835a3290d75de912406f7147cdd92e799b8e75ef",
+  "efb5089f2d86161e0b1a98dca18deadf7ed86c0e2aad1a830d38cf3d764a4f87",
+  "d8c49e9ce0defc692a2f517fa380c55a855b80f84e2a26feb9bd88c045f7b74d",
+  "f444255885b21f3698f3c50dc72afaa5eb14458868a22cf191fd05b8b87b3d77",
+  "6ef0dc0f4f77ee9f2e289c9dd8b8a404e81fc88adee3c4f23abf4ac3c6923d23",
+  "6fdbda9a066de1380e661d431a22cbf4912bba344c6d00bdfdae09993298c510",
+  "01eeea08794ef1dda8ed92cb03c043b3cd35fa8af11b00a5de96c1ba8b874e75",
+  "430e36a9f5c8d3d366163de7756e8a3e29c79d3d209c00ed3eaf0ce9eb55128b",
+  "dfd77030e931b0df1f0848a7df3dfda5433559a72fec9c64f91161dd6c4217db",
+  "ca9d4bb6b10706d4a09014cd7ab7bcd5950ade8fa1dfc9be4e9cdb2c3648de72",
+  "01eeea08794ef1dda8ed92cb03c043b3cd35fa8af11b00a5de96c1ba8b874e75",
+  "430e36a9f5c8d3d366163de7756e8a3e29c79d3d209c00ed3eaf0ce9eb55128b",
+  "dfd77030e931b0df1f0848a7df3dfda5433559a72fec9c64f91161dd6c4217db",
+  "ca9d4bb6b10706d4a09014cd7ab7bcd5950ade8fa1dfc9be4e9cdb2c3648de72",
+  "ac47904f5d6dfcddf6c8d98f32c7993d1da781865f372d4ed96f8e73e9f375b5",
+  "1d194362ce6373cb3d541ea247cd4e1c41fc0bcceba3677fd5cc0cd54b84f289",
+  "d560298c6cc0b819e5de3b66dbfab2f5e01226cba14849c0bdd05e553e997c62",
+  "d2e22fbd9e0bdf79c9156bb48b2769a954e2c76118f82700f0099915771a71d3",
+  "c26ac27a915c28f3aad1ffc1cfd5321f937cdfb011bc750c407b6cce7f907dd0"
+ ],
+ "usage": {
+  "input_tokens": 108940,
+  "output_tokens": 13025,
+  "requests": 8
+ },
+ "request_ids": [
+  "req_011Chhmw55QhZkPyoYMGvqiK",
+  "req_011ChhmwwABgRDQUQiBVeAjo",
+  "req_011ChhmxdhjMnG4KTq2kqiNk",
+  "req_011ChhmzEoPf2VpAjsBxCfna",
+  "req_011Chhn2zxn1VWKMijQ2zck1",
+  "req_011Chhn3NV5ciqRi2h616jTq",
+  "req_011Chhn1Co7rYkNUTAh4bBDY",
+  "req_011Chhn5A7FMMM3PbYAZhc9S"
+ ]
+}

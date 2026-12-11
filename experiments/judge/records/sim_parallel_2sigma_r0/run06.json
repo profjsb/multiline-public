@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r0",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e3549b6a7b82c613212e54be25a4e37550bb5c3b24dcb3026a4a8f0f26e22d3",
+ "blind_map": {
+  "sx": 1.1727255649118102,
+  "tx": -21.126914196424085,
+  "sy": -0.43770888384960366,
+  "ty": 44.89289979623202
+ },
+ "box_data": [
+  -0.03470753772364074,
+  2.0565714041261756,
+  -0.25315973581536994,
+  10.285523258570993
+ ],
+ "box_plot": [
+  -21.16761661320774,
+  -18.715120334738742,
+  40.39083489091377,
+  45.00371006163143
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "Only if the band were a cut-off cloud rather than a ridge. It is not: the band is far longer than it is wide and has a clear crest across its whole length."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -20.88,
+            "y": 41.47
+           },
+           {
+            "x": -20.5,
+            "y": 41.95
+           },
+           {
+            "x": -20.0,
+            "y": 42.53
+           },
+           {
+            "x": -19.5,
+            "y": 43.12
+           },
+           {
+            "x": -19.0,
+            "y": 43.75
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, straight, narrow band with a slope of about 1.2 runs from x\u2248-20.9 to x\u2248-19.0, and it looks the same at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -20.9,
+        "x_hi": -20.85,
+        "note": "The ridge ends sharply at x\u2248-20.88, which looks like a cut-off in the data rather than a gradual fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -19.05,
+        "x_hi": -19.0,
+        "note": "The ridge ends sharply at x\u2248-19.0, which looks like a cut-off in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:01+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "Only if the band were a cut-off cloud rather than a ridge. It is not: the band is far longer than it is wide and has a clear crest across its whole length."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21054729581396506,
+        "y": 7.820037295400494
+       },
+       {
+        "x": 0.5345787754454125,
+        "y": 6.723418017814774
+       },
+       {
+        "x": 0.9609359854867919,
+        "y": 5.3983363907320445
+       },
+       {
+        "x": 1.3872931955281713,
+        "y": 4.050408528699617
+       },
+       {
+        "x": 1.8136504055695508,
+        "y": 2.611095726868367
+       }
+      ],
+      "width_above": 0.5711558737425575,
+      "width_below": 0.5711558737425575
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, straight, narrow band with a slope of about 1.2 runs from x\u2248-20.9 to x\u2248-19.0, and it looks the same at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19349300741231024,
+    "x_hi": 0.23612872841644575,
+    "note": "The ridge ends sharply at x\u2248-20.88, which looks like a cut-off in the data rather than a gradual fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7710146845654122,
+    "x_hi": 1.8136504055695508,
+    "note": "The ridge ends sharply at x\u2248-19.0, which looks like a cut-off in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4f9324e8e869b61bc6db21e4e5f7b922e54b0e9367ecbc3285b38717dbd39cb6",
+  "483c484767d096ef571ddb0a138d86dfc3976e3a5b3fbd2c89ca19cd4c8710ca",
+  "8b0a976ccb4172b85d579e45425e71de0a83945c2f06b2d82598b98d06bebe5d",
+  "bbba1ba897bcd72ffa3eeec578fa5c026489126963267dc8d773a80276042911"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 682,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizbhwfGxeU3DbLyNHj2"
+ ]
+}

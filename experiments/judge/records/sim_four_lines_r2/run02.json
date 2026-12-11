@@ -1,0 +1,404 @@
+{
+ "dataset": "sim:four_lines_r2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "edec989f0afcc9b8878719a059ab54685ddbd30381974d54e15407611065d0fb",
+ "blind_map": {
+  "sx": 8.451405769776127,
+  "tx": 24.841644934093473,
+  "sy": 4.470718992028279,
+  "ty": 124.05135541954445
+ },
+ "box_data": [
+  1.2516445526021607,
+  3.3587033713564383,
+  -20.48240314844463,
+  -5.06826472961073
+ ],
+ "box_plot": [
+  35.419800927664234,
+  53.2274099857418,
+  32.48028666141323,
+  101.39256803624669
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top ridge (D) is sparse and has a much shallower slope than the other three. If those points are diffuse background along the top of the plot rather than a ridge, there are three lines. A tighter crest in more data would settle it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The steep top ridge A and the shallow top ridge D overlap near x\u224836-38 around y\u224893-96. If the cluster at x\u224836-38, y\u224896 is its own short ridge, there would be one more line, but it looks like the start of D."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36.3,
+            "y": 94
+           },
+           {
+            "x": 40,
+            "y": 87.5
+           },
+           {
+            "x": 44,
+            "y": 82.5
+           },
+           {
+            "x": 48,
+            "y": 77.5
+           },
+           {
+            "x": 52.6,
+            "y": 71
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A continuous, narrow, dense ridge with a constant slope of about -1.4, running across the whole x range."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36,
+            "y": 81
+           },
+           {
+            "x": 40,
+            "y": 75.5
+           },
+           {
+            "x": 44,
+            "y": 69.2
+           },
+           {
+            "x": 48,
+            "y": 63.5
+           },
+           {
+            "x": 52.6,
+            "y": 56.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The densest ridge, with a clear straight crest and a slope of about -1.48 from x=36 to 52.6."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36.5,
+            "y": 65
+           },
+           {
+            "x": 40,
+            "y": 60
+           },
+           {
+            "x": 44,
+            "y": 53
+           },
+           {
+            "x": 48,
+            "y": 46.5
+           },
+           {
+            "x": 52.4,
+            "y": 38
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, narrow ridge with a slope of about -1.7. It may steepen slightly at the right end."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36.5,
+            "y": 96.5
+           },
+           {
+            "x": 40,
+            "y": 95
+           },
+           {
+            "x": 44,
+            "y": 91.7
+           },
+           {
+            "x": 48,
+            "y": 89.5
+           },
+           {
+            "x": 52,
+            "y": 86.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse, wider band of points near the top edge with a shallower slope (about -0.6). It reads as a line, but it is weaker than A, B and C and close to A at the left."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 36,
+        "x_hi": 38.5,
+        "note": "Ridges A and D come close together near y\u224892-96, so it is unclear which points belong to which."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 36,
+        "x_hi": 53,
+        "note": "Ridge D lies near the top edge of the plot and may be cut off above."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:25:27+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top ridge (D) is sparse and has a much shallower slope than the other three. If those points are diffuse background along the top of the plot rather than a ridge, there are three lines. A tighter crest in more data would settle it."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The steep top ridge A and the shallow top ridge D overlap near x\u224836-38 around y\u224893-96. If the cluster at x\u224836-38, y\u224896 is its own short ridge, there would be one more line, but it looks like the start of D."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3557927968485235,
+        "y": -6.721817111102018
+       },
+       {
+        "x": 1.7935897859875285,
+        "y": -8.175721955398902
+       },
+       {
+        "x": 2.266883828299966,
+        "y": -9.294110297165737
+       },
+       {
+        "x": 2.7401778706124036,
+        "y": -10.412498638932572
+       },
+       {
+        "x": 3.2844660192717066,
+        "y": -11.866403483229456
+       }
+      ],
+      "width_above": 0.4026198030360604,
+      "width_below": 0.33551650253005033
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A continuous, narrow, dense ridge with a constant slope of about -1.4, running across the whole x range."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.320295743675091,
+        "y": -9.629626799695787
+       },
+       {
+        "x": 1.7935897859875285,
+        "y": -10.859853975639306
+       },
+       {
+        "x": 2.266883828299966,
+        "y": -12.269023286265515
+       },
+       {
+        "x": 2.7401778706124036,
+        "y": -13.543985995879707
+       },
+       {
+        "x": 3.2844660192717066,
+        "y": -15.109729674353275
+       }
+      ],
+      "width_above": 0.33551650253005033,
+      "width_below": 0.33551650253005033
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The densest ridge, with a clear straight crest and a slope of about -1.48 from x=36 to 52.6."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3794574989641457,
+        "y": -13.208469493349657
+       },
+       {
+        "x": 1.7935897859875285,
+        "y": -14.326857835116492
+       },
+       {
+        "x": 2.266883828299966,
+        "y": -15.89260151359006
+       },
+       {
+        "x": 2.7401778706124036,
+        "y": -17.346506357886945
+       },
+       {
+        "x": 3.2608013171560843,
+        "y": -19.247766538890563
+       }
+      ],
+      "width_above": 0.33551650253005033,
+      "width_below": 0.33551650253005033
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, narrow ridge with a slope of about -1.7. It may steepen slightly at the right end."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3794574989641457,
+        "y": -6.162622940218601
+       },
+       {
+        "x": 1.7935897859875285,
+        "y": -6.498139442748651
+       },
+       {
+        "x": 2.266883828299966,
+        "y": -7.236275748314761
+       },
+       {
+        "x": 2.7401778706124036,
+        "y": -7.728366618692169
+       },
+       {
+        "x": 3.213471912924841,
+        "y": -8.39939962375227
+       }
+      ],
+      "width_above": 0.33551650253005033,
+      "width_below": 0.4026198030360604
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse, wider band of points near the top edge with a shallower slope (about -0.6). It reads as a line, but it is weaker than A, B and C and close to A at the left."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.320295743675091,
+    "x_hi": 1.6161045201203645,
+    "note": "Ridges A and D come close together near y\u224892-96, so it is unclear which points belong to which."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.320295743675091,
+    "x_hi": 3.33179542350295,
+    "note": "Ridge D lies near the top edge of the plot and may be cut off above."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f2e44c9ba8fdafcd907c6cf879b430210082072f77fa3385c52d6e349935b833",
+  "ded7965152c62e44c501eb2e8f2125824d9e97eb394fd9dc695ce5cadbc66f46",
+  "d03365084bfb803582472f51a2c7f22a31743141fa30f681d3c4db137f098ccc",
+  "5d65e7cd65b7895aae2c51610a9ace72b3fe87dd5882c46e202e82d033be44d6",
+  "156d0a7ff57d141cbe83b56087f138a05dadeab1695c6e4390585a62fe28865e"
+ ],
+ "usage": {
+  "input_tokens": 13323,
+  "output_tokens": 2664,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyBZD1P1vxHMJyxki9D",
+  "req_011ChiyCXvtePSfX7dsyS79R"
+ ]
+}

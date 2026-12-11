@@ -1,0 +1,677 @@
+{
+ "dataset": "sim:lpv_like_r0",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6137f433568344fd9cb91d955933ced451aaac9e0649fccdb1e3dee67d061d6c",
+ "blind_map": {
+  "sx": 66.85972124337626,
+  "tx": -6.028775716377623,
+  "sy": -22.558019178041604,
+  "ty": 352.69454796616805
+ },
+ "box_data": [
+  0.33561083832039507,
+  2.9745943623742006,
+  8.869831972227516,
+  14.818042868089208
+ ],
+ "box_plot": [
+  16.410071379979808,
+  192.85177416407996,
+  18.42885276676907,
+  152.60870823065315
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "Above y\u224888 in panel 0 there are faint ridges near (120,100)\u2013(145,138) that may be a separate line rather than the faint continuations of lines A\u2013C. Fitting whether their slope and offset match A\u2013C extended would decide this."
+       },
+       {
+        "n_lines": 4,
+        "reason": "Lines A and B are close and their bands overlap at y\u224860\u201380. If the left band is only a shoulder of B, the count drops to 4. A profile across x at fixed y\u224855 would show whether there are two crests."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 35,
+            "y": 36
+           },
+           {
+            "x": 50,
+            "y": 52
+           },
+           {
+            "x": 60,
+            "y": 66
+           },
+           {
+            "x": 72,
+            "y": 84
+           }
+          ],
+          "width_above": 8,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 35,
+            "y": 25
+           },
+           {
+            "x": 50,
+            "y": 40
+           },
+           {
+            "x": 60,
+            "y": 54
+           },
+           {
+            "x": 72,
+            "y": 72
+           }
+          ],
+          "width_above": 8,
+          "width_below": 9
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the leftmost dense band in panel 0, parallel to B but partly merged with it. In panel 1 it is only a broad smear."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 52,
+            "y": 34
+           },
+           {
+            "x": 65,
+            "y": 50
+           },
+           {
+            "x": 80,
+            "y": 70
+           },
+           {
+            "x": 88,
+            "y": 86
+           }
+          ],
+          "width_above": 9,
+          "width_below": 10
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 55,
+            "y": 24
+           },
+           {
+            "x": 65,
+            "y": 38
+           },
+           {
+            "x": 80,
+            "y": 60
+           },
+           {
+            "x": 88,
+            "y": 74
+           }
+          ],
+          "width_above": 9,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest, clearly crested ridge in panel 0. In panel 1 it shows as the dense blob near (85,66)."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 73,
+            "y": 35
+           },
+           {
+            "x": 90,
+            "y": 62
+           },
+           {
+            "x": 100,
+            "y": 76
+           },
+           {
+            "x": 106,
+            "y": 86
+           }
+          ],
+          "width_above": 10,
+          "width_below": 11
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 78,
+            "y": 28
+           },
+           {
+            "x": 90,
+            "y": 50
+           },
+           {
+            "x": 100,
+            "y": 63
+           },
+           {
+            "x": 106,
+            "y": 74
+           }
+          ],
+          "width_above": 10,
+          "width_below": 11
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a distinct parallel band in panel 0 with a clear gap to B. In panel 1 it matches the blob near (102,68)."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 100,
+            "y": 50
+           },
+           {
+            "x": 120,
+            "y": 78
+           },
+           {
+            "x": 140,
+            "y": 105
+           },
+           {
+            "x": 160,
+            "y": 134
+           }
+          ],
+          "width_above": 10,
+          "width_below": 11
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 108,
+            "y": 52
+           },
+           {
+            "x": 120,
+            "y": 66
+           },
+           {
+            "x": 140,
+            "y": 93
+           },
+           {
+            "x": 160,
+            "y": 120
+           }
+          ],
+          "width_above": 10,
+          "width_below": 11
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge in panel 0 through (120,78) and (140,105). It is fainter in panel 1, where it is shifted down by about 12."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 122,
+            "y": 52
+           },
+           {
+            "x": 140,
+            "y": 80
+           },
+           {
+            "x": 160,
+            "y": 108
+           },
+           {
+            "x": 182,
+            "y": 140
+           }
+          ],
+          "width_above": 11,
+          "width_below": 8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 138,
+            "y": 66
+           },
+           {
+            "x": 150,
+            "y": 84
+           },
+           {
+            "x": 165,
+            "y": 104
+           },
+           {
+            "x": 181,
+            "y": 126
+           }
+          ],
+          "width_above": 11,
+          "width_below": 8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost clean, narrow ridge, visible in both panels, with an offset of about -12 in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.25
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 30,
+        "x_hi": 110,
+        "note": "Lines A, B and C become much denser below y\u224888. Above that they continue only as faint ridges, possibly reaching about (145,138), which suggests a selection boundary near y\u224888."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 20,
+        "x_hi": 190,
+        "note": "Panel 1 appears shifted down by about 12 relative to panel 0. Its lines are sparse and noisy, and lines A, B and C blend into one cloud."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 55,
+        "x_hi": 80,
+        "note": "A and B overlap here, so the assignment of points between them is ambiguous."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:50:38+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 6,
+    "reason": "Above y\u224888 in panel 0 there are faint ridges near (120,100)\u2013(145,138) that may be a separate line rather than the faint continuations of lines A\u2013C. Fitting whether their slope and offset match A\u2013C extended would decide this."
+   },
+   {
+    "n_lines": 4,
+    "reason": "Lines A and B are close and their bands overlap at y\u224860\u201380. If the left band is only a shoulder of B, the count drops to 4. A profile across x at fixed y\u224855 would show whether there are two crests."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.6136546033003737,
+        "y": 14.039111566783506
+       },
+       {
+        "x": 0.8380049254532056,
+        "y": 13.329829431959599
+       },
+       {
+        "x": 0.9875718068884268,
+        "y": 12.709207563988679
+       },
+       {
+        "x": 1.1670520646106923,
+        "y": 11.911265162311784
+       }
+      ],
+      "width_above": 0.39897120083844806,
+      "width_below": 0.35464106741195384
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.6136546033003737,
+        "y": 14.526743034474942
+       },
+       {
+        "x": 0.8380049254532056,
+        "y": 13.861791033077528
+       },
+       {
+        "x": 0.9875718068884268,
+        "y": 13.24116916510661
+       },
+       {
+        "x": 1.1670520646106923,
+        "y": 12.443226763429713
+       }
+      ],
+      "width_above": 0.39897120083844806,
+      "width_below": 0.35464106741195384
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the leftmost dense band in panel 0, parallel to B but partly merged with it. In panel 1 it is only a broad smear."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8679183017402498,
+        "y": 14.127771833636494
+       },
+       {
+        "x": 1.0623552476060374,
+        "y": 13.418489698812587
+       },
+       {
+        "x": 1.2867055697588694,
+        "y": 12.531887030282702
+       },
+       {
+        "x": 1.4063590749070463,
+        "y": 11.822604895458795
+       }
+      ],
+      "width_above": 0.4433013342649423,
+      "width_below": 0.39897120083844806
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.9127883661708162,
+        "y": 14.571073167901437
+       },
+       {
+        "x": 1.0623552476060374,
+        "y": 13.950451299930517
+       },
+       {
+        "x": 1.2867055697588694,
+        "y": 12.975188364547645
+       },
+       {
+        "x": 1.4063590749070463,
+        "y": 12.354566496576725
+       }
+      ],
+      "width_above": 0.4433013342649423,
+      "width_below": 0.39897120083844806
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest, clearly crested ridge in panel 0. In panel 1 it shows as the dense blob near (85,66)."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1820087527542145,
+        "y": 14.08344170021
+       },
+       {
+        "x": 1.4362724511940905,
+        "y": 12.886528097694656
+       },
+       {
+        "x": 1.5858393326293119,
+        "y": 12.265906229723736
+       },
+       {
+        "x": 1.6755794614904445,
+        "y": 11.822604895458795
+       }
+      ],
+      "width_above": 0.4876314676914365,
+      "width_below": 0.4433013342649423
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.2567921934718251,
+        "y": 14.39375263419546
+       },
+       {
+        "x": 1.4362724511940905,
+        "y": 13.418489698812587
+       },
+       {
+        "x": 1.5858393326293119,
+        "y": 12.842197964268161
+       },
+       {
+        "x": 1.6755794614904445,
+        "y": 12.354566496576725
+       }
+      ],
+      "width_above": 0.4876314676914365,
+      "width_below": 0.4433013342649423
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a distinct parallel band in panel 0 with a clear gap to B. In panel 1 it matches the blob near (102,68)."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5858393326293119,
+        "y": 13.418489698812587
+       },
+       {
+        "x": 1.8849730954997543,
+        "y": 12.177245962870748
+       },
+       {
+        "x": 2.1841068583701966,
+        "y": 10.980332360355405
+       },
+       {
+        "x": 2.4832406212406393,
+        "y": 9.694758490987072
+       }
+      ],
+      "width_above": 0.4876314676914365,
+      "width_below": 0.4433013342649423
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.7054928377774887,
+        "y": 13.329829431959599
+       },
+       {
+        "x": 1.8849730954997543,
+        "y": 12.709207563988679
+       },
+       {
+        "x": 2.1841068583701966,
+        "y": 11.512293961473334
+       },
+       {
+        "x": 2.4832406212406393,
+        "y": 10.315380358957992
+       }
+      ],
+      "width_above": 0.4876314676914365,
+      "width_below": 0.4433013342649423
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear narrow ridge in panel 0 through (120,78) and (140,105). It is fainter in panel 1, where it is shifted down by about 12."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.9148864717867986,
+        "y": 13.329829431959599
+       },
+       {
+        "x": 2.1841068583701966,
+        "y": 12.08858569601776
+       },
+       {
+        "x": 2.4832406212406393,
+        "y": 10.847341960075921
+       },
+       {
+        "x": 2.8122877603981262,
+        "y": 9.428777690428106
+       }
+      ],
+      "width_above": 0.35464106741195384,
+      "width_below": 0.4876314676914365
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.1541934820831528,
+        "y": 12.709207563988679
+       },
+       {
+        "x": 2.333673739805418,
+        "y": 11.911265162311784
+       },
+       {
+        "x": 2.5580240619582497,
+        "y": 11.024662493781898
+       },
+       {
+        "x": 2.797331072254604,
+        "y": 10.049399558399026
+       }
+      ],
+      "width_above": 0.35464106741195384,
+      "width_below": 0.4876314676914365
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the rightmost clean, narrow ridge, visible in both panels, with an offset of about -12 in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.25
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.538871162582763,
+    "x_hi": 1.735406214064533,
+    "note": "Lines A, B and C become much denser below y\u224888. Above that they continue only as faint ridges, possibly reaching about (145,138), which suggests a selection boundary near y\u224888."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.3893042811475418,
+    "x_hi": 2.931941265546303,
+    "note": "Panel 1 appears shifted down by about 12 relative to panel 0. Its lines are sparse and noisy, and lines A, B and C blend into one cloud."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.9127883661708162,
+    "x_hi": 1.2867055697588694,
+    "note": "A and B overlap here, so the assignment of points between them is ambiguous."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "97e352c1e6d5c116752be8431a29a0dc3d5ba6e18638c1ff96c857d4a7cf590a",
+  "854b5da111a5e41c4a7202c3839daeb82461275ef5e79feb2949d637a4149605",
+  "e973798f3fbf7011f10953cfc27e6cd3fb7a669054beb955977ce4d600ba1dec",
+  "4f4012ec59735faa962ccb8eac20f89b22301814a7c028734becc3b25f839a33",
+  "db6c669b479621e8c3f18d87fc31857ca95dd5f83e517b97e12ee31a14d1b759",
+  "3538acd640d0dc97c61e017036c075d3ea959cdf9fd8caecdea2a20a062f80fa"
+ ],
+ "usage": {
+  "input_tokens": 20424,
+  "output_tokens": 5498,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chj16zXccKfU1cnPYsNP8",
+  "req_011Chj17mQ7KZAyLK1SU9xyp"
+ ]
+}

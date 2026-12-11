@@ -1,0 +1,404 @@
+{
+ "dataset": "sim:four_lines_r1",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "595740082ea28682f700d0871ce2e177300518022b1202ec6e89b1de5be51675",
+ "blind_map": {
+  "sx": 8.619791851315162,
+  "tx": -27.69384511056088,
+  "sy": -0.19257427165718438,
+  "ty": -34.61492099076778
+ },
+ "box_data": [
+  1.2549985408946576,
+  3.3594974943620906,
+  -20.81342709909626,
+  -4.873963147975431
+ ],
+ "box_plot": [
+  -16.87601891434469,
+  1.2643240158551734,
+  -33.676321087462455,
+  -30.606790426469413
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest, shallow ridge is sparse and could be background or a spread-out tail. It counts as a line if its points stay tightly packed around a single crest from x=-10 to x=0."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At x<-14, the lower-left points spread from about -33.2 to -33.45. If they formed their own separate ridge instead of being the ends of C and D, there would be one more line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16.3,
+            "y": -32.25
+           },
+           {
+            "x": -12,
+            "y": -31.87
+           },
+           {
+            "x": -8,
+            "y": -31.55
+           },
+           {
+            "x": -4,
+            "y": -31.23
+           },
+           {
+            "x": 0.6,
+            "y": -30.86
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.33
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the top ridge: narrow, clear and continuous across the whole x range."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16.2,
+            "y": -32.8
+           },
+           {
+            "x": -12,
+            "y": -32.52
+           },
+           {
+            "x": -8,
+            "y": -32.25
+           },
+           {
+            "x": -4,
+            "y": -32.0
+           },
+           {
+            "x": 0.6,
+            "y": -31.66
+           }
+          ],
+          "width_above": 0.33,
+          "width_below": 0.27
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the second ridge: dense and continuous across the full range, with a slope similar to A."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16,
+            "y": -33.3
+           },
+           {
+            "x": -12,
+            "y": -33.07
+           },
+           {
+            "x": -8,
+            "y": -32.81
+           },
+           {
+            "x": -4,
+            "y": -32.6
+           },
+           {
+            "x": 0.6,
+            "y": -32.3
+           }
+          ],
+          "width_above": 0.27,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This third ridge is clearly visible from x=-14 to x=0.6. At the far left it is harder to tell apart from line D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16.2,
+            "y": -33.42
+           },
+           {
+            "x": -12,
+            "y": -33.35
+           },
+           {
+            "x": -8,
+            "y": -33.22
+           },
+           {
+            "x": -4,
+            "y": -33.13
+           },
+           {
+            "x": 0.4,
+            "y": -32.98
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.08
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse, shallower ridge at the bottom. It is fairly coherent from x=-10 to x=0, but at the left it runs into the spread from line C."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -16.5,
+        "x_hi": -13.5,
+        "note": "Lines C and D are close and their points mix in the bottom-left, so it is unclear which points belong to which line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16.5,
+        "x_hi": 0.7,
+        "note": "Line D's slope (about 0.03) is clearly shallower than the slopes of A, B and C (about 0.06 to 0.08)."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:24:45+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest, shallow ridge is sparse and could be background or a spread-out tail. It counts as a line if its points stay tightly packed around a single crest from x=-10 to x=0."
+   },
+   {
+    "n_lines": 5,
+    "reason": "At x<-14, the lower-left points spread from about -33.2 to -33.45. If they formed their own separate ridge instead of being the ends of C and D, there would be one more line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3218236944807973,
+        "y": -12.280565676902823
+       },
+       {
+        "x": 1.8206756475408854,
+        "y": -14.253830312567471
+       },
+       {
+        "x": 2.284723975968874,
+        "y": -15.915526847864024
+       },
+       {
+        "x": 2.748772304396863,
+        "y": -17.577223383160575
+       },
+       {
+        "x": 3.2824278820890505,
+        "y": -19.498560002097218
+       }
+      ],
+      "width_above": 1.7136245520245679,
+      "width_below": 0.5192801672801721
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the top ridge: narrow, clear and continuous across the whole x range."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3334249026914973,
+        "y": -9.424524756861892
+       },
+       {
+        "x": 1.8206756475408854,
+        "y": -10.878509225246342
+       },
+       {
+        "x": 2.284723975968874,
+        "y": -12.280565676902823
+       },
+       {
+        "x": 2.748772304396863,
+        "y": -13.578766095103253
+       },
+       {
+        "x": 3.2824278820890505,
+        "y": -15.344318663855837
+       }
+      ],
+      "width_above": 1.4020564516564646,
+      "width_below": 1.7136245520245679
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the second ridge: dense and continuous across the full range, with a slope similar to A."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3566273191128966,
+        "y": -6.828123920461032
+       },
+       {
+        "x": 1.8206756475408854,
+        "y": -8.022468305205411
+       },
+       {
+        "x": 2.284723975968874,
+        "y": -9.372596740133847
+       },
+       {
+        "x": 2.748772304396863,
+        "y": -10.463085091422213
+       },
+       {
+        "x": 3.2824278820890505,
+        "y": -12.020925593262751
+       }
+      ],
+      "width_above": 1.0385603345603442,
+      "width_below": 1.4020564516564646
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This third ridge is clearly visible from x=-14 to x=0.6. At the far left it is harder to tell apart from line D."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3334249026914973,
+        "y": -6.204987719724802
+       },
+       {
+        "x": 1.8206756475408854,
+        "y": -6.568483836820923
+       },
+       {
+        "x": 2.284723975968874,
+        "y": -7.24354805428516
+       },
+       {
+        "x": 2.748772304396863,
+        "y": -7.710900204837295
+       },
+       {
+        "x": 3.2592254656676505,
+        "y": -8.489820455757583
+       }
+      ],
+      "width_above": 0.4154241338241376,
+      "width_below": 1.0385603345603442
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparse, shallower ridge at the bottom. It is fairly coherent from x=-10 to x=0, but at the left it runs into the spread from line C."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.298621278059398,
+    "x_hi": 1.6466575243803896,
+    "note": "Lines C and D are close and their points mix in the bottom-left, so it is unclear which points belong to which line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.298621278059398,
+    "x_hi": 3.29402909029975,
+    "note": "Line D's slope (about 0.03) is clearly shallower than the slopes of A, B and C (about 0.06 to 0.08)."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b1e40d2b5206a6c141fdfe2a06639e041389c73ae826b06dc4f79e617f0b7ff8",
+  "804d4c7c7e527bd920be6cd5bde97b882fa87a8cc338ee9fa7a9e1f8f6f8bf8b",
+  "7aea65b8cd938761d70b74272f1ab32372c4634e27745fa663f6e51f484c9a48",
+  "6b1ed96fb487849b04ac7f31d1d94c1a260f99fee7eb332663d4247f3fb9010e",
+  "0beab563d788e4519b8cb9dec36f361836a30e5384024371b500958363e75c51"
+ ],
+ "usage": {
+  "input_tokens": 12910,
+  "output_tokens": 2543,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiy8TpUiSW7KFFEcPtxz",
+  "req_011Chiy94YHbNeo2hDhyquaH"
+ ]
+}

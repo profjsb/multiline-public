@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r3",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a16e141fd752f7f717b9dbac25ef384b645fb98d21c8546b9c135db69982dd11",
+ "blind_map": {
+  "sx": 45.38949544415739,
+  "tx": 80.51194110880111,
+  "sy": 17.947252920407248,
+  "ty": 58.531930931812454
+ },
+ "box_data": [
+  -0.0577215738980746,
+  2.058888082820036,
+  -0.29808667568373687,
+  10.299104097073386
+ ],
+ "box_plot": [
+  77.89198799332486,
+  173.9638323639911,
+  53.18209397111302,
+  243.37255701559104
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint line hidden in the noise could exist, but no binning shows a persistent crest; a coherent dark streak that holds up at more than one cell size would be needed to support it."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 80,
+        "x_hi": 172,
+        "note": "The points look uniformly spread over the rectangle x 80-172, y 58-240. The edges are sharp cut-offs, not ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:09+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint line hidden in the noise could exist, but no binning shows a persistent crest; a coherent dark streak that holds up at more than one cell size would be needed to support it."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.01127884555207164,
+    "x_hi": 2.0156218525001335,
+    "note": "The points look uniformly spread over the rectangle x 80-172, y 58-240. The edges are sharp cut-offs, not ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "ffc72341b250d5b71d9575d1c8b067afd39ecec26909b49493b147448491ba01",
+  "7c1ade80c9dff33bec469ef94f82984c61671dc03da066a67a702946e7338572",
+  "02f688c69c4c33ba4664c6e6d8525b60973d49f90883cba09c4bfdb7f726d4a7",
+  "831b38265c90ac35a639a16f5da0a4b3d015d4c6e89d8673813dbd310c2c106a"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 206,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyzvdBJ3fnHEYcByvZe"
+ ]
+}

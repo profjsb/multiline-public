@@ -1,0 +1,252 @@
+{
+ "dataset": "sim:parallel_5sigma_r3",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0b21f8c0f8432693e778e47856123c8628a409339db0ebfa01aee83fb568e0a5",
+ "blind_map": {
+  "sx": 34.63528247860277,
+  "tx": -8.703884208277655,
+  "sy": 11.266621849394584,
+  "ty": 15.103863519874917
+ },
+ "box_data": [
+  -0.05853533127817176,
+  2.037200908258982,
+  -0.2110161704107134,
+  10.236138546220742
+ ],
+ "box_plot": [
+  -10.731271942075725,
+  61.85514471493832,
+  12.726424123750002,
+  130.43056571815563
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two bands could be one broad band with a hole down the middle, but the clear empty gap about 14 y-units wide along the whole length argues against this."
+       },
+       {
+        "n_lines": 3,
+        "reason": "A third line would need a separate crest inside one of the bands. None is visible at these bin sizes."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -1,
+            "y": 111
+           },
+           {
+            "x": 8,
+            "y": 102
+           },
+           {
+            "x": 24,
+            "y": 87
+           },
+           {
+            "x": 40,
+            "y": 71.5
+           },
+           {
+            "x": 53,
+            "y": 59
+           }
+          ],
+          "width_above": 5,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a clear, dense, straight ridge running from about (-1,111) to (53,59) with a slope of about -0.96, and it shows in every panel."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -1,
+            "y": 97
+           },
+           {
+            "x": 8,
+            "y": 87.5
+           },
+           {
+            "x": 24,
+            "y": 73
+           },
+           {
+            "x": 40,
+            "y": 57
+           },
+           {
+            "x": 53,
+            "y": 45
+           }
+          ],
+          "width_above": 7,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a second dense ridge parallel to the upper one, about 14 y-units below it, running from about (-1,97) to (53,45)."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -2,
+        "x_hi": 54,
+        "note": "Both ridges start near x=-1 and stop sharply near x=53, so they look truncated at the same x-range rather than fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:10+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two bands could be one broad band with a hole down the middle, but the clear empty gap about 14 y-units wide along the whole length argues against this."
+   },
+   {
+    "n_lines": 3,
+    "reason": "A third line would need a separate crest inside one of the bands. None is visible at these bin sizes."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22242879679231764,
+        "y": 8.511525261254606
+       },
+       {
+        "x": 0.4822794275922855,
+        "y": 7.712705515610651
+       },
+       {
+        "x": 0.944236104570006,
+        "y": 6.381339272870727
+       },
+       {
+        "x": 1.4061927815477264,
+        "y": 5.005594155372806
+       },
+       {
+        "x": 1.7815325815921241,
+        "y": 3.896122286422869
+       }
+      ],
+      "width_above": 0.44378874757997466,
+      "width_below": 0.6213042466119645
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a clear, dense, straight ridge running from about (-1,111) to (53,59) with a slope of about -0.96, and it shows in every panel."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22242879679231764,
+        "y": 7.268916768030676
+       },
+       {
+        "x": 0.4822794275922855,
+        "y": 6.425718147628724
+       },
+       {
+        "x": 0.944236104570006,
+        "y": 5.1387307796467985
+       },
+       {
+        "x": 1.4061927815477264,
+        "y": 3.718606787390879
+       },
+       {
+        "x": 1.7815325815921241,
+        "y": 2.6535137931989405
+       }
+      ],
+      "width_above": 0.6213042466119645,
+      "width_below": 0.44378874757997466
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a second dense ridge parallel to the upper one, about 14 y-units below it, running from about (-1,97) to (53,45)."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19355650448121012,
+    "x_hi": 1.8104048739032317,
+    "note": "Both ridges start near x=-1 and stop sharply near x=53, so they look truncated at the same x-range rather than fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "5ee905b5d40a677293ecbad614190d4cb44a2f26237302f027f42d7a05bc9548",
+  "d1f664c3fe9fbc4ba6b535f72bdcef05e25acd77fc6b2e819d64fbeb9c2d5af9",
+  "d3546c12c061061f057717958502151978eb74147a9746990a942277135ab16f",
+  "fb3852c1b8aefe714c612a4a64e7e45307f4dab05d15a384f518e45150896f41"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 926,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizXx5r9Jjwg4b2mX3SE"
+ ]
+}

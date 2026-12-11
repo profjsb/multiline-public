@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "021e482a44efb03e139f00bdca38b0a0f13b24347e900dfa9e29979b6c2fb81f",
+ "blind_map": {
+  "sx": 8.219462969385916,
+  "tx": -2.4201300581355394,
+  "sy": 8.795859117388893,
+  "ty": 98.00592910713557
+ },
+ "box_data": [
+  -0.05968824867662123,
+  2.0597477635236285,
+  -0.28084691292492375,
+  10.297368272855213
+ ],
+ "box_plot": [
+  -2.9107354078405256,
+  14.509890410422384,
+  95.53563922749436,
+  188.58012971504021
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In the coarse binning there are faint denser streaks, for example near y\u2248120 for x 8 to 12 and near y\u2248105 to 110 for x 3 to 6. They look like noise, but a fit that finds a consistent straight ridge across the full x range would show a real faint line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -2.3,
+        "x_hi": 14.0,
+        "note": "The points fill the whole box (x about -2.3 to 14, y about 98 to 186) at roughly even density. No ridge holds up across the 40, 80 and 160 cell binnings, and the box edges are data cutoffs, not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:46+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In the coarse binning there are faint denser streaks, for example near y\u2248120 for x 8 to 12 and near y\u2248105 to 110 for x 3 to 6. They look like noise, but a fit that finds a consistent straight ridge across the full x range would show a real faint line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.014615317154292698,
+    "x_hi": 1.9977132471176893,
+    "note": "The points fill the whole box (x about -2.3 to 14, y about 98 to 186) at roughly even density. No ridge holds up across the 40, 80 and 160 cell binnings, and the box edges are data cutoffs, not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "da6e16531d35c87f9d5f8d99d5a9e47fd5613bf4b514cf3a5f1624b11990cc0c",
+  "4ccc0681fd51bd5dc24465de70b7431942b2a2f2c7fddfbeccbce88e2ade565d",
+  "7a3efe25f48718d2b00077c65419eda6b8732de0c620e507ea4776439540b2b2",
+  "638cc51e3e63ed93feaa028178dd5b89ac66c19450a9d236954473df3b21befc"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 279,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyyBfVkAwnyJuD6oxBQ"
+ ]
+}

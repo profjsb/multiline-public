@@ -1,0 +1,376 @@
+{
+ "dataset": "sim:cepheid_like_r3",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "63cbe798645674622e79e7676156150b358f25351e0381b39ff80d0ca8103bbd",
+ "blind_map": {
+  "sx": 0.9777259978250663,
+  "tx": -42.884734710468315,
+  "sy": 4.252520714597532,
+  "ty": -111.56968298586669
+ },
+ "box_data": [
+  -0.45941934895166925,
+  1.6552563995583,
+  9.252712040649467,
+  18.224193275072928
+ ],
+ "box_plot": [
+  -43.33392095184223,
+  -41.26634749555385,
+  -72.22233336679884,
+  -34.07092357679004
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are wide enough that they partly blend into one broad band. If a fit to panel 1 alone found no dip between them, a single wide line would be enough there, but panel 0 clearly shows two separate lines."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Each lower segment could be read as a separate short line rather than a parallel copy. That reading would only hold if the lower ridge's slope turned out to differ from the upper ridge's, and it looks the same."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (lower-left, shorter ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -43.17,
+            "y": -42.4
+           },
+           {
+            "x": -42.9,
+            "y": -46.3
+           },
+           {
+            "x": -42.6,
+            "y": -50.3
+           },
+           {
+            "x": -42.4,
+            "y": -53.0
+           },
+           {
+            "x": -42.2,
+            "y": -55.8
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -43.17,
+            "y": -40.1
+           },
+           {
+            "x": -42.9,
+            "y": -44.0
+           },
+           {
+            "x": -42.6,
+            "y": -48.3
+           },
+           {
+            "x": -42.4,
+            "y": -50.9
+           },
+           {
+            "x": -42.25,
+            "y": -53.0
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a narrow, clear ridge running parallel to B and about 2.4 y-units below it. Panel 1 shows the same ridge shifted up by about 2 y-units, broader but still visible."
+       },
+       {
+        "label": "B (upper-right, longer ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -42.88,
+            "y": -44.3
+           },
+           {
+            "x": -42.6,
+            "y": -48.0
+           },
+           {
+            "x": -42.3,
+            "y": -52.2
+           },
+           {
+            "x": -42.0,
+            "y": -56.3
+           },
+           {
+            "x": -41.6,
+            "y": -62.0
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 1.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -42.87,
+            "y": -42.0
+           },
+           {
+            "x": -42.6,
+            "y": -45.8
+           },
+           {
+            "x": -42.3,
+            "y": -50.0
+           },
+           {
+            "x": -42.0,
+            "y": -54.0
+           },
+           {
+            "x": -41.65,
+            "y": -59.3
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest and longest ridge in both panels and is clearly straight. Past x of about -42.2, where A ends, it continues alone."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -42.9,
+        "x_hi": -42.25,
+        "note": "Here the two broad ridges in panel 1 come close to touching, so it may be hard to tell which line a point belongs to."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -43.2,
+        "x_hi": -41.6,
+        "note": "Panel 1 matches panel 0 shifted up by about 2 to 2.2 y-units, and its ridges are about twice as wide."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:47:34+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are wide enough that they partly blend into one broad band. If a fit to panel 1 alone found no dip between them, a single wide line would be enough there, but panel 0 clearly shows two separate lines."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Each lower segment could be read as a separate short line rather than a parallel copy. That reading would only hold if the lower ridge's slope turned out to differ from the upper ridge's, and it looks the same."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (lower-left, shorter ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2917640424477348,
+        "y": 16.26557226362931
+       },
+       {
+        "x": -0.015613054747077134,
+        "y": 15.348469147208837
+       },
+       {
+        "x": 0.2912213760314249,
+        "y": 14.407850566264765
+       },
+       {
+        "x": 0.4957776632170978,
+        "y": 13.772933024127516
+       },
+       {
+        "x": 0.7003339504027634,
+        "y": 13.114500017466666
+       }
+      ],
+      "width_above": 0.2821855742832215,
+      "width_below": 0.21163918071241614
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2917640424477348,
+        "y": 16.806427947672145
+       },
+       {
+        "x": -0.015613054747077134,
+        "y": 15.889324831251677
+       },
+       {
+        "x": 0.2912213760314249,
+        "y": 14.8781598567368
+       },
+       {
+        "x": 0.4957776632170978,
+        "y": 14.266757779123154
+       },
+       {
+        "x": 0.6491948786063488,
+        "y": 13.772933024127516
+       }
+      ],
+      "width_above": 0.25867010975961974,
+      "width_below": 0.32921650333042507
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a narrow, clear ridge running parallel to B and about 2.4 y-units below it. Panel 1 shows the same ridge shifted up by about 2 y-units, broader but still visible."
+   },
+   {
+    "label": "B (upper-right, longer ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.004842573971485794,
+        "y": 15.818778437680873
+       },
+       {
+        "x": 0.2912213760314249,
+        "y": 14.948706250307605
+       },
+       {
+        "x": 0.5980558068099342,
+        "y": 13.96105674031633
+       },
+       {
+        "x": 0.9048902375884363,
+        "y": 12.996922694848658
+       },
+       {
+        "x": 1.3140028119597749,
+        "y": 11.656541217003355
+       }
+      ],
+      "width_above": 0.21163918071241614,
+      "width_below": 0.2821855742832215
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.015070388330774525,
+        "y": 16.359634121723712
+       },
+       {
+        "x": 0.2912213760314249,
+        "y": 15.466046469826846
+       },
+       {
+        "x": 0.5980558068099342,
+        "y": 14.47839695983557
+       },
+       {
+        "x": 0.9048902375884363,
+        "y": 13.537778378891499
+       },
+       {
+        "x": 1.2628637401633602,
+        "y": 12.291458759140603
+       }
+      ],
+      "width_above": 0.3057010388068233,
+      "width_below": 0.25867010975961974
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest and longest ridge in both panels and is clearly straight. Past x of about -42.2, where A ends, it continues alone."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": -0.015613054747077134,
+    "x_hi": 0.6491948786063488,
+    "note": "Here the two broad ridges in panel 1 come close to touching, so it may be hard to tell which line a point belongs to."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.32244748552558644,
+    "x_hi": 1.3140028119597749,
+    "note": "Panel 1 matches panel 0 shifted up by about 2 to 2.2 y-units, and its ridges are about twice as wide."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a135332c4ccd141b2f587585f12e7ca7f7379612c2658f2563540d888ebcd6ea",
+  "e3537ecc5415f056388bbc1e57a1b3f6f0f9bfbc2f13d8cc1cb3f061195d8cd7",
+  "cf94b2bec80507ae2b0cc012dd3097748312dca2d9dbabd45125b84a376cad9e",
+  "fef3ffd8409fb5644e9c0abd88236d93f6f3c9285da913ac12b5b75d903821ef",
+  "a9817dd93a59829013b18733d128f704e2b7ffd57d0cd9e9407a3afdc3631358"
+ ],
+ "usage": {
+  "input_tokens": 19026,
+  "output_tokens": 2645,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizsPMALXBMxfM98fcNK",
+  "req_011Chizt9FNWNvezNBaUCfby"
+ ]
+}

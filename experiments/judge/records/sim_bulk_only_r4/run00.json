@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r4",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ce68eff42857286e1ee9a844640860e050bceb61d9dca441e1c8cec847ef0fa8",
+ "blind_map": {
+  "sx": 18.383024803309617,
+  "tx": 23.671865276202762,
+  "sy": 1.257351213583901,
+  "ty": 85.44244720285451
+ },
+ "box_data": [
+  -0.23758941013983226,
+  2.339712431156288,
+  1.8400968666380217,
+  11.173593250148253
+ ],
+ "box_plot": [
+  19.304253256598525,
+  66.68285693076065,
+  87.75609523123376,
+  99.4915782360213
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part sits at y\u224889.7\u201390.2, spanning x\u224835\u201350, and could be a broad horizontal ridge at the bottom of the cloud. It would count as a line only if the density fell off on both sides of a crest at y\u224889.8, not just dropped sharply below it as a cut-off edge would."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 30,
+        "x_hi": 55,
+        "note": "There is one broad cloud centred near x\u224842. Its density peaks around y\u224890, falls off smoothly up to y\u224899, and ends fairly sharply near y\u224889. This looks like a cloud with a lower edge or cutoff, not a narrow ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:58+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part sits at y\u224889.7\u201390.2, spanning x\u224835\u201350, and could be a broad horizontal ridge at the bottom of the cloud. It would count as a line only if the density fell off on both sides of a crest at y\u224889.8, not just dropped sharply below it as a cut-off edge would."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.34423794731854696,
+    "x_hi": 1.7041882420871797,
+    "note": "There is one broad cloud centred near x\u224842. Its density peaks around y\u224890, falls off smoothly up to y\u224899, and ends fairly sharply near y\u224889. This looks like a cloud with a lower edge or cutoff, not a narrow ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "ad9263ac72228c02978905c415b1ea49d18698e7f743dceb75254e8bf6dcc92d",
+  "41dd02cc682bfc51df37e7efb93671b63e79965ed78d10f03b4b7b87ad04eb95",
+  "b5b3b908ab60c29f8ac34a3d07e9db3b73e4c32c31f08b31c942d31c63337f53",
+  "0f0ba6abf28f697f5456dad51ccde27418863615f9b3532cf82804cd8d73894d",
+  "ad75fd0cc6cad1106687fc692ebdedeaa60f604d395cc6d8263d93177910c9e7"
+ ],
+ "usage": {
+  "input_tokens": 12484,
+  "output_tokens": 724,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz8xXkF22HtASDUv5EP",
+  "req_011Chiz9LQtCSdUyDxVYxozy"
+ ]
+}

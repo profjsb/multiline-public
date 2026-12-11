@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 74.98968481936822,
+  "tx": -68.38861452121162,
+  "sy": -1.1929126349005805,
+  "ty": -76.60893859970285
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  -72.8627295476721,
+  85.24360450670821,
+  -88.86780957039389,
+  -76.31595972126422
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "At coarse binning (40 cells) the two ridges blur into one broad band; the finer binnings and the scatter plot show a clear empty gap along the whole length, so one line is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -52,
+            "y": -85
+           },
+           {
+            "x": -20,
+            "y": -83.75
+           },
+           {
+            "x": 0,
+            "y": -82.9
+           },
+           {
+            "x": 30,
+            "y": -81.7
+           },
+           {
+            "x": 65,
+            "y": -80.1
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The upper of two parallel narrow ridges runs straight from about x=-52 to x=66, and the fine binnings and the scatter plot show a clear gap below it."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -52,
+            "y": -86
+           },
+           {
+            "x": -20,
+            "y": -84.65
+           },
+           {
+            "x": 0,
+            "y": -83.8
+           },
+           {
+            "x": 30,
+            "y": -82.55
+           },
+           {
+            "x": 66,
+            "y": -81.05
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The lower ridge runs parallel to A, about 0.9-1.0 below it, over the same x range, and is just as dense and continuous."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -53,
+        "x_hi": -50,
+        "note": "Both ridges start abruptly near x=-52, which looks like a data cutoff, not a fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 64,
+        "x_hi": 67,
+        "note": "Both ridges end abruptly near x=66, which looks like a data cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:49+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "At coarse binning (40 cells) the two ridges blur into one broad band; the finer binnings and the scatter plot show a clear empty gap along the whole length, so one line is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21854491802022877,
+        "y": 7.034095502724282
+       },
+       {
+        "x": 0.6452702746753496,
+        "y": 5.986240057631962
+       },
+       {
+        "x": 0.9119736225848,
+        "y": 5.27369835496919
+       },
+       {
+        "x": 1.3120286444489757,
+        "y": 4.26775712768056
+       },
+       {
+        "x": 1.7787595032905141,
+        "y": 2.9265021579623833
+       }
+      ],
+      "width_above": 0.3772279602332352,
+      "width_below": 0.3353137424295424
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The upper of two parallel narrow ridges runs straight from about x=-52 to x=66, and the fine binnings and the scatter plot show a clear gap below it."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21854491802022877,
+        "y": 7.872379858798138
+       },
+       {
+        "x": 0.6452702746753496,
+        "y": 6.7406959780984375
+       },
+       {
+        "x": 0.9119736225848,
+        "y": 6.028154275435653
+       },
+       {
+        "x": 1.3120286444489757,
+        "y": 4.980298830343333
+       },
+       {
+        "x": 1.7920946706859866,
+        "y": 3.722872296232549
+       }
+      ],
+      "width_above": 0.3353137424295424,
+      "width_below": 0.3772279602332352
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The lower ridge runs parallel to A, about 0.9-1.0 below it, over the same x range, and is just as dense and continuous."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20520975062475624,
+    "x_hi": 0.24521525281117382,
+    "note": "Both ridges start abruptly near x=-52, which looks like a data cutoff, not a fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7654243358950417,
+    "x_hi": 1.805429838081459,
+    "note": "Both ridges end abruptly near x=66, which looks like a data cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "93ad6befd79d2c4dc9324b940817bd8f1a8ca494d7ddfb69ad5d1d1bf4ce1004",
+  "52d9d8b1022ee7f56834376d6264809accb46719ac5aee3a25cc09df060d2f9e",
+  "5680e16d0c3c6c6bde37fdfd0515c6f3165189725a3434ea00d8254156ac5f4c",
+  "a32567e71725fde4a593fd5a71423a0f42ec3277756e8b51b7f15225aba04d20"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1039,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizRw8t1P8atqEEtke1A"
+ ]
+}

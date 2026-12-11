@@ -1,0 +1,204 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 95.82368188165553,
+  "tx": -86.0742001084708,
+  "sy": 9.388094445980837,
+  "ty": 87.99719202417582
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  -88.55377096883062,
+  109.38575817931901,
+  85.44717296015145,
+  183.325564613073
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The upper-left part (x<-40) looks slightly steeper and could be a separate segment. A zoom showing a gap or offset near x=-40 would support two lines. None is visible at these magnifications."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -65,
+            "y": 158.5
+           },
+           {
+            "x": -40,
+            "y": 151
+           },
+           {
+            "x": 0,
+            "y": 139.5
+           },
+           {
+            "x": 40,
+            "y": 127.5
+           },
+           {
+            "x": 84,
+            "y": 114
+           }
+          ],
+          "width_above": 4.5,
+          "width_below": 4.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow ridge with a single crest runs continuously from x\u2248-66 to x\u224886 in every binning, falling about 0.3 in y per unit of x."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -68,
+        "x_hi": -64,
+        "note": "The ridge stops sharply at x\u2248-66, which looks like a cutoff in the data rather than a gradual fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 84,
+        "x_hi": 88,
+        "note": "The ridge stops sharply at x\u224886, which also looks like a cutoff."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": -50,
+        "x_hi": -35,
+        "note": "There may be a slight change of slope here, with the left end a little steeper. It is weak and uncertain."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:54+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The upper-left part (x<-40) looks slightly steeper and could be a separate segment. A zoom showing a gap or offset near x=-40 would support two lines. None is visible at these magnifications."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21992684579264998,
+        "y": 7.509810258247597
+       },
+       {
+        "x": 0.48082268603885947,
+        "y": 6.710926092440036
+       },
+       {
+        "x": 0.8982560304327947,
+        "y": 5.4859703715351085
+       },
+       {
+        "x": 1.3156893748267298,
+        "y": 4.20775570624301
+       },
+       {
+        "x": 1.7748660536600585,
+        "y": 2.7697642077894002
+       }
+      ],
+      "width_above": 0.47933049948453677,
+      "width_below": 0.47933049948453677
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow ridge with a single crest runs continuously from x\u2248-66 to x\u224886 in every binning, falling about 0.3 in y per unit of x."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18861934496310484,
+    "x_hi": 0.23036267940249838,
+    "note": "The ridge stops sharply at x\u2248-66, which looks like a cutoff in the data rather than a gradual fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7748660536600585,
+    "x_hi": 1.8166093880994518,
+    "note": "The ridge stops sharply at x\u224886, which also looks like a cutoff."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 0.3764643499403757,
+    "x_hi": 0.5330018540881014,
+    "note": "There may be a slight change of slope here, with the left end a little steeper. It is weak and uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "330d9f2b1cf98a761bbc0107af26d1fb003285b91499fc203c2709c003b9c5e4",
+  "ee59153c9abb051646398c5dbb0fa00c8cf4ed374de88672eb96be788d03bf05",
+  "ba4c5fa7932cf3f288edd69fc59fcfb1a99b575916978e8852718a5dc5f9c325",
+  "06b5a328ff96e5fcdd0632d3be297e45d3b444ba7394b0b46ea3b25725a97916"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 835,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizfaNbvB1hJJkepGPFk"
+ ]
+}

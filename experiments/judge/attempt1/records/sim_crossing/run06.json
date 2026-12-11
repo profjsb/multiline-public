@@ -1,0 +1,291 @@
+{
+ "dataset": "sim:crossing",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "5dee73666cb1ac4a8b065cf785acca40ec6ef0604eaa5e0dbf7b7a1165f510a7",
+ "blind_map": {
+  "sx": 68.35676805576549,
+  "tx": 19.511037792205084,
+  "sy": -0.6323206557733154,
+  "ty": -52.381769550735115
+ },
+ "box_data": [
+  -0.021691751737003814,
+  2.057186561566467,
+  -0.14438180391222816,
+  9.969984554481073
+ ],
+ "box_plot": [
+  18.028259749995467,
+  160.1336624286418,
+  -58.68599672227441,
+  -52.2904739538036
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The ridges meet at about x\u224880\u2013100, so the picture could also be two bent lines that touch and turn back (a V shape and an inverted V) rather than two straight lines crossing. The slope on each side of the meeting point would tell these apart: if the slopes on the left and right match, the lines cross straight through."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The flat ridge may be steeper at the left (x\u224834\u201375) than at the right (x\u2248100\u2013141). In that case it would be better described as two separate segments, with a break hidden in the crossing."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34,
+            "y": -57.4
+           },
+           {
+            "x": 60,
+            "y": -56.55
+           },
+           {
+            "x": 90,
+            "y": -55.55
+           },
+           {
+            "x": 120,
+            "y": -54.4
+           },
+           {
+            "x": 140,
+            "y": -53.7
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a clear narrow dense ridge running from the lower left to the upper right over the full x range, with a roughly constant slope of about 0.035."
+       },
+       {
+        "label": "B_flat",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34,
+            "y": -56.0
+           },
+           {
+            "x": 60,
+            "y": -55.85
+           },
+           {
+            "x": 90,
+            "y": -55.55
+           },
+           {
+            "x": 120,
+            "y": -55.25
+           },
+           {
+            "x": 141,
+            "y": -55.15
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second, shallower narrow ridge runs from x\u224834 to 141 and crosses ridge A near x\u224885\u201395; its two arms on either side of the crossing are clearly distinct from A."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 78,
+        "x_hi": 100,
+        "note": "The two ridges cross and overlap here, so points cannot be assigned to one ridge or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 34,
+        "x_hi": 34,
+        "note": "Both ridges begin abruptly at about x\u224834. This may be a cutoff in the data rather than the natural end of the lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_steep",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_flat",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "There are two crossing ridges, and both are traced correctly. The steep one runs from about (34,-57.5) to (140,-53.6). The flat one runs from about (34,-56.0) to (141,-55.2). They cross near (88,-55.5). The dashed widths match the band thicknesses. No other ridge is visible, and the remaining points are sparse background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:42:23+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The ridges meet at about x\u224880\u2013100, so the picture could also be two bent lines that touch and turn back (a V shape and an inverted V) rather than two straight lines crossing. The slope on each side of the meeting point would tell these apart: if the slopes on the left and right match, the lines cross straight through."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The flat ridge may be steeper at the left (x\u224834\u201375) than at the right (x\u2248100\u2013141). In that case it would be better described as two separate segments, with a break hidden in the crossing."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21196090189598804,
+        "y": 7.9362114829661685
+       },
+       {
+        "x": 0.5923182642977503,
+        "y": 6.591956804205962
+       },
+       {
+        "x": 1.0311921439920912,
+        "y": 5.010480711546898
+       },
+       {
+        "x": 1.4700660236864325,
+        "y": 3.1917832049889765
+       },
+       {
+        "x": 1.7626486101493266,
+        "y": 2.084749940127638
+       }
+      ],
+      "width_above": 0.31629521853181286,
+      "width_below": 0.31629521853181286
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a clear narrow dense ridge running from the lower left to the upper right over the full x range, with a roughly constant slope of about 0.035."
+   },
+   {
+    "label": "B_flat",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21196090189598804,
+        "y": 5.722144953243482
+       },
+       {
+        "x": 0.5923182642977503,
+        "y": 5.484923539344623
+       },
+       {
+        "x": 1.0311921439920912,
+        "y": 5.010480711546898
+       },
+       {
+        "x": 1.4700660236864325,
+        "y": 4.5360378837491835
+       },
+       {
+        "x": 1.7772777394724713,
+        "y": 4.377890274483274
+       }
+      ],
+      "width_above": 0.23722141389885962,
+      "width_below": 0.23722141389885962
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second, shallower narrow ridge runs from x\u224834 to 141 and crosses ridge A near x\u224885\u201395; its two arms on either side of the crossing are clearly distinct from A."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8556425921143549,
+    "x_hi": 1.1774834372235383,
+    "note": "The two ridges cross and overlap here, so points cannot be assigned to one ridge or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.21196090189598804,
+    "x_hi": 0.21196090189598804,
+    "note": "Both ridges begin abruptly at about x\u224834. This may be a cutoff in the data rather than the natural end of the lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a5644eb72decb7f9275ba8a7c93acc2a231c4a834295ca883ffd1b67957882fc",
+  "e6edaf1319ec287ca2ab02e734c63d499c9ae780fb0b978bbc4d05fb26b6c70d",
+  "6d1360a0f9ebcbcb178986452f916b04a79d4f849ee191ebc39b92f1848cc170",
+  "a069ae9b51c74bd06e9ff1237ed48af2b743bb297d56a32a04390eddc271e3de",
+  "538287c6c076851ac13c5848f2c6de1eb0557ca01089928e06bb1d2c6deddf05",
+  "a1cac95d33b14016b99256a593344706ff719317124ec3113433ec4677e252ce",
+  "ece532d2774d93d3c014a515afd726de697d519de4e4699ae207d9f100b0be45",
+  "829bffd37d7a7b612d76d43bc23b69d444a893c18c8c547086d5a6320cefd909"
+ ],
+ "usage": {
+  "input_tokens": 9958,
+  "output_tokens": 1954,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh26CciNWgVG4qmizPGp",
+  "req_011Chh27RG1oHKXgSwtjyTZX"
+ ]
+}

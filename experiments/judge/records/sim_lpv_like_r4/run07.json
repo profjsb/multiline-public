@@ -1,0 +1,677 @@
+{
+ "dataset": "sim:lpv_like_r4",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ebfcfd73a43618dd3136ac45a4680fc21f873f99f6fcdd130b4c450fb89cddd4",
+ "blind_map": {
+  "sx": 59.51848274186477,
+  "tx": -65.0157628724254,
+  "sy": 0.8738654212228877,
+  "ty": -81.87473203544891
+ },
+ "box_data": [
+  0.3210562498185609,
+  2.9749082892792074,
+  9.067352785102743,
+  14.810864694893672
+ ],
+ "box_plot": [
+  -45.906982008431555,
+  112.04626480166957,
+  -73.95108597451858,
+  -68.93202952017046
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The leftmost ridge, A, is only clearly visible where it is dense, above y\u2248-71.4 in panel 0. If it turns out to be part of a broad cloud and not a separate line, the count drops to four. Its clear dark gap from ridge B in panel 0 argues against this."
+       },
+       {
+        "n_lines": 6,
+        "reason": "Panel 1 has faint scattered points near x\u2248-30, y\u2248-69.2 and near x\u224840-60, y\u2248-72.5. These might be an extra weak ridge, but in panel 0 the five ridges account for everything."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -33,
+            "y": -69.55
+           },
+           {
+            "x": -20,
+            "y": -70.2
+           },
+           {
+            "x": -5,
+            "y": -70.9
+           },
+           {
+            "x": 8,
+            "y": -71.5
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -25,
+            "y": -69.55
+           },
+           {
+            "x": -10,
+            "y": -70.25
+           },
+           {
+            "x": 5,
+            "y": -71.0
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the clear leftmost dense ridge in panel 0, with a sharp gap from ridge B. In panel 1 it is blurred together with B, and below y\u2248-71.5 it barely continues."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -15,
+            "y": -69.5
+           },
+           {
+            "x": 0,
+            "y": -70.4
+           },
+           {
+            "x": 17,
+            "y": -71.35
+           },
+           {
+            "x": 40,
+            "y": -72.65
+           },
+           {
+            "x": 57,
+            "y": -73.55
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.35
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -12,
+            "y": -69.3
+           },
+           {
+            "x": 0,
+            "y": -70.0
+           },
+           {
+            "x": 18,
+            "y": -71.05
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It continues faintly with the same slope down to y\u2248-73.5 in panel 0, and in panel 1 the same ridge sits about 0.4 higher."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 2,
+            "y": -69.5
+           },
+           {
+            "x": 15,
+            "y": -70.3
+           },
+           {
+            "x": 33,
+            "y": -71.35
+           },
+           {
+            "x": 60,
+            "y": -72.9
+           },
+           {
+            "x": 72,
+            "y": -73.6
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.45
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 12,
+            "y": -69.7
+           },
+           {
+            "x": 20,
+            "y": -70.25
+           },
+           {
+            "x": 34,
+            "y": -71.0
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a well-separated dense ridge. In panel 0 its faint continuation reaches about x=72."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 20,
+            "y": -69.6
+           },
+           {
+            "x": 40,
+            "y": -70.8
+           },
+           {
+            "x": 60,
+            "y": -72.0
+           },
+           {
+            "x": 85,
+            "y": -73.55
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 35,
+            "y": -70.15
+           },
+           {
+            "x": 50,
+            "y": -71.0
+           },
+           {
+            "x": 65,
+            "y": -71.95
+           },
+           {
+            "x": 80,
+            "y": -72.85
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a long, moderately dense straight ridge in both panels, shifted up about 0.4 in panel 1."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 38,
+            "y": -69.7
+           },
+           {
+            "x": 60,
+            "y": -71.05
+           },
+           {
+            "x": 75,
+            "y": -72.0
+           },
+           {
+            "x": 90,
+            "y": -72.85
+           },
+           {
+            "x": 102,
+            "y": -73.5
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.45
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 55,
+            "y": -70.4
+           },
+           {
+            "x": 70,
+            "y": -71.3
+           },
+           {
+            "x": 85,
+            "y": -72.2
+           },
+           {
+            "x": 100,
+            "y": -73.05
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost ridge, which stands out clearly against the background in both panels. Its lower part is the densest feature in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.2
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -40,
+        "x_hi": 40,
+        "note": "Ridges A\u2013C drop sharply in density below y\u2248-71.45, and panel 0 has a sharp upper data cutoff at y\u2248-69.5. Both look like horizontal selection edges, not features of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -40,
+        "x_hi": 110,
+        "note": "Panel 1 is the same pattern shifted up by about +0.4 in y: the upper cutoff is at y\u2248-69.05 and the dense part ends near y\u2248-71.1. It has fewer points, so ridges A and B are blurred."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 60,
+        "x_hi": 108,
+        "note": "Diffuse background is concentrated in the upper right, at y>-72 and x>60."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T18:00:25+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The leftmost ridge, A, is only clearly visible where it is dense, above y\u2248-71.4 in panel 0. If it turns out to be part of a broad cloud and not a separate line, the count drops to four. Its clear dark gap from ridge B in panel 0 argues against this."
+   },
+   {
+    "n_lines": 6,
+    "reason": "Panel 1 has faint scattered points near x\u2248-30, y\u2248-69.2 and near x\u224840-60, y\u2248-72.5. These might be an extra weak ridge, but in panel 0 the five ridges account for everything."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5379129540529398,
+        "y": 14.103695759241374
+       },
+       {
+        "x": 0.7563325004043107,
+        "y": 13.359874131546809
+       },
+       {
+        "x": 1.0083550538866617,
+        "y": 12.558835455568047
+       },
+       {
+        "x": 1.2267746002380326,
+        "y": 11.872230876157692
+       }
+      ],
+      "width_above": 0.40051933798937805,
+      "width_below": 0.2288681931367875
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.6723249825768604,
+        "y": 14.103695759241374
+       },
+       {
+        "x": 0.9243475360592114,
+        "y": 13.302657083262615
+       },
+       {
+        "x": 1.1763700895415623,
+        "y": 12.444401358999661
+       }
+      ],
+      "width_above": 0.3433022897051812,
+      "width_below": 0.2288681931367875
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the clear leftmost dense ridge in panel 0, with a sharp gap from ridge B. In panel 1 it is blurred together with B, and below y\u2248-71.5 it barely continues."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8403400182317611,
+        "y": 14.160912807525568
+       },
+       {
+        "x": 1.092362571714112,
+        "y": 13.131005938410016
+       },
+       {
+        "x": 1.3779881323274432,
+        "y": 12.04388202101029
+       },
+       {
+        "x": 1.7644227143337148,
+        "y": 10.556238765621158
+       },
+       {
+        "x": 2.050048274947046,
+        "y": 9.526331896505624
+       }
+      ],
+      "width_above": 0.5149534345577719,
+      "width_below": 0.40051933798937805
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8907445289282312,
+        "y": 14.389781000662358
+       },
+       {
+        "x": 1.092362571714112,
+        "y": 13.588742324683599
+       },
+       {
+        "x": 1.3947896358929333,
+        "y": 12.387184310715467
+       }
+      ],
+      "width_above": 0.5149534345577719,
+      "width_below": 0.3433022897051812
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge. It continues faintly with the same slope down to y\u2248-73.5 in panel 0, and in panel 1 the same ridge sits about 0.4 higher."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1259655788450922,
+        "y": 14.160912807525568
+       },
+       {
+        "x": 1.3443851251964631,
+        "y": 13.24544003497842
+       },
+       {
+        "x": 1.6468121893752843,
+        "y": 12.04388202101029
+       },
+       {
+        "x": 2.1004527856435162,
+        "y": 10.270153524200174
+       },
+       {
+        "x": 2.3020708284293967,
+        "y": 9.46911484822143
+       }
+      ],
+      "width_above": 0.5721704828419687,
+      "width_below": 0.5149534345577719
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.2939806144999928,
+        "y": 13.932044614388776
+       },
+       {
+        "x": 1.4283926430239133,
+        "y": 13.302657083262615
+       },
+       {
+        "x": 1.6636136929407743,
+        "y": 12.444401358999661
+       }
+      ],
+      "width_above": 0.5721704828419687,
+      "width_below": 0.5149534345577719
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a well-separated dense ridge. In panel 0 its faint continuation reaches about x=72."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4283926430239133,
+        "y": 14.04647871095718
+       },
+       {
+        "x": 1.7644227143337148,
+        "y": 12.673269552136452
+       },
+       {
+        "x": 2.1004527856435162,
+        "y": 11.300060393315723
+       },
+       {
+        "x": 2.520490374780768,
+        "y": 9.526331896505624
+       }
+      ],
+      "width_above": 0.5149534345577719,
+      "width_below": 0.5721704828419687
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.6804151965062644,
+        "y": 13.417091179831
+       },
+       {
+        "x": 1.9324377499886154,
+        "y": 12.444401358999661
+       },
+       {
+        "x": 2.184460303470966,
+        "y": 11.357277441599917
+       },
+       {
+        "x": 2.4364828569533175,
+        "y": 10.327370572484384
+       }
+      ],
+      "width_above": 0.5149534345577719,
+      "width_below": 0.5721704828419687
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a long, moderately dense straight ridge in both panels, shifted up about 0.4 in panel 1."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.7308197072027347,
+        "y": 13.932044614388776
+       },
+       {
+        "x": 2.1004527856435162,
+        "y": 12.387184310715467
+       },
+       {
+        "x": 2.352475339125867,
+        "y": 11.300060393315723
+       },
+       {
+        "x": 2.6044978926082183,
+        "y": 10.327370572484384
+       },
+       {
+        "x": 2.8061159353940988,
+        "y": 9.583548944789818
+       }
+      ],
+      "width_above": 0.28608524142098435,
+      "width_below": 0.5149534345577719
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.016445267816066,
+        "y": 13.131005938410016
+       },
+       {
+        "x": 2.2684678212984166,
+        "y": 12.101099069294483
+       },
+       {
+        "x": 2.520490374780768,
+        "y": 11.071192200178933
+       },
+       {
+        "x": 2.7725129282631187,
+        "y": 10.098502379347593
+       }
+      ],
+      "width_above": 0.28608524142098435,
+      "width_below": 0.5149534345577719
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the rightmost ridge, which stands out clearly against the background in both panels. Its lower part is the densest feature in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.2
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4203024290945094,
+    "x_hi": 1.7644227143337148,
+    "note": "Ridges A\u2013C drop sharply in density below y\u2248-71.45, and panel 0 has a sharp upper data cutoff at y\u2248-69.5. Both look like horizontal selection edges, not features of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.4203024290945094,
+    "x_hi": 2.9405279639180195,
+    "note": "Panel 1 is the same pattern shifted up by about +0.4 in y: the upper cutoff is at y\u2248-69.05 and the dense part ends near y\u2248-71.1. It has fewer points, so ridges A and B are blurred."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.1004527856435162,
+    "x_hi": 2.9069249567870394,
+    "note": "Diffuse background is concentrated in the upper right, at y>-72 and x>60."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "234040696be771b2765774b4aa0429ddccd2f2fcddff43cf4f916aaa89c9d8e2",
+  "401b8819c28f0cd6563fb2c0d33bc157a622a1fc933b5ef7875cbb6fcffbe548",
+  "502c5546fafdb92421ccb7521cc7676f35d3f0cdd1246036fb58c6d095279e4a",
+  "5a11a6fd5ed10ec34d70dde1909fb5a6555157ae564ad3a8421553d0b94ddad0",
+  "205ee9018a6b315ecf2a6baa6213e6f5b70bde9633d56acd3a07680f10433ac9",
+  "89443ded01a95b1c808c4239fef40a10f2771cc2268b547fa38f9371b6339883"
+ ],
+ "usage": {
+  "input_tokens": 21701,
+  "output_tokens": 6426,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chj1rFdu8tPCGuFARhdzX",
+  "req_011Chj1swFfa9LCDazgUq97X"
+ ]
+}

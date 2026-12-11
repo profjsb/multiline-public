@@ -1,0 +1,390 @@
+{
+ "dataset": "sim:cepheid_like_r1",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8af7a72f8b798083fe27ae071e07740ce106abaa0077708ce0e706a669a412d3",
+ "blind_map": {
+  "sx": 64.59065147789843,
+  "tx": 102.4600754310137,
+  "sy": 2.969851222742395,
+  "ty": -109.95933893805658
+ },
+ "box_data": [
+  -0.45797782525991054,
+  1.6510522765097855,
+  9.278771185301228,
+  18.25243891239729
+ ],
+ "box_plot": [
+  72.87898933504496,
+  209.10261759484806,
+  -82.40276898784282,
+  -55.75231091604261
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are broad enough to almost merge into one band. Panel 0 clearly separates them, though, with a gap of about 1.5 in y, and the lower ridge starts about 20 x-units further left."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The far tail of the upper ridge beyond x\u2248170 is sparse. If it were really a separate segment, a fit would show a change of slope or offset there."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 84,
+            "y": -62
+           },
+           {
+            "x": 96,
+            "y": -63.8
+           },
+           {
+            "x": 112,
+            "y": -66.1
+           },
+           {
+            "x": 128,
+            "y": -68.4
+           },
+           {
+            "x": 148,
+            "y": -71.2
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 84,
+            "y": -60.6
+           },
+           {
+            "x": 100,
+            "y": -62.9
+           },
+           {
+            "x": 120,
+            "y": -65.7
+           },
+           {
+            "x": 140,
+            "y": -68.6
+           },
+           {
+            "x": 150,
+            "y": -70
+           }
+          ],
+          "width_above": 0.75,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a thin, clear ridge from x\u224884 that ends near x\u2248148. Panel 1 shows the same ridge, broader and shifted up by about 1.4."
+       },
+       {
+        "label": "B_upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 104,
+            "y": -63
+           },
+           {
+            "x": 120,
+            "y": -65.4
+           },
+           {
+            "x": 136,
+            "y": -67.6
+           },
+           {
+            "x": 160,
+            "y": -71
+           },
+           {
+            "x": 188,
+            "y": -75
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.7
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 104,
+            "y": -61.5
+           },
+           {
+            "x": 120,
+            "y": -63.8
+           },
+           {
+            "x": 136,
+            "y": -66.1
+           },
+           {
+            "x": 160,
+            "y": -69.6
+           },
+           {
+            "x": 190,
+            "y": -74
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.75
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A ridge parallel to A, starting sharply at x\u2248104 about 1.5 above A and continuing alone to x\u2248188. It is seen in both panels, with panel 1 shifted up."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 104,
+        "x_hi": 150,
+        "note": "The two ridges overlap heavily in panel 1 because they are broader there, so separating them depends on panel 0."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 103,
+        "x_hi": 105,
+        "note": "Ridge B starts abruptly here, which looks like a sharp start rather than a gradual fade-in."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 75,
+        "x_hi": 205,
+        "note": "Panel 1 appears shifted about +1.4 in y relative to panel 0, and its ridges are about twice as wide."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:46:38+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are broad enough to almost merge into one band. Panel 0 clearly separates them, though, with a gap of about 1.5 in y, and the lower ridge starts about 20 x-units further left."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The far tail of the upper ridge beyond x\u2248170 is sparse. If it were really a separate segment, a fit would show a change of slope or offset there."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.28580104099631753,
+        "y": 16.148734512623285
+       },
+       {
+        "x": -0.10001564132271075,
+        "y": 15.542643545434075
+       },
+       {
+        "x": 0.14769822490876494,
+        "y": 14.768193976247861
+       },
+       {
+        "x": 0.3954120911402406,
+        "y": 13.993744407061643
+       },
+       {
+        "x": 0.7050544239295853,
+        "y": 13.050936235878426
+       }
+      ],
+      "width_above": 0.2357020427958044,
+      "width_below": 0.20203032239640376
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.28580104099631753,
+        "y": 16.620138598214893
+       },
+       {
+        "x": -0.03808717476484182,
+        "y": 15.84568902902868
+       },
+       {
+        "x": 0.2715551580245028,
+        "y": 14.90288085784546
+       },
+       {
+        "x": 0.5811974908138474,
+        "y": 13.926400966262845
+       },
+       {
+        "x": 0.7360186572085197,
+        "y": 13.454996880671235
+       }
+      ],
+      "width_above": 0.2525379029955047,
+      "width_below": 0.30304548359460565
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a thin, clear ridge from x\u224884 that ends near x\u2248148. Panel 1 shows the same ridge, broader and shifted up by about 1.4."
+   },
+   {
+    "label": "B_upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.0238412917930271,
+        "y": 15.812017308629278
+       },
+       {
+        "x": 0.2715551580245028,
+        "y": 15.003896019043662
+       },
+       {
+        "x": 0.5192690242559784,
+        "y": 14.26311817025685
+       },
+       {
+        "x": 0.890839823603192,
+        "y": 13.118279676677227
+       },
+       {
+        "x": 1.3243390895082745,
+        "y": 11.771410860701202
+       }
+      ],
+      "width_above": 0.20203032239640376,
+      "width_below": 0.2357020427958044
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.0238412917930271,
+        "y": 16.317093114620288
+       },
+       {
+        "x": 0.2715551580245028,
+        "y": 15.542643545434075
+       },
+       {
+        "x": 0.5192690242559784,
+        "y": 14.768193976247861
+       },
+       {
+        "x": 0.890839823603192,
+        "y": 13.58968376226884
+       },
+       {
+        "x": 1.3553033227872089,
+        "y": 12.10812806469521
+       }
+      ],
+      "width_above": 0.30304548359460565,
+      "width_below": 0.2525379029955047
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A ridge parallel to A, starting sharply at x\u2248104 about 1.5 above A and continuing alone to x\u2248188. It is seen in both panels, with panel 1 shifted up."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.0238412917930271,
+    "x_hi": 0.7360186572085197,
+    "note": "The two ridges overlap heavily in panel 1 because they are broader there, so separating them depends on panel 0."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.00835917515355987,
+    "x_hi": 0.03932340843249433,
+    "note": "Ridge B starts abruptly here, which looks like a sharp start rather than a gradual fade-in."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.4251400907515226,
+    "x_hi": 1.5875350723792174,
+    "note": "Panel 1 appears shifted about +1.4 in y relative to panel 0, and its ridges are about twice as wide."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "82ecbeb861b32f82e1dad03916fb5921c4cecddc767c1b85a0f85884a6b60bfd",
+  "59ab3f37eb50b8bc9c3d4dd32fb3304ff94a3d9fd0c8dca9690694795ea8527d",
+  "0f83948b2477421cd2f36cda7f6f8edb2099a4c0e17336f341e6722da90d009c",
+  "189ba3439f7451e8c35acbab8d24253538f456d53b9013b5df86a804fa5cbe40",
+  "9aa180585d1eb73eb24bd840718ee602514971ddf76ab75c85fb2b0c242a1212"
+ ],
+ "usage": {
+  "input_tokens": 18588,
+  "output_tokens": 2076,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizoKYMWEqyWnwsThTEh",
+  "req_011Chizon9FaLeYa2dto2m2t"
+ ]
+}

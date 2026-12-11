@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r0",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e3549b6a7b82c613212e54be25a4e37550bb5c3b24dcb3026a4a8f0f26e22d3",
+ "blind_map": {
+  "sx": 1.0320529356215749,
+  "tx": -91.01854911054528,
+  "sy": -0.21218189568176352,
+  "ty": 30.278832152234116
+ },
+ "box_data": [
+  -0.03470753772364074,
+  2.0565714041261756,
+  -0.25315973581536994,
+  10.285523258570993
+ ],
+ "box_plot": [
+  -91.05436912674116,
+  -88.89605855560147,
+  28.09643032915165,
+  30.332548064889718
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band might be two closely spaced parallel ridges. A clear dip in density across the band would show this, but none is visible at any bin size."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -90.8,
+            "y": 28.62
+           },
+           {
+            "x": -90.4,
+            "y": 28.89
+           },
+           {
+            "x": -90.0,
+            "y": 29.16
+           },
+           {
+            "x": -89.6,
+            "y": 29.43
+           },
+           {
+            "x": -89.15,
+            "y": 29.71
+           }
+          ],
+          "width_above": 0.11,
+          "width_below": 0.11
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, straight band runs the full length at a steady slope of about 0.66 and shows clearly at all bin sizes."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -90.82,
+        "x_hi": -90.78,
+        "note": "The ridge ends sharply at x\u2248-90.8, which looks like a cutoff in the data, not a natural fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -89.17,
+        "x_hi": -89.13,
+        "note": "The ridge ends sharply at x\u2248-89.15, which looks like a cutoff in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:55+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band might be two closely spaced parallel ridges. A clear dip in density across the band would show this, but none is visible at any bin size."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21176153179939064,
+        "y": 7.817972154995162
+       },
+       {
+        "x": 0.5993385505683778,
+        "y": 6.545479046511707
+       },
+       {
+        "x": 0.9869155693373789,
+        "y": 5.272985938028251
+       },
+       {
+        "x": 1.3744925881063799,
+        "y": 4.000492829544795
+       },
+       {
+        "x": 1.8105167342214887,
+        "y": 2.6808703466730557
+       }
+      ],
+      "width_above": 0.5184231182710383,
+      "width_below": 0.5184231182710383
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, straight band runs the full length at a steady slope of about 0.66 and shows clearly at all bin sizes."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19238268086094473,
+    "x_hi": 0.23114038273783657,
+    "note": "The ridge ends sharply at x\u2248-90.8, which looks like a cutoff in the data, not a natural fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.791137883283043,
+    "x_hi": 1.8298955851599483,
+    "note": "The ridge ends sharply at x\u2248-89.15, which looks like a cutoff in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d62f45e480237b4bd4754c27f1504240c746c44cc84df7dc2129342bab3ca6cd",
+  "1099bd01a03296cf03bd87d8325cef6ea95cc2bfb633037b1bf0637b47b62a6d",
+  "a5b44e81bf04d40f0def19b46d17a1c3cfcc4c8fbd808fff7ce9a53f848de47d",
+  "fd159938c95f3002dfd891375dc586d2a46008fece8ea5f2eb7c6c47c299e965"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 692,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizbGHZSaMS2MtxKZg2X"
+ ]
+}

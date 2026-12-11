@@ -1,0 +1,250 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 5.073728105310774,
+  "tx": -0.419795311765993,
+  "sy": -6.968101406431285,
+  "ty": 13.040226416431565
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  -0.7225095212046062,
+  9.974809085369605,
+  -58.56690855137852,
+  14.751589407463234
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the clear gap between the two ridges turned out to be an artefact, this would be one broad band. All panels show a clear empty gap along the whole length, so this is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "This would need a third faint ridge inside the band. None is seen in the 160-cell or point panels."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 0.7,
+            "y": -36
+           },
+           {
+            "x": 3.0,
+            "y": -28
+           },
+           {
+            "x": 6.0,
+            "y": -16.5
+           },
+           {
+            "x": 8.6,
+            "y": -7.5
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 3.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge runs continuously from x\u22480.7 to 8.6 in every panel and is clearly separate from the lower ridge."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 0.7,
+            "y": -43
+           },
+           {
+            "x": 3.0,
+            "y": -34.5
+           },
+           {
+            "x": 6.0,
+            "y": -23
+           },
+           {
+            "x": 8.6,
+            "y": -13
+           }
+          ],
+          "width_above": 3.3,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge runs parallel to the upper one, about 6\u20137 y-units lower, and is visible along the full x range with a clear gap between them."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 0.6,
+        "x_hi": 0.75,
+        "note": "Both ridges stop sharply at x\u22480.65. This looks like the data are cut off, not like the lines naturally ending."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 8.6,
+        "x_hi": 8.75,
+        "note": "Both ridges stop sharply at x\u22488.7, again a cut in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:45+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If the clear gap between the two ridges turned out to be an artefact, this would be one broad band. All panels show a clear empty gap along the whole length, so this is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "This would need a third faint ridge inside the band. None is seen in the 160-cell or point panels."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2207046354324506,
+        "y": 7.037817556898548
+       },
+       {
+        "x": 0.674020215664774,
+        "y": 5.889728639504735
+       },
+       {
+        "x": 1.2653014072721522,
+        "y": 4.239350820751129
+       },
+       {
+        "x": 1.7777451066652132,
+        "y": 2.9477507886830896
+       }
+      ],
+      "width_above": 0.47358667842494784,
+      "width_below": 0.3587777866855666
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge runs continuously from x\u22480.7 to 8.6 in every panel and is clearly separate from the lower ridge."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2207046354324506,
+        "y": 8.042395359618135
+       },
+       {
+        "x": 0.674020215664774,
+        "y": 6.8225508848872085
+       },
+       {
+        "x": 1.2653014072721522,
+        "y": 5.1721730661336025
+       },
+       {
+        "x": 1.7777451066652132,
+        "y": 3.737061919391336
+       }
+      ],
+      "width_above": 0.3587777866855666,
+      "width_below": 0.47358667842494784
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge runs parallel to the upper one, about 6\u20137 y-units lower, and is visible along the full x range with a clear gap between them."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2009952623788714,
+    "x_hi": 0.23055932195924028,
+    "note": "Both ridges stop sharply at x\u22480.65. This looks like the data are cut off, not like the lines naturally ending."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7777451066652132,
+    "x_hi": 1.8073091662455822,
+    "note": "Both ridges stop sharply at x\u22488.7, again a cut in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "73253ba67dc9050f216eaa9e7c0ada2e566810c49d98d9c8ca1c83b8f470ab9b",
+  "0906577c808234dedcdc60c46bbd2a47aca1d11570a354959a7d09f3a79a55b5",
+  "1b91ef7680be1cfc3eada7a4e63c7d1accbc721b28d2ba260a8cd0a174f1d44f",
+  "dbd6f6a11e43764d6cab9ba23dbb63faee1a602b17278aeb58a23051066c38a3"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1005,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizRhJS5vZB1QeJVyTxi"
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:crossing_r1",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5e033948e2a53352103bc51a8b798c052cc383d4b24c05ddd97f66e06d107d5d",
+ "blind_map": {
+  "sx": 41.461411270227885,
+  "tx": -39.84524363253887,
+  "sy": -2.3106027146019796,
+  "ty": -7.478522534019071
+ },
+ "box_data": [
+  -0.0447611994268036,
+  2.0446253745607676,
+  -0.2633078710911747,
+  10.268420265932427
+ ],
+ "box_plot": [
+  -41.70110613092226,
+  44.92780991566886,
+  -31.20476227515652,
+  -6.8701226522997345
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The two ridges could instead be four segments that meet at x\u22480. For example, the steep left arm could continue as the shallow right arm, with a slope change there. Straight crossing lines would fit both arms of each line with one slope, and a broken pairing would not. On the drawn points, the steep and shallow slopes match well on both sides of the crossing."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Only if the X were one broad band, which it is not. Away from x\u22480 there is a clear empty gap between the two ridges."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -31,
+            "y": -26.3
+           },
+           {
+            "x": -15,
+            "y": -22.7
+           },
+           {
+            "x": 0,
+            "y": -19.3
+           },
+           {
+            "x": 20,
+            "y": -14.7
+           },
+           {
+            "x": 34,
+            "y": -11.5
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs from (-31,-26.3) to (34,-11.5) with a slope of about 0.23, and it is visible in every panel."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -31,
+            "y": -20.7
+           },
+           {
+            "x": -15,
+            "y": -19.9
+           },
+           {
+            "x": 0,
+            "y": -19.1
+           },
+           {
+            "x": 17,
+            "y": -18.2
+           },
+           {
+            "x": 34,
+            "y": -17.3
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear shallow ridge with a slope of about 0.05 crosses line A near x\u22480 and is well separated from it at both ends."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -6,
+        "x_hi": 6,
+        "note": "The two lines cross near (0,-19.2), so points here cannot be assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -32,
+        "x_hi": 35,
+        "note": "Both ridges start and stop abruptly at about x=-31 and x=34.5, which looks like the data were cut off in x."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The two ridges could instead be four segments that meet at x\u22480. For example, the steep left arm could continue as the shallow right arm, with a slope change there. Straight crossing lines would fit both arms of each line with one slope, and a broken pairing would not. On the drawn points, the steep and shallow slopes match well on both sides of the crossing."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Only if the X were one broad band, which it is not. Away from x\u22480 there is a clear empty gap between the two ridges."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21333677174877919,
+        "y": 8.145700404071015
+       },
+       {
+        "x": 0.599237770046179,
+        "y": 6.587665360984809
+       },
+       {
+        "x": 0.9610199559499911,
+        "y": 5.116187820292281
+       },
+       {
+        "x": 1.4433962038217407,
+        "y": 3.1253652652376838
+       },
+       {
+        "x": 1.7810595773319655,
+        "y": 1.7404452269388344
+       }
+      ],
+      "width_above": 0.34623000957471245,
+      "width_below": 0.34623000957471245
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs from (-31,-26.3) to (34,-11.5) with a slope of about 0.23, and it is visible in every panel."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21333677174877919,
+        "y": 5.722090337048027
+       },
+       {
+        "x": 0.599237770046179,
+        "y": 5.3758603274733145
+       },
+       {
+        "x": 0.9610199559499911,
+        "y": 5.0296303178986035
+       },
+       {
+        "x": 1.3710397666409784,
+        "y": 4.640121557127051
+       },
+       {
+        "x": 1.7810595773319655,
+        "y": 4.2506127963555
+       }
+      ],
+      "width_above": 0.3895087607715515,
+      "width_below": 0.3895087607715515
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear shallow ridge with a slope of about 0.05 crosses line A near x\u22480 and is well separated from it at both ends."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8163070815884662,
+    "x_hi": 1.105732830311516,
+    "note": "The two lines cross near (0,-19.2), so points here cannot be assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1892179593551917,
+    "x_hi": 1.805178389725553,
+    "note": "Both ridges start and stop abruptly at about x=-31 and x=34.5, which looks like the data were cut off in x."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1cddebc95a4b49f062815f08d671ddf261b2f4ca16d88947024bac806a0ad094",
+  "0bb481323ed597df33a17329ecc0b10f97737ba8e4f95409407c1f77db703674",
+  "e397f5597bec344e275ba8335365ac9ee888d3c597d9f2e912d9bdfc92c24b21",
+  "bb123819327416a0ae98b8d1d4d1d99cf67c97a55129d5fdb66eb787b29bdc57"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1162,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizKY7sAwFHxyKsQfeNZ"
+ ]
+}

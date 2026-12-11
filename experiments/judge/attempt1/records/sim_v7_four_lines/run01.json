@@ -1,0 +1,429 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 26.941889238367896,
+  "tx": -10.94238772374515,
+  "sy": -9.499516121553151,
+  "ty": 22.51519589793777
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  22.731040704785066,
+  79.5230957788196,
+  48.53439849289065,
+  235.8120297745697
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest, shallow ridge (y\u224880 to 100) is sparse and could be diffuse background below line C. It counts as a line only if a fit finds a coherent narrow crest along it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Below line C for x<40 there are points at y\u224882\u201388 that could be a separate short ridge rather than the start of line D."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24.5,
+            "y": 142
+           },
+           {
+            "x": 36,
+            "y": 155
+           },
+           {
+            "x": 48,
+            "y": 172
+           },
+           {
+            "x": 60,
+            "y": 186
+           },
+           {
+            "x": 78,
+            "y": 207
+           }
+          ],
+          "width_above": 4,
+          "width_below": 16
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense, straight ridge runs across the full x range with a slope of about 1.2."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24.5,
+            "y": 111
+           },
+           {
+            "x": 36,
+            "y": 122
+           },
+           {
+            "x": 48,
+            "y": 137
+           },
+           {
+            "x": 60,
+            "y": 150
+           },
+           {
+            "x": 78,
+            "y": 168
+           }
+          ],
+          "width_above": 16,
+          "width_below": 14
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, dense ridge runs across the full range with a slope of about 1.07."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24.5,
+            "y": 88
+           },
+           {
+            "x": 36,
+            "y": 97
+           },
+           {
+            "x": 48,
+            "y": 108
+           },
+           {
+            "x": 60,
+            "y": 121
+           },
+           {
+            "x": 78,
+            "y": 138
+           }
+          ],
+          "width_above": 14,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A continuous ridge with a slope of about 0.95 is visible from x=24 to 78. It is somewhat broader at low x, where it comes close to line D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 25,
+            "y": 80
+           },
+           {
+            "x": 36,
+            "y": 85
+           },
+           {
+            "x": 48,
+            "y": 90
+           },
+           {
+            "x": 60,
+            "y": 95
+           },
+           {
+            "x": 78,
+            "y": 100
+           }
+          ],
+          "width_above": 7,
+          "width_below": 5
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse, shallow alignment (slope about 0.38) runs below line C. Its points are spread loosely, so it may be partly background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 24,
+        "x_hi": 34,
+        "note": "Lines C and D are only about 5\u20138 units apart here, so their points mix."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four lines follow real ridges along their full length. A runs (24.5,142) to (78,207), B (24.5,111) to (78,168), C (24.5,88) to (78,138) and D (25,80) to (78,100). Their widths sit roughly at the mid-gaps between neighbouring ridges. Near x\u224825, C and D are only about 8 units apart. There, C's lower dashed curve (~81) and D's upper dashed curve (~87) slightly overshoot the midpoint (~84), but neither reaches the other ridge's crest, so this is acceptable. Pulling them in to about 84 at x=25 would be marginally cleaner. The remaining points are scattered outliers, and no unlabelled ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:07:30+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest, shallow ridge (y\u224880 to 100) is sparse and could be diffuse background below line C. It counts as a line only if a fit finds a coherent narrow crest along it."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Below line C for x<40 there are points at y\u224882\u201388 that could be a separate short ridge rather than the start of line D."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3155123388033125,
+        "y": -12.57798845469265
+       },
+       {
+        "x": 1.7423569412086581,
+        "y": -13.94647921081703
+       },
+       {
+        "x": 2.187760004588149,
+        "y": -15.73604404574891
+       },
+       {
+        "x": 2.63316306796764,
+        "y": -17.209803321575162
+       },
+       {
+        "x": 3.3012676630368767,
+        "y": -19.420442235314546
+       }
+      ],
+      "width_above": 1.6842963152300048,
+      "width_below": 0.4210740788075012
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense, straight ridge runs across the full x range with a slope of about 1.2."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3155123388033125,
+        "y": -9.314664343934515
+       },
+       {
+        "x": 1.7423569412086581,
+        "y": -10.472618060655142
+       },
+       {
+        "x": 2.187760004588149,
+        "y": -12.051645856183272
+       },
+       {
+        "x": 2.63316306796764,
+        "y": -13.420136612307651
+       },
+       {
+        "x": 3.3012676630368767,
+        "y": -15.314969966941408
+       }
+      ],
+      "width_above": 1.4737592758262543,
+      "width_below": 1.6842963152300048
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, dense ridge runs across the full range with a slope of about 1.07."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3155123388033125,
+        "y": -6.893488390791382
+       },
+       {
+        "x": 1.7423569412086581,
+        "y": -7.84090506810826
+       },
+       {
+        "x": 2.187760004588149,
+        "y": -8.998858784828888
+       },
+       {
+        "x": 2.63316306796764,
+        "y": -10.367349540953267
+       },
+       {
+        "x": 3.3012676630368767,
+        "y": -12.156914375885147
+       }
+      ],
+      "width_above": 0.7368796379131272,
+      "width_below": 1.4737592758262543
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A continuous ridge with a slope of about 0.95 is visible from x=24 to 78. It is somewhat broader at low x, where it comes close to line D."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3340707997774581,
+        "y": -6.05134023317638
+       },
+       {
+        "x": 1.7423569412086581,
+        "y": -6.577682831685756
+       },
+       {
+        "x": 2.187760004588149,
+        "y": -7.104025430195133
+       },
+       {
+        "x": 2.63316306796764,
+        "y": -7.63036802870451
+       },
+       {
+        "x": 3.3012676630368767,
+        "y": -8.156710627213887
+       }
+      ],
+      "width_above": 0.5263425985093765,
+      "width_below": 0.7368796379131272
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse, shallow alignment (slope about 0.38) runs below line C. Its points are spread loosely, so it may be partly background."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2969538778291672,
+    "x_hi": 1.6681230973120762,
+    "note": "Lines C and D are only about 5\u20138 units apart here, so their points mix."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4cef64b98a63a2f4d4a7ce08744906174274e5b35c0bb6449d30931b27960dac",
+  "3ac362afce9cdbb2ff12d492361c8e72a5d6a42d728ed31c211e93d121fdabf8",
+  "c48e5afbe213cad7b84da9088396cfadc3a38997772f755b2f57a53ff4c7c8f8",
+  "49604c6de57152a16112794ae899bb36615a9101968a2e8cfe11d30c67986b39",
+  "f24f551a386a410e754d3df0a8cab953d1b973db56e8af99560d87b7aab4b9ce",
+  "1a48b4e05a0c9ba7ea9c1ae4402623c6f17753652b3c3691e1c73a713a03e8ec",
+  "65c72f5911178aedf3c573c8b54709dc004cfb2de04e9396d7cc08ff70594c74",
+  "a7f78a8ff307f8cd5e85b20d38826fb1af37bfa8e0f09e989f654c291f2586e2",
+  "e23c7960e2748d3dc1900540f3701b53ad381503c79fbb9f04f7f99dea62ec68"
+ ],
+ "usage": {
+  "input_tokens": 17132,
+  "output_tokens": 3522,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChgyRvz5t1oTqexqu7f8C",
+  "req_011ChgySYwYkanGWvVMV7YmV",
+  "req_011ChgyTghQFscJnB2CTPkeY"
+ ]
+}

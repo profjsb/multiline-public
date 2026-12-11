@@ -1,0 +1,390 @@
+{
+ "dataset": "sim:four_lines_r4",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b057dbdc52ca6536d49786cd4a16e0de2532f31421c9e804502e020eca746829",
+ "blind_map": {
+  "sx": 6.946590122827796,
+  "tx": -77.0662309063455,
+  "sy": 12.567752325484289,
+  "ty": 234.46609043052084
+ },
+ "box_data": [
+  1.252153121552431,
+  3.354240967238553,
+  -19.88874393019524,
+  -4.862395037007475
+ ],
+ "box_plot": [
+  -68.36803639990138,
+  -53.76569373374181,
+  -15.490717349151936,
+  173.3567138967469
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The faint, flatter ridge at the top (D) is sparse. If it is just scattered background, only the three dense ridges remain. A fit that finds a clear excess of points along y\u2248150 at x\u2248-64 and y\u2248136 at x\u2248-57 would confirm that D is real."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C may slope more steeply than A and B, and its far-left end near x\u2248-67.5 is sparse. If the scatter at the upper left (x<-66, y 145-160) turns out to be its own short ridge rather than parts of A and D, there would be five lines."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.5,
+            "y": 151
+           },
+           {
+            "x": -64.5,
+            "y": 134
+           },
+           {
+            "x": -61.5,
+            "y": 119
+           },
+           {
+            "x": -58.5,
+            "y": 104
+           },
+           {
+            "x": -54.3,
+            "y": 83
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A continuous, well-populated ridge crosses the whole x range with a slope of about -5.3."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.8,
+            "y": 117
+           },
+           {
+            "x": -64.5,
+            "y": 99
+           },
+           {
+            "x": -61.5,
+            "y": 85
+           },
+           {
+            "x": -58.5,
+            "y": 67
+           },
+           {
+            "x": -54.3,
+            "y": 43
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, sharp and continuous across the full range with a slope of about -5.5."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.5,
+            "y": 75
+           },
+           {
+            "x": -64.5,
+            "y": 58
+           },
+           {
+            "x": -61.5,
+            "y": 38
+           },
+           {
+            "x": -58.5,
+            "y": 18
+           },
+           {
+            "x": -54.3,
+            "y": -9
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear continuous ridge, somewhat steeper (slope about -6.3), runs from about x=-67.5 to the right edge."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67,
+            "y": 157
+           },
+           {
+            "x": -64.3,
+            "y": 150
+           },
+           {
+            "x": -61.3,
+            "y": 144.5
+           },
+           {
+            "x": -58.5,
+            "y": 139
+           },
+           {
+            "x": -54.3,
+            "y": 130
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse but consistent row of points with a much flatter slope (about -2) lies above line A; at the upper left it is mixed in with line A's points."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -68,
+        "x_hi": -65.5,
+        "note": "At the upper left (y 142-160), lines A and D overlap and the two are hard to separate."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:27:05+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The faint, flatter ridge at the top (D) is sparse. If it is just scattered background, only the three dense ridges remain. A fit that finds a clear excess of points along y\u2248150 at x\u2248-64 and y\u2248136 at x\u2248-57 would confirm that D is real."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line C may slope more steeply than A and B, and its far-left end near x\u2248-67.5 is sparse. If the scatter at the upper left (x<-66, y 145-160) turns out to be its own short ridge rather than parts of A and D, there would be five lines."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3771117537090707,
+        "y": -6.6412902059879295
+       },
+       {
+        "x": 1.8089783165772955,
+        "y": -7.993958492227802
+       },
+       {
+        "x": 2.2408448794455205,
+        "y": -9.187489333027688
+       },
+       {
+        "x": 2.6727114423137452,
+        "y": -10.381020173827576
+       },
+       {
+        "x": 3.27732463032926,
+        "y": -12.051963350947418
+       }
+      ],
+      "width_above": 0.3182748908799699,
+      "width_below": 0.3182748908799699
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A continuous, well-populated ridge crosses the whole x range with a slope of about -5.3."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3339250974222485,
+        "y": -9.346626778467673
+       },
+       {
+        "x": 1.8089783165772955,
+        "y": -10.778863787427538
+       },
+       {
+        "x": 2.2408448794455205,
+        "y": -11.892825905507433
+       },
+       {
+        "x": 2.6727114423137452,
+        "y": -13.325062914467297
+       },
+       {
+        "x": 3.27732463032926,
+        "y": -15.234712259747116
+       }
+      ],
+      "width_above": 0.3182748908799699,
+      "width_below": 0.3182748908799699
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, sharp and continuous across the full range with a slope of about -5.5."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3771117537090707,
+        "y": -12.688513132707358
+       },
+       {
+        "x": 1.8089783165772955,
+        "y": -14.04118141894723
+       },
+       {
+        "x": 2.2408448794455205,
+        "y": -15.63255587334708
+       },
+       {
+        "x": 2.6727114423137452,
+        "y": -17.223930327746928
+       },
+       {
+        "x": 3.27732463032926,
+        "y": -19.372285841186727
+       }
+      ],
+      "width_above": 0.3182748908799699,
+      "width_below": 0.3182748908799699
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear continuous ridge, somewhat steeper (slope about -6.3), runs from about x=-67.5 to the right edge."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.449089514187108,
+        "y": -6.163877869667975
+       },
+       {
+        "x": 1.837769420768511,
+        "y": -6.720858928707922
+       },
+       {
+        "x": 2.2696359836367357,
+        "y": -7.158486903667881
+       },
+       {
+        "x": 2.6727114423137452,
+        "y": -7.59611487862784
+       },
+       {
+        "x": 3.27732463032926,
+        "y": -8.312233383107772
+       }
+      ],
+      "width_above": 0.3182748908799699,
+      "width_below": 0.3182748908799699
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse but consistent row of points with a much flatter slope (about -2) lies above line A; at the upper left it is mixed in with line A's points."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3051339932310333,
+    "x_hi": 1.6650227956212205,
+    "note": "At the upper left (y 142-160), lines A and D overlap and the two are hard to separate."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4eb049025bb72619d7cc5a1354363c6abd0b30e7b503882d5de0bd829334b103",
+  "679d1f93bf02c37b9451d4f28ce80447f31d23486f0e93e6fab61f01d9377f97",
+  "11b293b84d6f69fad321106baee7c5f228a9b07468b88af43c7d8f61048f094f",
+  "6bab1154378522d2ec90559b7e935e8ab05fe2252e3e891ef6c0e84fffb4b994",
+  "074561734625e9bfbadfd7a761744e6b086a6f58f5f09aa64a62540542ff99c4"
+ ],
+ "usage": {
+  "input_tokens": 13182,
+  "output_tokens": 2490,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyJp9PEpHTMuBLMCZu8",
+  "req_011ChiyKcFYSS29jmswmu5Kb"
+ ]
+}

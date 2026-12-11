@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r1",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3531188ab3b1c392cdfff02e2997aaa7ea3629169082dda5b208492b0ae4a544",
+ "blind_map": {
+  "sx": 64.60379170308863,
+  "tx": -68.30792829350563,
+  "sy": -10.906568577041757,
+  "ty": 58.83085074214371
+ },
+ "box_data": [
+  -0.458125061483494,
+  2.6160292259535076,
+  1.9339401097429036,
+  8.419051138689934
+ ],
+ "box_plot": [
+  -97.90454433954994,
+  100.69747890918697,
+  -32.99210785559954,
+  37.738200311341075
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The dense core near y\u224820\u201322 for x between \u221230 and 30 is a little wider than it is tall, so it could be a weak, broad horizontal ridge. A fit would need to find a narrow crest at constant y that stands out from the cloud's smooth fall-off to count it as a line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -30,
+        "x_hi": 30,
+        "note": "There is a broad dense cloud centred near (\u22125, 21) that thins out slowly towards lower y and at both sides in x. Zooming in shows no narrow crest, so I read it as a cloud rather than a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:51+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The dense core near y\u224820\u201322 for x between \u221230 and 30 is a little wider than it is tall, so it could be a weak, broad horizontal ridge. A fit would need to find a narrow crest at constant y that stands out from the cloud's smooth fall-off to count it as a line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5929671817029614,
+    "x_hi": 1.5217052389945966,
+    "note": "There is a broad dense cloud centred near (\u22125, 21) that thins out slowly towards lower y and at both sides in x. Zooming in shows no narrow crest, so I read it as a cloud rather than a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e1d0460c2915fa253732c774c18c6441af46793435cd4bdf96b6c2d2adec337c",
+  "b10f2222b822f7a1a679e5563470b4464cd0a41330006a592d348a2fa7ed427c",
+  "81953f51f4b671d8c631d10ed445cf09dc3e9482be9362e1fc807e823f2acecc",
+  "a8b5ff3344abdb416294f063bcf1ec36282566c2408c578302ec1a87db2c41cd",
+  "d90c02c81579c5e7ce84ec776574b4af2d160c1212359bb38b2ae5ed8bc8be89"
+ ],
+ "usage": {
+  "input_tokens": 12414,
+  "output_tokens": 640,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz3yrjPA3qXmo6Xrf62",
+  "req_011Chiz4DT3QwoGuv4yoQsQc"
+ ]
+}

@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:crossing_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "93bad53732bc1da7663e21b7bf7a613677a95874f9a73ac5e5bfb253d9b32643",
+ "blind_map": {
+  "sx": 18.66378053251165,
+  "tx": -44.94774992248364,
+  "sy": 1.367554683552903,
+  "ty": -20.427580790001432
+ },
+ "box_data": [
+  -0.042297872276610735,
+  1.9951845887604083,
+  -0.16035610515461152,
+  10.02138928733255
+ ],
+ "box_plot": [
+  -45.73718812764651,
+  -7.710062636009866,
+  -20.646876532641922,
+  -6.722782934402913
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The steep ridge could be two pieces that meet near the crossing at x\u2248-26. They would differ in slope: about -0.34 for x<-30 against about -0.30 for x>-24. A fit that allows a break could settle this, but the pictures show no clear kink."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -40.7,
+            "y": -9.0
+           },
+           {
+            "x": -36,
+            "y": -10.6
+           },
+           {
+            "x": -32,
+            "y": -11.9
+           },
+           {
+            "x": -26,
+            "y": -13.7
+           },
+           {
+            "x": -20,
+            "y": -15.6
+           },
+           {
+            "x": -11.5,
+            "y": -18.2
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight ridge running across the whole plot from (-40.7,-9) to (-11.5,-18.2), and every binning shows it clearly."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -41,
+            "y": -12.3
+           },
+           {
+            "x": -35,
+            "y": -12.9
+           },
+           {
+            "x": -28,
+            "y": -13.4
+           },
+           {
+            "x": -20,
+            "y": -14.1
+           },
+           {
+            "x": -11.5,
+            "y": -14.6
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a separate shallow ridge with a slope of about -0.08. It crosses line A near x\u2248-26 and continues on both sides, from x=-41 to x=-11.5."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -29,
+        "x_hi": -23,
+        "note": "The two lines cross here, so it is unclear which line a point belongs to."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -41.5,
+        "x_hi": -40,
+        "note": "Both lines start abruptly near x\u2248-41, possibly where the data are cut off."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:45+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The steep ridge could be two pieces that meet near the crossing at x\u2248-26. They would differ in slope: about -0.34 for x<-30 against about -0.30 for x>-24. A fit that allows a break could settle this, but the pictures show no clear kink."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.227593220734899,
+        "y": 8.35621487567328
+       },
+       {
+        "x": 0.47941787072008113,
+        "y": 7.186243378926103
+       },
+       {
+        "x": 0.6937367217712999,
+        "y": 6.235641537819022
+       },
+       {
+        "x": 1.0152149983481278,
+        "y": 4.919423603978451
+       },
+       {
+        "x": 1.336693274924956,
+        "y": 3.5300824515911797
+       },
+       {
+        "x": 1.7921208334087957,
+        "y": 1.62887876937702
+       }
+      ],
+      "width_above": 0.25593126491344464,
+      "width_below": 0.25593126491344464
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow, straight ridge running across the whole plot from (-40.7,-9) to (-11.5,-18.2), and every binning shows it clearly."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21151930690605775,
+        "y": 5.943148663632229
+       },
+       {
+        "x": 0.5329975834828858,
+        "y": 5.504409352352038
+       },
+       {
+        "x": 0.9080555728225186,
+        "y": 5.138793259618546
+       },
+       {
+        "x": 1.336693274924956,
+        "y": 4.626930729791657
+       },
+       {
+        "x": 1.7921208334087957,
+        "y": 4.261314637058165
+       }
+      ],
+      "width_above": 0.29249287418679387,
+      "width_below": 0.29249287418679387
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a separate shallow ridge with a slope of about -0.08. It crosses line A near x\u2248-26 and continues on both sides, from x=-41 to x=-11.5."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8544758600597139,
+    "x_hi": 1.175954136636542,
+    "note": "The two lines cross here, so it is unclear which line a point belongs to."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1847294505246554,
+    "x_hi": 0.2650990196688624,
+    "note": "Both lines start abruptly near x\u2248-41, possibly where the data are cut off."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6e81b5f76ab0634a10eccc56917ec3f5dfa37c7df020e6ece4df848cd8bb03a0",
+  "cf7f99d69a58352828f42e775291071ed189a182300fc2a63fcbb756db478f75",
+  "eda370be62ab89f8ba2fea28f4de8a60b281c5051cc4a2f466841431e2231e22",
+  "0607a95386920e7b348a63e3809ac3f25320bb5e922a40d17943a0fa3b5b3aeb"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1169,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizGoahyw3Bpd8i6b7g6"
+ ]
+}

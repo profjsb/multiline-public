@@ -1,0 +1,585 @@
+{
+ "dataset": "sim:lpv_like_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b6376a9f3b960e0b399fe7715d843228e9d2e02d463fcca8fc6f401d2f2427c3",
+ "blind_map": {
+  "sx": 25.31300270837367,
+  "tx": -29.990261896454722,
+  "sy": 31.376185601363318,
+  "ty": -236.1305978216385
+ },
+ "box_data": [
+  0.3180328623580373,
+  3.0346630838928315,
+  9.012787694241743,
+  14.812037883052348
+ ],
+ "box_plot": [
+  -21.939895190233894,
+  46.826172965126105,
+  46.65630165857374,
+  228.61465193143658
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 6,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 5,
+        "reason": "The faint lowest ridge in panel 0, from (12,125) to (24,65), may be stray background or the faint tail of L3 rather than its own line. A fit that finds no separate excess along that track would support 5."
+       },
+       {
+        "n_lines": 7,
+        "reason": "The dense blob at the upper left of panel 1 and the weak band below the panel-1 ridge, near (24,100) to (36,78), may hold more ridges than the ones mapped here. More of them showing up as narrow crests would raise the count."
+       },
+       {
+        "n_lines": 4,
+        "reason": "L1 and L2 sit next to each other inside one wide dense band and could be a single broad structure. If the dip between them, near x of -5 to -3 at y=180, is not real, the count drops."
+       }
+      ],
+      "lines": [
+       {
+        "label": "L1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -17,
+            "y": 207
+           },
+           {
+            "x": -10,
+            "y": 185
+           },
+           {
+            "x": -5,
+            "y": 162
+           },
+           {
+            "x": -1,
+            "y": 142
+           }
+          ],
+          "width_above": 14,
+          "width_below": 12
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the leftmost diagonal strip of the dense upper-left band in panel 0. It is visible in all the binnings but sits close to L2."
+       },
+       {
+        "label": "L2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -9,
+            "y": 207
+           },
+           {
+            "x": -4,
+            "y": 186
+           },
+           {
+            "x": 0,
+            "y": 166
+           },
+           {
+            "x": 5,
+            "y": 142
+           }
+          ],
+          "width_above": 14,
+          "width_below": 14
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the second dense parallel strip, ending in a dense blob near (5,143). Its crest is clear at 160 cells and in the points view."
+       },
+       {
+        "label": "L3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -3,
+            "y": 207
+           },
+           {
+            "x": 2,
+            "y": 185
+           },
+           {
+            "x": 7,
+            "y": 163
+           },
+           {
+            "x": 11,
+            "y": 141
+           }
+          ],
+          "width_above": 14,
+          "width_below": 14
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear dense strip ending in a blob at (11,143), separated from L2 by a visible gap."
+       },
+       {
+        "label": "L4",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 8,
+            "y": 195
+           },
+           {
+            "x": 14,
+            "y": 165
+           },
+           {
+            "x": 21,
+            "y": 130
+           },
+           {
+            "x": 29,
+            "y": 90
+           },
+           {
+            "x": 35,
+            "y": 62
+           }
+          ],
+          "width_above": 16,
+          "width_below": 12
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This long, thinner ridge runs from upper middle to lower right with a steady slope of about -4.9. It is clear in every binning."
+       },
+       {
+        "label": "L5",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 16,
+            "y": 190
+           },
+           {
+            "x": 24,
+            "y": 150
+           },
+           {
+            "x": 30,
+            "y": 122
+           },
+           {
+            "x": 36,
+            "y": 92
+           },
+           {
+            "x": 42,
+            "y": 63
+           }
+          ],
+          "width_above": 12,
+          "width_below": 16
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 16,
+            "y": 162
+           },
+           {
+            "x": 24,
+            "y": 140
+           },
+           {
+            "x": 32,
+            "y": 118
+           },
+           {
+            "x": 40,
+            "y": 88
+           }
+          ],
+          "width_above": 12,
+          "width_below": 15
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the rightmost, strongest thin ridge in panel 0. The panel-1 ridge is matched to it only tentatively, because it is shallower and sits about 10 to 15 higher at large x."
+       },
+       {
+        "label": "L6",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 12,
+            "y": 125
+           },
+           {
+            "x": 18,
+            "y": 92
+           },
+           {
+            "x": 24,
+            "y": 65
+           }
+          ],
+          "width_above": 12,
+          "width_below": 10
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This faint, sparse band lies below and left of L4 in the lower middle of panel 0 and could be background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.2
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -16,
+        "x_hi": 14,
+        "note": "Dense blob elongated at a slope of about -2.5. Possible sub-strips are not resolved, so treat it as a cloud and not as lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -8,
+        "x_hi": 13,
+        "note": "L1 to L3 end abruptly in dense blobs near y=140, below which density drops sharply. This is probably a cutoff or end of the structure, not a slope change."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -20,
+        "x_hi": 44,
+        "note": "In panel 0 the data are cut off sharply at y of about 209, which is an edge and not a ridge."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 20,
+        "x_hi": 42,
+        "note": "Possible weak second ridge below the main panel-1 ridge, from about (24,100) to (36,78). It is not reported as a line."
+       }
+      ]
+     },
+     "zooms": 3
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:51:54+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 6,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 5,
+    "reason": "The faint lowest ridge in panel 0, from (12,125) to (24,65), may be stray background or the faint tail of L3 rather than its own line. A fit that finds no separate excess along that track would support 5."
+   },
+   {
+    "n_lines": 7,
+    "reason": "The dense blob at the upper left of panel 1 and the weak band below the panel-1 ridge, near (24,100) to (36,78), may hold more ridges than the ones mapped here. More of them showing up as narrow crests would raise the count."
+   },
+   {
+    "n_lines": 4,
+    "reason": "L1 and L2 sit next to each other inside one wide dense band and could be a single broad structure. If the dip between them, near x of -5 to -3 at y=180, is not real, the count drops."
+   }
+  ],
+  "lines": [
+   {
+    "label": "L1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5131853398078876,
+        "y": 14.12315070581378
+       },
+       {
+        "x": 0.7897230576221541,
+        "y": 13.421981982517979
+       },
+       {
+        "x": 0.9872499989180586,
+        "y": 12.688941953617825
+       },
+       {
+        "x": 1.1452715519547825,
+        "y": 12.051515841530733
+       }
+      ],
+      "width_above": 0.44619827846096405,
+      "width_below": 0.3824556672522549
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the leftmost diagonal strip of the dense upper-left band in panel 0. It is visible in all the binnings but sits close to L2."
+   },
+   {
+    "label": "L2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.829228445881335,
+        "y": 14.12315070581378
+       },
+       {
+        "x": 1.0267553871772397,
+        "y": 13.453853288122334
+       },
+       {
+        "x": 1.1847769402139632,
+        "y": 12.816427176035242
+       },
+       {
+        "x": 1.382303881509868,
+        "y": 12.051515841530733
+       }
+      ],
+      "width_above": 0.44619827846096405,
+      "width_below": 0.44619827846096405
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the second dense parallel strip, ending in a dense blob near (5,143). Its crest is clear at 160 cells and in the points view."
+   },
+   {
+    "label": "L3",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.0662607754364206,
+        "y": 14.12315070581378
+       },
+       {
+        "x": 1.263787716732325,
+        "y": 13.421981982517979
+       },
+       {
+        "x": 1.46131465802823,
+        "y": 12.72081325922218
+       },
+       {
+        "x": 1.6193362110649536,
+        "y": 12.019644535926378
+       }
+      ],
+      "width_above": 0.44619827846096405,
+      "width_below": 0.44619827846096405
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear dense strip ending in a blob at (11,143), separated from L2 by a visible gap."
+   },
+   {
+    "label": "L4",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5008200462874108,
+        "y": 13.740695038561524
+       },
+       {
+        "x": 1.7378523758424964,
+        "y": 12.784555870430887
+       },
+       {
+        "x": 2.014390093656763,
+        "y": 11.669060174278478
+       },
+       {
+        "x": 2.33043319973021,
+        "y": 10.394207950104295
+       },
+       {
+        "x": 2.5674655292852955,
+        "y": 9.501811393182367
+       }
+      ],
+      "width_above": 0.5099408896696732,
+      "width_below": 0.3824556672522549
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This long, thinner ridge runs from upper middle to lower right with a steady slope of about -4.9. It is clear in every binning."
+   },
+   {
+    "label": "L5",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.816863152360858,
+        "y": 13.581338510539751
+       },
+       {
+        "x": 2.1329062584343057,
+        "y": 12.306486286365569
+       },
+       {
+        "x": 2.369938587989391,
+        "y": 11.414089729443642
+       },
+       {
+        "x": 2.6069709175444764,
+        "y": 10.457950561313003
+       },
+       {
+        "x": 2.844003247099562,
+        "y": 9.533682698786722
+       }
+      ],
+      "width_above": 0.3824556672522549,
+      "width_below": 0.5099408896696732
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.816863152360858,
+        "y": 12.688941953617825
+       },
+       {
+        "x": 2.1329062584343057,
+        "y": 11.987773230322023
+       },
+       {
+        "x": 2.4489493645077527,
+        "y": 11.286604507026222
+       },
+       {
+        "x": 2.7649924705812,
+        "y": 10.330465338895586
+       }
+      ],
+      "width_above": 0.3824556672522549,
+      "width_below": 0.47806958406531863
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the rightmost, strongest thin ridge in panel 0. The panel-1 ridge is matched to it only tentatively, because it is shallower and sits about 10 to 15 higher at large x."
+   },
+   {
+    "label": "L6",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.6588415993241346,
+        "y": 11.509703646256705
+       },
+       {
+        "x": 1.89587392887922,
+        "y": 10.457950561313003
+       },
+       {
+        "x": 2.1329062584343057,
+        "y": 9.59742530999543
+       }
+      ],
+      "width_above": 0.3824556672522549,
+      "width_below": 0.3187130560435457
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This faint, sparse band lies below and left of L4 in the lower middle of panel 0 and could be background."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.2
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.5526907280670685,
+    "x_hi": 1.7378523758424964,
+    "note": "Dense blob elongated at a slope of about -2.5. Possible sub-strips are not resolved, so treat it as a cloud and not as lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.868733834140516,
+    "x_hi": 1.6983469875833155,
+    "note": "L1 to L3 end abruptly in dense blobs near y=140, below which density drops sharply. This is probably a cutoff or end of the structure, not a slope change."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.3946691750303449,
+    "x_hi": 2.923014023617924,
+    "note": "In panel 0 the data are cut off sharply at y of about 209, which is an edge and not a ridge."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 1.9748847053975818,
+    "x_hi": 2.844003247099562,
+    "note": "Possible weak second ridge below the main panel-1 ridge, from about (24,100) to (36,78). It is not reported as a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "966d307c6c41cf8b79b8c7129b250adcfb7845327e7b7bf43489858dc32b63d1",
+  "3322bd24126287177ad9db2e846434b761b40b7f6851a152af30353b884cdecd",
+  "f07581e8edda11d56cec032088ab58c77a2c0a93691dfe4698a4820e9c56154a",
+  "cfba9891e66c61a8d72358a00a3508645bc6dbf0450ae55d55107457b12bbf77",
+  "8cbca80e31e2e99a5495267ad0c59ac3184e6244f90c92c334031ff5cfb353f6",
+  "1326d4d2726065a7f2f95af57c5e528f77c53cc70c5aefa9eb9d4f5459173ca8",
+  "56a9796712aab1b228fecbcfda7e787b3205479ed7ed9e1a369be943884f071a"
+ ],
+ "usage": {
+  "input_tokens": 34237,
+  "output_tokens": 6493,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chj1CbYfRwtWSRdemNhEh",
+  "req_011Chj1DB52ykeEzt5R6eZHe",
+  "req_011Chj1DxYkAsvtsybtZxbjD"
+ ]
+}

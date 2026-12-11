@@ -1,0 +1,182 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 20.84964093903634,
+  "tx": -4.06388296947564,
+  "sy": 0.6375752072723493,
+  "ty": 88.52634665231203
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  -4.603396387309533,
+  38.46495612577527,
+  88.35316678682933,
+  95.00039815041153
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "Very unlikely. Only a ridge that splits into two parallel crests at small x would support this, and neither the 160-cell panel nor the point panel shows such a split."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 0.3,
+            "y": 93.3
+           },
+           {
+            "x": 10,
+            "y": 92.43
+           },
+           {
+            "x": 20,
+            "y": 91.5
+           },
+           {
+            "x": 33.3,
+            "y": 90.3
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One straight, dense, narrow ridge runs from x\u22480 to x\u224833 at a constant slope of about -0.09, and it looks the same at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 0,
+        "x_hi": 0.5,
+        "note": "The ridge starts abruptly at x\u22480.2, so the data look cut off there rather than fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 33,
+        "x_hi": 33.5,
+        "note": "The ridge ends abruptly at x\u224833.4, which also looks like a cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:52+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "Very unlikely. Only a ridge that splits into two parallel crests at small x would support this, and neither the 160-cell panel nor the point panel shows such a split."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20930254781055888,
+        "y": 7.487200401205116
+       },
+       {
+        "x": 0.674538377452061,
+        "y": 6.122655497205488
+       },
+       {
+        "x": 1.1541629440927847,
+        "y": 4.664004048102412
+       },
+       {
+        "x": 1.7920636177249476,
+        "y": 2.781873146033935
+       }
+      ],
+      "width_above": 0.3921106045975984,
+      "width_below": 0.3921106045975984
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One straight, dense, narrow ridge runs from x\u22480 to x\u224833 at a constant slope of about -0.09, and it looks the same at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19491381081133718,
+    "x_hi": 0.21889503914337338,
+    "note": "The ridge starts abruptly at x\u22480.2, so the data look cut off there rather than fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.777674880725726,
+    "x_hi": 1.8016561090577623,
+    "note": "The ridge ends abruptly at x\u224833.4, which also looks like a cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "90e9bf5f08ad135afae27e299235311dab1808b3ec0a7b0905d59094e3a6de1c",
+  "02204925eb17b655624ad293c99c6d8b172df41a77b6eded3883f283fbaf47e5",
+  "16fed2718a75708ac0ebd6ab72000c7dd617264a50378268905c0fcb275697b3",
+  "482503d82a9ae9b8796a4a4f6d6724b4fd9902089be021d0e2612438ab2d2edd"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 698,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizfRzpUVxAsu6vKKHNv"
+ ]
+}

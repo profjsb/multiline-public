@@ -1,0 +1,418 @@
+{
+ "dataset": "sim:four_lines_r0",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a68f59a56d0a021ef48ba4bb0690f7a84f51c0d2bc6573482ae797c4abee46db",
+ "blind_map": {
+  "sx": 14.425465450415405,
+  "tx": 40.95792530349,
+  "sy": -12.044185529370754,
+  "ty": -19.447255364927216
+ },
+ "box_data": [
+  1.2509593141257829,
+  3.3588026150327424,
+  -20.015429482277465,
+  -4.664397969344259
+ ],
+ "box_plot": [
+  59.00359566928684,
+  89.41021638140974,
+  36.731619160675244,
+  221.6222907696598
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow bottom ridge D is sparse and close to line C at x<64. If those points are background or part of C there, only the three steep parallel lines remain. A clear gap between C and D at x=60\u201364 would rule this out."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line B looks steeper at x<68 than at x>68. If it is two segments rather than one bent line, there would be five; the slopes are close enough that I treat it as one line with a bend."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 134
+           },
+           {
+            "x": 68,
+            "y": 157
+           },
+           {
+            "x": 76,
+            "y": 179
+           },
+           {
+            "x": 84,
+            "y": 201
+           },
+           {
+            "x": 88.5,
+            "y": 213
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a continuous, dense, narrow ridge across the full x range with a steady slope of about 2.8."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 93
+           },
+           {
+            "x": 64,
+            "y": 105
+           },
+           {
+            "x": 68,
+            "y": 116
+           },
+           {
+            "x": 76,
+            "y": 133
+           },
+           {
+            "x": 84,
+            "y": 151
+           },
+           {
+            "x": 88.5,
+            "y": 163
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a continuous dense ridge with a slope of about 2.5, possibly slightly steeper at the left end."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 62
+           },
+           {
+            "x": 66,
+            "y": 76
+           },
+           {
+            "x": 72,
+            "y": 88
+           },
+           {
+            "x": 78,
+            "y": 102
+           },
+           {
+            "x": 84,
+            "y": 116
+           },
+           {
+            "x": 88.5,
+            "y": 125
+           }
+          ],
+          "width_above": 4,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous ridge with a slope of about 2.25, sitting just above line D at the left end."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 55
+           },
+           {
+            "x": 66,
+            "y": 59
+           },
+           {
+            "x": 72,
+            "y": 64
+           },
+           {
+            "x": 80,
+            "y": 73
+           },
+           {
+            "x": 88.5,
+            "y": 80
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparser but continuous band with a shallow slope of about 0.9, separate from C except near x=60\u201362, where the two come within about 7 units of each other."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 60,
+        "x_hi": 63,
+        "note": "Lines C and D are only about 7 y-units apart here, so points could be assigned to the wrong line."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 66,
+        "x_hi": 70,
+        "note": "Line B may be steeper to the left of this range than to the right."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:23:36+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow bottom ridge D is sparse and close to line C at x<64. If those points are background or part of C there, only the three steep parallel lines remain. A clear gap between C and D at x=60\u201364 would rule this out."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line B looks steeper at x<68 than at x>68. If it is two segments rather than one bent line, there would be five; the slopes are close enough that I treat it as one line with a bend."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3200319089850685,
+        "y": -12.740359652442521
+       },
+       {
+        "x": 1.8746067355304141,
+        "y": -14.649994799120774
+       },
+       {
+        "x": 2.42918156207576,
+        "y": -16.47660233072606
+       },
+       {
+        "x": 2.9837563886211056,
+        "y": -18.303209862331343
+       },
+       {
+        "x": 3.2957047285528627,
+        "y": -19.299541243206953
+       }
+      ],
+      "width_above": 0.3321104602918699,
+      "width_below": 0.3321104602918699
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a continuous, dense, narrow ridge across the full x range with a steady slope of about 2.8."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3200319089850685,
+        "y": -9.336227434450853
+       },
+       {
+        "x": 1.5973193222577413,
+        "y": -10.332558815326463
+       },
+       {
+        "x": 1.8746067355304141,
+        "y": -11.245862581129106
+       },
+       {
+        "x": 2.42918156207576,
+        "y": -12.657332037369555
+       },
+       {
+        "x": 2.9837563886211056,
+        "y": -14.15182910868297
+       },
+       {
+        "x": 3.2957047285528627,
+        "y": -15.14816048955858
+       }
+      ],
+      "width_above": 0.3321104602918699,
+      "width_below": 0.3321104602918699
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a continuous dense ridge with a slope of about 2.5, possibly slightly steeper at the left end."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3200319089850685,
+        "y": -6.762371367188862
+       },
+       {
+        "x": 1.7359630288940777,
+        "y": -7.9247579782104065
+       },
+       {
+        "x": 2.151894148803087,
+        "y": -8.921089359086016
+       },
+       {
+        "x": 2.567825268712096,
+        "y": -10.08347597010756
+       },
+       {
+        "x": 2.9837563886211056,
+        "y": -11.245862581129106
+       },
+       {
+        "x": 3.2957047285528627,
+        "y": -11.993111116785814
+       }
+      ],
+      "width_above": 0.24908284521890242,
+      "width_below": 0.3321104602918699
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous ridge with a slope of about 2.25, sitting just above line D at the left end."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3200319089850685,
+        "y": -6.18117806167809
+       },
+       {
+        "x": 1.7359630288940777,
+        "y": -6.51328852196996
+       },
+       {
+        "x": 2.151894148803087,
+        "y": -6.928426597334797
+       },
+       {
+        "x": 2.706468975348433,
+        "y": -7.675675132991504
+       },
+       {
+        "x": 3.2957047285528627,
+        "y": -8.256868438502277
+       }
+      ],
+      "width_above": 0.24908284521890242,
+      "width_below": 0.24908284521890242
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparser but continuous band with a shallow slope of about 0.9, separate from C except near x=60\u201362, where the two come within about 7 units of each other."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3200319089850685,
+    "x_hi": 1.5279974689395732,
+    "note": "Lines C and D are only about 7 y-units apart here, so points could be assigned to the wrong line."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 1.7359630288940777,
+    "x_hi": 2.0132504421667505,
+    "note": "Line B may be steeper to the left of this range than to the right."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "20f1a5c59a92864bd044702c1a15801fafdca48b87f4883ca1fe1af1cbf4966c",
+  "609caf3d8bd8b8153fa05b791ac5fd135ce3867f8d939063fa114f851f431a2b",
+  "3e4fb81909f4604eda0c40b1d8dc3a5e6cc62a7cd3412f9e46ed15adbd1417f5",
+  "ad2529a04d4729f4b4711f1c07874a11f6b4e77879449c6ad7e228a7bd03be9c"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1713,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiy3Y1MjGiKmWBdA5fXQ"
+ ]
+}

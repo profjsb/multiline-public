@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:parallel_5sigma_r4",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a5c9570109e8b524293cc9c27c667905fcafe59cc717e85688edb65488b9011b",
+ "blind_map": {
+  "sx": 2.7473268528780665,
+  "tx": -6.760864781324284,
+  "sy": -0.2897908649184277,
+  "ty": -29.09806604938348
+ },
+ "box_data": [
+  -0.05231328457602683,
+  2.056946969241094,
+  -0.2502158516487779,
+  10.189209175854284
+ ],
+ "box_plot": [
+  -6.904586472802254,
+  -1.1097591377820724,
+  -32.05080578928907,
+  -29.02555578131788
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two ridges were one broad band split by a chance gap. The gap is empty along the whole length in every panel, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -6.15,
+            "y": -31.15
+           },
+           {
+            "x": -4.8,
+            "y": -30.78
+           },
+           {
+            "x": -3.6,
+            "y": -30.45
+           },
+           {
+            "x": -2.4,
+            "y": -30.1
+           },
+           {
+            "x": -1.85,
+            "y": -29.92
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.18
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs from x\u2248-6.2 to x\u2248-1.8 and shows clearly at every bin size."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -6.1,
+            "y": -31.55
+           },
+           {
+            "x": -4.8,
+            "y": -31.15
+           },
+           {
+            "x": -3.6,
+            "y": -30.8
+           },
+           {
+            "x": -2.4,
+            "y": -30.42
+           },
+           {
+            "x": -1.85,
+            "y": -30.25
+           }
+          ],
+          "width_above": 0.18,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge runs parallel to the first, about 0.37 lower in y, and an empty gap separates the two along their whole length."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -6.3,
+        "x_hi": -5.9,
+        "note": "The two ridges are closest at the left end, where their edges almost touch."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:42+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two ridges were one broad band split by a chance gap. The gap is empty along the whole length in every panel, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22234878266644872,
+        "y": 7.080740627190271
+       },
+       {
+        "x": 0.7137355277804336,
+        "y": 5.80395779932526
+       },
+       {
+        "x": 1.150523745659531,
+        "y": 4.665205547445642
+       },
+       {
+        "x": 1.5873119635386286,
+        "y": 3.4574380075733333
+       },
+       {
+        "x": 1.7875065633998812,
+        "y": 2.8363004156390006
+       }
+      ],
+      "width_above": 0.6211375919343338,
+      "width_below": 0.5176146599452781
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs from x\u2248-6.2 to x\u2248-1.8 and shows clearly at every bin size."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2405482917447447,
+        "y": 8.461046387044354
+       },
+       {
+        "x": 0.7137355277804336,
+        "y": 7.080740627190271
+       },
+       {
+        "x": 1.150523745659531,
+        "y": 5.872973087317963
+       },
+       {
+        "x": 1.5873119635386286,
+        "y": 4.561682615456594
+       },
+       {
+        "x": 1.7875065633998812,
+        "y": 3.975052667518607
+       }
+      ],
+      "width_above": 0.5176146599452781,
+      "width_below": 0.6211375919343338
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge runs parallel to the first, about 0.37 lower in y, and an empty gap separates the two along their whole length."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16775025543156175,
+    "x_hi": 0.3133463280579274,
+    "note": "The two ridges are closest at the left end, where their edges almost touch."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e220fb49a8d8b0a276e5cb45735ab391536c7f4e83b2981da57645d713503270",
+  "9555fb65d63bbe1243928f0e2261ab906666589bf8171b9949b134265c4a7dc3",
+  "91f67bd902b3fa5e4ba3a11104fee49798717ff176bbdc6c925870a21c163bdc",
+  "a94f216fbe25e84cfd2a3358a7dbd2678196703faeeb062622760a7b54e1efea"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 924,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizaGhbCuu6zTCJTGHot"
+ ]
+}

@@ -1,0 +1,260 @@
+{
+ "dataset": "sim:crossing_r4",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e4537a5400bb1a8e952448754f40ee667c6ca2f21f969029f574c13bf43c6d6a",
+ "blind_map": {
+  "sx": 2.303640850024032,
+  "tx": 63.20320184551583,
+  "sy": 6.841219271201666,
+  "ty": -17.942334427803594
+ },
+ "box_data": [
+  -0.0567087453546211,
+  2.0237857975025157,
+  -0.23921200265446457,
+  10.272087549294575
+ ],
+ "box_plot": [
+  63.07256526316331,
+  67.86527748034109,
+  -19.57883619026606,
+  52.331268869901145
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge is broad at both ends (it spreads over y\u224819\u201324 at x\u224863.8 and y\u22489\u201313 at x\u224867.2). If it were really two close parallel ridges, a fit would find two separate crests there. The zoomed view showed only one diffuse band."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 63.72,
+            "y": 40.0
+           },
+           {
+            "x": 64.5,
+            "y": 29.5
+           },
+           {
+            "x": 65.5,
+            "y": 16.5
+           },
+           {
+            "x": 66.5,
+            "y": 3.0
+           },
+           {
+            "x": 67.3,
+            "y": -7.0
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs through every panel from x\u224863.7 to 67.3 with a slope of about -13."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 63.72,
+            "y": 21.5
+           },
+           {
+            "x": 64.5,
+            "y": 19.5
+           },
+           {
+            "x": 65.5,
+            "y": 16.3
+           },
+           {
+            "x": 66.5,
+            "y": 13.2
+           },
+           {
+            "x": 67.3,
+            "y": 11.0
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear straight ridge with a slope of about -3 crosses line A near x\u224865.5. It is a little broader than A, especially at its two ends."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 65.3,
+        "x_hi": 65.8,
+        "note": "The two lines cross here (y\u224816), so points in this range cannot be assigned to either line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 63.65,
+        "x_hi": 67.35,
+        "note": "Both ridges stop sharply at x\u224863.7 and x\u224867.3, which looks like a cut in the data rather than the lines fading out."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge is broad at both ends (it spreads over y\u224819\u201324 at x\u224863.8 and y\u22489\u201313 at x\u224867.2). If it were really two close parallel ridges, a fit would find two separate crests there. The zoomed view showed only one diffuse band."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22433972486587025,
+        "y": 8.469591768782172
+       },
+       {
+        "x": 0.5629341719958836,
+        "y": 6.934777639347658
+       },
+       {
+        "x": 0.9970296170343615,
+        "y": 5.034531574333498
+       },
+       {
+        "x": 1.4311250620728395,
+        "y": 3.0611991222034103
+       },
+       {
+        "x": 1.7784014181036207,
+        "y": 1.5994713798848261
+       }
+      ],
+      "width_above": 0.365431935579646,
+      "width_below": 0.365431935579646
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs through every panel from x\u224863.7 to 67.3 with a slope of about -13."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22433972486587025,
+        "y": 5.765395445492791
+       },
+       {
+        "x": 0.5629341719958836,
+        "y": 5.473049897029074
+       },
+       {
+        "x": 0.9970296170343615,
+        "y": 5.005297019487127
+       },
+       {
+        "x": 1.4311250620728395,
+        "y": 4.552161419368366
+       },
+       {
+        "x": 1.7784014181036207,
+        "y": 4.230581316058277
+       }
+      ],
+      "width_above": 0.365431935579646,
+      "width_below": 0.365431935579646
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear straight ridge with a slope of about -3 crosses line A near x\u224865.5. It is a little broader than A, especially at its two ends."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.9102105280266648,
+    "x_hi": 1.1272582505459037,
+    "note": "The two lines cross here (y\u224816), so points in this range cannot be assigned to either line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19395304371317668,
+    "x_hi": 1.8001061903555433,
+    "note": "Both ridges stop sharply at x\u224863.7 and x\u224867.3, which looks like a cut in the data rather than the lines fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7740711ab75d16ae521c02d90e8f6ccff19ea47165c3163c74f2f384fad9e971",
+  "8d079c29014b962a7dfef2b93a1869fd4ea9c8e0844d9a3272aa844304a532bd",
+  "88a1977a2be0f68c297f58e5f617fc5feab2d90b59200dc0dbb71c6709ce2ad6",
+  "d70aab2e1774acdad57739e6131f684f8f58e5cdb0e11d9b17cf1e2395bcd1e6",
+  "b9f4326bbe50937fd2d36ce6d7536bab9a85270dc2d9ae927b6ea3109d77c102"
+ ],
+ "usage": {
+  "input_tokens": 12787,
+  "output_tokens": 1320,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizPtAjGFKCGahzNDFu9",
+  "req_011ChizQMFQYC7BTRBM7Y5MT"
+ ]
+}

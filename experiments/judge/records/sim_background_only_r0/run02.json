@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r0",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "87e63d444d5695a324f8f3c50c44e109d21a089e939958932b6e7599caa8309e",
+ "blind_map": {
+  "sx": 46.87884454004022,
+  "tx": 76.289716741577,
+  "sy": 6.731215466990367,
+  "ty": -23.33409899534907
+ },
+ "box_data": [
+  -0.05946116537571933,
+  2.0588015398066943,
+  -0.29303044796947214,
+  10.263341974313917
+ ],
+ "box_plot": [
+  73.50224601375902,
+  172.80395406497044,
+  -25.306550079020298,
+  45.75066724516422
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In the coarse binning there is a weak denser band near x\u2248120\u2013135, y\u224816\u201328. If a zoom showed that it continues as a narrow, straight ridge, that would count as one line. As drawn it looks like a random clump of about the same size in both directions, not a ridge."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 76,
+        "x_hi": 170,
+        "note": "The points look uniformly spread over the whole box (x about 76\u2013170, y about \u221223 to 44), and no narrow ridge shows at any cell size. The short vertical strings of points in the scatter plot look like a quantization or rounding pattern in the data, not real lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:27+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In the coarse binning there is a weak denser band near x\u2248120\u2013135, y\u224816\u201328. If a zoom showed that it continues as a narrow, straight ridge, that would count as one line. As drawn it looks like a random clump of about the same size in both directions, not a ridge."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.00618011694655875,
+    "x_hi": 1.998988758743468,
+    "note": "The points look uniformly spread over the whole box (x about 76\u2013170, y about \u221223 to 44), and no narrow ridge shows at any cell size. The short vertical strings of points in the scatter plot look like a quantization or rounding pattern in the data, not real lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "25fb55f7e6a9f5c1644cf8c4085021ab4ed96b4ff6a0a4982b32b1cf639c9142",
+  "5567c44a61550b64d0a0c8973cf69bbfd610d667ec545267b0266788e4d07575",
+  "ec2bb2a68f23d112ba28572d86e14962e8d914b3f8771740137b3adf6d339d3c",
+  "5e24cdc438e79f32b6b037fad61191ec069ffdf7fa319b4bf09bc49619f55811"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 280,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiywnnYzJLZBsN5i5AC1"
+ ]
+}

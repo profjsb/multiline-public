@@ -1,0 +1,122 @@
+{
+ "dataset": "sim:bulk_only_r3",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a62d8a98a85db070d4f53a37bd6a4f47f9e816ebae67f1961d5f8bd4991b5318",
+ "blind_map": {
+  "sx": 2.3451129782349334,
+  "tx": -3.2798087564366005,
+  "sy": -0.8391751159260797,
+  "ty": 99.90937670021574
+ },
+ "box_data": [
+  -0.38717830258487074,
+  2.436558457719499,
+  1.9033771239257664,
+  10.536547890098188
+ ],
+ "box_plot": [
+  -4.187785618719353,
+  2.43419610498949,
+  91.0673679030819,
+  98.31210998159429
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Points are slightly denser in a horizontal band near y\u224897.0 from x\u2248-2.0 to 0.2. If a fit finds a narrow component there, distinct from the smooth falloff below, it would count as one weak line. Zooming in shows no clear crest narrower than the cloud itself."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -2.4,
+        "x_hi": 0.6,
+        "note": "There is one broad cloud, densest at y\u224896.6-97.4, with a fairly abrupt upper edge near y\u224897.5. Below that it thins out smoothly down to y\u224892 without forming a crest. This looks like a smooth falloff to one side, not a narrow ridge."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -2.0,
+        "x_hi": 0.2,
+        "note": "A possible weak horizontal concentration near y\u224897.0, about \u00b10.3 wide, is not clearly separable from the top of the cloud."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:51+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Points are slightly denser in a horizontal band near y\u224897.0 from x\u2248-2.0 to 0.2. If a fit finds a narrow component there, distinct from the smooth falloff below, it would count as one weak line. Zooming in shows no clear crest narrower than the cloud itself."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.37516689583919116,
+    "x_hi": 1.6544229606186254,
+    "note": "There is one broad cloud, densest at y\u224896.6-97.4, with a fairly abrupt upper edge near y\u224897.5. Below that it thins out smoothly down to y\u224892 without forming a crest. This looks like a smooth falloff to one side, not a narrow ridge."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5457343711431157,
+    "x_hi": 1.483855485314701,
+    "note": "A possible weak horizontal concentration near y\u224897.0, about \u00b10.3 wide, is not clearly separable from the top of the cloud."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2d2233cab386431c5c78195a8d314557eb931eab5fd18b999cc5e698cab66dcb",
+  "395e02815eff0ae6b76de789c20278d5918a4314119e61cbb6a5d240b490c675",
+  "4cbd55a0779f00894aeeca08358e0062c8612f5dd481059378da8b2637342d9d",
+  "1788696506673c0325939128a80da3e3895b8c52a69779036f2bbedfaa410301",
+  "a6362aeaee191e425845bf6285c9212388efb3e59992e8db03b5a0c318c53670"
+ ],
+ "usage": {
+  "input_tokens": 12496,
+  "output_tokens": 751,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz8T5wh88x1EYb58Haz",
+  "req_011Chiz8o3VXXZUP8rxLzzRB"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r4",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "103ec251a73e718d178ab33efd3774502160cbc77ec817645f6c18d5738d48e7",
+ "blind_map": {
+  "sx": 1.0789210095803463,
+  "tx": -43.98792870500705,
+  "sy": 1.2515940479268834,
+  "ty": -35.24205062037745
+ },
+ "box_data": [
+  -0.05614222507250617,
+  2.0598665326193784,
+  -0.2909488727804687,
+  10.297290990678572
+ ],
+ "box_plot": [
+  -44.04850173116237,
+  -41.76549542603259,
+  -35.60620049780052,
+  -22.354022506673026
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A very faint, low-contrast line could be hidden in the uniform scatter. It would show up as a consistent diagonal or horizontal excess across several bins at the coarser 40-cell binning, and none is visible."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -44.0,
+        "x_hi": -41.8,
+        "note": "The points look uniformly scattered over the whole box. The dark cells are isolated and do not line up into any ridge at 160, 80 or 40 cells per side. I did not zoom in to check."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A very faint, low-contrast line could be hidden in the uniform scatter. It would show up as a consistent diagonal or horizontal excess across several bins at the coarser 40-cell binning, and none is visible."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.011188302837521907,
+    "x_hi": 2.0278859022849716,
+    "note": "The points look uniformly scattered over the whole box. The dark cells are isolated and do not line up into any ridge at 160, 80 or 40 cells per side. I did not zoom in to check."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "806e5719d08c07e290a19a53bfdddd99f00e95c86b7357479eb4c0867260f70c",
+  "4cd8427ffef63d968bd5d972ff344444f9c3a9d38a329e6031e3ace38eecb7f4",
+  "aead2b8e99bcafa04ffd525bf9ad298d266b5b10ac0dc475c34c05f3b1478e5a",
+  "311f062f6d1d34824c9d194258d748b797b80a0bec42d62929842b9c67c30680"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 302,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1sTx8jmL96ecoqTqm"
+ ]
+}

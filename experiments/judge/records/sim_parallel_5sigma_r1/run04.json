@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:parallel_5sigma_r1",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "54a570423d2a0a819e353f79417ae180e435528f557ea3b04046666f7ffd31a4",
+ "blind_map": {
+  "sx": 1.9788719856321075,
+  "tx": -1.2565820822971068,
+  "sy": 0.34310053608191293,
+  "ty": 13.538381699171795
+ },
+ "box_data": [
+  -0.049309984169728885,
+  2.0518238069471875,
+  -0.24711087254643388,
+  10.25481658587586
+ ],
+ "box_plot": [
+  -1.354160228582546,
+  2.803714568723704,
+  13.453597826329444,
+  17.056814767207495
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the gap between the two bands were not real, but the point plot shows an empty strip about 0.3 wide between them along the whole length, so this is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Only if one of the bands were itself made of two ridges; neither band shows any sign of splitting in the finest binning."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -0.83,
+            "y": 16.4
+           },
+           {
+            "x": 0.0,
+            "y": 15.95
+           },
+           {
+            "x": 1.0,
+            "y": 15.42
+           },
+           {
+            "x": 2.0,
+            "y": 14.89
+           },
+           {
+            "x": 2.28,
+            "y": 14.75
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, clearly separated, straight band runs from about x=-0.83 to x=2.28 in every panel."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -0.83,
+            "y": 16.05
+           },
+           {
+            "x": 0.0,
+            "y": 15.65
+           },
+           {
+            "x": 1.0,
+            "y": 15.1
+           },
+           {
+            "x": 2.0,
+            "y": 14.57
+           },
+           {
+            "x": 2.28,
+            "y": 14.42
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second parallel band about 0.32 lower in y covers the same x range and has a clear empty gap above it."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 2.25,
+        "x_hi": 2.32,
+        "note": "Both lines end abruptly near x=2.3, which looks like a cut in the data rather than the lines fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -0.88,
+        "x_hi": -0.8,
+        "note": "Both lines also start abruptly near x=-0.85."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:18+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the gap between the two bands were not real, but the point plot shows an empty strip about 0.3 wide between them along the whole length, so this is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Only if one of the bands were itself made of two ridges; neither band shows any sign of splitting in the finest binning."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2155683062847769,
+        "y": 8.34046583985812
+       },
+       {
+        "x": 0.6349991770163541,
+        "y": 7.028896918576794
+       },
+       {
+        "x": 1.140337575488134,
+        "y": 5.484160189067676
+       },
+       {
+        "x": 1.6456759739599136,
+        "y": 3.9394234595585575
+       },
+       {
+        "x": 1.787170725532012,
+        "y": 3.531379795159921
+       }
+      ],
+      "width_above": 0.3788976883701615,
+      "width_below": 0.4371896404271094
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, clearly separated, straight band runs from about x=-0.83 to x=2.28 in every panel."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2155683062847769,
+        "y": 7.320356678861538
+       },
+       {
+        "x": 0.6349991770163541,
+        "y": 6.154517637722578
+       },
+       {
+        "x": 1.140337575488134,
+        "y": 4.551488956156509
+       },
+       {
+        "x": 1.6456759739599136,
+        "y": 3.0067522266473903
+       },
+       {
+        "x": 1.787170725532012,
+        "y": 2.5695625862202798
+       }
+      ],
+      "width_above": 0.4371896404271094,
+      "width_below": 0.3788976883701615
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second parallel band about 0.32 lower in y covers the same x range and has a clear empty gap above it."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7720105735778586,
+    "x_hi": 1.807384261470883,
+    "note": "Both lines end abruptly near x=2.3, which looks like a cut in the data rather than the lines fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1903013863611879,
+    "x_hi": 0.23072845823893026,
+    "note": "Both lines also start abruptly near x=-0.85."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "ea4d87f5f7997f9d34f3cbf3a0f752f3ed97ecbc6ae4625a31640ce76a7696ad",
+  "cc85896b6efc64b7e90a721de4afee10473d524a17ee3198c4fd1ac3921640f8",
+  "977cffb25afa31cb97950d23b4b6e1c81ac313e1221f7e380a95f58e390a7f09",
+  "6e360469f32647c12005691a7e59f4755fe1624d85a75a153606035894f414e2"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1024,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizU8WYi9fCVnbhzyLrz"
+ ]
+}

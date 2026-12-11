@@ -1,0 +1,130 @@
+{
+ "dataset": "sim:bulk_only_r1",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3531188ab3b1c392cdfff02e2997aaa7ea3629169082dda5b208492b0ae4a544",
+ "blind_map": {
+  "sx": 28.354853280637265,
+  "tx": -17.457459579793223,
+  "sy": -0.4379701777162314,
+  "ty": 54.08746623230054
+ },
+ "box_data": [
+  -0.458125061483494,
+  2.6160292259535076,
+  1.9339401097429036,
+  8.419051138689934
+ ],
+ "box_plot": [
+  -30.447528482340623,
+  56.719665299977564,
+  50.400172908886475,
+  53.2404581387439
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part, at y\u224852.55\u201352.65, could be read as a broad, roughly horizontal band running from x\u2248-5 to 30. It would count as a line only if, after the central concentration near x\u22485\u201318 is set aside, a narrow crest of fairly even density stays along its length. In the pictures its width (~0.5 in y) is large compared with its contrast, and it fades steadily toward both x ends."
+       },
+       {
+        "n_lines": 2,
+        "reason": "The 80- and 160-cell maps hint at two lumps, near x\u22487 and x\u224815 at y\u224852.55\u201352.65. Separate sloped ridges would show as clean crests that stay apart, but the zoom shows only noisy patches, not distinct ridges."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 0.5
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -10,
+        "x_hi": 35,
+        "note": "The data are one dense cloud centred near x\u224810, y\u224852.6, about 40 wide in x and 0.5 tall in y. Its density falls off smoothly downward into a long, diffuse tail reaching y\u224850.6. Neither the cloud nor the tail has a narrow crest."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 0,
+        "x_hi": 22,
+        "note": "If a horizontal ridge is fitted near y\u224852.58, its density is dominated by the central clump in this x range and cannot be told apart from it."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:55+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part, at y\u224852.55\u201352.65, could be read as a broad, roughly horizontal band running from x\u2248-5 to 30. It would count as a line only if, after the central concentration near x\u22485\u201318 is set aside, a narrow crest of fairly even density stays along its length. In the pictures its width (~0.5 in y) is large compared with its contrast, and it fades steadily toward both x ends."
+   },
+   {
+    "n_lines": 2,
+    "reason": "The 80- and 160-cell maps hint at two lumps, near x\u22487 and x\u224815 at y\u224852.55\u201352.65. Separate sloped ridges would show as clean crests that stay apart, but the zoom shows only noisy patches, not distinct ridges."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 0.5
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2630046964441785,
+    "x_hi": 1.8500345976261832,
+    "note": "The data are one dense cloud centred near x\u224810, y\u224852.6, about 40 wide in x and 0.5 tall in y. Its density falls off smoothly downward into a long, diffuse tail reaching y\u224850.6. Neither the cloud nor the tail has a narrow crest."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.6156780078179573,
+    "x_hi": 1.3915592928402707,
+    "note": "If a horizontal ridge is fitted near y\u224852.58, its density is dominated by the central clump in this x range and cannot be told apart from it."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a17c56b717ad5c9063ffa6ec68b7c860849ca85325e5c379144c194111a99cc0",
+  "498d5f4604ffc9e34f6a5e660448b9bd233e920fb3696af7da724f68a52e7d6e",
+  "93f42a40e903a5196d9e374802741a92b0d33bdd75cd3ce0815b5ebb41b19959",
+  "73ea95a0c2682c465fcf4180a44a588e70455521f33887a291c87b8b8de1e482",
+  "89004e135a2290cae79702a2ee3f535c7dfc3ca6d82d238c961a1467b1abd00e"
+ ],
+ "usage": {
+  "input_tokens": 12602,
+  "output_tokens": 998,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz4G1KzwykLG9kx5FaQ",
+  "req_011Chiz4hRY6vAMGFbVvANaC"
+ ]
+}

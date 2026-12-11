@@ -1,0 +1,402 @@
+{
+ "dataset": "sim:four_lines_r1",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "595740082ea28682f700d0871ce2e177300518022b1202ec6e89b1de5be51675",
+ "blind_map": {
+  "sx": 5.256977070286962,
+  "tx": -4.181495116579313,
+  "sy": 7.892958406622562,
+  "ty": 111.640700022
+ },
+ "box_data": [
+  1.2549985408946576,
+  3.3594974943620906,
+  -20.81342709909626,
+  -4.873963147975431
+ ],
+ "box_plot": [
+  2.416003436147496,
+  13.479306178968699,
+  -52.63881437043767,
+  73.17071161961876
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top shallow ridge (D) is sparse and close to the upper edge of the data. If it is only scattered background near the cutoff, there are 3 lines. Its points do follow one consistent straight trend from x=3 to x=12.7, which supports a real line."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Near x=2.8-4.5, the cluster at y\u224860-64 may hold two short ridges rather than just the start of D next to C. A denser sample there would tell them apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 2.8,
+            "y": 13
+           },
+           {
+            "x": 4.5,
+            "y": 3
+           },
+           {
+            "x": 6.0,
+            "y": -5
+           },
+           {
+            "x": 9.0,
+            "y": -21
+           },
+           {
+            "x": 13.2,
+            "y": -43
+           }
+          ],
+          "width_above": 12,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This dense, continuous ridge is the lowest one and spans the full x range with a steady negative slope."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 2.8,
+            "y": 38
+           },
+           {
+            "x": 4.5,
+            "y": 29
+           },
+           {
+            "x": 7.5,
+            "y": 16
+           },
+           {
+            "x": 10.5,
+            "y": 2
+           },
+           {
+            "x": 13.2,
+            "y": -10
+           }
+          ],
+          "width_above": 12,
+          "width_below": 12
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, continuous across the whole panel and roughly parallel to A."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 3.0,
+            "y": 58
+           },
+           {
+            "x": 4.5,
+            "y": 52
+           },
+           {
+            "x": 6.0,
+            "y": 46
+           },
+           {
+            "x": 9.0,
+            "y": 33
+           },
+           {
+            "x": 13.2,
+            "y": 17
+           }
+          ],
+          "width_above": 5,
+          "width_below": 12
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This clear continuous ridge has a slightly shallower slope than B. It is strongest from x=4.5 to x=13."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 2.8,
+            "y": 63
+           },
+           {
+            "x": 5.0,
+            "y": 59
+           },
+           {
+            "x": 7.5,
+            "y": 55
+           },
+           {
+            "x": 10.0,
+            "y": 50
+           },
+           {
+            "x": 12.7,
+            "y": 46
+           }
+          ],
+          "width_above": 4,
+          "width_below": 5
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This sparse, shallow-sloped band of points sits near the top of the data. It looks like a consistent line, but it is weak and lies near the upper cutoff."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 2.7,
+        "x_hi": 4.6,
+        "note": "Lines C and D are close together near y\u224855-64 here, so it is unclear which points belong to which."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 2.7,
+        "x_hi": 13.3,
+        "note": "The data appear to be cut off near y\u224865 at the top, just above line D."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:24:13+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top shallow ridge (D) is sparse and close to the upper edge of the data. If it is only scattered background near the cutoff, there are 3 lines. Its points do follow one consistent straight trend from x=3 to x=12.7, which supports a real line."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Near x=2.8-4.5, the cluster at y\u224860-64 may hold two short ridges rather than just the start of D next to C. A denser sample there would tell them apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.328043669058312,
+        "y": -12.49730391829201
+       },
+       {
+        "x": 1.651423432232208,
+        "y": -13.764255989344294
+       },
+       {
+        "x": 1.9367585173856459,
+        "y": -14.777817646186122
+       },
+       {
+        "x": 2.5074286876925216,
+        "y": -16.80494095986978
+       },
+       {
+        "x": 3.306366926122147,
+        "y": -19.592235516184807
+       }
+      ],
+      "width_above": 1.520342485262742,
+      "width_below": 0.6334760355261426
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This dense, continuous ridge is the lowest one and spans the full x range with a steady negative slope."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.328043669058312,
+        "y": -9.329923740661297
+       },
+       {
+        "x": 1.651423432232208,
+        "y": -10.470180604608354
+       },
+       {
+        "x": 2.2220936025390836,
+        "y": -12.117218296976324
+       },
+       {
+        "x": 2.792763772845959,
+        "y": -13.890951196449523
+       },
+       {
+        "x": 3.306366926122147,
+        "y": -15.411293681712266
+       }
+      ],
+      "width_above": 1.520342485262742,
+      "width_below": 1.520342485262742
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, continuous across the whole panel and roughly parallel to A."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3660883470787704,
+        "y": -6.796019598556726
+       },
+       {
+        "x": 1.651423432232208,
+        "y": -7.556190841188097
+       },
+       {
+        "x": 1.9367585173856459,
+        "y": -8.316362083819469
+       },
+       {
+        "x": 2.5074286876925216,
+        "y": -9.963399776187439
+       },
+       {
+        "x": 3.306366926122147,
+        "y": -11.990523089871095
+       }
+      ],
+      "width_above": 0.6334760355261426,
+      "width_below": 1.520342485262742
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This clear continuous ridge has a slightly shallower slope than B. It is strongest from x=4.5 to x=13."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.328043669058312,
+        "y": -6.162543563030583
+       },
+       {
+        "x": 1.746535127283354,
+        "y": -6.6693243914514975
+       },
+       {
+        "x": 2.2220936025390836,
+        "y": -7.176105219872412
+       },
+       {
+        "x": 2.6976520777948134,
+        "y": -7.809581255398554
+       },
+       {
+        "x": 3.211255231071001,
+        "y": -8.316362083819469
+       }
+      ],
+      "width_above": 0.5067808284209141,
+      "width_below": 0.6334760355261426
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This sparse, shallow-sloped band of points sits near the top of the data. It looks like a consistent line, but it is weak and lies near the upper cutoff."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3090213300480829,
+    "x_hi": 1.6704457712424374,
+    "note": "Lines C and D are close together near y\u224855-64 here, so it is unclear which points belong to which."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.3090213300480829,
+    "x_hi": 3.3253892651323764,
+    "note": "The data appear to be cut off near y\u224865 at the top, just above line D."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a411df385f93a8a2c6cbb710e39d2bd5f15c329768f303d3c5887854de24dbe9",
+  "c145172faccd826816c7a38e24a5db31e80948bba92944449ee5c7c9f1c02e38",
+  "682f7d975b806d9cfb5dea102adcc906cf99aabf92a127eb049aa4a6d4552720",
+  "b5c17c61b0f4399d274c16eecae05694689d1095ec54376a87c0491e51e0b9ee"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1994,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiy67zKYJkaZ6XsRcaXw"
+ ]
+}

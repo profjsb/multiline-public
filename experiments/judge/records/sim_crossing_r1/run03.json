@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:crossing_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5e033948e2a53352103bc51a8b798c052cc383d4b24c05ddd97f66e06d107d5d",
+ "blind_map": {
+  "sx": 16.078419673969584,
+  "tx": -92.624682112603,
+  "sy": 5.582842210697286,
+  "ty": -23.90495076191712
+ },
+ "box_data": [
+  -0.0447611994268036,
+  2.0446253745607676,
+  -0.2633078710911747,
+  10.268420265932427
+ ],
+ "box_plot": [
+  -93.3443714620974,
+  -59.75033726436772,
+  -25.37495705905377,
+  33.42201933590988
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge could be two segments that meet near x=-76: a flatter left part (y about 8 to 5, x -89 to -78) and a right part (y about 3 to 0, x -74 to -64). If a fit shows a clear slope change or offset at the crossing, count them separately."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Only if the shallow ridge were a broad cloud rather than a crest. Its consistent narrow band over 25 units of x argues against this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -89,
+            "y": 22
+           },
+           {
+            "x": -84,
+            "y": 14.2
+           },
+           {
+            "x": -76,
+            "y": 3.8
+           },
+           {
+            "x": -70,
+            "y": -5
+           },
+           {
+            "x": -64,
+            "y": -13.5
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with slope about -1.4 runs the full width from x=-89 to -64 and is clear at every bin size."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -89,
+            "y": 8.3
+           },
+           {
+            "x": -84,
+            "y": 6.5
+           },
+           {
+            "x": -76,
+            "y": 3.5
+           },
+           {
+            "x": -70,
+            "y": 1.8
+           },
+           {
+            "x": -64,
+            "y": 0
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second ridge with slope about -0.33 runs from x=-89 to -64. It is somewhat wider than A, especially at the left end, but it has a clear crest throughout and crosses A near x=-76."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -78,
+        "x_hi": -74,
+        "note": "The two ridges cross here near y of about 4, so points can't be assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -64.5,
+        "x_hi": -63.5,
+        "note": "Both ridges stop sharply at about x=-64, and both start at about x=-89, which looks like a cutoff in the data rather than the lines fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:12+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge could be two segments that meet near x=-76: a flatter left part (y about 8 to 5, x -89 to -78) and a right part (y about 3 to 0, x -74 to -64). If a fit shows a clear slope change or offset at the crossing, count them separately."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Only if the shallow ridge were a broad cloud rather than a crest. Its consistent narrow band over 25 units of x argues against this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22543771005500213,
+        "y": 8.222505496207404
+       },
+       {
+        "x": 0.5364135460754308,
+        "y": 6.8253676754295896
+       },
+       {
+        "x": 1.0339748837081166,
+        "y": 4.962517247725837
+       },
+       {
+        "x": 1.4071458869326312,
+        "y": 3.3862591935149697
+       },
+       {
+        "x": 1.7803168901571456,
+        "y": 1.8637372093340183
+       }
+      ],
+      "width_above": 0.32241642017949557,
+      "width_below": 0.32241642017949557
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with slope about -1.4 runs the full width from x=-89 to -64 and is clear at every bin size."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22543771005500213,
+        "y": 5.768558298174575
+       },
+       {
+        "x": 0.5364135460754308,
+        "y": 5.44614187799508
+       },
+       {
+        "x": 1.0339748837081166,
+        "y": 4.908781177695921
+       },
+       {
+        "x": 1.4071458869326312,
+        "y": 4.604276780859731
+       },
+       {
+        "x": 1.7803168901571456,
+        "y": 4.281860360680235
+       }
+      ],
+      "width_above": 0.3940645135527168,
+      "width_below": 0.3940645135527168
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second ridge with slope about -0.33 runs from x=-89 to -64. It is somewhat wider than A, especially at the left end, but it has a clear crest throughout and crosses A near x=-76."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.9095845492999453,
+    "x_hi": 1.1583652181162882,
+    "note": "The two ridges cross here near y of about 4, so points can't be assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7492193065551027,
+    "x_hi": 1.8114144737591884,
+    "note": "Both ridges stop sharply at about x=-64, and both start at about x=-89, which looks like a cutoff in the data rather than the lines fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "3071607e91b3552addd54bb8a1793b10d0fc7040073f4324012b37f8bca0fd43",
+  "d1d699dce28c46c7bca402d0d6b17f51a0fd2a20148d7ae5942262d98f059d81",
+  "10bf8a8014e04cda5ed560620fc50e34c15ce1e0e7ccdc0d52a4b630dfdbdc12",
+  "c3c1e96c42834ac58dc0b508bb0723cac2b6d6dd0ef0d571c80a9a477cc6b3e5"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1242,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizJqtRNKDQoLkkFEGpn"
+ ]
+}

@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:parallel_5sigma_r1",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "54a570423d2a0a819e353f79417ae180e435528f557ea3b04046666f7ffd31a4",
+ "blind_map": {
+  "sx": 22.67822655053858,
+  "tx": 49.371407930862695,
+  "sy": -4.430600647563177,
+  "ty": 11.191915752994802
+ },
+ "box_data": [
+  -0.049309984169728885,
+  2.0518238069471875,
+  -0.24711087254643388,
+  10.25481658587586
+ ],
+ "box_plot": [
+  48.25314493865811,
+  95.90313306659954,
+  -34.24308125302839,
+  12.286765344918933
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two ridges were the edges of one wide band. The clear empty gap of about 4.5 y-units between them, present at every x, rules this out."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 54.5,
+            "y": -21
+           },
+           {
+            "x": 62.5,
+            "y": -16.5
+           },
+           {
+            "x": 72,
+            "y": -11
+           },
+           {
+            "x": 81,
+            "y": -5.5
+           },
+           {
+            "x": 90,
+            "y": 0
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with a slope of about 0.6, clearly visible from x\u224854 to x\u224890 in every panel."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 54.5,
+            "y": -25.5
+           },
+           {
+            "x": 62.5,
+            "y": -20.5
+           },
+           {
+            "x": 72,
+            "y": -15
+           },
+           {
+            "x": 81,
+            "y": -9.5
+           },
+           {
+            "x": 90,
+            "y": -4.5
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second straight ridge parallel to the upper one and about 4.5 units below it, over the same x range, separated from it by a clear gap."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 53.5,
+        "x_hi": 55,
+        "note": "Both ridges start abruptly near x\u224854. This looks like a cut in the data, not a real end of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 89.5,
+        "x_hi": 90.5,
+        "note": "Both ridges stop sharply at x\u224890. This is an edge where the data are cut off."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:08+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two ridges were the edges of one wide band. The clear empty gap of about 4.5 y-units between them, present at every x, rules this out."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22614608147194418,
+        "y": 7.265812993256411
+       },
+       {
+        "x": 0.5789073515021181,
+        "y": 6.250149348988451
+       },
+       {
+        "x": 0.9978113596629498,
+        "y": 5.008782672660944
+       },
+       {
+        "x": 1.3946677884468954,
+        "y": 3.7674159963334377
+       },
+       {
+        "x": 1.7915242172308412,
+        "y": 2.526049320005931
+       }
+      ],
+      "width_above": 0.4965466705310027,
+      "width_below": 0.33855454808932
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with a slope of about 0.6, clearly visible from x\u224854 to x\u224890 in every panel."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22614608147194418,
+        "y": 8.28147663752437
+       },
+       {
+        "x": 0.5789073515021181,
+        "y": 7.152961477226637
+       },
+       {
+        "x": 0.9978113596629498,
+        "y": 5.911594800899131
+       },
+       {
+        "x": 1.3946677884468954,
+        "y": 4.670228124571624
+       },
+       {
+        "x": 1.7915242172308412,
+        "y": 3.541712964273891
+       }
+      ],
+      "width_above": 0.33855454808932,
+      "width_below": 0.4965466705310027
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second straight ridge parallel to the upper one and about 4.5 units below it, over the same x range, separated from it by a clear gap."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18205092271817244,
+    "x_hi": 0.24819366084883004,
+    "note": "Both ridges start abruptly near x\u224854. This looks like a cut in the data, not a real end of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7694766378539553,
+    "x_hi": 1.813571796607727,
+    "note": "Both ridges stop sharply at x\u224890. This is an edge where the data are cut off."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7f1dbee7843c5d57d01928a24a35b3bdd47d205298f11bcb87a4bb46b4f33102",
+  "6e3b1fc3b03855343c92fdabf45491bc34ca2f9246bfe7cb23a96be3c3c19d6f",
+  "961d5ad2f52fb238fe766fcd52dc737c4db5cc91c1232cbf70fae26eb4346e7b",
+  "eaf57f08b24d4f79249335d5610b075bf243c7536aa668c181d23bf3a194936c"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1003,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizTMtBxAVMXinskWv1F"
+ ]
+}

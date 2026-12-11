@@ -1,0 +1,56 @@
+{
+ "dataset": "sim:bulk_only",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "ff1ab6720da91a8cc234b7e1d46adbfb21cd4b974db2f47e5d05946b9d82b031",
+ "blind_map": {
+  "sx": 1.5169800845171004,
+  "tx": -30.01840128268089,
+  "sy": 1.0583556816555764,
+  "ty": -62.066825400842056
+ },
+ "box_data": [
+  -0.39071714304506805,
+  2.3202301450533738,
+  2.059171364445154,
+  10.007442123726204
+ ],
+ "box_plot": [
+  -30.61111140735968,
+  -26.498658361138702,
+  -59.88748968777906,
+  -51.47539217035708
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": []
+  }
+ ],
+ "started": "2026-12-04T16:32:07+00:00",
+ "error": "stop_reason 'max_tokens'",
+ "status": "invalid",
+ "picture_sha256": [
+  "7c20c4a5c052979420f509b5367f0348fa0bc616f51c72b77ae117917e6249ee",
+  "042a743b268affff921fb5c11567e1ae5ebf9492197bc2ad8454e34a46c44abe",
+  "c88dced454f8a5dcdf0ea00993cfabff557d3ab28d3f73a2679addf67a316c65",
+  "8393214dd0cf8cf21847e0c099f63c2aac807bd882ec4137f3927d9a7a8047f5",
+  "feb28eb67c43856fa70dd7d2f0be9da905af2e8c1d6ce95f604ce9c87f2b57ca"
+ ],
+ "usage": {
+  "input_tokens": 12533,
+  "output_tokens": 32308,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1JkGCBofoynpyQN3hH",
+  "req_011Chh1K7FWDdB2meNymTS4N"
+ ]
+}

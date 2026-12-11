@@ -1,0 +1,616 @@
+{
+ "dataset": "sim:four_lines_pair_r0",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4be02b826b8dfc5d315226d9da05682b15e28d98136b4572ce6fb0f79bfb2529",
+ "blind_map": {
+  "sx": 1.070776251550936,
+  "tx": 28.312287564140085,
+  "sy": -0.43048920624232684,
+  "ty": 74.47559681950497
+ },
+ "box_data": [
+  1.2654762096354526,
+  3.358816970707465,
+  -20.691119792343216,
+  -2.795223937603268
+ ],
+ "box_plot": [
+  29.667329436320422,
+  31.908829009679895,
+  75.67891055367335,
+  83.3829005551757
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest, nearly flat band (D) is broader and sparser than the others, especially in panel 1, and could be a diffuse floor rather than a ridge. A fit preferring a broad component there would support 3 lines."
+       },
+       {
+        "n_lines": 5,
+        "reason": "In panel 0 there is a small clump at x 29.75\u201329.95, y 77.0\u201377.3 below band D. If it continues to the right, it would be a separate faint line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 29.8,
+            "y": 80.1
+           },
+           {
+            "x": 30.25,
+            "y": 80.7
+           },
+           {
+            "x": 30.9,
+            "y": 81.5
+           },
+           {
+            "x": 31.4,
+            "y": 82.2
+           },
+           {
+            "x": 31.8,
+            "y": 82.7
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 29.75,
+            "y": 78.95
+           },
+           {
+            "x": 30.25,
+            "y": 79.85
+           },
+           {
+            "x": 30.75,
+            "y": 80.45
+           },
+           {
+            "x": 31.25,
+            "y": 81.15
+           },
+           {
+            "x": 31.8,
+            "y": 81.9
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, narrow, continuous ridge with a slope of about 1.3 in both panels; panel 1 sits about 0.8 lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 29.75,
+            "y": 78.7
+           },
+           {
+            "x": 30.25,
+            "y": 79.25
+           },
+           {
+            "x": 31.0,
+            "y": 80.0
+           },
+           {
+            "x": 31.5,
+            "y": 80.55
+           },
+           {
+            "x": 31.8,
+            "y": 80.9
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 29.75,
+            "y": 77.7
+           },
+           {
+            "x": 30.25,
+            "y": 78.4
+           },
+           {
+            "x": 30.75,
+            "y": 78.8
+           },
+           {
+            "x": 31.25,
+            "y": 79.5
+           },
+           {
+            "x": 31.8,
+            "y": 80.05
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge with a slope of about 1.1 across the full x range in both panels, at the same 0.8 offset."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 30.0,
+            "y": 77.85
+           },
+           {
+            "x": 30.5,
+            "y": 78.2
+           },
+           {
+            "x": 31.0,
+            "y": 78.75
+           },
+           {
+            "x": 31.4,
+            "y": 79.2
+           },
+           {
+            "x": 31.8,
+            "y": 79.6
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 30.25,
+            "y": 77.15
+           },
+           {
+            "x": 30.75,
+            "y": 77.65
+           },
+           {
+            "x": 31.25,
+            "y": 78.15
+           },
+           {
+            "x": 31.8,
+            "y": 78.65
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear ridge with a slope of about 1. It runs into band D at small x, where the two cannot be told apart."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 29.75,
+            "y": 77.45
+           },
+           {
+            "x": 30.5,
+            "y": 77.6
+           },
+           {
+            "x": 31.0,
+            "y": 77.7
+           },
+           {
+            "x": 31.4,
+            "y": 77.8
+           },
+           {
+            "x": 31.75,
+            "y": 78.05
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 29.75,
+            "y": 76.4
+           },
+           {
+            "x": 30.5,
+            "y": 76.6
+           },
+           {
+            "x": 31.0,
+            "y": 76.8
+           },
+           {
+            "x": 31.6,
+            "y": 77.0
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse, shallow band (slope about 0.2) that is fairly narrow in panel 0 but broad and diffuse in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 29.7,
+        "x_hi": 30.0,
+        "note": "Lines C and D converge here and cannot be separated."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 29.7,
+        "x_hi": 30.25,
+        "note": "Line C cannot be separated from the diffuse band D here."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 29.7,
+        "x_hi": 31.9,
+        "note": "Panel 1 appears shifted down by about 0.8 in y relative to panel 0."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:28:25+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest, nearly flat band (D) is broader and sparser than the others, especially in panel 1, and could be a diffuse floor rather than a ridge. A fit preferring a broad component there would support 3 lines."
+   },
+   {
+    "n_lines": 5,
+    "reason": "In panel 0 there is a small clump at x 29.75\u201329.95, y 77.0\u201377.3 below band D. If it continues to the right, it would be a separate faint line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3893775041285048,
+        "y": -13.065143327493763
+       },
+       {
+        "x": 1.8096333692994115,
+        "y": -14.458906495767632
+       },
+       {
+        "x": 2.416669618990721,
+        "y": -16.317257386799422
+       },
+       {
+        "x": 2.88362058029173,
+        "y": -17.943314416452253
+       },
+       {
+        "x": 3.2571813493325386,
+        "y": -19.10478372334713
+       }
+      ],
+      "width_above": 0.3484407920684623,
+      "width_below": 0.3484407920684623
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3426824079984032,
+        "y": -10.393763921635571
+       },
+       {
+        "x": 1.8096333692994115,
+        "y": -12.484408674046325
+       },
+       {
+        "x": 2.27658433060042,
+        "y": -13.878171842320194
+       },
+       {
+        "x": 2.7435352919014284,
+        "y": -15.504228871973025
+       },
+       {
+        "x": 3.2571813493325386,
+        "y": -17.246432832315335
+       }
+      ],
+      "width_above": 0.3484407920684623,
+      "width_below": 0.3484407920684623
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, narrow, continuous ridge with a slope of about 1.3 in both panels; panel 1 sits about 0.8 lower."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3426824079984032,
+        "y": -9.813029268188133
+       },
+       {
+        "x": 1.8096333692994115,
+        "y": -11.090645505772489
+       },
+       {
+        "x": 2.5100598112509243,
+        "y": -12.832849466114801
+       },
+       {
+        "x": 2.9770107725519326,
+        "y": -14.110465703699155
+       },
+       {
+        "x": 3.2571813493325386,
+        "y": -14.923494218525587
+       }
+      ],
+      "width_above": 0.3484407920684623,
+      "width_below": 0.3484407920684623
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3426824079984032,
+        "y": -7.490090654398385
+       },
+       {
+        "x": 1.8096333692994115,
+        "y": -9.116147684051215
+       },
+       {
+        "x": 2.27658433060042,
+        "y": -10.045323129567095
+       },
+       {
+        "x": 2.7435352919014284,
+        "y": -11.671380159219925
+       },
+       {
+        "x": 3.2571813493325386,
+        "y": -12.948996396804281
+       }
+      ],
+      "width_above": 0.3484407920684623,
+      "width_below": 0.3484407920684623
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge with a slope of about 1.1 across the full x range in both panels, at the same 0.8 offset."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5761578886489074,
+        "y": -7.838531446466828
+       },
+       {
+        "x": 2.043108849949916,
+        "y": -8.651559961293259
+       },
+       {
+        "x": 2.5100598112509243,
+        "y": -9.929176198877615
+       },
+       {
+        "x": 2.88362058029173,
+        "y": -10.974498575083008
+       },
+       {
+        "x": 3.2571813493325386,
+        "y": -11.903674020598888
+       }
+      ],
+      "width_above": 0.3484407920684623,
+      "width_below": 0.3484407920684623
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.8096333692994115,
+        "y": -6.21247441681403
+       },
+       {
+        "x": 2.27658433060042,
+        "y": -7.373943723708904
+       },
+       {
+        "x": 2.7435352919014284,
+        "y": -8.53541303060378
+       },
+       {
+        "x": 3.2571813493325386,
+        "y": -9.696882337498653
+       }
+      ],
+      "width_above": 0.3484407920684623,
+      "width_below": 0.3484407920684623
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear ridge with a slope of about 1. It runs into band D at small x, where the two cannot be told apart."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3426824079984032,
+        "y": -6.909356000950948
+       },
+       {
+        "x": 2.043108849949916,
+        "y": -7.2577967930193905
+       },
+       {
+        "x": 2.5100598112509243,
+        "y": -7.490090654398385
+       },
+       {
+        "x": 2.88362058029173,
+        "y": -7.722384515777346
+       },
+       {
+        "x": 3.2104862532024367,
+        "y": -8.303119169224784
+       }
+      ],
+      "width_above": 0.4645877227579498,
+      "width_below": 0.3484407920684623
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3426824079984032,
+        "y": -4.4702704564717175
+       },
+       {
+        "x": 2.043108849949916,
+        "y": -4.934858179229641
+       },
+       {
+        "x": 2.5100598112509243,
+        "y": -5.3994459019875976
+       },
+       {
+        "x": 3.0704009648121358,
+        "y": -5.864033624745554
+       }
+      ],
+      "width_above": 0.6968815841369246,
+      "width_below": 0.6968815841369246
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse, shallow band (slope about 0.2) that is fairly narrow in panel 0 but broad and diffuse in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2959873118683016,
+    "x_hi": 1.5761578886489074,
+    "note": "Lines C and D converge here and cannot be separated."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 1.2959873118683016,
+    "x_hi": 1.8096333692994115,
+    "note": "Line C cannot be separated from the diffuse band D here."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 1.2959873118683016,
+    "x_hi": 3.350571541592738,
+    "note": "Panel 1 appears shifted down by about 0.8 in y relative to panel 0."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "20307d991fb436cdc6bdd45b27003ade43ae1c8c10fc2130560d094f5ac62a44",
+  "ad6fa2513f03dc8dad7d0b9608fbf36edc959084a6aa8df87abc324ff4e16ff4",
+  "fc57fac897485e658cfa35169204ffec517bb7a19737283b5cb44225e829f754",
+  "8ec8a5a08cbb60bee2bfb065cefa71be4c30e4a926e7a5089127b5e16be6aa45"
+ ],
+ "usage": {
+  "input_tokens": 8321,
+  "output_tokens": 4322,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyQimbGjJQx1rUywaXs"
+ ]
+}

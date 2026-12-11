@@ -1,0 +1,410 @@
+{
+ "dataset": "sim:four_lines_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "edec989f0afcc9b8878719a059ab54685ddbd30381974d54e15407611065d0fb",
+ "blind_map": {
+  "sx": 79.85609347423218,
+  "tx": -68.39247398791468,
+  "sy": 3.1079801064970236,
+  "ty": 134.46180832648668
+ },
+ "box_data": [
+  1.2516445526021607,
+  3.3587033713564383,
+  -20.48240314844463,
+  -5.06826472961073
+ ],
+ "box_plot": [
+  31.558970401196973,
+  199.82045638734382,
+  70.80290680786877,
+  118.70974237239601
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top ridge is sparse and patchy (y\u2248115 to 108.5). It could be background rather than a line. A fit that finds no excess along its track would rule it out."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The bottom ridge steps down more steeply between x\u224860 and 80, so it could be two offset segments rather than one line. Fitting it as one line and as two segments would tell them apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_bottom",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39,
+            "y": 93.3
+           },
+           {
+            "x": 72,
+            "y": 90.2
+           },
+           {
+            "x": 96,
+            "y": 87.3
+           },
+           {
+            "x": 130,
+            "y": 82.8
+           },
+           {
+            "x": 160,
+            "y": 79
+           },
+           {
+            "x": 194,
+            "y": 74.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a clear, continuous narrow ridge from x\u224838 to 195, with a slope of about -0.12 that is slightly steeper on the right."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 38,
+            "y": 104.2
+           },
+           {
+            "x": 80,
+            "y": 100
+           },
+           {
+            "x": 110,
+            "y": 96.5
+           },
+           {
+            "x": 150,
+            "y": 92.2
+           },
+           {
+            "x": 194,
+            "y": 87.6
+           }
+          ],
+          "width_above": 4.5,
+          "width_below": 4.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, continuous across the whole x range with a slope of about -0.105."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 40,
+            "y": 113.2
+           },
+           {
+            "x": 77,
+            "y": 108.6
+           },
+           {
+            "x": 120,
+            "y": 105
+           },
+           {
+            "x": 160,
+            "y": 101
+           },
+           {
+            "x": 194,
+            "y": 97.6
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 4.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a continuous ridge parallel to B, about 9\u201310 units above it, and densest near x\u2248120."
+       },
+       {
+        "label": "D_top",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 37,
+            "y": 115.4
+           },
+           {
+            "x": 75,
+            "y": 114
+           },
+           {
+            "x": 100,
+            "y": 112.7
+           },
+           {
+            "x": 140,
+            "y": 111
+           },
+           {
+            "x": 190,
+            "y": 108.6
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse, shallower ridge (slope about -0.045) sits above C. On the left it is only about 2 units from C, so the two are hard to separate there."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 36,
+        "x_hi": 60,
+        "note": "Lines D and C are only about 2\u20133 units apart here and may blend."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 60,
+        "x_hi": 80,
+        "note": "The bottom line looks locally steeper here, which may be a slope change or an offset."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:25:37+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top ridge is sparse and patchy (y\u2248115 to 108.5). It could be background rather than a line. A fit that finds no excess along its track would rule it out."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The bottom ridge steps down more steeply between x\u224860 and 80, so it could be two offset segments rather than one line. Fitting it as one line and as two segments would tell them apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_bottom",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.344825038587292,
+        "y": -13.243909843708678
+       },
+       {
+        "x": 1.758068393781575,
+        "y": -14.241342225440999
+       },
+       {
+        "x": 2.0586090157410535,
+        "y": -15.174424130932527
+       },
+       {
+        "x": 2.4843748968503148,
+        "y": -16.62230984635041
+       },
+       {
+        "x": 2.860050674299663,
+        "y": -17.844968894925515
+       },
+       {
+        "x": 3.2858165554089247,
+        "y": -19.2928546103434
+       }
+      ],
+      "width_above": 0.4826285718059619,
+      "width_below": 0.4826285718059619
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a clear, continuous narrow ridge from x\u224838 to 195, with a slope of about -0.12 that is slightly steeper on the right."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3323025126723136,
+        "y": -9.736808888585353
+       },
+       {
+        "x": 1.8582486011014012,
+        "y": -11.088168889642048
+       },
+       {
+        "x": 2.2339243785507494,
+        "y": -12.21430222385596
+       },
+       {
+        "x": 2.7348254151498805,
+        "y": -13.597837463033049
+       },
+       {
+        "x": 3.2858165554089247,
+        "y": -15.077898416571335
+       }
+      ],
+      "width_above": 1.447885715417886,
+      "width_below": 1.447885715417886
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, continuous across the whole x range with a slope of about -0.105."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3573475645022701,
+        "y": -6.841037457749581
+       },
+       {
+        "x": 1.8206810233564663,
+        "y": -8.321098411287867
+       },
+       {
+        "x": 2.3591496377005323,
+        "y": -9.479406983622175
+       },
+       {
+        "x": 2.860050674299663,
+        "y": -10.766416508438073
+       },
+       {
+        "x": 3.2858165554089247,
+        "y": -11.86037460453159
+       }
+      ],
+      "width_above": 0.4826285718059619,
+      "width_below": 1.447885715417886
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a continuous ridge parallel to B, about 9\u201310 units above it, and densest near x\u2248120."
+   },
+   {
+    "label": "D_top",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3197799867573354,
+        "y": -6.133182219100837
+       },
+       {
+        "x": 1.7956359715265098,
+        "y": -6.583635552786403
+       },
+       {
+        "x": 2.1086991194009665,
+        "y": -7.001913648351569
+       },
+       {
+        "x": 2.6096001560000976,
+        "y": -7.548892696398327
+       },
+       {
+        "x": 3.2357264517490116,
+        "y": -8.321098411287867
+       }
+      ],
+      "width_above": 0.4826285718059619,
+      "width_below": 0.3861028574447695
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse, shallower ridge (slope about -0.045) sits above C. On the left it is only about 2 units from C, so the two are hard to separate there."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.307257460842357,
+    "x_hi": 1.6077980828018357,
+    "note": "Lines D and C are only about 2\u20133 units apart here and may blend."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 1.6077980828018357,
+    "x_hi": 1.8582486011014012,
+    "note": "The bottom line looks locally steeper here, which may be a slope change or an offset."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "5df964916c8f34a8c758e8f9f65c70716edfdb1eeab4a8014a9f04999e760769",
+  "6c4a422a72b9373a4ba867d92d43834f125009c3d549d47f0f0bae0b04b7cb2a",
+  "1af4cbd5ac6eb601d166b0549c240b4712e160b56da8077a1e6dde6d913fc510",
+  "4c8f19f5fa962f4645e8bc4cca7b707b2a4384b948a63dfd754ffbefce2723c2"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 2138,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyCHtYNjtaVX7PnQB5V"
+ ]
+}

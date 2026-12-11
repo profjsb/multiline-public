@@ -1,0 +1,657 @@
+{
+ "dataset": "sim:lpv_like_r2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3b4d639434471a7ca7326b538d98fd906e9f0a786841a5d54aeedcd4ea014109",
+ "blind_map": {
+  "sx": 3.5714772289495316,
+  "tx": 30.453547072481843,
+  "sy": -1.6981634809326482,
+  "ty": 111.4858884615478
+ },
+ "box_data": [
+  0.3403671514767572,
+  2.988319450950042,
+  9.00194757318963,
+  14.814065406703483
+ ],
+ "box_plot": [
+  31.669160603463496,
+  41.126261944376886,
+  86.3291835837363,
+  96.1991098354869
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "The faint diagonal streaks above y\u224891.5 at upper left of panel 0 (around x 37\u201338.7, y 92.5\u201395.3) may be separate ridges rather than faint continuations of lines L2 and L3. A fit that tests whether they line up with the L2 and L3 extrapolations would settle this."
+       },
+       {
+        "n_lines": 4,
+        "reason": "In panel 1 the three left ridges are blurred together, and L1 and L2 could be one broad band. The case for five lines rests mostly on panel 0."
+       }
+      ],
+      "lines": [
+       {
+        "label": "L1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 32.6,
+            "y": 87.6
+           },
+           {
+            "x": 33.6,
+            "y": 89.4
+           },
+           {
+            "x": 34.6,
+            "y": 91.2
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 32.4,
+            "y": 86.9
+           },
+           {
+            "x": 33.5,
+            "y": 88.7
+           },
+           {
+            "x": 34.4,
+            "y": 90.4
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the leftmost dense ridge, clearly separate in panel 0 but merged with L2 in panel 1, and it stops sharply near y\u224891.3 (y\u224890.5 in panel 1)."
+       },
+       {
+        "label": "L2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 33.6,
+            "y": 87.6
+           },
+           {
+            "x": 34.5,
+            "y": 89.4
+           },
+           {
+            "x": 35.4,
+            "y": 91.2
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 33.5,
+            "y": 86.9
+           },
+           {
+            "x": 34.4,
+            "y": 88.7
+           },
+           {
+            "x": 35.3,
+            "y": 90.5
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge in both panels, with a clear crest in panel 0 that ends at y\u224891.4."
+       },
+       {
+        "label": "L3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34.6,
+            "y": 87.7
+           },
+           {
+            "x": 35.4,
+            "y": 89.4
+           },
+           {
+            "x": 36.3,
+            "y": 91.2
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 34.6,
+            "y": 87.0
+           },
+           {
+            "x": 35.4,
+            "y": 88.7
+           },
+           {
+            "x": 36.2,
+            "y": 90.4
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a distinct dense ridge to the right of L2 in panel 0 and shows as a dense blob at the same relative place in panel 1."
+       },
+       {
+        "label": "L4",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 35.9,
+            "y": 88.3
+           },
+           {
+            "x": 37.2,
+            "y": 90.9
+           },
+           {
+            "x": 38.4,
+            "y": 93.2
+           },
+           {
+            "x": 39.6,
+            "y": 95.3
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 36.5,
+            "y": 89.0
+           },
+           {
+            "x": 37.2,
+            "y": 90.1
+           },
+           {
+            "x": 38.4,
+            "y": 92.4
+           },
+           {
+            "x": 39.4,
+            "y": 94.3
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This narrow ridge runs the full height in panel 0 and is clear in the scatter plot, but in panel 1 it is diffuse."
+       },
+       {
+        "label": "L5",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 37.4,
+            "y": 89.3
+           },
+           {
+            "x": 38.4,
+            "y": 91.3
+           },
+           {
+            "x": 39.6,
+            "y": 93.7
+           },
+           {
+            "x": 40.6,
+            "y": 95.4
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 1.0
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 38.0,
+            "y": 89.8
+           },
+           {
+            "x": 39.0,
+            "y": 91.7
+           },
+           {
+            "x": 39.6,
+            "y": 93.0
+           },
+           {
+            "x": 40.4,
+            "y": 94.2
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost ridge, narrow and continuous in panel 0 and still traceable as a band in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 32,
+        "x_hi": 36.5,
+        "note": "L1\u2013L3 are cut off sharply at y\u224891.4. This looks like a data edge, not where the lines really end."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 32,
+        "x_hi": 36.5,
+        "note": "In panel 1 the same cutoff falls at y\u224890.6. Panel 1 looks shifted down by about 0.8 in y relative to panel 0."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 36.3,
+        "x_hi": 38.8,
+        "note": "Faint parallel streaks above y\u224891.5 (e.g. x 37.3\u201338.7 at y 93\u201395.3) may be weak continuations of L2 and L3, or extra faint lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 32,
+        "x_hi": 41,
+        "note": "There is a hard lower edge at y\u224887.4 in panel 0 (\u224886.6 in panel 1)."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 32,
+        "x_hi": 36.5,
+        "note": "In panel 1 the three left ridges blur into one broad cloud, so their separation is unreliable."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:54:09+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 6,
+    "reason": "The faint diagonal streaks above y\u224891.5 at upper left of panel 0 (around x 37\u201338.7, y 92.5\u201395.3) may be separate ridges rather than faint continuations of lines L2 and L3. A fit that tests whether they line up with the L2 and L3 extrapolations would settle this."
+   },
+   {
+    "n_lines": 4,
+    "reason": "In panel 1 the three left ridges are blurred together, and L1 and L2 could be one broad band. The case for five lines rests mostly on panel 0."
+   }
+  ],
+  "lines": [
+   {
+    "label": "L1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.6009986316360999,
+        "y": 14.06571789450415
+       },
+       {
+        "x": 0.8809948169384284,
+        "y": 13.005749275339502
+       },
+       {
+        "x": 1.160991002240757,
+        "y": 11.945780656174863
+       }
+      ],
+      "width_above": 0.5299843095823207,
+      "width_below": 0.471097164073174
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.5449993945756334,
+        "y": 14.477927913068172
+       },
+       {
+        "x": 0.8529951984081952,
+        "y": 13.41795929390353
+       },
+       {
+        "x": 1.1049917651802905,
+        "y": 12.416877820248034
+       }
+      ],
+      "width_above": 0.5888714550914674,
+      "width_below": 0.5299843095823207
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the leftmost dense ridge, clearly separate in panel 0 but merged with L2 in panel 1, and it stops sharply near y\u224891.3 (y\u224890.5 in panel 1)."
+   },
+   {
+    "label": "L2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8809948169384284,
+        "y": 14.06571789450415
+       },
+       {
+        "x": 1.1329913837105239,
+        "y": 13.005749275339502
+       },
+       {
+        "x": 1.384987950482619,
+        "y": 11.945780656174863
+       }
+      ],
+      "width_above": 0.471097164073174,
+      "width_below": 0.471097164073174
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8529951984081952,
+        "y": 14.477927913068172
+       },
+       {
+        "x": 1.1049917651802905,
+        "y": 13.41795929390353
+       },
+       {
+        "x": 1.3569883319523859,
+        "y": 12.357990674738891
+       }
+      ],
+      "width_above": 0.5299843095823207,
+      "width_below": 0.5299843095823207
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge in both panels, with a clear crest in panel 0 that ends at y\u224891.4."
+   },
+   {
+    "label": "L3",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.160991002240757,
+        "y": 14.006830748994998
+       },
+       {
+        "x": 1.384987950482619,
+        "y": 13.005749275339502
+       },
+       {
+        "x": 1.6369845172547144,
+        "y": 11.945780656174863
+       }
+      ],
+      "width_above": 0.471097164073174,
+      "width_below": 0.471097164073174
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.160991002240757,
+        "y": 14.419040767559027
+       },
+       {
+        "x": 1.384987950482619,
+        "y": 13.41795929390353
+       },
+       {
+        "x": 1.6089848987244832,
+        "y": 12.416877820248034
+       }
+      ],
+      "width_above": 0.5299843095823207,
+      "width_below": 0.5299843095823207
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a distinct dense ridge to the right of L2 in panel 0 and shows as a dense blob at the same relative place in panel 1."
+   },
+   {
+    "label": "L4",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5249860431337834,
+        "y": 13.653507875940122
+       },
+       {
+        "x": 1.8889810840268118,
+        "y": 12.1224420927023
+       },
+       {
+        "x": 2.2249765063896048,
+        "y": 10.768037745991927
+       },
+       {
+        "x": 2.5609719287523998,
+        "y": 9.531407690299849
+       }
+      ],
+      "width_above": 0.5299843095823207,
+      "width_below": 0.5299843095823207
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.6929837543151809,
+        "y": 13.241297857376093
+       },
+       {
+        "x": 1.8889810840268118,
+        "y": 12.59353925677548
+       },
+       {
+        "x": 2.2249765063896048,
+        "y": 11.2391349100651
+       },
+       {
+        "x": 2.5049726916919335,
+        "y": 10.120279145391317
+       }
+      ],
+      "width_above": 0.5888714550914674,
+      "width_below": 0.5888714550914674
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This narrow ridge runs the full height in panel 0 and is clear in the scatter plot, but in panel 1 it is diffuse."
+   },
+   {
+    "label": "L5",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.9449803210872763,
+        "y": 13.064636420848654
+       },
+       {
+        "x": 2.2249765063896048,
+        "y": 11.886893510665718
+       },
+       {
+        "x": 2.5609719287523998,
+        "y": 10.473602018446194
+       },
+       {
+        "x": 2.8409681140547285,
+        "y": 9.472520544790697
+       }
+      ],
+      "width_above": 0.5888714550914674,
+      "width_below": 0.5299843095823207
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.112978032268674,
+        "y": 12.77020069330292
+       },
+       {
+        "x": 2.3929742175710023,
+        "y": 11.651344928629129
+       },
+       {
+        "x": 2.5609719287523998,
+        "y": 10.885812037010222
+       },
+       {
+        "x": 2.7849688769942618,
+        "y": 10.17916629090046
+       }
+      ],
+      "width_above": 0.7066457461097609,
+      "width_below": 0.5888714550914674
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the rightmost ridge, narrow and continuous in panel 0 and still traceable as a band in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.15
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.43300092045470234,
+    "x_hi": 1.6929837543151809,
+    "note": "L1\u2013L3 are cut off sharply at y\u224891.4. This looks like a data edge, not where the lines really end."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.43300092045470234,
+    "x_hi": 1.6929837543151809,
+    "note": "In panel 1 the same cutoff falls at y\u224890.6. Panel 1 looks shifted down by about 0.8 in y relative to panel 0."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.6369845172547144,
+    "x_hi": 2.336974980510536,
+    "note": "Faint parallel streaks above y\u224891.5 (e.g. x 37.3\u201338.7 at y 93\u201395.3) may be weak continuations of L2 and L3, or extra faint lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.43300092045470234,
+    "x_hi": 2.9529665881756593,
+    "note": "There is a hard lower edge at y\u224887.4 in panel 0 (\u224886.6 in panel 1)."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.43300092045470234,
+    "x_hi": 1.6929837543151809,
+    "note": "In panel 1 the three left ridges blur into one broad cloud, so their separation is unreliable."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6e1d4f44184b1395df92601d3b362f8be9dbb478f20849e3e929764df49aef0c",
+  "dfb2269524f2de8a114456a223e26831423a2f37714eb6c76065d1521ad38a31",
+  "3c1e7ecdaf517b420500c7a4b3065521a8aecddfa1bcd12d0e7beae8899701c2",
+  "a4630ad81f7047c3e23b7058313d54889147c409e31ae9cc2a61aebc01dd1f17",
+  "082211361e29c8c5171501ddbc34638edc3b39f6192d9611e088c9fd3230c68d",
+  "e157d4180b8ed742f618273479c94ad9a96163551fbae2d45cf94903b456395d"
+ ],
+ "usage": {
+  "input_tokens": 20690,
+  "output_tokens": 6043,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chj1NVoAhnxSzAk4Hcg9N",
+  "req_011Chj1PYB4km7jytR1YCmwe"
+ ]
+}

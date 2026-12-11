@@ -1,0 +1,252 @@
+{
+ "dataset": "sim:parallel_5sigma_r2",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5830d23099e0c72cfda0f33ffa33e5665ee3a4c4ce2f6c522b3dfee557c11d76",
+ "blind_map": {
+  "sx": 51.19475683892329,
+  "tx": 47.16375812353765,
+  "sy": 0.40345415722222533,
+  "ty": 52.09394772178038
+ },
+ "box_data": [
+  -0.022937652927303778,
+  2.05891437958866,
+  -0.10141090564415267,
+  10.256052962821526
+ ],
+ "box_plot": [
+  45.989470559468714,
+  152.5693791387417,
+  52.053033070310576,
+  56.231794926322046
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two ridges could be one broad band with a gap in the middle. They appear as two crests about 0.4 apart in y along the whole length, with a clear low-density gap between them in every view, so two lines is strongly favoured."
+       },
+       {
+        "n_lines": 3,
+        "reason": "A weak third ridge could be hidden near x 60\u201375, where the upper ridge looks somewhat broad. A zoom showing a split crest there would support 3; no such split is visible at the current resolution."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58,
+            "y": 55.53
+           },
+           {
+            "x": 75,
+            "y": 55.08
+           },
+           {
+            "x": 90,
+            "y": 54.68
+           },
+           {
+            "x": 120,
+            "y": 53.9
+           },
+           {
+            "x": 139,
+            "y": 53.4
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs continuously from x\u224858 to 139, and it is clearly separated from the parallel ridge below it."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58,
+            "y": 55.12
+           },
+           {
+            "x": 75,
+            "y": 54.68
+           },
+           {
+            "x": 90,
+            "y": 54.3
+           },
+           {
+            "x": 120,
+            "y": 53.5
+           },
+           {
+            "x": 139,
+            "y": 53.02
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge runs parallel to the upper one and about 0.4 below it along the full x range, and it is just as dense."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 57,
+        "x_hi": 60,
+        "note": "Both ridges begin abruptly near x\u224858 and end abruptly near x\u2248139, which looks like a cut-off in x rather than the ridges fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:37+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two ridges could be one broad band with a gap in the middle. They appear as two crests about 0.4 apart in y along the whole length, with a clear low-density gap between them in every view, so two lines is strongly favoured."
+   },
+   {
+    "n_lines": 3,
+    "reason": "A weak third ridge could be hidden near x 60\u201375, where the upper ridge looks somewhat broad. A zoom showing a split crest there would support 3; no such split is visible at the current resolution."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21166702501502216,
+        "y": 8.516586622571394
+       },
+       {
+        "x": 0.5437322803201304,
+        "y": 7.4012182667258495
+       },
+       {
+        "x": 0.8367310350011083,
+        "y": 6.4097797281964874
+       },
+       {
+        "x": 1.4227285443630642,
+        "y": 4.476474578064222
+       },
+       {
+        "x": 1.7938603002923028,
+        "y": 3.237176404902515
+       }
+      ],
+      "width_above": 0.3717894519485121,
+      "width_below": 0.49571926926468285
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs continuously from x\u224858 to 139, and it is clearly separated from the parallel ridge below it."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21166702501502216,
+        "y": 7.500362120578784
+       },
+       {
+        "x": 0.5437322803201304,
+        "y": 6.4097797281964874
+       },
+       {
+        "x": 0.8367310350011083,
+        "y": 5.467913116593584
+       },
+       {
+        "x": 1.4227285443630642,
+        "y": 3.48503603953486
+       },
+       {
+        "x": 1.7938603002923028,
+        "y": 2.2953097932996287
+       }
+      ],
+      "width_above": 0.49571926926468285,
+      "width_below": 0.3717894519485121
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge runs parallel to the upper one and about 0.4 below it along the full x range, and it is just as dense."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19213377470295698,
+    "x_hi": 0.2507335256391525,
+    "note": "Both ridges begin abruptly near x\u224858 and end abruptly near x\u2248139, which looks like a cut-off in x rather than the ridges fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c6566f1779bac6e4644bb6e11304384c18d1898ea03ba27e7ea0688add678c46",
+  "f59c386b92de88c925fbed4468d6ee717dd6c04957e46dbb433cde831e51cdd8",
+  "7724228304f80a62680af779058c12727c1b908fb2c7c04ce87e2b70180ff647",
+  "13677a155b9fc289b996b0a5b1a3829ff453ac7bab7415a4ee800504bc108431"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1061,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizVXzhdMiqt4cBLuHSp"
+ ]
+}

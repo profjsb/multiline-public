@@ -1,0 +1,738 @@
+{
+ "dataset": "sim:lpv_like",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "389392240fb95923ad88332727439d5b26f40d6b4cf323e6f0dc4f4f3f639411",
+ "blind_map": {
+  "sx": 6.011623713638839,
+  "tx": -93.3319637997998,
+  "sy": -2.070442086745705,
+  "ty": 98.86331446712788
+ },
+ "box_data": [
+  0.42193410257664177,
+  2.9720779595784146,
+  8.728817202995657,
+  14.82176024923523
+ ],
+ "box_plot": [
+  -90.79545474315714,
+  -75.46494945921486,
+  68.17571824745674,
+  80.79080396253573
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "Above y\u224876 in panel 0 there are faint stripes upper-left of line D: one near (-82.4,76)\u2192(-80,79.4) and one near (-83.2,77)\u2192(-81,79.5). They look like faint continuations of C and B past their sharp right-hand cut-offs. If a fit shows their slope or offset differs from B and C, they are separate lines."
+       },
+       {
+        "n_lines": 4,
+        "reason": "F is much fainter below y\u224873 and in panel 1. If it turns out to be part of the diffuse right-side cloud rather than a crest, there are 4 lines."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -89.7,
+            "y": 69.7
+           },
+           {
+            "x": -88.0,
+            "y": 72.0
+           },
+           {
+            "x": -86.3,
+            "y": 74.6
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -89.6,
+            "y": 68.9
+           },
+           {
+            "x": -88.0,
+            "y": 71.1
+           },
+           {
+            "x": -86.3,
+            "y": 73.7
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The left-most dense diagonal ridge, clear in both panels and cut sharply at x\u2248-86.2. Panel 1 sits about 1 unit lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -87.9,
+            "y": 69.8
+           },
+           {
+            "x": -86.4,
+            "y": 72.0
+           },
+           {
+            "x": -84.9,
+            "y": 74.6
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -87.9,
+            "y": 68.9
+           },
+           {
+            "x": -86.4,
+            "y": 71.1
+           },
+           {
+            "x": -84.9,
+            "y": 73.7
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The densest ridge, clearly separate from A and C in both panels and cut at x\u2248-84.85."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -86.2,
+            "y": 69.8
+           },
+           {
+            "x": -84.8,
+            "y": 72.0
+           },
+           {
+            "x": -83.5,
+            "y": 74.4
+           },
+           {
+            "x": -82.4,
+            "y": 76.1
+           },
+           {
+            "x": -80.2,
+            "y": 79.4
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -86.1,
+            "y": 69.2
+           },
+           {
+            "x": -84.8,
+            "y": 71.2
+           },
+           {
+            "x": -83.5,
+            "y": 73.6
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear dense ridge cut at x\u2248-83.5. In panel 0 a faint stripe on the same slope seems to carry it on up to y\u224879.4."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -84.4,
+            "y": 69.8
+           },
+           {
+            "x": -83.2,
+            "y": 72.0
+           },
+           {
+            "x": -81.6,
+            "y": 74.6
+           },
+           {
+            "x": -80.0,
+            "y": 76.6
+           },
+           {
+            "x": -78.3,
+            "y": 79.4
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -83.3,
+            "y": 71.0
+           },
+           {
+            "x": -82.0,
+            "y": 72.8
+           },
+           {
+            "x": -80.0,
+            "y": 75.6
+           },
+           {
+            "x": -78.4,
+            "y": 78.6
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a long continuous ridge with no cut-off, from the bottom up to (-78.3,79.4). In panel 1 it is weaker and patchier but appears at the same place shifted down."
+       },
+       {
+        "label": "F",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -81.8,
+            "y": 71.3
+           },
+           {
+            "x": -80.0,
+            "y": 74.0
+           },
+           {
+            "x": -78.4,
+            "y": 76.4
+           },
+           {
+            "x": -77.6,
+            "y": 77.6
+           },
+           {
+            "x": -76.7,
+            "y": 79.8
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -80.2,
+            "y": 73.0
+           },
+           {
+            "x": -78.4,
+            "y": 75.5
+           },
+           {
+            "x": -77.6,
+            "y": 76.9
+           },
+           {
+            "x": -76.8,
+            "y": 78.4
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "A clear right-most ridge above y\u224873 in both panels. Below that it fades into faint background, so where it starts at the bottom is uncertain."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.18
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -86.4,
+        "x_hi": -83.4,
+        "note": "Ridges A, B and C end in sharp vertical edges at x\u2248-86.2, -84.85 and -83.5. These are cut-offs, not real ends of the lines; beyond them the density drops a lot."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -84.0,
+        "x_hi": -80.0,
+        "note": "Faint stripes above y\u224876, upper-left of D, look like low-density continuations of B and C past their cut-offs. Only C's continuation is included in its trace."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -90.0,
+        "x_hi": -82.0,
+        "note": "The data are cut off at the bottom edge, y\u224869.5 in panel 0 and y\u224868.6 in panel 1."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -90.5,
+        "x_hi": -76.0,
+        "note": "Panel 1 is about 1.0 lower in y than panel 0. It is much sparser, with more background, especially at x>-83."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -80.0,
+        "x_hi": -76.0,
+        "note": "A diffuse background cloud at y 70\u201375 to the right of F has no crest."
+       }
+      ]
+     },
+     "zooms": 3
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "F",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All five lines follow the visible diagonal ridges in both panels. Their dashed widths sit roughly midway to the neighbouring ridges. The upper part of C in panel 0 (y>76) and the lower end of F in panel 0 (y<72.5) run through fainter but still real streaks. The diffuse cloud at x>-79, y<75 in panel 0 is background, not a ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:15:27+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 6,
+    "reason": "Above y\u224876 in panel 0 there are faint stripes upper-left of line D: one near (-82.4,76)\u2192(-80,79.4) and one near (-83.2,77)\u2192(-81,79.5). They look like faint continuations of C and B past their sharp right-hand cut-offs. If a fit shows their slope or offset differs from B and C, they are separate lines."
+   },
+   {
+    "n_lines": 4,
+    "reason": "F is much fainter below y\u224873 and in panel 1. If it turns out to be part of the diffuse right-side cloud rather than a crest, there are 4 lines."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.6041568755475818,
+        "y": 14.085549484248752
+       },
+       {
+        "x": 0.8869423726077417,
+        "y": 12.974675620775898
+       },
+       {
+        "x": 1.1697278696679014,
+        "y": 11.718905166415283
+       }
+      ],
+      "width_above": 0.5795863635510544,
+      "width_below": 0.5312874999217999
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.620791316551122,
+        "y": 14.471940393282786
+       },
+       {
+        "x": 0.8869423726077417,
+        "y": 13.409365393439192
+       },
+       {
+        "x": 1.1697278696679014,
+        "y": 12.15359493907857
+       }
+      ],
+      "width_above": 0.6278852271803089,
+      "width_below": 0.5312874999217999
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The left-most dense diagonal ridge, clear in both panels and cut sharply at x\u2248-86.2. Panel 1 sits about 1 unit lower."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.9035768136112795,
+        "y": 14.0372506206195
+       },
+       {
+        "x": 1.1530934286643613,
+        "y": 12.974675620775898
+       },
+       {
+        "x": 1.402610043717443,
+        "y": 11.718905166415283
+       }
+      ],
+      "width_above": 0.5312874999217999,
+      "width_below": 0.5312874999217999
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.9035768136112795,
+        "y": 14.471940393282786
+       },
+       {
+        "x": 1.1530934286643613,
+        "y": 13.409365393439192
+       },
+       {
+        "x": 1.402610043717443,
+        "y": 12.15359493907857
+       }
+      ],
+      "width_above": 0.5312874999217999,
+      "width_below": 0.5312874999217999
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The densest ridge, clearly separate from A and C in both panels and cut at x\u2248-84.85."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1863623106714392,
+        "y": 14.0372506206195
+       },
+       {
+        "x": 1.419244484720983,
+        "y": 12.974675620775898
+       },
+       {
+        "x": 1.6354922177669868,
+        "y": 11.815502893673786
+       },
+       {
+        "x": 1.8184710688059127,
+        "y": 10.994422211976465
+       },
+       {
+        "x": 2.184428770883766,
+        "y": 9.40055971221106
+       }
+      ],
+      "width_above": 0.5312874999217999,
+      "width_below": 0.5312874999217999
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.2029967516749795,
+        "y": 14.327043802395023
+       },
+       {
+        "x": 1.419244484720983,
+        "y": 13.361066529809934
+       },
+       {
+        "x": 1.6354922177669868,
+        "y": 12.20189380270783
+       }
+      ],
+      "width_above": 0.5312874999217999,
+      "width_below": 0.5312874999217999
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear dense ridge cut at x\u2248-83.5. In panel 0 a faint stripe on the same slope seems to carry it on up to y\u224879.4."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4857822487351369,
+        "y": 14.0372506206195
+       },
+       {
+        "x": 1.685395540777603,
+        "y": 12.974675620775898
+       },
+       {
+        "x": 1.9515465968342247,
+        "y": 11.718905166415283
+       },
+       {
+        "x": 2.2176976528908443,
+        "y": 10.752927893830192
+       },
+       {
+        "x": 2.500483149951004,
+        "y": 9.40055971221106
+       }
+      ],
+      "width_above": 0.5312874999217999,
+      "width_below": 0.5312874999217999
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.668761099774065,
+        "y": 13.457664257068444
+       },
+       {
+        "x": 1.8850088328200687,
+        "y": 12.588284711741863
+       },
+       {
+        "x": 2.2176976528908443,
+        "y": 11.235916530122738
+       },
+       {
+        "x": 2.483848708947464,
+        "y": 9.786950621245103
+       }
+      ],
+      "width_above": 0.5312874999217999,
+      "width_below": 0.5312874999217999
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a long continuous ridge with no cut-off, from the bottom up to (-78.3,79.4). In panel 1 it is weaker and patchier but appears at the same place shifted down."
+   },
+   {
+    "label": "F",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.9182777148271468,
+        "y": 13.312767666180681
+       },
+       {
+        "x": 2.2176976528908443,
+        "y": 12.008698348190807
+       },
+       {
+        "x": 2.483848708947464,
+        "y": 10.849525621088697
+       },
+       {
+        "x": 2.616924236975776,
+        "y": 10.269939257537647
+       },
+       {
+        "x": 2.7666342060076237,
+        "y": 9.207364257694046
+       }
+      ],
+      "width_above": 0.43468977266329084,
+      "width_below": 0.5312874999217999
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.184428770883766,
+        "y": 12.491686984483353
+       },
+       {
+        "x": 2.483848708947464,
+        "y": 11.284215393751989
+       },
+       {
+        "x": 2.616924236975776,
+        "y": 10.608031302942424
+       },
+       {
+        "x": 2.7499997650040857,
+        "y": 9.883548348503606
+       }
+      ],
+      "width_above": 0.43468977266329084,
+      "width_below": 0.48298863629254535
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "A clear right-most ridge above y\u224873 in both panels. Below that it fades into faint background, so where it starts at the bottom is uncertain."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.18
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.1530934286643613,
+    "x_hi": 1.6521266587705248,
+    "note": "Ridges A, B and C end in sharp vertical edges at x\u2248-86.2, -84.85 and -83.5. These are cut-offs, not real ends of the lines; beyond them the density drops a lot."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.552320012749293,
+    "x_hi": 2.2176976528908443,
+    "note": "Faint stripes above y\u224876, upper-left of D, look like low-density continuations of B and C past their cut-offs. Only C's continuation is included in its trace."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.554253552536966,
+    "x_hi": 1.8850088328200687,
+    "note": "The data are cut off at the bottom edge, y\u224869.5 in panel 0 and y\u224868.6 in panel 1."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.471081347519272,
+    "x_hi": 2.883075293032396,
+    "note": "Panel 1 is about 1.0 lower in y than panel 0. It is much sparser, with more background, especially at x>-83."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.2176976528908443,
+    "x_hi": 2.883075293032396,
+    "note": "A diffuse background cloud at y 70\u201375 to the right of F has no crest."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "bc193c9f8da81a4e1bdd4aaa9c3c2ed986e988cc59085c159519af5f27a4b213",
+  "839ac1e13f6d00b00a484a9f3476a08c1467a0f860f958b949fc15a73b62c031",
+  "dc71e03e9b0caeab3e27bfbd075bb8567fa2773cc7f00b9db6f277e96d07bf4a",
+  "387e63f4d2a10658323d926cdaf892a0bd7e4f319d9883d3bb5ca95c74e19059",
+  "e36f2f2fca947e50b7fcf819abe740b6db0242f03eec8c5b8c842e6688df6b46",
+  "f80c12b90b63dbfefe24899bd263dddf772a2d238b79c206d7a29a1212730fff",
+  "e9a70505ebfe24b8292c7b216a37cddb16c1163c47ee3aeb5ca611c2b1a440d7",
+  "0712b8822d0dfc8c6c6dba7b857103b50f73025d5cea5772b5f03a6c7179720c",
+  "b43e2983eae69c2f402bbc09e1296c9ac12c9fa373442ce1bfe5dd12e444c7d2",
+  "9b0b24a32e939c95b7587ae106f7f62769a605099f8c3e694320f2ac8536d5bd",
+  "d730c82aa7fe1cc3dd270059a864d306ba06f0db3fe1a0fa86e499b960f2cdd2"
+ ],
+ "usage": {
+  "input_tokens": 57147,
+  "output_tokens": 10698,
+  "requests": 5
+ },
+ "request_ids": [
+  "req_011Chhmnp3K7BFmuw2LQ1ehW",
+  "req_011ChhmobXGSWr2JsarvLyRP",
+  "req_011ChhmpgL2B4yb743a52KKK",
+  "req_011ChhmsDgEEChLKcfYqgt3s",
+  "req_011ChhmuyBvPinQ71eCYL9ay"
+ ]
+}

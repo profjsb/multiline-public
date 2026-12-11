@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:crossing_r2",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "364ed1a70e7141d3e34ef09b693fef1dcdc1d95490b9ea1418391f4df6f0ed2d",
+ "blind_map": {
+  "sx": 5.0927865985546195,
+  "tx": -35.17146902174842,
+  "sy": 1.3554044635986129,
+  "ty": 46.64296234803415
+ },
+ "box_data": [
+  -0.03436285322377988,
+  1.9735546725428108,
+  -0.2722884902772526,
+  10.124483614071895
+ ],
+ "box_plot": [
+  -35.346471700134586,
+  -25.120576233907542,
+  46.27390131292584,
+  60.365732630178215
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge could be two pieces that meet near the crossing rather than one straight line. Comparing its slope on each side of x=-30 would settle this; by eye the slopes match."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -34,
+            "y": 58
+           },
+           {
+            "x": -32,
+            "y": 55.8
+           },
+           {
+            "x": -30,
+            "y": 53.5
+           },
+           {
+            "x": -28,
+            "y": 51.2
+           },
+           {
+            "x": -25.8,
+            "y": 48.8
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs diagonally the whole way from (-34,58) to (-25.8,48.8) and shows up at every bin size."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -34,
+            "y": 54.6
+           },
+           {
+            "x": -32,
+            "y": 54.05
+           },
+           {
+            "x": -30,
+            "y": 53.5
+           },
+           {
+            "x": -28,
+            "y": 52.9
+           },
+           {
+            "x": -25.7,
+            "y": 52.3
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, narrow ridge with a gentle slope runs from (-34,54.6) to (-25.7,52.3) and crosses line A near x=-30."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -30.8,
+        "x_hi": -29.2,
+        "note": "The two lines cross near (-30,53.5), so their points mix here."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:48+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge could be two pieces that meet near the crossing rather than one straight line. Comparing its slope on each side of x=-30 would settle this; by eye the slopes match."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23002515402488996,
+        "y": 8.379076472725192
+       },
+       {
+        "x": 0.6227374660953817,
+        "y": 6.755944736712622
+       },
+       {
+        "x": 1.0154497781658736,
+        "y": 5.059034285426758
+       },
+       {
+        "x": 1.4081620902363652,
+        "y": 3.3621238341408937
+       },
+       {
+        "x": 1.8401456335139061,
+        "y": 1.5914346675817244
+       }
+      ],
+      "width_above": 0.3688935763664927,
+      "width_below": 0.3688935763664927
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs diagonally the whole way from (-34,58) to (-25.8,48.8) and shows up at every bin size."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23002515402488996,
+        "y": 5.870600153433043
+       },
+       {
+        "x": 0.6227374660953817,
+        "y": 5.464817219429897
+       },
+       {
+        "x": 1.0154497781658736,
+        "y": 5.059034285426758
+       },
+       {
+        "x": 1.4081620902363652,
+        "y": 4.616361993786966
+       },
+       {
+        "x": 1.859781249117431,
+        "y": 4.173689702147174
+       }
+      ],
+      "width_above": 0.2951148610931942,
+      "width_below": 0.2951148610931942
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, narrow ridge with a gentle slope runs from (-34,54.6) to (-25.7,52.3) and crosses line A near x=-30."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8583648533376766,
+    "x_hi": 1.1725347029940703,
+    "note": "The two lines cross near (-30,53.5), so their points mix here."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "ed690e60110b5c05de31bb7c2bbf4955c63ac4c58b6c9a988298744fc2cfea13",
+  "79e0cc6d0e8407b1e701c9a1a39137f2b0ec4734b6e6b4035971875b76b51c83",
+  "1d21f272e3f979b578c5aa2d02b148f176eaffc245a17dfd5ecf23722f17e9f3",
+  "ab974890ba5d5a1349dcfa5faa892331f6fbe006c77141d8dd452f9271acdb82"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 999,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizMTqhW3wfcK84qnsBr"
+ ]
+}

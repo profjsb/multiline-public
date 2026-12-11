@@ -1,0 +1,490 @@
+{
+ "dataset": "sim:four_lines_pair_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "258d4e7f334b30fe1ef2dfbcd327f50194960ffc1a8f0ef4675491534e2d1ab2",
+ "blind_map": {
+  "sx": 65.26260320941837,
+  "tx": -58.415712625652134,
+  "sy": 4.687005722440939,
+  "ty": 165.92701159403117
+ },
+ "box_data": [
+  1.2508498617719608,
+  3.358260260176536,
+  -19.579695981823715,
+  -3.676608363839392
+ ],
+ "box_plot": [
+  23.218005577727155,
+  160.75309420820724,
+  74.15686448356956,
+  148.69472715354172
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow top ridge (D) is sparse. If its points are just scattered background along the upper edge, there are only three steep, parallel lines. A fit would tell them apart by whether D's points sit tighter than about \u00b11.5 around a single straight line in both panels."
+       },
+       {
+        "n_lines": 5,
+        "reason": "A few points below line B in panel 0 (near y\u224877 at x\u224846\u201376) and below line R in panel 1 (near (78,81) and (82,85)) might belong to a fifth parallel line about 16 units lower. That line would be almost entirely outside the plotted range, so it can't be checked here."
+       }
+      ],
+      "lines": [
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36,
+            "y": 136
+           },
+           {
+            "x": 90,
+            "y": 132.5
+           },
+           {
+            "x": 147,
+            "y": 127
+           }
+          ],
+          "width_above": 3,
+          "width_below": 2.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 30,
+            "y": 146
+           },
+           {
+            "x": 92,
+            "y": 142
+           },
+           {
+            "x": 151,
+            "y": 136.5
+           }
+          ],
+          "width_above": 2,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This sparse ridge has a shallower slope (about -0.08) than the others. It shows up in both panels with the same upward shift of about 9\u201310 units as the other lines, which makes it more likely to be real, but it has few points."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 28,
+            "y": 134
+           },
+           {
+            "x": 90,
+            "y": 122
+           },
+           {
+            "x": 155,
+            "y": 111
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 6.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 32,
+            "y": 142.5
+           },
+           {
+            "x": 90,
+            "y": 131.5
+           },
+           {
+            "x": 157,
+            "y": 119.5
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous narrow ridge with a slope of about -0.18 across the full x range in both panels."
+       },
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 28,
+            "y": 121
+           },
+           {
+            "x": 90,
+            "y": 108.5
+           },
+           {
+            "x": 155,
+            "y": 96
+           }
+          ],
+          "width_above": 6.5,
+          "width_below": 8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 28,
+            "y": 131
+           },
+           {
+            "x": 90,
+            "y": 118
+           },
+           {
+            "x": 155,
+            "y": 104.5
+           }
+          ],
+          "width_above": 6,
+          "width_below": 8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge in both panels, a narrow line with a slope of about -0.2 running across the whole range."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 28,
+            "y": 105.5
+           },
+           {
+            "x": 90,
+            "y": 92
+           },
+           {
+            "x": 158,
+            "y": 76
+           }
+          ],
+          "width_above": 8,
+          "width_below": 3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 32,
+            "y": 114
+           },
+           {
+            "x": 90,
+            "y": 101
+           },
+           {
+            "x": 155,
+            "y": 86
+           }
+          ],
+          "width_above": 8,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear lower ridge with a slope of about -0.22, parallel to A and roughly 15 units below it, present in both panels."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 28,
+        "x_hi": 160,
+        "note": "Panel 1 is shifted up by about 9.5\u201310 units relative to panel 0, and the same four lines appear in both."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 28,
+        "x_hi": 40,
+        "note": "Lines D and C are only about 2\u20133 units apart here, so their points may be mixed."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:29:47+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow top ridge (D) is sparse. If its points are just scattered background along the upper edge, there are only three steep, parallel lines. A fit would tell them apart by whether D's points sit tighter than about \u00b11.5 around a single straight line in both panels."
+   },
+   {
+    "n_lines": 5,
+    "reason": "A few points below line B in panel 0 (near y\u224877 at x\u224846\u201376) and below line R in panel 1 (near (78,81) and (82,85)) might belong to a fifth parallel line about 16 units lower. That line would be almost entirely outside the plotted range, so it can't be checked here."
+   }
+  ],
+  "lines": [
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4467046667244579,
+        "y": -6.385102422799161
+       },
+       {
+        "x": 2.274131054034227,
+        "y": -7.13184783069195
+       },
+       {
+        "x": 3.1475255739723167,
+        "y": -8.305304900237763
+       }
+      ],
+      "width_above": 0.6400674924795343,
+      "width_below": 0.5333895770662785
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3547684014678167,
+        "y": -4.251544114534046
+       },
+       {
+        "x": 2.304776475786441,
+        "y": -5.104967437840092
+       },
+       {
+        "x": 3.2088164174767444,
+        "y": -6.278424507385905
+       }
+      ],
+      "width_above": 0.4267116616530229,
+      "width_below": 0.5333895770662785
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This sparse ridge has a shallower slope (about -0.08) than the others. It shows up in both panels with the same upward shift of about 9\u201310 units as the other lines, which makes it more likely to be real, but it has few points."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.324122979715603,
+        "y": -6.811814084452184
+       },
+       {
+        "x": 2.274131054034227,
+        "y": -9.37208405437032
+       },
+       {
+        "x": 3.2701072609811717,
+        "y": -11.718998193461946
+       }
+      ],
+      "width_above": 0.5333895770662785,
+      "width_below": 1.3868129003723242
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3854138232200304,
+        "y": -4.998289522426837
+       },
+       {
+        "x": 2.274131054034227,
+        "y": -7.345203661518462
+       },
+       {
+        "x": 3.300752682733385,
+        "y": -9.9054736314366
+       }
+      ],
+      "width_above": 0.5333895770662785,
+      "width_below": 1.2801349849590686
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous narrow ridge with a slope of about -0.18 across the full x range in both panels."
+   },
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.324122979715603,
+        "y": -9.585439885196832
+       },
+       {
+        "x": 2.274131054034227,
+        "y": -12.252387770528225
+       },
+       {
+        "x": 3.2701072609811717,
+        "y": -14.919335655859618
+       }
+      ],
+      "width_above": 1.3868129003723242,
+      "width_below": 1.7068466466120915
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.324122979715603,
+        "y": -7.451881576931718
+       },
+       {
+        "x": 2.274131054034227,
+        "y": -10.225507377676367
+       },
+       {
+        "x": 3.2701072609811717,
+        "y": -13.105811093834271
+       }
+      ],
+      "width_above": 1.2801349849590686,
+      "width_below": 1.7068466466120915
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge in both panels, a narrow line with a slope of about -0.2 running across the whole range."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.324122979715603,
+        "y": -12.89245526300776
+       },
+       {
+        "x": 2.274131054034227,
+        "y": -15.772758979165664
+       },
+       {
+        "x": 3.316075393609492,
+        "y": -19.186452272389847
+       }
+      ],
+      "width_above": 1.7068466466120915,
+      "width_below": 0.6400674924795343
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3854138232200304,
+        "y": -11.078930700982411
+       },
+       {
+        "x": 2.274131054034227,
+        "y": -13.852556501727062
+       },
+       {
+        "x": 3.2701072609811717,
+        "y": -17.05289396412473
+       }
+      ],
+      "width_above": 1.7068466466120915,
+      "width_below": 0.6400674924795343
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear lower ridge with a slope of about -0.22, parallel to A and roughly 15 units below it, present in both panels."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 1.324122979715603,
+    "x_hi": 3.3467208153617056,
+    "note": "Panel 1 is shifted up by about 9.5\u201310 units relative to panel 0, and the same four lines appear in both."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.324122979715603,
+    "x_hi": 1.5079955102288851,
+    "note": "Lines D and C are only about 2\u20133 units apart here, so their points may be mixed."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "78578e9b53265814d7b96814c104d2cd2ab24fd919111ed9456c854927fca2d0",
+  "8671ddf1263fe6704f0b8ec64ce761067bf4d6500650a652abb4770945ee64d3",
+  "cab8d1ce744c3d3c6ea38b96bf7673fc96f873e446d9c803275402b3f360fe7b",
+  "9603bde831aed0e91d645c34bffbd620b99dcf56e22add1e11b65d2eb4d81b49"
+ ],
+ "usage": {
+  "input_tokens": 8321,
+  "output_tokens": 4383,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyWnms5dszc5G9BXrTW"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 0.854745132546429,
+  "tx": -12.083444383297193,
+  "sy": 0.3468413110950254,
+  "ty": 68.21667629570307
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  -12.40462545452463,
+  -10.142087991393291,
+  68.93344306546308,
+  71.33117751403121
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part forms a broad horizontal band near y\u224869.4, about x \u221211.8 to \u221210.8. It has a fairly sharp lower edge and a slow fade upward. If a fit finds a narrow crest there, standing out above the smooth cloud, it would count as one wide, low-confidence horizontal line. If not, it is just the core of the cloud."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -11.8,
+        "x_hi": -10.8,
+        "note": "There is one broad cloud, densest around (\u221211.2, 69.4). It is about 1 unit wide and about 0.4\u20130.8 units tall, drops off quickly below about 69.2 and fades slowly upward to about 71. Even at the highest magnification it shows no narrow crest, so it looks like a dense cloud rather than a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:15+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part forms a broad horizontal band near y\u224869.4, about x \u221211.8 to \u221210.8. It has a fairly sharp lower edge and a slow fade upward. If a fit finds a narrow crest there, standing out above the smooth cloud, it would count as one wide, low-confidence horizontal line. If not, it is just the core of the cloud."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.331612749232937,
+    "x_hi": 1.501552140429974,
+    "note": "There is one broad cloud, densest around (\u221211.2, 69.4). It is about 1 unit wide and about 0.4\u20130.8 units tall, drops off quickly below about 69.2 and fades slowly upward to about 71. Even at the highest magnification it shows no narrow crest, so it looks like a dense cloud rather than a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "89527380ff5a6c8e688059c415df01406b826f3ea228035b675919d007117f20",
+  "fda29436c24be05399c7b6f5e71794ae307f06de7fde6966fcae75d7e214d589",
+  "d1ddd3382d284af3baf2cdaca58b2d7b51205c845ec6e9ee1cceedc7455b8a89",
+  "e85fcdba123ed99dbf3ef9fc4b43a868b6d17ffcf947ec3a0abdd60dfb2776e8",
+  "920603f1096afea384f78c1da488f29a05858fed7e531c7b6c8b529400ac333c"
+ ],
+ "usage": {
+  "input_tokens": 12717,
+  "output_tokens": 891,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz5kDkEe2H1EJuzSjT7",
+  "req_011Chiz6EFiEn9VqYRXG9gRe"
+ ]
+}

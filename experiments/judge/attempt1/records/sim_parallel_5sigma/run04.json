@@ -1,0 +1,283 @@
+{
+ "dataset": "sim:parallel_5sigma",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "9ead1979370797ac09edaeaead865f8999806dfa4ecd5e8fb316d43427a57dca",
+ "blind_map": {
+  "sx": 4.023101952529364,
+  "tx": 70.6430108566925,
+  "sy": -0.35271158894228294,
+  "ty": 66.59117716543852
+ },
+ "box_data": [
+  -0.04943400022287153,
+  1.9526980207045845,
+  -0.26421881340706005,
+  10.16768183416142
+ ],
+ "box_plot": [
+  70.44413283387453,
+  78.49891407648934,
+  63.004917949851865,
+  66.68437020294377
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If both ridges were one broad band with a depleted middle, the trace would be a single band. However, a clear empty gap runs the full length of the data at every bin size, which favours two lines."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 71.5,
+            "y": 64.0
+           },
+           {
+            "x": 73.0,
+            "y": 64.4
+           },
+           {
+            "x": 75.0,
+            "y": 64.92
+           },
+           {
+            "x": 77.0,
+            "y": 65.45
+           },
+           {
+            "x": 77.8,
+            "y": 65.72
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.18
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense, straight ridge is clearly visible from x\u224871.5 to 77.8 at all bin sizes, separated from line B by an empty gap."
+       },
+       {
+        "label": "B (lower)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 71.6,
+            "y": 63.68
+           },
+           {
+            "x": 73.0,
+            "y": 64.05
+           },
+           {
+            "x": 75.0,
+            "y": 64.55
+           },
+           {
+            "x": 77.0,
+            "y": 65.08
+           },
+           {
+            "x": 77.8,
+            "y": 65.3
+           }
+          ],
+          "width_above": 0.18,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second parallel ridge runs about 0.38 below line A over the same x range, with an equally clear crest."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 71.4,
+        "x_hi": 71.7,
+        "note": "Both ridges start abruptly near x\u224871.5, which looks like a cutoff in the data rather than the lines fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 77.6,
+        "x_hi": 77.9,
+        "note": "Both ridges end sharply near x\u224877.8."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A (upper)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B (lower)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "The data show two parallel, narrow diagonal ridges separated by about 0.35 in y. A follows the upper crest from (71.5, 64.0) to (77.8, 65.72) and B follows the lower crest from (71.6, 63.68) to (77.8, 65.3). Both lines stay on their crests along their whole length. Their inner dashed curves meet near the midpoint of the gap between the ridges, and their outer dashed curves sit where the points fade into the background. The remaining points are sparse scattered background; I see no further ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:07:25+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If both ridges were one broad band with a depleted middle, the trace would be a single band. However, a clear empty gap runs the full length of the data at every bin size, which favours two lines."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21301700862159453,
+        "y": 7.346447484782074
+       },
+       {
+        "x": 0.5858636373422351,
+        "y": 6.21237644050612
+       },
+       {
+        "x": 1.0829924756364224,
+        "y": 4.738084082947413
+       },
+       {
+        "x": 1.5801213139306098,
+        "y": 3.235439949281793
+       },
+       {
+        "x": 1.7789728492482841,
+        "y": 2.4699419943955467
+       }
+      ],
+      "width_above": 0.5103319699241718,
+      "width_below": 0.4252766416034765
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense, straight ridge is clearly visible from x\u224871.5 to 77.8 at all bin sizes, separated from line B by an empty gap."
+   },
+   {
+    "label": "B (lower)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2378734505363025,
+        "y": 8.253704320202825
+       },
+       {
+        "x": 0.5858636373422351,
+        "y": 7.204688604247591
+       },
+       {
+        "x": 1.0829924756364224,
+        "y": 5.787099798902668
+       },
+       {
+        "x": 1.5801213139306098,
+        "y": 4.284455665237048
+       },
+       {
+        "x": 1.7789728492482841,
+        "y": 3.660716590885286
+       }
+      ],
+      "width_above": 0.4252766416034765,
+      "width_below": 0.5103319699241718
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second parallel ridge runs about 0.38 below line A over the same x range, with an equally clear crest."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18816056670688658,
+    "x_hi": 0.26272989245101397,
+    "note": "Both ridges start abruptly near x\u224871.5, which looks like a cutoff in the data rather than the lines fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7292599654188647,
+    "x_hi": 1.8038292911629956,
+    "note": "Both ridges end sharply near x\u224877.8."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6d3315d2f0f815a154e74502561111c7873aaec55ac522ebd4cc3a87380574d5",
+  "3735b6fe292b1ebaacc51acc505556246888b5c73d3adf01eeadf240a82d015b",
+  "1a45e1fc6c84f4fb7d7f9f9632ea98ce1ace505baeac67f8a85112634a1eb93e",
+  "840c882a6eb26d6d5f6f99ffe0e98f0f4ed29271585963a7eb5f8dc8c17c90a6",
+  "566c7280368d3ab5ca9162f1ec03f2303eaf340d85708eaea22249f6efb200e6",
+  "2afa888941c2ad0e5d8dc2c767634340587b8c0d44b0b772bde57ffcfbd82bca",
+  "9f46fa8c45b8c323e51bc5e43377f5fbcc39f9f0a18923810ddde22e377043c2",
+  "6c0753bf8d2cec8049cf2ac430841a9f100dc5eac3693bdfd992a8f9e8c12348"
+ ],
+ "usage": {
+  "input_tokens": 9958,
+  "output_tokens": 1694,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmBH8y54eEo7eKwAZFF",
+  "req_011ChhmC4kNEWev6zd2qjp8Y"
+ ]
+}

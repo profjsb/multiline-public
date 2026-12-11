@@ -1,0 +1,198 @@
+{
+ "dataset": "sim:parallel_2sigma_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "674bbf3d0c938e5ea19441a9b7e2a9f716105cdac7500675debf33f37df720a5",
+ "blind_map": {
+  "sx": 2.9179161345655946,
+  "tx": -6.932614616191825,
+  "sy": -1.4899277746327233,
+  "ty": -63.60123664306862
+ },
+ "box_data": [
+  -0.04796244507768313,
+  2.0577076921752417,
+  -0.2734600931216591,
+  10.168800732877415
+ ],
+ "box_plot": [
+  -7.072565008537213,
+  -0.9283961409739527,
+  -78.75201528968827,
+  -63.19380085507301
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "Only if this elongated band counted as a broad cloud, but it is about 5 units long and under 2 units thick, so it is clearly a ridge."
+       },
+       {
+        "n_lines": 2,
+        "reason": "Two closely spaced parallel ridges would show a gap across the band in the finest binning; no such gap is visible."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -6.35,
+            "y": -74.6
+           },
+           {
+            "x": -5.2,
+            "y": -72.95
+           },
+           {
+            "x": -4.0,
+            "y": -71.2
+           },
+           {
+            "x": -2.8,
+            "y": -69.5
+           },
+           {
+            "x": -1.7,
+            "y": -67.9
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, straight band about 1.8 units thick runs from x\u2248-6.4 to x\u2248-1.65 with a slope of about 1.43, and it shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -6.45,
+        "x_hi": -6.3,
+        "note": "The line starts abruptly at x\u2248-6.4. This looks like a data cutoff rather than a fade-out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -1.75,
+        "x_hi": -1.6,
+        "note": "The line ends abruptly at x\u2248-1.65. This looks like a data cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:37+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "Only if this elongated band counted as a broad cloud, but it is about 5 units long and under 2 units thick, so it is clearly a ridge."
+   },
+   {
+    "n_lines": 2,
+    "reason": "Two closely spaced parallel ridges would show a gap across the band in the finest binning; no such gap is visible."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.19966804710052502,
+        "y": 7.382078208215591
+       },
+       {
+        "x": 0.5937849260529785,
+        "y": 6.274641976679652
+       },
+       {
+        "x": 1.005037321481626,
+        "y": 5.100088397777892
+       },
+       {
+        "x": 1.4162897169102733,
+        "y": 3.9590934925590373
+       },
+       {
+        "x": 1.7932710793865332,
+        "y": 2.8852159347060033
+       }
+      ],
+      "width_above": 0.6040561262923337,
+      "width_below": 0.6040561262923337
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, straight band about 1.8 units thick runs from x\u2248-6.4 to x\u2248-1.65 with a slope of about 1.43, and it shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16539701414813757,
+    "x_hi": 0.21680356357671862,
+    "note": "The line starts abruptly at x\u2248-6.4. This looks like a data cutoff rather than a fade-out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7761355629103397,
+    "x_hi": 1.8275421123389204,
+    "note": "The line ends abruptly at x\u2248-1.65. This looks like a data cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4b8cc22bd4b1e3803a94dce3d24d13694d708c593ed2d115a1569b17f39e847e",
+  "a45a02d1d64afa02d7d1d31eaf461ad161b0b56619c2d8464e5ffea3f4436faf",
+  "48ce223ff1de784e7f3734206f5e9f886de6dec48659d267c0374496ecec96e8",
+  "6a11470fc47c726ba4e0eafd9018aa02ca91ac3ccd80ed6bc74759e39749a028"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 762,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizeLRBzSZF6zGUSen8W"
+ ]
+}

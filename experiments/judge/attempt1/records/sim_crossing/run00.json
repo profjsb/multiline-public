@@ -1,0 +1,261 @@
+{
+ "dataset": "sim:crossing",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "5dee73666cb1ac4a8b065cf785acca40ec6ef0604eaa5e0dbf7b7a1165f510a7",
+ "blind_map": {
+  "sx": 55.460786533800785,
+  "tx": 69.51402806429664,
+  "sy": 4.417505322100997,
+  "ty": -95.93014048236184
+ },
+ "box_data": [
+  -0.021691751737003814,
+  2.057186561566467,
+  -0.14438180391222816,
+  9.969984554481073
+ ],
+ "box_plot": [
+  68.31098645166647,
+  183.60721281553808,
+  -96.56794786955865,
+  -51.88768065167696
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "Line A might have a slight change in slope near the crossing, so it could be read as two segments; a fit with and without a break would tell them apart."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Very unlikely. If the X shape were one bent ridge, the four arms would not continue straight through the crossing, but they clearly do."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 81,
+            "y": -60
+           },
+           {
+            "x": 105,
+            "y": -67.3
+           },
+           {
+            "x": 135,
+            "y": -77
+           },
+           {
+            "x": 169,
+            "y": -87.2
+           }
+          ],
+          "width_above": 1.6,
+          "width_below": 1.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A steep, dense, narrow ridge runs continuously from about (81,-60) to (169,-87) and passes straight through the crossing."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 81,
+            "y": -70.5
+           },
+           {
+            "x": 110,
+            "y": -72.5
+           },
+           {
+            "x": 140,
+            "y": -75
+           },
+           {
+            "x": 169,
+            "y": -77.2
+           }
+          ],
+          "width_above": 1.6,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A shallow, dense ridge runs from about (81,-70.5) to (169,-77), and both of its ends are clearly separate from line A."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 112,
+        "x_hi": 132,
+        "note": "The two lines cross here, so points cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two crossing linear ridges are present. A is the steep one, running from (81,-60) to (169,-87). B is the shallow one, running from (81,-70.5) to (169,-77.5). Both proposed lines follow their crests over the full length. The dashed widths of about \u00b11.7 in y match where each band fades into the background. The remaining points are sparse, uniform background. No further ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:40:27+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "Line A might have a slight change in slope near the crossing, so it could be read as two segments; a fit with and without a break would tell them apart."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Very unlikely. If the X shape were one bent ridge, the four arms would not continue straight through the crossing, but they clearly do."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2071007761259064,
+        "y": 8.13358170789327
+       },
+       {
+        "x": 0.6398389592631598,
+        "y": 6.481065306050416
+       },
+       {
+        "x": 1.1807616881847265,
+        "y": 4.285255840587992
+       },
+       {
+        "x": 1.7938074476291688,
+        "y": 1.9762603202048246
+       }
+      ],
+      "width_above": 0.3621953757463791,
+      "width_below": 0.3621953757463791
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A steep, dense, narrow ridge runs continuously from about (81,-60) to (169,-87) and passes straight through the crossing."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2071007761259064,
+        "y": 5.756674554557657
+       },
+       {
+        "x": 0.7299927474167542,
+        "y": 5.303930334874683
+       },
+       {
+        "x": 1.270915476338321,
+        "y": 4.7380000602709655
+       },
+       {
+        "x": 1.7938074476291688,
+        "y": 4.239981418619694
+       }
+      ],
+      "width_above": 0.3621953757463791,
+      "width_below": 0.4074697977146765
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A shallow, dense ridge runs from about (81,-70.5) to (169,-77), and both of its ends are clearly separate from line A."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.766054262678192,
+    "x_hi": 1.1266694152925698,
+    "note": "The two lines cross here, so points cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "87b292cc8097c6ebac869c06c04c2e55be67b95b14938f311523dd99d89e57ac",
+  "62383b62c34b77b55b0fe4cf69b9d06e34ed09238c861f66bbce8a5ea8c56b82",
+  "e7bbca61dc4ef62a904b819f3c74862c510ffbd46e174f3729a6bf07812efc04",
+  "2c6c4b89132a6e209ea8da7a88e16e4be0d082bdffabfb392566925559e06dec",
+  "a48780e7d025e084462d33b68882869324ea840c1f7957321078b2aa3563cc97",
+  "381a99e3152487cc1659a2710183b35d88a193d60bcf0af9ba5bda2b713563f4",
+  "c1dee365b7b34c7016cc3992da09ddd2fdd9cf7abc945171bff903d0ec85dd2b",
+  "04384f11ecbb0671825b186a38724205bd7cb729d965615832b0aacb57adbe09"
+ ],
+ "usage": {
+  "input_tokens": 9952,
+  "output_tokens": 1357,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1wcKzj117D2X4FTWDh",
+  "req_011Chh1xP63AZt5Ax2zfYmrY"
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "dataset": "sim:one_line_r2",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "7cac8147b1f0ae0f504aade9a1144dfaff55fc74584b3218a0d0cfa98920cf9b",
+ "blind_map": {
+  "sx": 58.08524974931366,
+  "tx": -12.060686104520535,
+  "sy": 0.729294630177914,
+  "ty": 65.90083955724411
+ },
+ "box_data": [
+  -0.05015325013854656,
+  2.0236641846839083,
+  -0.2586246949148732,
+  10.232869057685877
+ ],
+ "box_plot": [
+  -14.973850164557811,
+  105.48435347158548,
+  65.7122259560113,
+  73.36361601232815
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The slope might change slightly around x\u224845, so a two-segment description is possible, but the ridge looks like one continuous band. Residuals from a straight-line fit would show whether there is a kink."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 0,
+            "y": 71.05
+           },
+           {
+            "x": 15,
+            "y": 70.65
+           },
+           {
+            "x": 30,
+            "y": 70.15
+           },
+           {
+            "x": 45,
+            "y": 69.6
+           },
+           {
+            "x": 60,
+            "y": 69.1
+           },
+           {
+            "x": 75,
+            "y": 68.6
+           },
+           {
+            "x": 92,
+            "y": 67.95
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, straight band runs from x\u22480 to x\u224892 and shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -1,
+        "x_hi": 1,
+        "note": "The ridge starts sharply at x\u22480, and there are no line points to the left."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 91,
+        "x_hi": 93,
+        "note": "The ridge ends sharply at x\u224892."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The slope might change slightly around x\u224845, so a two-segment description is possible, but the ridge looks like one continuous band. Residuals from a straight-line fit would show whether there is a kink."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20763767318850246,
+        "y": 7.060466688887768
+       },
+       {
+        "x": 0.46587879403652366,
+        "y": 6.511991513769023
+       },
+       {
+        "x": 0.7241199148845447,
+        "y": 5.826397544870578
+       },
+       {
+        "x": 0.982361035732566,
+        "y": 5.072244179082272
+       },
+       {
+        "x": 1.240602156580587,
+        "y": 4.386650210183827
+       },
+       {
+        "x": 1.4988432774286082,
+        "y": 3.7010562412853814
+       },
+       {
+        "x": 1.7915165477230321,
+        "y": 2.8097840817174142
+       }
+      ],
+      "width_above": 0.47991577822891174,
+      "width_below": 0.47991577822891174
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, straight band runs from x\u22480 to x\u224892 and shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19042159846530105,
+    "x_hi": 0.22485374791170387,
+    "note": "The ridge starts sharply at x\u22480, and there are no line points to the left."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7743004729998306,
+    "x_hi": 1.8087326224462335,
+    "note": "The ridge ends sharply at x\u224892."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "aa8060176ac1d9737b7cc77e8bea4f675acdd4c72fca4ac05f4055835b765617",
+  "2eccd485867160bad4c482237ede5d74636276c461a058fc4c59033d4c7dbb01",
+  "bdc1432b645c05674f35e76193966202ccaa29a09a9c914171887816aa38db54",
+  "a5b6587be9a46aa6f1fe666c7c93f11d7697f15c270aeb33cda085be78d3a8bf"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 429,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizDQChRLczRUREAKanC"
+ ]
+}

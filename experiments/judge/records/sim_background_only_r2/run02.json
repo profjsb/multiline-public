@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "2bea5e05ec58695dcde65c67fa9d1b19206684562c8289ac9e9ea3343690e5b3",
+ "blind_map": {
+  "sx": 16.088067424889395,
+  "tx": 68.25032169968614,
+  "sy": 1.9635467938880675,
+  "ty": 14.466892302039396
+ },
+ "box_data": [
+  -0.059190355661010954,
+  2.05721710505527,
+  -0.2923425445145596,
+  10.287932374988447
+ ],
+ "box_plot": [
+  67.29806326690861,
+  101.34696919345109,
+  13.892864036040752,
+  34.667728932685215
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The coarse binning shows a faint, slightly denser horizontal-ish band around y\u224822\u201324, but it isn't consistent across bin sizes. A fit that finds a significant narrow crest there would support one weak line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 68,
+        "x_hi": 100,
+        "note": "The points look uniformly scattered over the whole box (x 68\u2013100, y 14.5\u201334). The dark cells are isolated, change from one binning to the next, and don't line up into ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:57+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The coarse binning shows a faint, slightly denser horizontal-ish band around y\u224822\u201324, but it isn't consistent across bin sizes. A fit that finds a significant narrow crest there would support one weak line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.015559463612072763,
+    "x_hi": 1.9734923693317463,
+    "note": "The points look uniformly scattered over the whole box (x 68\u2013100, y 14.5\u201334). The dark cells are isolated, change from one binning to the next, and don't line up into ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "45b8050668a48dc8dcee55a853af00ba341d65a10f2550c1881cee5f4dab1bfc",
+  "47a72c8e9aa396263ad437aac159d17a3cfeb14904a464374e0de5cd6fba2b4d",
+  "7828f2c8630cfff9d1f4aa2bab2e54e24ae7b2572c75e5e8175b90662c980f57",
+  "c189c65bac99e096399faa1f645f6c7d47140624736ee33bb831614e8b6ea862"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 236,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyz2wACFYdiYDGKd2tv"
+ ]
+}

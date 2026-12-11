@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r0",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e3549b6a7b82c613212e54be25a4e37550bb5c3b24dcb3026a4a8f0f26e22d3",
+ "blind_map": {
+  "sx": 44.309761279341984,
+  "tx": 16.494302247128942,
+  "sy": 0.7244192220503591,
+  "ty": 41.75331982844715
+ },
+ "box_data": [
+  -0.03470753772364074,
+  2.0565714041261756,
+  -0.25315973581536994,
+  10.285523258570993
+ ],
+ "box_plot": [
+  14.956419536000665,
+  107.62049021788093,
+  41.569926049573304,
+  49.20435058580202
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge may get slightly steeper and wider near x\u224888\u201396, which could be a second short segment. I see no separate crest, so I prefer one line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 26,
+            "y": 47.35
+           },
+           {
+            "x": 40,
+            "y": 46.65
+           },
+           {
+            "x": 60,
+            "y": 45.6
+           },
+           {
+            "x": 80,
+            "y": 44.55
+           },
+           {
+            "x": 96,
+            "y": 43.75
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, straight ridge with a slope of about -0.05 runs from x\u224826 to x\u224896 at all bin sizes and in the point plot, with no sign of a parallel ridge."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 88,
+        "x_hi": 97,
+        "note": "At the right end the ridge widens a little and may steepen slightly; it ends sharply at x\u224896."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 25,
+        "x_hi": 27,
+        "note": "At the left end the ridge starts abruptly at x\u224826, which looks like a cut-off in the data rather than the line fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:57+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge may get slightly steeper and wider near x\u224888\u201396, which could be a second short segment. I see no separate crest, so I prefer one line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21452829982414703,
+        "y": 7.725747745500592
+       },
+       {
+        "x": 0.5304857682415419,
+        "y": 6.7594564342088255
+       },
+       {
+        "x": 0.9818535802663917,
+        "y": 5.310019467271186
+       },
+       {
+        "x": 1.4332213922912413,
+        "y": 3.860582500333536
+       },
+       {
+        "x": 1.7943156419111213,
+        "y": 2.756249573142954
+       }
+      ],
+      "width_above": 0.5521664635952929,
+      "width_below": 0.5521664635952929
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, straight ridge with a slope of about -0.05 runs from x\u224826 to x\u224896 at all bin sizes and in the point plot, with no sign of a parallel ridge."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.6137685171011813,
+    "x_hi": 1.8168840325123636,
+    "note": "At the right end the ridge widens a little and may steepen slightly; it ends sharply at x\u224896."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19195990922290454,
+    "x_hi": 0.2370966904253895,
+    "note": "At the left end the ridge starts abruptly at x\u224826, which looks like a cut-off in the data rather than the line fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6702641a8706263dab63a58bcd9ed8ebb710f37855fd89a03a870c3972682700",
+  "1b4bb7d3fa10dde559c17e4c3840640ebdc499da859edbddf3e8b814f08d66ec",
+  "00930cb381ed28809e2c7562a915e083e0bca9aec50e8dc3cea43280e5be4620",
+  "68259199931e7dd2014fb265b714f6185ca057e98e22589909820b2e0fd51ed8"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 747,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizbQtEv37ynQGsAb1uq"
+ ]
+}

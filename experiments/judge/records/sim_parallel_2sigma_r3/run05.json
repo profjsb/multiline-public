@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 2.859831138864708,
+  "tx": 78.08519305512499,
+  "sy": 0.597479873661044,
+  "ty": 4.13768231754828
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  78.01119095232292,
+  83.91864115622148,
+  3.9753932527148095,
+  10.204598701747114
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "Only if the slight bend near x\u224880.5 were a real change of slope between two segments. Anchors fit one straight line to within about 0.05 in y, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 78.7,
+            "y": 8.6
+           },
+           {
+            "x": 80.0,
+            "y": 7.85
+           },
+           {
+            "x": 81.0,
+            "y": 7.2
+           },
+           {
+            "x": 82.2,
+            "y": 6.4
+           },
+           {
+            "x": 83.2,
+            "y": 5.78
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "At every bin size there is one narrow, dense ridge that runs straight from about x=78.7 to x=83.2 with a slope of about -0.63, and it has clear ends."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 78.6,
+        "x_hi": 78.8,
+        "note": "The ridge starts abruptly at x\u224878.7 and ends at x\u224883.25; these ends look like cut-off edges, not fading."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "Only if the slight bend near x\u224880.5 were a real change of slope between two segments. Anchors fit one straight line to within about 0.05 in y, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21498015617771013,
+        "y": 7.468565685918375
+       },
+       {
+        "x": 0.6695524497418922,
+        "y": 6.21329327748662
+       },
+       {
+        "x": 1.0192234447912638,
+        "y": 5.125390523512432
+       },
+       {
+        "x": 1.4388286388505107,
+        "y": 3.7864332878518927
+       },
+       {
+        "x": 1.7884996338998822,
+        "y": 2.748741430214974
+       }
+      ],
+      "width_above": 0.41842413614391866,
+      "width_below": 0.41842413614391866
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "At every bin size there is one narrow, dense ridge that runs straight from about x=78.7 to x=83.2 with a slope of about -0.63, and it has clear ends."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18001305667276998,
+    "x_hi": 0.2499472556826453,
+    "note": "The ridge starts abruptly at x\u224878.7 and ends at x\u224883.25; these ends look like cut-off edges, not fading."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9643cd793ddb20f7aeeedbe24ffdbc41160f3cb253c4aed236b3bb9c421ff328",
+  "0c1694beff7307a22e3dd9c9ee5f9dad070d7a3873feae343606ca5579ca32c8",
+  "169e5aa0ea00cf8c450bde9fb9fab9afac42c51db73fe4ff0fe189ad016ba2c3",
+  "1f16cb728e6e03023d6db3064872a528e481adc81371ac45ae18252141ba6248"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 645,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizfyf5b5kAbohzUBzfa"
+ ]
+}

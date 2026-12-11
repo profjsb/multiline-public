@@ -1,0 +1,386 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 86.90756214954192,
+  "tx": -32.65190889112498,
+  "sy": 2.2275558144509358,
+  "ty": 57.280161437258236
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  -37.837081100648476,
+  145.39660078726874,
+  56.73307459696193,
+  80.17146002061378
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the two strands were the edges of one broad band, the space between them would fill in. In every panel there is a clear empty gap of about 1 y unit along the whole length, so one line is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "A third line would show up as an extra crest. The two strands look clean and none splits into more than one, so three lines is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -15,
+            "y": 75.2
+           },
+           {
+            "x": 20,
+            "y": 72.6
+           },
+           {
+            "x": 60,
+            "y": 69.8
+           },
+           {
+            "x": 100,
+            "y": 67.0
+           },
+           {
+            "x": 123,
+            "y": 65.6
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 1.0
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 0,
+            "y": 74.3
+           },
+           {
+            "x": 40,
+            "y": 71.3
+           },
+           {
+            "x": 80,
+            "y": 68.5
+           },
+           {
+            "x": 120,
+            "y": 65.8
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, densely populated strand running from x\u2248-15 to 123, and an empty gap below it separates it from the lower strand in all panels."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -15,
+            "y": 73.0
+           },
+           {
+            "x": 0,
+            "y": 72.2
+           },
+           {
+            "x": 40,
+            "y": 69.5
+           },
+           {
+            "x": 80,
+            "y": 66.6
+           },
+           {
+            "x": 123,
+            "y": 63.6
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a second narrow strand parallel to the upper one, about 2 y units below it, and it spans the same range of x."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16,
+        "x_hi": 124,
+        "note": "Both lines begin and end sharply at about the same x (from -15 to 123), which suggests the data are cut off there. Both have a slope of about -0.07."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 0,
+        "x_hi": 0,
+        "note": "The upper line is traced twice in panel 0 because the output requires one trace per panel. The second trace is a cross-check on the same ridge."
+       }
+      ]
+     },
+     "zooms": 0,
+     "problems": [
+      "line 0 (upper): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the two strands were the edges of one broad band, the space between them would fill in. In every panel there is a clear empty gap of about 1 y unit along the whole length, so one line is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "A third line would show up as an extra crest. The two strands look clean and none splits into more than one, so three lines is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -15,
+            "y": 75.2
+           },
+           {
+            "x": 20,
+            "y": 72.6
+           },
+           {
+            "x": 60,
+            "y": 69.8
+           },
+           {
+            "x": 100,
+            "y": 67.0
+           },
+           {
+            "x": 123,
+            "y": 65.6
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, densely populated strand running from x\u2248-15 to 123, and an empty gap below it separates it from the lower strand in all panels."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -15,
+            "y": 73.0
+           },
+           {
+            "x": 0,
+            "y": 72.2
+           },
+           {
+            "x": 40,
+            "y": 69.5
+           },
+           {
+            "x": 80,
+            "y": 66.6
+           },
+           {
+            "x": 123,
+            "y": 63.6
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a second narrow strand parallel to the upper one, about 2 y units below it, and it spans the same range of x."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16,
+        "x_hi": 124,
+        "note": "Both lines begin and end sharply at about the same x (from -15 to 123), which suggests the data are cut off there. Both have a slope of about -0.07."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:08+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If the two strands were the edges of one broad band, the space between them would fill in. In every panel there is a clear empty gap of about 1 y unit along the whole length, so one line is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "A third line would show up as an extra crest. The two strands look clean and none splits into more than one, so three lines is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2031113110818979,
+        "y": 8.044619329621053
+       },
+       {
+        "x": 0.6058380604500998,
+        "y": 6.877420742212874
+       },
+       {
+        "x": 1.0660972025851876,
+        "y": 5.620437648080994
+       },
+       {
+        "x": 1.5263563447202755,
+        "y": 4.363454553949114
+       },
+       {
+        "x": 1.7910053514479511,
+        "y": 3.734963006883171
+       }
+      ],
+      "width_above": 0.3591380268948232,
+      "width_below": 0.448922533618529
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a narrow, densely populated strand running from x\u2248-15 to 123, and an empty gap below it separates it from the lower strand in all panels."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2031113110818979,
+        "y": 7.056989755660288
+       },
+       {
+        "x": 0.37570848938255585,
+        "y": 6.697851728765467
+       },
+       {
+        "x": 0.8359676315176436,
+        "y": 5.485760887995437
+       },
+       {
+        "x": 1.2962267736527315,
+        "y": 4.1838855405017
+       },
+       {
+        "x": 1.7910053514479511,
+        "y": 2.837117939646116
+       }
+      ],
+      "width_above": 0.448922533618529,
+      "width_below": 0.3591380268948232
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a second narrow strand parallel to the upper one, about 2 y units below it, and it spans the same range of x."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19160483252852067,
+    "x_hi": 1.8025118300013283,
+    "note": "Both lines begin and end sharply at about the same x (from -15 to 123), which suggests the data are cut off there. Both have a slope of about -0.07."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9871d9a5d3f6c0c4eadc8a78d4f687c501c26c4a29acac47e3ea0e45f59c5bea",
+  "fdee3b116830f05b5f06608f8760512cc328b11a0d6626e0dda28e2d5129aba2",
+  "80b97415d404d4c0aade5ac76337684b5b796a23a14b9fbae06e0cd3356d3c03",
+  "53d3448fada0e163fde1c92a918402c7f573d0092ef650e7693dc63fd4ee7208"
+ ],
+ "usage": {
+  "input_tokens": 12610,
+  "output_tokens": 1738,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizTMAHCZoZbVeu6xtb5",
+  "req_011ChizUFm7oX7Pqi8kV7PnT"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r3",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a16e141fd752f7f717b9dbac25ef384b645fb98d21c8546b9c135db69982dd11",
+ "blind_map": {
+  "sx": 49.57346047723484,
+  "tx": -85.94524230327883,
+  "sy": 0.28425223086339824,
+  "ty": -96.85198587784355
+ },
+ "box_data": [
+  -0.0577215738980746,
+  2.058888082820036,
+  -0.29808667568373687,
+  10.299104097073386
+ ],
+ "box_plot": [
+  -88.80670046559882,
+  16.12096469745005,
+  -96.93671768039731,
+  -93.92444256235608
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint, low-contrast line could be hidden in the uniform scatter. To count it, the same ridge would have to show at more than one bin size, and none does. The dark cells that stand out at each bin size are scattered and do not line up."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -80,
+        "x_hi": 13,
+        "note": "The points look evenly spread across the whole box, about x -80 to 13 and y -96.85 to -94.05, with no crest or density gradient. The edges of the box are where the data are cut off, not ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:10+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint, low-contrast line could be hidden in the uniform scatter. To count it, the same ridge would have to show at more than one bin size, and none does. The dark cells that stand out at each bin size are scattered and do not line up."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.11992792607264144,
+    "x_hi": 1.9959317213434502,
+    "note": "The points look evenly spread across the whole box, about x -80 to 13 and y -96.85 to -94.05, with no crest or density gradient. The edges of the box are where the data are cut off, not ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "598cf461d759403ade0066bbad666e70f7e23211f0801004b7b1320e35283297",
+  "674479c8d2b17a5bb2a406bd0c00b77a7d8d9703dce0a507c71d3643a6b7d3e5",
+  "cf1df78b3f4e60d41183842d4fd48b456020ebfeabd7a774e8f66bd83684a1d8",
+  "b868222b68d3213ac54f4134787c3bde69f245e6e164538b4a575966dd288ca2"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 247,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyzx9xL5gA8zi6AsUPm"
+ ]
+}

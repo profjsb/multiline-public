@@ -1,0 +1,186 @@
+{
+ "dataset": "sim:parallel_2sigma_r2",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "674bbf3d0c938e5ea19441a9b7e2a9f716105cdac7500675debf33f37df720a5",
+ "blind_map": {
+  "sx": 2.0077322474518517,
+  "tx": -56.24954404053764,
+  "sy": 0.6498644805359478,
+  "ty": -99.25886610688973
+ },
+ "box_data": [
+  -0.04796244507768313,
+  2.0577076921752417,
+  -0.2734600931216591,
+  10.168800732877415
+ ],
+ "box_plot": [
+  -56.345839788186744,
+  -52.11821795112768,
+  -99.43657810825354,
+  -92.65052370094477
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly wide, about 0.6 in y, so it could be two parallel close ridges. The zoom shows no gap inside it, but a two-component fit across the band's width would test this."
+       },
+       {
+        "n_lines": 0,
+        "reason": "Only if the band counted as an elongated cloud. It is about 4 long and 0.6 wide, with a crest, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -55.82,
+            "y": -94.42
+           },
+           {
+            "x": -55.0,
+            "y": -95.2
+           },
+           {
+            "x": -54.0,
+            "y": -96.0
+           },
+           {
+            "x": -53.0,
+            "y": -96.95
+           },
+           {
+            "x": -52.68,
+            "y": -97.25
+           }
+          ],
+          "width_above": 0.33,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, straight band with a clear crest runs from about x=-55.85 to x=-52.65, and the zoom shows no sign of it splitting."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -55.9,
+        "x_hi": -52.6,
+        "note": "Both ends stop sharply, at x\u2248-55.85 and x\u2248-52.65, rather than fading out, so the data may be cut off there."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:41+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly wide, about 0.6 in y, so it could be two parallel close ridges. The zoom shows no gap inside it, but a two-component fit across the band's width would test this."
+   },
+   {
+    "n_lines": 0,
+    "reason": "Only if the band counted as an elongated cloud. It is about 4 long and 0.6 wide, with a crest, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2139448828810743,
+        "y": 7.445961814837269
+       },
+       {
+        "x": 0.6223658767863709,
+        "y": 6.245711572884162
+       },
+       {
+        "x": 1.120440259597708,
+        "y": 5.0146856837014955
+       },
+       {
+        "x": 1.6185146424090453,
+        "y": 3.552842440297069
+       },
+       {
+        "x": 1.7778984449086734,
+        "y": 3.0912077318535713
+       }
+      ],
+      "width_above": 0.507798179287852,
+      "width_below": 0.5385738265174187
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, straight band with a clear crest runs from about x=-55.85 to x=-52.65, and the zoom shows no sign of it splitting."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17409893225616818,
+    "x_hi": 1.8177443955335795,
+    "note": "Both ends stop sharply, at x\u2248-55.85 and x\u2248-52.65, rather than fading out, so the data may be cut off there."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "310bb870c2d542537eb2edda0b55a3008e5696e89b96e301a204ee78333ed35c",
+  "736cc252c24fb299f83004b8e514432da80e5e28ca5bef4df5df5777a5a05274",
+  "33506de3d328c13d42902d8f7e52af01e737e184d55585975df4fcff91e69d61",
+  "dbd89a4f15d39f22c5b5e11d95cec0b65fb363ca404cc2b584566183298e34a6",
+  "1258d1526ed9b6901f623c0990dde1373e374c6ec645b7601728efc000bad3d4"
+ ],
+ "usage": {
+  "input_tokens": 12446,
+  "output_tokens": 900,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizefgK6Yr2BdeAkgBku",
+  "req_011Chizeyk1QsKnmeWoNDkyX"
+ ]
+}

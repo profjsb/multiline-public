@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r1",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "021e482a44efb03e139f00bdca38b0a0f13b24347e900dfa9e29979b6c2fb81f",
+ "blind_map": {
+  "sx": 7.011879653687689,
+  "tx": -47.90248626561885,
+  "sy": -1.6806602223884628,
+  "ty": 60.66102883214438
+ },
+ "box_data": [
+  -0.05968824867662123,
+  2.0597477635236285,
+  -0.28084691292492375,
+  10.297368272855213
+ ],
+ "box_plot": [
+  -48.3210130820787,
+  -33.45978283083879,
+  43.35465158067164,
+  61.1330370672779
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A very faint ridge could be hidden in the uniform scatter. It would show up as a consistent linear excess across several bin sizes, and none is apparent here."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -48.0,
+        "x_hi": -34.0,
+        "note": "The points look roughly uniform over the whole box. The dark bins are isolated and scattered, with no linear arrangement at any bin size."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:48+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A very faint ridge could be hidden in the uniform scatter. It would show up as a consistent linear excess across several bin sizes, and none is apparent here."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.013906932120528919,
+    "x_hi": 1.9827046316043444,
+    "note": "The points look roughly uniform over the whole box. The dark bins are isolated and scattered, with no linear arrangement at any bin size."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "82619415d51ad11c542e51fe5fde1cd0a3c0624255f7f7838273f40f0daf7c91",
+  "938a9827bc0ef22dc7f807aaef1e6f58c35499d1641c66d283cfd970a55716d9",
+  "50564d58d6412b1ffe65baaf913af43f6a170d8f652322183588316076ebd95a",
+  "a773b55119bd5aac1e144b060440d353e20788254a881d6402cb72d7880712b2"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 206,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyyL1nxQkK32ZfgzzRq"
+ ]
+}

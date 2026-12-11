@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r2",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "2bea5e05ec58695dcde65c67fa9d1b19206684562c8289ac9e9ea3343690e5b3",
+ "blind_map": {
+  "sx": 6.624865063311908,
+  "tx": 48.04471630227235,
+  "sy": 0.4576909409668923,
+  "ty": 64.74985621460856
+ },
+ "box_data": [
+  -0.059190355661010954,
+  2.05721710505527,
+  -0.2923425445145596,
+  10.287932374988447
+ ],
+ "box_plot": [
+  47.652588182968714,
+  61.67350202920067,
+  64.61605368032504,
+  69.45854966392078
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint, low-contrast line hidden in the uniform field could have been missed. It would show up as a consistent diagonal or horizontal run of darker cells in the 40-cell binning, and no such run is visible."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 48.0,
+        "x_hi": 61.3,
+        "note": "The points look uniformly scattered over the whole box (x 48\u201361.3, y 64.8\u201369.3). The dark cells are isolated and do not line up into any ridge at any of the three bin sizes. The box edges are sharp cut-offs, not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:58+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint, low-contrast line hidden in the uniform field could have been missed. It would show up as a consistent diagonal or horizontal run of darker cells in the 40-cell binning, and no such run is visible."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.006749768009613477,
+    "x_hi": 2.000838291957762,
+    "note": "The points look uniformly scattered over the whole box (x 48\u201361.3, y 64.8\u201369.3). The dark cells are isolated and do not line up into any ridge at any of the three bin sizes. The box edges are sharp cut-offs, not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "ee68eb45c91927cbd07e252ddcab1f3e42d27661788d0f43e4d77f2fdf590dfc",
+  "78d4dc8c113f0dbd87da2397a24024a9761a6eaba7d14a1f384bbd6c8905457e",
+  "ff81b1b9bbece366fe9dc9041bcc7311d53d57154c24f4187543759fb9bfcc56",
+  "84f43b674618c8250edc206d4c37a1586b32984b5a1f5760f98862f6f928bbec"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 260,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyz5bQ7tqXGqfrQAUmb"
+ ]
+}

@@ -1,0 +1,417 @@
+{
+ "dataset": "sim:crossing",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "5dee73666cb1ac4a8b065cf785acca40ec6ef0604eaa5e0dbf7b7a1165f510a7",
+ "blind_map": {
+  "sx": 1.2693073710751974,
+  "tx": 58.693481338239536,
+  "sy": -0.383192818462692,
+  "ty": 86.72330386504771
+ },
+ "box_data": [
+  -0.021691751737003814,
+  2.057186561566467,
+  -0.14438180391222816,
+  9.969984554481073
+ ],
+ "box_plot": [
+  58.665947837868224,
+  61.304683404512694,
+  82.9028773835866,
+  86.77862993542357
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the X shape were one bent sequence rather than two lines crossing, there would be one line. The crest directions match on both sides of the crossing, so two straight lines crossing is more likely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The dense knot near x=59.8-60.1 could hide a short third ridge. A fit with separate components there would show whether one exists."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.97,
+            "y": 83.63
+           },
+           {
+            "x": 59.4,
+            "y": 84.15
+           },
+           {
+            "x": 60.0,
+            "y": 84.85
+           },
+           {
+            "x": 60.6,
+            "y": 85.6
+           },
+           {
+            "x": 60.95,
+            "y": 86.0
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.13
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.97,
+            "y": 83.63
+           },
+           {
+            "x": 60.95,
+            "y": 86.0
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, dense ridge with a constant slope of about 1.2. It runs from the lower left to the upper right and is clear in every rendering."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.97,
+            "y": 84.52
+           },
+           {
+            "x": 59.4,
+            "y": 84.64
+           },
+           {
+            "x": 60.0,
+            "y": 84.82
+           },
+           {
+            "x": 60.5,
+            "y": 84.98
+           },
+           {
+            "x": 60.97,
+            "y": 85.06
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, straight ridge with a slope of about 0.28. It is clearly separate from line A at both ends and crosses A near x=60.0."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 59.85,
+        "x_hi": 60.15,
+        "note": "The two lines cross and merge here, so points in this range can't be assigned to one line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 58.95,
+        "x_hi": 58.97,
+        "note": "Both lines start abruptly near x=58.96, which looks like a cutoff in the data. It is not the natural end of the ridges."
+       }
+      ]
+     },
+     "zooms": 0,
+     "problems": [
+      "line 0 (A_steep): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the X shape were one bent sequence rather than two lines crossing, there would be one line. The crest directions match on both sides of the crossing, so two straight lines crossing is more likely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The dense knot near x=59.8-60.1 could hide a short third ridge. A fit with separate components there would show whether one exists."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.97,
+            "y": 83.63
+           },
+           {
+            "x": 59.4,
+            "y": 84.15
+           },
+           {
+            "x": 60.0,
+            "y": 84.85
+           },
+           {
+            "x": 60.6,
+            "y": 85.6
+           },
+           {
+            "x": 60.95,
+            "y": 86.0
+           }
+          ],
+          "width_above": 0.13,
+          "width_below": 0.13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, dense ridge with a constant slope of about 1.2. It runs from the lower left to the upper right and is clear in every rendering."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.97,
+            "y": 84.52
+           },
+           {
+            "x": 59.4,
+            "y": 84.64
+           },
+           {
+            "x": 60.0,
+            "y": 84.82
+           },
+           {
+            "x": 60.5,
+            "y": 84.98
+           },
+           {
+            "x": 60.97,
+            "y": 85.06
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, straight ridge with a slope of about 0.28. It is clearly separate from line A at both ends and crosses A near x=60.0."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 59.85,
+        "x_hi": 60.15,
+        "note": "The two lines cross and merge here, so points in this range can't be assigned to one line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 58.95,
+        "x_hi": 58.97,
+        "note": "Both lines start abruptly near x=58.96, which looks like a cutoff in the data. It is not the natural end of the ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_steep",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_shallow",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two crossing linear bands. A_steep follows the steep band from about (58.97, 83.63) to (60.95, 86.0). B_shallow follows the shallow band from about (58.97, 84.52) to (60.97, 85.05). The dashed widths of about \u00b10.1 in y match the visible band thickness on both lines. No other ridges are present; the remaining points are sparse background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:41:39+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If the X shape were one bent sequence rather than two lines crossing, there would be one line. The crest directions match on both sides of the crossing, so two straight lines crossing is more likely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The dense knot near x=59.8-60.1 could hide a short third ridge. A fit with separate components there would show whether one exists."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21785004015712198,
+        "y": 8.072447384211307
+       },
+       {
+        "x": 0.5566174733248328,
+        "y": 6.715428215412249
+       },
+       {
+        "x": 1.0293162172797796,
+        "y": 4.888671642028969
+       },
+       {
+        "x": 1.5020149612347264,
+        "y": 2.9314324562611365
+       },
+       {
+        "x": 1.777755895208446,
+        "y": 1.8875715571849445
+       }
+      ],
+      "width_above": 0.33925479219975757,
+      "width_below": 0.33925479219975757
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a narrow, dense ridge with a constant slope of about 1.2. It runs from the lower left to the upper right and is clear in every rendering."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21785004015712198,
+        "y": 5.74985688376681
+       },
+       {
+        "x": 0.5566174733248328,
+        "y": 5.436698614043945
+       },
+       {
+        "x": 1.0293162172797796,
+        "y": 4.966961209459685
+       },
+       {
+        "x": 1.4232318372422343,
+        "y": 4.549416849829186
+       },
+       {
+        "x": 1.793512520006941,
+        "y": 4.340644670013955
+       }
+      ],
+      "width_above": 0.2609652247690443,
+      "width_below": 0.2609652247690443
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a narrow, straight ridge with a slope of about 0.28. It is clearly separate from line A at both ends and crosses A near x=60.0."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.9111415312910444,
+    "x_hi": 1.147490903268515,
+    "note": "The two lines cross and merge here, so points in this range can't be assigned to one line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20209341535862693,
+    "x_hi": 0.21785004015712198,
+    "note": "Both lines start abruptly near x=58.96, which looks like a cutoff in the data. It is not the natural end of the ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d6045652d68dcea2470188ea90581b5ca505770f0ee6f4b68e7b7737cd698c2e",
+  "64da019c7e13e67a34f373eabd5c52ec167fdd92c2081db16dd82a53581d8acf",
+  "c9edb2fc845a50e614c04e53c2ff8a4ecff95968f270f88472e748f39258e245",
+  "a7dec634b710a85ce071237df34601ef14d5d8b007ecb60e2e47c5eb707940d4",
+  "d6b30db6b6c08c886a2a33a4360d3871d802c3ffdc63cb58f5f7d6b690ff9787",
+  "1435c14df5342b2f84531858cecd61a814990e3377d896e03a5f9dd7bcf4fb8c",
+  "84b1b6503742819273eb06e125cbb7aa94d07a977341158852ed95eaa7fec7df",
+  "a64716f06b53f9e526f831563aa28b85d325efd5d13d87c6097a47eb2afed641"
+ ],
+ "usage": {
+  "input_tokens": 17003,
+  "output_tokens": 2438,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chh22yhWavJNjz2HwSKoH",
+  "req_011Chh23xyshk329D5iCNVR2",
+  "req_011Chh24Tg2nn8ZTjASwp28k"
+ ]
+}

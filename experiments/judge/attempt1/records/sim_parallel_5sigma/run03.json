@@ -1,0 +1,267 @@
+{
+ "dataset": "sim:parallel_5sigma",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "9ead1979370797ac09edaeaead865f8999806dfa4ecd5e8fb316d43427a57dca",
+ "blind_map": {
+  "sx": 6.678515600333089,
+  "tx": -24.411048463813344,
+  "sy": -0.6256864316326067,
+  "ty": -83.68497265534006
+ },
+ "box_data": [
+  -0.04943400022287153,
+  1.9526980207045845,
+  -0.26421881340706005,
+  10.16768183416142
+ ],
+ "box_plot": [
+  -24.74119420548866,
+  -11.369924269798231,
+  -90.0467532201322,
+  -83.5196545288092
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two ridges could be one broad band with a gap down the middle, but the empty gap of about 0.3 in y is clear at every bin size, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -22.7,
+            "y": -88.1
+           },
+           {
+            "x": -19.5,
+            "y": -87.25
+           },
+           {
+            "x": -16.5,
+            "y": -86.4
+           },
+           {
+            "x": -12.4,
+            "y": -85.25
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.38
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge runs across the whole x range, parallel to the lower ridge and clearly separated from it."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -22.7,
+            "y": -88.8
+           },
+           {
+            "x": -19.5,
+            "y": -88.0
+           },
+           {
+            "x": -16.5,
+            "y": -87.2
+           },
+           {
+            "x": -12.4,
+            "y": -86.05
+           }
+          ],
+          "width_above": 0.38,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge of similar density sits about 0.75 below the upper ridge along its full length."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -23.0,
+        "x_hi": -22.6,
+        "note": "Both ridges stop sharply near x=-22.8. This looks like a cut in the data, not a fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -12.6,
+        "x_hi": -12.2,
+        "note": "Both ridges stop sharply near x=-12.3."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "upper",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "lower",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "The data show two parallel, well-separated diagonal ridges running from about x=-22.8 to x=-12.3. The red line follows the upper crest, from about (-22.7,-88.05) to (-12.4,-85.45). The blue line follows the lower crest, from about (-22.7,-88.8) to (-12.4,-86.05). Between x=-17 and x=-14 the blue line may sit about 0.05-0.1 below the densest part of its ridge, which is minor. The inner dashed curves of the two lines nearly meet at the gap between the ridges. The outer dashed curves sit just outside the ridge edges. The remaining points are sparse uniform background, with no further ridge visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:07:01+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two ridges could be one broad band with a gap down the middle, but the empty gap of about 0.3 in y is clear at every bin size, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2562019116535427,
+        "y": 7.056293890119656
+       },
+       {
+        "x": 0.7353503020294521,
+        "y": 5.6977859266624895
+       },
+       {
+        "x": 1.184551918006867,
+        "y": 4.339277963205323
+       },
+       {
+        "x": 1.798460793176001,
+        "y": 2.5012966008808997
+       }
+      ],
+      "width_above": 0.6073329718985021,
+      "width_below": 0.4794733988672385
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge runs across the whole x range, parallel to the lower ridge and clearly separated from it."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2562019116535427,
+        "y": 8.175065154143217
+       },
+       {
+        "x": 0.7353503020294521,
+        "y": 6.8964694238305855
+       },
+       {
+        "x": 1.184551918006867,
+        "y": 5.6178736935179545
+       },
+       {
+        "x": 1.798460793176001,
+        "y": 3.779892331193531
+       }
+      ],
+      "width_above": 0.4794733988672385,
+      "width_below": 0.6073329718985021
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge of similar density sits about 0.75 below the upper ridge along its full length."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2112817500558011,
+    "x_hi": 0.27117529885278957,
+    "note": "Both ridges stop sharply near x=-22.8. This looks like a cut in the data, not a fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7685140187775068,
+    "x_hi": 1.8284075675744955,
+    "note": "Both ridges stop sharply near x=-12.3."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d0dc403ac33be81205930b6e586b4772e636923a801c43f6fe1d6a0355e8638a",
+  "a46e4f7d83f62c8674b4bd19b33748ff1a58483fe8e4db077ede2e4fb2dbe37b",
+  "21b14aaab1296d3ab619ede38571722e0f6aed2b47adb69ea1ca3412b120c144",
+  "7af010b1b892bbc3a2a7856cd59b957736e2cb7fbffb44a120d12314c4e1d5ce",
+  "46a7af12318a8c08b0e63e807c4eb373c7de09c69b8bcb5891134dce1b4b5611",
+  "3e48342b455d00e519b94e91f4ba66fb318429e0fc4fe89412645be769169852",
+  "02297b7bd40a640c1b80db8d5272e4046d50fb06d775722ccaa10792d76a4e69",
+  "728d6a5a96fe3178b12f7a08fe6fac3b5522474a75ffe634127d353e64ead6ae"
+ ],
+ "usage": {
+  "input_tokens": 9954,
+  "output_tokens": 2115,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chhm9dDei2nYyMahpuKfn",
+  "req_011ChhmASFP6G5yCGDZnRZ2H"
+ ]
+}

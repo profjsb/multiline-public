@@ -1,0 +1,589 @@
+{
+ "dataset": "sim:four_lines_r4",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b057dbdc52ca6536d49786cd4a16e0de2532f31421c9e804502e020eca746829",
+ "blind_map": {
+  "sx": 2.5975836215067223,
+  "tx": -22.5186112272352,
+  "sy": 7.333807429402508,
+  "ty": 215.67312308073286
+ },
+ "box_data": [
+  1.252153121552431,
+  3.354240967238553,
+  -19.88874393019524,
+  -4.862395037007475
+ ],
+ "box_plot": [
+  -19.26603878707209,
+  -13.80568982814947,
+  69.81290508398297,
+  180.01325423363755
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The sparse group at y\u2248154\u2013164 in the upper right (x \u221216.6 to \u221214.0) may just be background or a broad patch rather than a ridge. Its slope is much shallower than the other lines' and it is only a few points thick. More data there would settle it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Some top-edge points (around x \u221217.3, y \u2248177) might belong to another line parallel to the main ones, sitting about 23 above line A. Too few points are visible to tell."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -19.1,
+            "y": 170
+           },
+           {
+            "x": -18.6,
+            "y": 163
+           },
+           {
+            "x": -17.6,
+            "y": 155.5
+           },
+           {
+            "x": -16.6,
+            "y": 147
+           },
+           {
+            "x": -15.4,
+            "y": 137
+           },
+           {
+            "x": -14.1,
+            "y": 127.5
+           }
+          ],
+          "width_above": 6,
+          "width_below": 11
+         },
+         {
+          "panel": 0,
+          "anchors": [],
+          "width_above": null,
+          "width_below": null
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous narrow ridge crossing the whole x range with a slope of about \u22128.5."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -19.1,
+            "y": 147.5
+           },
+           {
+            "x": -18.0,
+            "y": 138
+           },
+           {
+            "x": -16.8,
+            "y": 128.5
+           },
+           {
+            "x": -15.6,
+            "y": 118
+           },
+           {
+            "x": -14.1,
+            "y": 104
+           }
+          ],
+          "width_above": 11,
+          "width_below": 13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest and best-defined ridge, continuous from edge to edge, with a slope of about \u22128.7."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -19.0,
+            "y": 123
+           },
+           {
+            "x": -18.0,
+            "y": 114.5
+           },
+           {
+            "x": -16.8,
+            "y": 101
+           },
+           {
+            "x": -15.6,
+            "y": 88
+           },
+           {
+            "x": -14.1,
+            "y": 74
+           }
+          ],
+          "width_above": 13,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge from x\u2248\u221219 to \u221214.1 with a slope of about \u221210. Points to its left near x \u221219.05, y 122\u2013126 look like its faint start."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16.6,
+            "y": 163.5
+           },
+           {
+            "x": -15.6,
+            "y": 159.5
+           },
+           {
+            "x": -14.8,
+            "y": 157.5
+           },
+           {
+            "x": -14.0,
+            "y": 154.5
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse band of points in the upper right with a much shallower slope (about \u22124) than the other lines. It may be a weak line or just structured background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16.6,
+        "x_hi": -14.0,
+        "note": "Candidate line D is sparse and broad, and its slope differs from lines A\u2013C. Treat it with caution."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -19.2,
+        "x_hi": -17.0,
+        "note": "Scattered points at y 165\u2013177 sit above line A. They are likely background, though a parallel line beyond the top edge can't be ruled out."
+       }
+      ]
+     },
+     "zooms": 1,
+     "problems": [
+      "line 0 (A): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The sparse group at y\u2248154\u2013164 in the upper right (x \u221216.6 to \u221214.0) may just be background or a broad patch rather than a ridge. Its slope is much shallower than the other lines' and it is only a few points thick. More data there would settle it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Some top-edge points (around x \u221217.3, y \u2248177) might belong to another line parallel to the main ones, sitting about 23 above line A. Too few points are visible to tell."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -19.1,
+            "y": 170
+           },
+           {
+            "x": -18.6,
+            "y": 163
+           },
+           {
+            "x": -17.6,
+            "y": 155.5
+           },
+           {
+            "x": -16.6,
+            "y": 147
+           },
+           {
+            "x": -15.4,
+            "y": 137
+           },
+           {
+            "x": -14.1,
+            "y": 127.5
+           }
+          ],
+          "width_above": 6,
+          "width_below": 11
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous narrow ridge crossing the whole x range with a slope of about \u22128.5."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -19.1,
+            "y": 147.5
+           },
+           {
+            "x": -18.0,
+            "y": 138
+           },
+           {
+            "x": -16.8,
+            "y": 128.5
+           },
+           {
+            "x": -15.6,
+            "y": 118
+           },
+           {
+            "x": -14.1,
+            "y": 104
+           }
+          ],
+          "width_above": 11,
+          "width_below": 13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest and best-defined ridge, continuous from edge to edge, with a slope of about \u22128.7."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -19.0,
+            "y": 123
+           },
+           {
+            "x": -18.0,
+            "y": 114.5
+           },
+           {
+            "x": -16.8,
+            "y": 101
+           },
+           {
+            "x": -15.6,
+            "y": 88
+           },
+           {
+            "x": -14.1,
+            "y": 74
+           }
+          ],
+          "width_above": 13,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge from x\u2248\u221219 to \u221214.1 with a slope of about \u221210. Points to its left near x \u221219.05, y 122\u2013126 look like its faint start."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16.6,
+            "y": 163.5
+           },
+           {
+            "x": -15.6,
+            "y": 159.5
+           },
+           {
+            "x": -14.8,
+            "y": 157.5
+           },
+           {
+            "x": -14.0,
+            "y": 154.5
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse band of points in the upper right with a much shallower slope (about \u22124) than the other lines. It may be a weak line or just structured background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16.6,
+        "x_hi": -14.0,
+        "note": "Candidate line D is sparse and broad, and its slope differs from lines A\u2013C. Treat it with caution."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -19.2,
+        "x_hi": -17.0,
+        "note": "Scattered points at y 165\u2013177 sit above line A. They are likely background, though a parallel line beyond the top edge can't be ruled out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:27:32+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The sparse group at y\u2248154\u2013164 in the upper right (x \u221216.6 to \u221214.0) may just be background or a broad patch rather than a ridge. Its slope is much shallower than the other lines' and it is only a few points thick. More data there would settle it."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Some top-edge points (around x \u221217.3, y \u2248177) might belong to another line parallel to the main ones, sitting about 23 above line A. Too few points are visible to tell."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3160735996834791,
+        "y": -6.2277505266393245
+       },
+       {
+        "x": 1.5085601844695258,
+        "y": -7.1822342743221155
+       },
+       {
+        "x": 1.8935333540416193,
+        "y": -8.204895432553677
+       },
+       {
+        "x": 2.2785065236137125,
+        "y": -9.36391141188278
+       },
+       {
+        "x": 2.7404743271002254,
+        "y": -10.727459622858195
+       },
+       {
+        "x": 3.240939447543947,
+        "y": -12.02283042328484
+       }
+      ],
+      "width_above": 0.8181289265852492,
+      "width_below": 1.499903032072957
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous narrow ridge crossing the whole x range with a slope of about \u22128.5."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3160735996834791,
+        "y": -9.29573400133401
+       },
+       {
+        "x": 1.7395440862127824,
+        "y": -10.591104801760654
+       },
+       {
+        "x": 2.2015118896992942,
+        "y": -11.886475602187298
+       },
+       {
+        "x": 2.6634796931858067,
+        "y": -13.318201223711485
+       },
+       {
+        "x": 3.240939447543947,
+        "y": -15.227168719077065
+       }
+      ],
+      "width_above": 1.499903032072957,
+      "width_below": 1.77261267426804
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest and best-defined ridge, continuous from edge to edge, with a slope of about \u22128.7."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.354570916640689,
+        "y": -12.636427118223777
+       },
+       {
+        "x": 1.7395440862127824,
+        "y": -13.79544309755288
+       },
+       {
+        "x": 2.2015118896992942,
+        "y": -15.63623318236969
+       },
+       {
+        "x": 2.6634796931858067,
+        "y": -17.40884585663773
+       },
+       {
+        "x": 3.240939447543947,
+        "y": -19.317813352003313
+       }
+      ],
+      "width_above": 1.77261267426804,
+      "width_below": 0.5454192843901662
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear narrow ridge from x\u2248\u221219 to \u221214.1 with a slope of about \u221210. Points to its left near x \u221219.05, y 122\u2013126 look like its faint start."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 2.2785065236137125,
+        "y": -7.114056863773345
+       },
+       {
+        "x": 2.6634796931858067,
+        "y": -7.6594761481635105
+       },
+       {
+        "x": 2.971458228843481,
+        "y": -7.932185790358594
+       },
+       {
+        "x": 3.279436764501156,
+        "y": -8.341250253651218
+       }
+      ],
+      "width_above": 0.5454192843901662,
+      "width_below": 0.5454192843901662
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a sparse band of points in the upper right with a much shallower slope (about \u22124) than the other lines. It may be a weak line or just structured background."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.2785065236137125,
+    "x_hi": 3.279436764501156,
+    "note": "Candidate line D is sparse and broad, and its slope differs from lines A\u2013C. Treat it with caution."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.2775762827262704,
+    "x_hi": 2.124517255784876,
+    "note": "Scattered points at y 165\u2013177 sit above line A. They are likely background, though a parallel line beyond the top edge can't be ruled out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c053b71028b8f672e445d400736cedd3a3a12732972a3798bf255972b1e7b22a",
+  "b3a51ebb6bd324bbb2e0401a274b71feb015df37f8742b3d357b1f04dfff82cd",
+  "cb0d471efe3474f283867b42ff5951c6a1a092e43b6fe21f3e52f8cf4e8e637c",
+  "bd34d859679602ce53bb052d42c7e533305d5b824607789325e45449e3470053",
+  "468a87ad62f4d4518e349a0c90e822e1fa400178e02aab9d42080cce12bc5604"
+ ],
+ "usage": {
+  "input_tokens": 22865,
+  "output_tokens": 4044,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChiyLpvZsKDAXXk62zyf7",
+  "req_011ChiyMpJtAnJAcYe9Ajkkt",
+  "req_011ChiyPAS8oDWfm72VqENNr"
+ ]
+}

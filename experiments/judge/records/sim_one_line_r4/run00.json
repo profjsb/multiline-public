@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:one_line_r4",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "74c26795903d47f3fcb59d05682cdccaf05bf8ef246d2560a7a9009ab1e62cc2",
+ "blind_map": {
+  "sx": 74.7960577063463,
+  "tx": -31.965366473796447,
+  "sy": -2.6275058693626288,
+  "ty": 27.367415124293693
+ },
+ "box_data": [
+  -0.04905230246819604,
+  2.0475524270589065,
+  -0.26152411179713725,
+  10.187288463332171
+ ],
+ "box_plot": [
+  -35.63428531983679,
+  121.18348301727096,
+  0.6002548939982191,
+  28.05457126302052
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "There may be a slight slope change around x\u224830\u201340, but the crest looks continuous and straight within the scatter. A fit that tests for a break could check this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16,
+            "y": 8.0
+           },
+           {
+            "x": 0,
+            "y": 9.6
+           },
+           {
+            "x": 40,
+            "y": 13.8
+           },
+           {
+            "x": 80,
+            "y": 18.3
+           },
+           {
+            "x": 102,
+            "y": 20.8
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One narrow, dense, straight ridge from (-16, 8) to (102, 21) shows clearly at every bin size and in the scatter."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -17,
+        "x_hi": 103,
+        "note": "The ridge ends fairly sharply at both ends, near x\u2248-17 and x\u2248103. The background is sparse and uniform."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:31+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "There may be a slight slope change around x\u224830\u201340, but the crest looks continuous and straight within the scatter. A fit that tests for a break could check this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2134519781306845,
+        "y": 7.37102639812248
+       },
+       {
+        "x": 0.42736699572181125,
+        "y": 6.762083895402924
+       },
+       {
+        "x": 0.9621545396996282,
+        "y": 5.163609825764092
+       },
+       {
+        "x": 1.496942083677445,
+        "y": 3.450959036865343
+       },
+       {
+        "x": 1.7910752328652442,
+        "y": 2.4994863763660375
+       }
+      ],
+      "width_above": 0.30447125135977765,
+      "width_below": 0.30447125135977765
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One narrow, dense, straight ridge from (-16, 8) to (102, 21) shows clearly at every bin size and in the scatter."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20008228953123908,
+    "x_hi": 1.8044449214646896,
+    "note": "The ridge ends fairly sharply at both ends, near x\u2248-17 and x\u2248103. The background is sparse and uniform."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c08428ccbd575f47ba4159a8f422ad1dcd2994ca151a4bf06f8deb24a857da68",
+  "e2a7bc0992bc47db4e72453ffc24fc5c34618cca5c1b7da567ad06491301e331",
+  "d696ca929a2a39990648c1b6eacc913bca45f6ce60206a8fe837cfa0950c88ab",
+  "b6b89b5408d52f2224b07a6b4d777369468c8f5f6a2019c4ccef545e63abc0f8"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 541,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizFmSwi8c685g7XRZLT"
+ ]
+}

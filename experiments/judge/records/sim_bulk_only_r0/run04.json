@@ -1,0 +1,130 @@
+{
+ "dataset": "sim:bulk_only_r0",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "845b9f9980b81b08daa6954b330360e277dccfb2b2675cda480bed52916d2824",
+ "blind_map": {
+  "sx": 1.6846258704455663,
+  "tx": 90.94571022113178,
+  "sy": -2.603868432112716,
+  "ty": -73.38830117262947
+ },
+ "box_data": [
+  -0.03815845198447481,
+  2.32661693008285,
+  2.1400786282929207,
+  8.3937698105371
+ ],
+ "box_plot": [
+  90.88142750574258,
+  94.865189292166,
+  -95.24457340870775,
+  -78.96078435508049
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "There may be a weak, roughly horizontal concentration near y\u2248-82.3, spanning x\u224891.6\u201393.6, just below the sharp upper edge at y\u2248-80.5. If a fit finds a narrow crest there that does not simply follow the cutoff edge, it would count as a line. Otherwise it is only the densest part of the cloud."
+       },
+       {
+        "n_lines": 1,
+        "reason": "The cloud is stretched vertically around x\u224892.5\u201392.9, from y\u2248-81 down to y\u2248-94. It is about 2 units wide, though, so it reads as a broad cloud rather than a narrow ridge. It would count as a line only if a fit found a narrow crest in x."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 91.4,
+        "x_hi": 94.0,
+        "note": "There is a sharp upper edge at y\u2248-80.5 where the data look cut off. The densest region (x\u224892.4\u201393.1, y\u2248-81.5 to -83.5) sits just below this edge, and density then falls off smoothly toward larger negative y. This looks like a cutoff edge plus a broad cloud, not a ridge."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 91.0,
+        "x_hi": 94.8,
+        "note": "The zoomed view shows no narrow crest at any orientation; all points appear to belong to one diffuse cloud."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:35+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "There may be a weak, roughly horizontal concentration near y\u2248-82.3, spanning x\u224891.6\u201393.6, just below the sharp upper edge at y\u2248-80.5. If a fit finds a narrow crest there that does not simply follow the cutoff edge, it would count as a line. Otherwise it is only the densest part of the cloud."
+   },
+   {
+    "n_lines": 1,
+    "reason": "The cloud is stretched vertically around x\u224892.5\u201392.9, from y\u2248-81 down to y\u2248-94. It is about 2 units wide, though, so it reads as a broad cloud rather than a narrow ridge. It would count as a line only if a fit found a narrow crest in x."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2696680532087962,
+    "x_hi": 1.8130374419932156,
+    "note": "There is a sharp upper edge at y\u2248-80.5 where the data look cut off. The densest region (x\u224892.4\u201393.1, y\u2248-81.5 to -83.5) sits just below this edge, and density then falls off smoothly toward larger negative y. This looks like a cutoff edge plus a broad cloud, not a ridge."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.0322266087804201,
+    "x_hi": 2.2879203308499596,
+    "note": "The zoomed view shows no narrow crest at any orientation; all points appear to belong to one diffuse cloud."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8f7c45b8adbe122fb9a109bf0e16a6d2dbd3541870a9f4c9c198a37839179c1a",
+  "3481b8d8383f4e51318eef524da7950fce6c657e20f1aec6552f3a6c9cb0e0e6",
+  "ab03bfce8c4aaa368c2f209d4c3522f833f7cb5dd24e6018ca5276980fcab348",
+  "32896093fbd71f82e4960271ed7652d4c80f0f3a1877d67029afe1b52664271a",
+  "3d1235b43121844546a914b20ebe9648257a645c62a90d10d5329f40d638a0d4"
+ ],
+ "usage": {
+  "input_tokens": 12628,
+  "output_tokens": 1005,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz2q7LyZQsQCKQtEBfA",
+  "req_011Chiz3M8sXAHQwzGxLCjMK"
+ ]
+}

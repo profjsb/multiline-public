@@ -1,0 +1,254 @@
+{
+ "dataset": "sim:parallel_5sigma_r2",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5830d23099e0c72cfda0f33ffa33e5665ee3a4c4ce2f6c522b3dfee557c11d76",
+ "blind_map": {
+  "sx": 7.532005977265154,
+  "tx": -61.87740089821272,
+  "sy": 6.698795277866286,
+  "ty": 8.540847924139095
+ },
+ "box_data": [
+  -0.022937652927303778,
+  2.05891437958866,
+  -0.10141090564415267,
+  10.256052962821526
+ ],
+ "box_plot": [
+  -62.050167437165605,
+  -46.36964548447376,
+  7.861517028285902,
+  77.24404708103447
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two could be one broad band with a gap down the middle. The clear empty strip about 6-7 y units wide between two dense crests, which runs the whole length, argues against this."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The ridges wobble, and near x -55 to -53 the upper ridge looks a little doubled. If a fit finds a significant third component, that would favour this, but the zoom shows no separate crest."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -60.1,
+            "y": 65.5
+           },
+           {
+            "x": -57.0,
+            "y": 55.5
+           },
+           {
+            "x": -54.0,
+            "y": 46.5
+           },
+           {
+            "x": -51.0,
+            "y": 38.0
+           },
+           {
+            "x": -48.4,
+            "y": 30.5
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 3.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the upper of two parallel dense ridges, clearly seen in every panel from x \u2248 -60 to -48.4, with a slope of about -2.9."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -60.1,
+            "y": 58.5
+           },
+           {
+            "x": -57.0,
+            "y": 49.5
+           },
+           {
+            "x": -54.0,
+            "y": 40.5
+           },
+           {
+            "x": -51.0,
+            "y": 32.5
+           },
+           {
+            "x": -48.4,
+            "y": 24.0
+           }
+          ],
+          "width_above": 3.2,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the lower parallel ridge, about 6-7 y units below A, and it covers the same x range as A."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -60.4,
+        "x_hi": -48.3,
+        "note": "Both ridges start and stop sharply at the same x limits, which look like cutoffs in the data. Both crests wobble slightly about a straight line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:53+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two could be one broad band with a gap down the middle. The clear empty strip about 6-7 y units wide between two dense crests, which runs the whole length, argues against this."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The ridges wobble, and near x -55 to -53 the upper ridge looks a little doubled. If a fit finds a significant third component, that would favour this, but the zoom shows no separate crest."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23597975142049565,
+        "y": 8.502894880824549
+       },
+       {
+        "x": 0.6475566951134694,
+        "y": 7.01008914707697
+       },
+       {
+        "x": 1.0458569632034436,
+        "y": 5.666563986704149
+       },
+       {
+        "x": 1.444157231293418,
+        "y": 4.3976791130187065
+       },
+       {
+        "x": 1.789350796971396,
+        "y": 3.278074812708022
+       }
+      ],
+      "width_above": 0.3732014334368948,
+      "width_below": 0.4776978347992254
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the upper of two parallel dense ridges, clearly seen in every panel from x \u2248 -60 to -48.4, with a slope of about -2.9."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23597975142049565,
+        "y": 7.457930867201243
+       },
+       {
+        "x": 0.6475566951134694,
+        "y": 6.114405706828422
+       },
+       {
+        "x": 1.0458569632034436,
+        "y": 4.770880546455601
+       },
+       {
+        "x": 1.444157231293418,
+        "y": 3.5766359594575374
+       },
+       {
+        "x": 1.789350796971396,
+        "y": 2.307751085772095
+       }
+      ],
+      "width_above": 0.4776978347992254,
+      "width_below": 0.3732014334368948
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the lower parallel ridge, about 6-7 y units below A, and it covers the same x range as A."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1961497246114986,
+    "x_hi": 1.8026274725743954,
+    "note": "Both ridges start and stop sharply at the same x limits, which look like cutoffs in the data. Both crests wobble slightly about a straight line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "52006f90a7805af6b7243ae4c3c82831c0efe4c3a9d4ff9cd25874f86b1478f1",
+  "00c59f7f7e9cdcda9ab4e9ee46c117decfa69ec8a947b54fd40b30a11518c5ec",
+  "7646a266b4c5b0af159d98e6e05664b49dffb51b12e100ce7221c55221cd153f",
+  "996013d1fea8058153bfe18ad62b2946a9b312141f9de394dc296e5210937587",
+  "b4dc2575075c5a464c0c37ef9938b65431e2e40b5c82ca6298a588309775bc96"
+ ],
+ "usage": {
+  "input_tokens": 12667,
+  "output_tokens": 1369,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizWftk4E4w6Kqj9BZDd",
+  "req_011ChizXAJXrw5zaaLjRzxLU"
+ ]
+}

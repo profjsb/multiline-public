@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r3",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a62d8a98a85db070d4f53a37bd6a4f47f9e816ebae67f1961d5f8bd4991b5318",
+ "blind_map": {
+  "sx": 3.0127232861888915,
+  "tx": 76.09886446610255,
+  "sy": 6.933308188063519,
+  "ty": -81.97636412534567
+ },
+ "box_data": [
+  -0.38717830258487074,
+  2.436558457719499,
+  1.9033771239257664,
+  10.536547890098188
+ ],
+ "box_plot": [
+  74.93240337799803,
+  83.43954086983459,
+  -68.77966392705837,
+  -8.923230365004514
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part of the cloud is a band roughly x 77.5\u201381 by y \u221262 to \u221254, centred near y \u2248 \u221258. It could be read as a short, nearly horizontal ridge. It would count as a line only if a fit found a narrow crest standing above the smooth upward tail; to me it looks like the core of the blob."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 77.5,
+        "x_hi": 81,
+        "note": "I found no line. The data form one broad cloud. It is densest near y \u2248 \u221258 to \u221259 (around x 78.6\u201379) and thins out smoothly upward to about y \u221212, so it has no narrow crest. Below the core it fades faster, reaching about y \u221266, but that lower boundary is soft rather than a sharp cutoff. A zoom on the core showed no distinct narrow ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:48+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part of the cloud is a band roughly x 77.5\u201381 by y \u221262 to \u221254, centred near y \u2248 \u221258. It could be read as a short, nearly horizontal ridge. It would count as a line only if a fit found a narrow crest standing above the smooth upward tail; to me it looks like the core of the blob."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.46507276002433273,
+    "x_hi": 1.6268123781448922,
+    "note": "I found no line. The data form one broad cloud. It is densest near y \u2248 \u221258 to \u221259 (around x 78.6\u201379) and thins out smoothly upward to about y \u221212, so it has no narrow crest. Below the core it fades faster, reaching about y \u221266, but that lower boundary is soft rather than a sharp cutoff. A zoom on the core showed no distinct narrow ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "60e8825a11846db156f7a23f31de626974be7b19da1fcd0b65ce587af85d28fb",
+  "64cb1ec7eb8a96b297020d6259110d87ebe346cbdf5812f20a8795ce852f07f9",
+  "708ac4018629adc1082bc8e0e642c29db265e75fbedc23f3321632fdd0414c3f",
+  "271c8f279c896ab191b4d0956a2d755376e22499e84a57e32e61fd95215a45ea",
+  "1e1e0cb3702cecce240f698d41db19ef9a37580fe2e4f348f7472e85809129db"
+ ],
+ "usage": {
+  "input_tokens": 12504,
+  "output_tokens": 984,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz8CXbHbU5fRXjp7spp",
+  "req_011Chiz8apXhBXqK9YjgtbRk"
+ ]
+}

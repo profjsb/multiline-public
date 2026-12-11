@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r1",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3531188ab3b1c392cdfff02e2997aaa7ea3629169082dda5b208492b0ae4a544",
+ "blind_map": {
+  "sx": 11.671083634591495,
+  "tx": 97.53569790737096,
+  "sy": 29.902604315592928,
+  "ty": -112.90968646689927
+ },
+ "box_data": [
+  -0.458125061483494,
+  2.6160292259535076,
+  1.9339401097429036,
+  8.419051138689934
+ ],
+ "box_plot": [
+  92.18888199969473,
+  128.06759379401,
+  -55.07984059520286,
+  138.8418684460879
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The dense core near y\u2248-5 to -15, spanning x\u2248104\u2013114, could be read as a broad, nearly horizontal band. A fit would only support it if the density across y showed a narrow crest instead of a smooth falloff. At every bin size and in the zoom it looks like a blob with a smooth falloff."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 100,
+        "x_hi": 120,
+        "note": "There is one broad cloud centred near x\u2248109, y\u2248-5. It is about 15 units wide in x and stretches from y\u2248-45 to y\u2248125, with a sparse tail above y\u224820. The zoomed scatter shows no narrow straight crest inside it."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:56+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The dense core near y\u2248-5 to -15, spanning x\u2248104\u2013114, could be read as a broad, nearly horizontal band. A fit would only support it if the density across y showed a narrow crest instead of a smooth falloff. At every bin size and in the zoom it looks like a blob with a smooth falloff."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.21114595437609462,
+    "x_hi": 1.924782890429122,
+    "note": "There is one broad cloud centred near x\u2248109, y\u2248-5. It is about 15 units wide in x and stretches from y\u2248-45 to y\u2248125, with a sparse tail above y\u224820. The zoomed scatter shows no narrow straight crest inside it."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f23ad14554c0c8b38069103fbcd4af6343a6541e5eeae329a3c117fde4f6d389",
+  "f866a714dfe1a08a9a8f46682bed659cd8a5a8d2fe53e6496ee528339c092321",
+  "96a5e4d23d083d36736aab603204e93461d1c0f763123412d9032fa12a51404d",
+  "3c55b16a59bdc9968a49a9ac74292f7b28dcf7534718405826058b5ded0217bd",
+  "98aac8717565a3dad68209f064f8bcdd69b631e2a4f6720b34a3059eda990f80"
+ ],
+ "usage": {
+  "input_tokens": 12521,
+  "output_tokens": 644,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz4LWhFZuqnssT9jpLC",
+  "req_011Chiz4idy7dewn8j2jom91"
+ ]
+}

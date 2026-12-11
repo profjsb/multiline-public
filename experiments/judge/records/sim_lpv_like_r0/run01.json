@@ -1,0 +1,653 @@
+{
+ "dataset": "sim:lpv_like_r0",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6137f433568344fd9cb91d955933ced451aaac9e0649fccdb1e3dee67d061d6c",
+ "blind_map": {
+  "sx": 40.254135123398484,
+  "tx": -89.05160999956861,
+  "sy": -3.4143511265066824,
+  "ty": 142.5574506247041
+ },
+ "box_data": [
+  0.33561083832039507,
+  2.9745943623742006,
+  8.869831972227516,
+  14.818042868089208
+ ],
+ "box_plot": [
+  -75.54188596494238,
+  30.688113400741813,
+  91.9634492654194,
+  112.2727298384041
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "Lines A, B and C overlap heavily in the dense box at x<-20. C might be the outer flank of B rather than its own ridge. A cut perpendicular to the ridges at y\u224897-99 would show whether there are three separate maxima."
+       },
+       {
+        "n_lines": 6,
+        "reason": "Faint sparse streaks above the dense box (around (-12,104) to (0,110) and around (-25,105)) could be the upper continuations of A and B, or they could be a separate faint line. They might also be only background."
+       },
+       {
+        "n_lines": 3,
+        "reason": "If panel 1 is taken alone, it shows only R1, a dense blob and a faint R2. The dense blob could be read as one broad cloud rather than three ridges."
+       }
+      ],
+      "lines": [
+       {
+        "label": "R1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -9,
+            "y": 99
+           },
+           {
+            "x": 0,
+            "y": 102
+           },
+           {
+            "x": 12,
+            "y": 106
+           },
+           {
+            "x": 24,
+            "y": 110.3
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 0,
+            "y": 100.5
+           },
+           {
+            "x": 10,
+            "y": 104
+           },
+           {
+            "x": 24,
+            "y": 108.5
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clean, narrow ridge that runs from (-9,99) to (24,110) in panel 0. It shows again in panel 1 about 1.5 lower."
+       },
+       {
+        "label": "R2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -19,
+            "y": 99.3
+           },
+           {
+            "x": -14,
+            "y": 101
+           },
+           {
+            "x": -6,
+            "y": 103.5
+           },
+           {
+            "x": 2,
+            "y": 106.3
+           },
+           {
+            "x": 12,
+            "y": 110.2
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -14,
+            "y": 99.3
+           },
+           {
+            "x": -4,
+            "y": 102.5
+           },
+           {
+            "x": 3,
+            "y": 105.2
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge runs parallel to R1, about 10.5 to its left in x. It is clear in panel 0 and faint but present in panel 1."
+       },
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -37,
+            "y": 96.5
+           },
+           {
+            "x": -29,
+            "y": 99.3
+           },
+           {
+            "x": -22,
+            "y": 102
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -30,
+            "y": 97.8
+           },
+           {
+            "x": -23,
+            "y": 100
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the right-hand dense ridge in the cut-off box. Its crest is clear between x=-29 and x=-22, and it weakens below that."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -55,
+            "y": 94.3
+           },
+           {
+            "x": -44,
+            "y": 97.5
+           },
+           {
+            "x": -36,
+            "y": 100.5
+           },
+           {
+            "x": -31,
+            "y": 102
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -50,
+            "y": 95
+           },
+           {
+            "x": -40,
+            "y": 98
+           },
+           {
+            "x": -33,
+            "y": 100.3
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge in both panels. It runs on the same slope (about 0.35) as R1 and R2, with the same spacing."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -63,
+            "y": 95.3
+           },
+           {
+            "x": -54,
+            "y": 97.8
+           },
+           {
+            "x": -46,
+            "y": 100.3
+           },
+           {
+            "x": -42,
+            "y": 101.5
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -60,
+            "y": 94
+           },
+           {
+            "x": -50,
+            "y": 97.5
+           },
+           {
+            "x": -45,
+            "y": 99
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the leftmost parallel ridge, visible as a separate crest in the panel 0 zoom. In panel 1 it is blurred into a broad cloud."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.3
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -70,
+        "x_hi": -20,
+        "note": "For x<-20 the data have sharp horizontal cutoffs at y\u2248102.5 and y\u224894. These are selection edges, not lines."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -75,
+        "x_hi": -20,
+        "note": "Panel 1 is offset about 1.5 lower than panel 0. Its lower cutoff is near y\u224892.5 and its upper edge near y\u2248101."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -65,
+        "x_hi": -30,
+        "note": "Ridges A, B and C overlap into one broad cloud in panel 1, so the individual traces there are uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -25,
+        "x_hi": 5,
+        "note": "There is a faint, sparse excess at y=103-110 that could be the upper continuations of A or B. It was not counted as a line."
+       }
+      ]
+     },
+     "zooms": 3
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:49:14+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "Lines A, B and C overlap heavily in the dense box at x<-20. C might be the outer flank of B rather than its own ridge. A cut perpendicular to the ridges at y\u224897-99 would show whether there are three separate maxima."
+   },
+   {
+    "n_lines": 6,
+    "reason": "Faint sparse streaks above the dense box (around (-12,104) to (0,110) and around (-25,105)) could be the upper continuations of A and B, or they could be a separate faint line. They might also be only background."
+   },
+   {
+    "n_lines": 3,
+    "reason": "If panel 1 is taken alone, it shows only R1, a dense blob and a faint R2. The dense blob could be read as one broad cloud rather than three ridges."
+   }
+  ],
+  "lines": [
+   {
+    "label": "R1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.988655569276834,
+        "y": 12.757167910047068
+       },
+       {
+        "x": 2.2122350840871916,
+        "y": 11.878523655591204
+       },
+       {
+        "x": 2.510341103834335,
+        "y": 10.706997982983387
+       },
+       {
+        "x": 2.808447123581478,
+        "y": 9.447607884929983
+       }
+      ],
+      "width_above": 0.4393221272279315,
+      "width_below": 0.5271865526735179
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.2122350840871916,
+        "y": 12.317845782819136
+       },
+       {
+        "x": 2.460656767209811,
+        "y": 11.292760819287295
+       },
+       {
+        "x": 2.808447123581478,
+        "y": 9.974794437603501
+       }
+      ],
+      "width_above": 0.4393221272279315,
+      "width_below": 0.5271865526735179
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clean, narrow ridge that runs from (-9,99) to (24,110) in panel 0. It shows again in panel 1 about 1.5 lower."
+   },
+   {
+    "label": "R2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.7402338861542146,
+        "y": 12.669303484601482
+       },
+       {
+        "x": 1.8644447277155243,
+        "y": 12.17140507374316
+       },
+       {
+        "x": 2.06318207421362,
+        "y": 11.439201528363272
+       },
+       {
+        "x": 2.2619194207117155,
+        "y": 10.6191335575378
+       },
+       {
+        "x": 2.510341103834335,
+        "y": 9.476896026745179
+       }
+      ],
+      "width_above": 0.5271865526735179,
+      "width_below": 0.4393221272279315
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.8644447277155243,
+        "y": 12.669303484601482
+       },
+       {
+        "x": 2.112866410838144,
+        "y": 11.732082946515227
+       },
+       {
+        "x": 2.2867615890239774,
+        "y": 10.94130311750495
+       }
+      ],
+      "width_above": 0.5271865526735179,
+      "width_below": 0.4393221272279315
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge runs parallel to R1, about 10.5 to its left in x. It is clear in panel 0 and faint but present in panel 1."
+   },
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.2930748565334997,
+        "y": 13.489371455426953
+       },
+       {
+        "x": 1.4918122030315952,
+        "y": 12.669303484601482
+       },
+       {
+        "x": 1.6657073812174288,
+        "y": 11.878523655591204
+       }
+      ],
+      "width_above": 0.5271865526735179,
+      "width_below": 0.5271865526735179
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.4669700347193333,
+        "y": 13.108625611829414
+       },
+       {
+        "x": 1.6408652129051668,
+        "y": 12.464286491895113
+       }
+      ],
+      "width_above": 0.5271865526735179,
+      "width_below": 0.5271865526735179
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the right-hand dense ridge in the cut-off box. Its crest is clear between x=-29 and x=-22, and it weakens below that."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.845915826912785,
+        "y": 14.133710575361253
+       },
+       {
+        "x": 1.1191796783476664,
+        "y": 13.196490037274998
+       },
+       {
+        "x": 1.3179170248457617,
+        "y": 12.317845782819136
+       },
+       {
+        "x": 1.4421278664070714,
+        "y": 11.878523655591204
+       }
+      ],
+      "width_above": 0.5271865526735179,
+      "width_below": 0.5271865526735179
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.9701266684740947,
+        "y": 13.928693582654885
+       },
+       {
+        "x": 1.218548351596714,
+        "y": 13.050049328199021
+       },
+       {
+        "x": 1.3924435297825475,
+        "y": 12.376422066449527
+       }
+      ],
+      "width_above": 0.5271865526735179,
+      "width_below": 0.5271865526735179
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge in both panels. It runs on the same slope (about 0.35) as R1 and R2, with the same spacing."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.6471784804146895,
+        "y": 13.8408291572093
+       },
+       {
+        "x": 0.8707579952250469,
+        "y": 13.108625611829414
+       },
+       {
+        "x": 1.0694953417231425,
+        "y": 12.376422066449527
+       },
+       {
+        "x": 1.1688640149721903,
+        "y": 12.02496436466718
+       }
+      ],
+      "width_above": 0.4393221272279315,
+      "width_below": 0.5271865526735179
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.7217049853514753,
+        "y": 14.221575000806839
+       },
+       {
+        "x": 0.9701266684740947,
+        "y": 13.196490037274998
+       },
+       {
+        "x": 1.0943375100354045,
+        "y": 12.757167910047068
+       }
+      ],
+      "width_above": 0.4393221272279315,
+      "width_below": 0.5271865526735179
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the leftmost parallel ridge, visible as a separate crest in the panel 0 zoom. In panel 1 it is blurred into a broad cloud."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.3
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.473283302228856,
+    "x_hi": 1.7153917178419527,
+    "note": "For x<-20 the data have sharp horizontal cutoffs at y\u2248102.5 and y\u224894. These are selection edges, not lines."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.3490724606675463,
+    "x_hi": 1.7153917178419527,
+    "note": "Panel 1 is offset about 1.5 lower than panel 0. Its lower cutoff is near y\u224892.5 and its upper edge near y\u2248101."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.5974941437901656,
+    "x_hi": 1.4669700347193333,
+    "note": "Ridges A, B and C overlap into one broad cloud in panel 1, so the individual traces there are uncertain."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.591180876280643,
+    "x_hi": 2.3364459256485013,
+    "note": "There is a faint, sparse excess at y=103-110 that could be the upper continuations of A or B. It was not counted as a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "30ed880204e009dfa5cda0713d5f3da2ed1f87dfad56fdd5a0599d1e53e89d5b",
+  "2074b3d6d66df2f287a34d67dbd07505da218581f2a25b054e1d0f5ba5833744",
+  "635cf209d3484015cc70facea5b6c8eee1248afb44d23fd2bdbe4adcabd40246",
+  "913838ce07940adf1e328ec62bf8ea8f20eda1d6a5f4f78db2b3498a37676263",
+  "134a6a2451740df9b0d47b4f312b4d389e33062903bcbc8480b06b3aaff200bb",
+  "16891dcee740d31ea2803b1020fd69adc7629e4388ee7c7d5ffd1b85c7fb4749",
+  "6714d10a971228fd14f86b42efa0c85cef82e0de4572ef421a3158fd58866ffb"
+ ],
+ "usage": {
+  "input_tokens": 36101,
+  "output_tokens": 6148,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChizznNheQ7EqpwzmAS5M",
+  "req_011Chj11rJNGmumdZHmvDxQ7",
+  "req_011Chj1361A6xhgNy3vemQ3D"
+ ]
+}

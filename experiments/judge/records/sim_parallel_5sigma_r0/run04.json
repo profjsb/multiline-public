@@ -1,0 +1,250 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 15.815262763864265,
+  "tx": 87.4968190870679,
+  "sy": 0.2693636509490081,
+  "ty": 26.319043344292094
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  86.55323191304967,
+  119.89772754234056,
+  26.252887736548235,
+  29.087137288953304
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two ridges could be read as one wide band. They are counted as two because the scatter and the 160-cell panel show a clear, steady low-density gap of about 0.22 in y between them along the whole length."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Not supported. No third crest shows inside either ridge at any bin size; a zoom showing one ridge splitting would change this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 91,
+            "y": 28.47
+           },
+           {
+            "x": 100,
+            "y": 28.04
+           },
+           {
+            "x": 108,
+            "y": 27.67
+           },
+           {
+            "x": 116,
+            "y": 27.32
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.11
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense crest runs straight and parallel to the lower ridge, from x\u224891 to 116 with a slope of about -0.046, and it is clearly separate at every bin size."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 91,
+            "y": 28.22
+           },
+           {
+            "x": 100,
+            "y": 27.82
+           },
+           {
+            "x": 108,
+            "y": 27.45
+           },
+           {
+            "x": 116,
+            "y": 27.08
+           }
+          ],
+          "width_above": 0.11,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second straight, dense crest sits about 0.24 below the upper one with the same slope and spans the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 90.5,
+        "x_hi": 91.2,
+        "note": "Both ridges stop sharply at x\u224891. This looks like a cutoff in the data, not a natural end of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 115.6,
+        "x_hi": 116.2,
+        "note": "Both ridges stop sharply at x\u2248116. This looks like a cutoff in the data, not a natural end of the lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:56+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two ridges could be read as one wide band. They are counted as two because the scatter and the 160-cell panel show a clear, steady low-density gap of about 0.22 in y between them along the whole length."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Not supported. No third crest shows inside either ridge at any bin size; a zoom showing one ridge splitting would change this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22150633633077466,
+        "y": 7.985326335345416
+       },
+       {
+        "x": 0.7905768686626042,
+        "y": 6.388971376222142
+       },
+       {
+        "x": 1.2964173418464529,
+        "y": 5.015363620697473
+       },
+       {
+        "x": 1.8022578150303012,
+        "y": 3.7160049330389877
+       }
+      ],
+      "width_above": 0.37124533933099424,
+      "width_below": 0.40836987326409363
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense crest runs straight and parallel to the lower ridge, from x\u224891 to 116 with a slope of about -0.046, and it is clearly separate at every bin size."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22150633633077466,
+        "y": 7.05721298701793
+       },
+       {
+        "x": 0.7905768686626042,
+        "y": 5.572231629693959
+       },
+       {
+        "x": 1.2964173418464529,
+        "y": 4.198623874169277
+       },
+       {
+        "x": 1.8022578150303012,
+        "y": 2.8250161186445943
+       }
+      ],
+      "width_above": 0.40836987326409363,
+      "width_below": 0.37124533933099424
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second straight, dense crest sits about 0.24 below the upper one with the same slope and spans the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18989130675678415,
+    "x_hi": 0.23415234816037106,
+    "note": "Both ridges stop sharply at x\u224891. This looks like a cutoff in the data, not a natural end of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7769657913711085,
+    "x_hi": 1.8149038268598978,
+    "note": "Both ridges stop sharply at x\u2248116. This looks like a cutoff in the data, not a natural end of the lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "64d9c6442e5d39ec1356db2ebd29a97c99863a875b49efd36a86bffb6d36a34a",
+  "79bb47ae03b969471182b7bdd0821490ea6b1e8cd629a65542edbd1ea8e65751",
+  "fa9a53e2ef0112aded7306384e1183bee30e139e18b015052a735dd3cad34b21",
+  "89e3f1e380bde6d4d0eaa53d17e756a0c565ca21766433ffe2d6a9a0b0bf1ccc"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1143,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizSWmhfbpEDYFff8oiN"
+ ]
+}

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper."
+title: "multiline: robust multi-line fitting"
+authors:
+  - family-names: Bloom
+    given-names: Joshua S.
+    orcid: "https://orcid.org/0000-0002-7777-216X"
+  - family-names: Baines
+    given-names: Paul D.
+  - family-names: Ulle
+    given-names: Nick
+license: MIT
+repository-code: "https://github.com/profjsb/multiline-public"
+preferred-citation:
+  type: article
+  title: "Robust Multi-line Fitting with Application to the Cosmic Distance Ladder"
+  authors:
+    - family-names: Bloom
+      given-names: Joshua S.
+    - family-names: Baines
+      given-names: Paul D.
+    - family-names: Ulle
+      given-names: Nick

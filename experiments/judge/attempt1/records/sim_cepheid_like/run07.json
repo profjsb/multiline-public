@@ -1,0 +1,415 @@
+{
+ "dataset": "sim:cepheid_like",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "d20baf0fec4e9d0071d8884ad50aef9ea7adc7f1ff3ab96504cec3c178657831",
+ "blind_map": {
+  "sx": 13.916057639143805,
+  "tx": 89.12523004538284,
+  "sy": 0.5870765937513448,
+  "ty": 70.60079469650842
+ },
+ "box_data": [
+  -0.4587560887948855,
+  1.6551291556613696,
+  9.513505392683244,
+  18.160158655180343
+ ],
+ "box_plot": [
+  82.74115387140503,
+  112.15810277579388,
+  76.18595103707995,
+  81.2621987817757
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are blurred into one wide band. If only that panel existed, it could pass for a single broad line. Panel 0 clearly shows two separate parallel ridges, so this is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The lower ridge in panel 0 shows small sideways offsets near x\u224890.5 and x\u224896. If these are real, they could be separate short segments rather than one line. They look more like noise or small steps."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 89.5,
+            "y": 79.93
+           },
+           {
+            "x": 93,
+            "y": 79.38
+           },
+           {
+            "x": 99,
+            "y": 78.55
+           },
+           {
+            "x": 103,
+            "y": 78.0
+           },
+           {
+            "x": 107.2,
+            "y": 77.4
+           }
+          ],
+          "width_above": 0.12,
+          "width_below": 0.16
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 89.5,
+            "y": 80.25
+           },
+           {
+            "x": 93,
+            "y": 79.72
+           },
+           {
+            "x": 99,
+            "y": 78.88
+           },
+           {
+            "x": 103,
+            "y": 78.3
+           },
+           {
+            "x": 107.5,
+            "y": 77.6
+           }
+          ],
+          "width_above": 0.18,
+          "width_below": 0.17
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a sharp, continuous ridge from x\u224889.5 to 107. Panel 1 shows the same ridge about 0.32 higher in y and broader."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 85.2,
+            "y": 80.25
+           },
+           {
+            "x": 89.5,
+            "y": 79.6
+           },
+           {
+            "x": 93,
+            "y": 79.08
+           },
+           {
+            "x": 96,
+            "y": 78.62
+           },
+           {
+            "x": 99,
+            "y": 78.15
+           }
+          ],
+          "width_above": 0.16,
+          "width_below": 0.12
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 85.2,
+            "y": 80.6
+           },
+           {
+            "x": 89.5,
+            "y": 79.9
+           },
+           {
+            "x": 93,
+            "y": 79.4
+           },
+           {
+            "x": 96,
+            "y": 78.95
+           },
+           {
+            "x": 98.5,
+            "y": 78.6
+           }
+          ],
+          "width_above": 0.17,
+          "width_below": 0.18
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "In panel 0 this ridge is clear and runs parallel to the upper one, about 0.33 below it, and fades past x\u224899. In panel 1 it is visible only as the lower, smeared edge of the wide band."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 89,
+        "x_hi": 99,
+        "note": "The two ridges overlap heavily in panel 1, so it is hard to tell which ridge a point belongs to."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 84,
+        "x_hi": 111,
+        "note": "Panel 1 sits about 0.32 higher in y than panel 0, and its ridges are wider."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 95.5,
+        "x_hi": 100,
+        "note": "The lower ridge thins and fades out here, with a small step near x\u224896."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "upper",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "lower",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Both panels show two parallel diagonal ridges, and both proposed lines follow them. In panel 1 the ridges are broader and partly overlap. The dashed widths sit near the midpoint between the ridges on the inner side and near the edge of the band on the outer side. No other ridges are visible; the remaining points are scattered background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:14:48+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are blurred into one wide band. If only that panel existed, it could pass for a single broad line. Panel 0 clearly shows two separate parallel ridges, so this is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The lower ridge in panel 0 shows small sideways offsets near x\u224890.5 and x\u224896. If these are real, they could be separate short segments rather than one line. They look more like noise or small steps."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.026930756133331346,
+        "y": 15.89095086192954
+       },
+       {
+        "x": 0.27843876872987444,
+        "y": 14.954105472666818
+       },
+       {
+        "x": 0.7095953617525198,
+        "y": 13.540320612506743
+       },
+       {
+        "x": 0.9970330904342833,
+        "y": 12.603475223244045
+       },
+       {
+        "x": 1.2988427055501353,
+        "y": 11.581462071321107
+       }
+      ],
+      "width_above": 0.2044026303845896,
+      "width_below": 0.27253684051278615
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.026930756133331346,
+        "y": 16.4360245429551
+       },
+       {
+        "x": 0.27843876872987444,
+        "y": 15.533246258756494
+       },
+       {
+        "x": 0.7095953617525198,
+        "y": 14.102427846064362
+       },
+       {
+        "x": 0.9970330904342833,
+        "y": 13.114481799205514
+       },
+       {
+        "x": 1.3204005352012673,
+        "y": 11.92213312196207
+       }
+      ],
+      "width_above": 0.3066039455768844,
+      "width_below": 0.2895703930448353
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a sharp, continuous ridge from x\u224889.5 to 107. Panel 1 shows the same ridge about 0.32 higher in y and broader."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.28206480219956426,
+        "y": 16.4360245429551
+       },
+       {
+        "x": 0.026930756133331346,
+        "y": 15.328843628371898
+       },
+       {
+        "x": 0.27843876872987444,
+        "y": 14.443098896705349
+       },
+       {
+        "x": 0.4940170652411971,
+        "y": 13.659555480231099
+       },
+       {
+        "x": 0.7095953617525198,
+        "y": 12.858978511224793
+       }
+      ],
+      "width_above": 0.27253684051278615,
+      "width_below": 0.2044026303845896
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.28206480219956426,
+        "y": 17.03219888157681
+       },
+       {
+        "x": 0.026930756133331346,
+        "y": 15.839850204333391
+       },
+       {
+        "x": 0.27843876872987444,
+        "y": 14.988172577730934
+       },
+       {
+        "x": 0.4940170652411971,
+        "y": 14.221662713788717
+       },
+       {
+        "x": 0.6736656456672994,
+        "y": 13.625488375166984
+       }
+      ],
+      "width_above": 0.2895703930448353,
+      "width_below": 0.3066039455768844
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "In panel 0 this ridge is clear and runs parallel to the upper one, about 0.33 below it, and fades past x\u224899. In panel 1 it is visible only as the lower, smeared edge of the wide band."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": -0.008998959951889098,
+    "x_hi": 0.7095953617525198,
+    "note": "The two ridges overlap heavily in panel 1, so it is hard to tell which ridge a point belongs to."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.3682961208040935,
+    "x_hi": 1.5719085477978105,
+    "note": "Panel 1 sits about 0.32 higher in y than panel 0, and its ridges are wider."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.45808734915597665,
+    "x_hi": 0.7814547939229607,
+    "note": "The lower ridge thins and fades out here, with a small step near x\u224896."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1bead0e58590fa6bf24d001ab5cfacede82f7d5056250786380b890fab98a72f",
+  "c1b20dfc73b6e36dc0a5d0c6fee2738a47663300e9a172076dbdd69b4b3e0345",
+  "39bb53f334529f87645a93334a25993c4043cc38a17ddd350ab97b180730307b",
+  "fee9529c76110277be1bef4f7fd2a1adba24ea7855a090143a6568b90a8fa099",
+  "9ab548a6a43719bd0f95816f0aa050eca467e31679d5a666df06aee897f095dd",
+  "7f89172d360fede7ae3500e62e1a2111708b4b90b9d8c9233291eb19f6bb3d64",
+  "3a2ed0e1d024f4719d7a66f0de602fd2c7a19e16a8d6fe47c2473117058e8f68",
+  "4fafc5ef1a0f024bacdeb68da39d1ae9746f61d148e05e0d2c198b17cfcc7396",
+  "a99c6057c10656cd6704340d7526e5315dddd620d770ef90a22ddd6d729b2b57"
+ ],
+ "usage": {
+  "input_tokens": 25669,
+  "output_tokens": 3314,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chhmjxf99PDHa1Az8STbE",
+  "req_011Chhmkf9Dnhq79qEGiyqwU",
+  "req_011Chhmmw9fhQBb1wdo9o6zn"
+ ]
+}

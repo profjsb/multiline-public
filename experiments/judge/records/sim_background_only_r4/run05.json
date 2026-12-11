@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r4",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "103ec251a73e718d178ab33efd3774502160cbc77ec817645f6c18d5738d48e7",
+ "blind_map": {
+  "sx": 24.339829264144402,
+  "tx": -10.893135852412552,
+  "sy": 0.7990831427582075,
+  "ty": -36.515323148583725
+ },
+ "box_data": [
+  -0.05614222507250617,
+  2.0598665326193784,
+  -0.2909488727804687,
+  10.297290990678572
+ ],
+ "box_plot": [
+  -12.259628025186519,
+  39.24366385846825,
+  -36.7478154882271,
+  -28.286931501856515
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge could be hidden in the uniform scatter. It would show up as a consistent linear excess of points across many x bins, and none is apparent at any bin size."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -11,
+        "x_hi": 38,
+        "note": "The points look uniformly scattered over the whole plotted area. The isolated dark cells are consistent with Poisson fluctuations, and no ridge is visible at any bin size."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:19+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge could be hidden in the uniform scatter. It would show up as a consistent linear excess of points across many x bins, and none is apparent at any bin size."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.0043905052261345185,
+    "x_hi": 2.0087706993260723,
+    "note": "The points look uniformly scattered over the whole plotted area. The isolated dark cells are consistent with Poisson fluctuations, and no ridge is visible at any bin size."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "666f6c7f6ba35397d789257697b2f57747532b90745b3c454cac77b8c9445cca",
+  "be323978b1991bc5670b67e5834f52b6a974fb2b23d8b89880744202667199ad",
+  "6f80b1942a5764947d175a373cda3130518db3a4edb263431edc496e80171f92",
+  "3b350c2d6efaccf03885c7f5b04b8d13371d7b38c91abb5b9c0ada4fb4d742f9"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 217,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1f3qH8HuqLKaAvZGG"
+ ]
+}

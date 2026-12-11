@@ -1,0 +1,366 @@
+{
+ "dataset": "sim:cepheid_like_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4f021b8faca8367ec05b21d1dfc7ac9ef0319ed3d27ccae8fb946270306a9601",
+ "blind_map": {
+  "sx": 64.19657342483966,
+  "tx": 54.91373936498364,
+  "sy": -8.014320288367953,
+  "ty": 132.6685591084701
+ },
+ "box_data": [
+  -0.44448380936746223,
+  1.6559370341169888,
+  9.324036407295356,
+  18.24909411264319
+ ],
+ "box_plot": [
+  26.37940186077292,
+  161.21922276258613,
+  -13.585526082822355,
+  57.94274496000149
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If you only had panel 1, the broad band there could be a single wide line. Panel 0 clearly shows two separate ridges between x\u224856 and x\u2248103, so one line is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The line that runs on past x\u2248105 has the same slope as the lower ridge, but it might be a separate line. That would show up as a slope change or an offset near x\u2248103\u2013106."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper, short)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 36.5,
+            "y": 0.5
+           },
+           {
+            "x": 60,
+            "y": 11.2
+           },
+           {
+            "x": 80,
+            "y": 20.3
+           },
+           {
+            "x": 102,
+            "y": 29.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 2.1
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 37,
+            "y": -3.5
+           },
+           {
+            "x": 60,
+            "y": 7
+           },
+           {
+            "x": 80,
+            "y": 16
+           },
+           {
+            "x": 100,
+            "y": 25
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 2.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clean, narrow ridge in panel 0 from x\u224836 to x\u2248103 that ends there. In panel 1 it shows as the upper half of the broad band, about 4 units lower and blurred."
+       },
+       {
+        "label": "B (lower, long)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 56,
+            "y": 5
+           },
+           {
+            "x": 64,
+            "y": 8.5
+           },
+           {
+            "x": 80,
+            "y": 15.5
+           },
+           {
+            "x": 104,
+            "y": 25.8
+           },
+           {
+            "x": 135,
+            "y": 39
+           }
+          ],
+          "width_above": 2.1,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 56,
+            "y": 1.5
+           },
+           {
+            "x": 80,
+            "y": 11.5
+           },
+           {
+            "x": 104,
+            "y": 22
+           },
+           {
+            "x": 137,
+            "y": 35.5
+           }
+          ],
+          "width_above": 2.1,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge starts sharply at x\u224856 and runs parallel to A, about 4.3 units below it. It is the only line left past x\u2248105 and goes on to x\u2248135, and in panel 1 it repeats about 4 units lower and broader."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 36,
+        "x_hi": 105,
+        "note": "Panel 1 is shifted down about 4 units relative to panel 0 and its ridges are much broader, so A and B nearly merge into one band. Separating them there is uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 100,
+        "x_hi": 106,
+        "note": "Line A ends here. Only B continues past this point."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 54,
+        "x_hi": 58,
+        "note": "Line B starts abruptly at x\u224856."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If you only had panel 1, the broad band there could be a single wide line. Panel 0 clearly shows two separate ridges between x\u224856 and x\u2248103, so one line is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The line that runs on past x\u2248105 has the same slope as the lower ridge, but it might be a separate line. That would show up as a slope change or an offset near x\u2248103\u2013106."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper, short)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2868336794726616,
+        "y": 16.491549420641523
+       },
+       {
+        "x": 0.0792294722859511,
+        "y": 15.15643931585446
+       },
+       {
+        "x": 0.39077258016562144,
+        "y": 14.020971843558923
+       },
+       {
+        "x": 0.7334699988332588,
+        "y": 12.873026706732666
+       }
+      ],
+      "width_above": 0.262030955145124,
+      "width_below": 0.1871649679608028
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2790451017756698,
+        "y": 16.990656001870327
+       },
+       {
+        "x": 0.0792294722859511,
+        "y": 15.68050122614471
+       },
+       {
+        "x": 0.39077258016562144,
+        "y": 14.557511418379892
+       },
+       {
+        "x": 0.7023156880452919,
+        "y": 13.434521610615075
+       }
+      ],
+      "width_above": 0.262030955145124,
+      "width_below": 0.3119416132680047
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clean, narrow ridge in panel 0 from x\u224836 to x\u2248103 that ends there. In panel 1 it shows as the upper half of the broad band, about 4 units lower and blurred."
+   },
+   {
+    "label": "B (lower, long)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.016920850710017036,
+        "y": 15.930054516759112
+       },
+       {
+        "x": 0.14153809386188518,
+        "y": 15.493336258183906
+       },
+       {
+        "x": 0.39077258016562144,
+        "y": 14.619899741033493
+       },
+       {
+        "x": 0.7646243096212259,
+        "y": 13.334700294369314
+       },
+       {
+        "x": 1.247516126834715,
+        "y": 11.687648576314249
+       }
+      ],
+      "width_above": 0.1871649679608028,
+      "width_below": 0.262030955145124
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.016920850710017036,
+        "y": 16.36677277533432
+       },
+       {
+        "x": 0.39077258016562144,
+        "y": 15.119006322262301
+       },
+       {
+        "x": 0.7646243096212259,
+        "y": 13.80885154653668
+       },
+       {
+        "x": 1.278670437622682,
+        "y": 12.124366834889456
+       }
+      ],
+      "width_above": 0.3119416132680047,
+      "width_below": 0.262030955145124
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge starts sharply at x\u224856 and runs parallel to A, about 4.3 units below it. It is the only line left past x\u2248105 and goes on to x\u2248135, and in panel 1 it repeats about 4 units lower and broader."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.29462225716965335,
+    "x_hi": 0.7802014650152094,
+    "note": "Panel 1 is shifted down about 4 units relative to panel 0 and its ridges are much broader, so A and B nearly merge into one band. Separating them there is uncertain."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.7023156880452919,
+    "x_hi": 0.7957786204091929,
+    "note": "Line A ends here. Only B continues past this point."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.01423346007795,
+    "x_hi": 0.04807516149798407,
+    "note": "Line B starts abruptly at x\u224856."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "242594aa627e015ac76361b9ab3a8e4f4705b7a017a035080b86b87ae167b7a2",
+  "44ca83a7ca2acda81db21a4cb870ca15e6f4cc67d7e0cd80830c520ddbccdce6",
+  "4630993a4fc6596bc0193ac12288ef4d61b4f75edf30b9917d01f41cb555c8ab",
+  "e7a65d7c0336177eef116cd84c6c153d4f6ff2d3c4e892ee279b67043edf16d0",
+  "e7e37701fb00e2c63ac607de37645c156bd4d052737e142057026a39b0660876"
+ ],
+ "usage": {
+  "input_tokens": 18663,
+  "output_tokens": 2288,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizheBrPtyLFkhhDW4mX",
+  "req_011ChiziKk7ttuS3wW1hSGUd"
+ ]
+}

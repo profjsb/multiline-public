@@ -1,0 +1,122 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 23.660187678910724,
+  "tx": -31.515852562504165,
+  "sy": -3.429691812118278,
+  "ty": 10.417294235650388
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  -40.40646116008162,
+  22.22280570543777,
+  -20.380015616537108,
+  3.3296462456136133
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The wings at the far left (x\u2248-33 to -26) and far right (x\u22488 to 14) cluster near y\u2248-2, which could mean a broad, nearly horizontal band at y\u2248-1.5 to -2 sitting on top of the cloud. A fit that finds excess density in a narrow strip at constant y across the full x range would support this; a smooth 2D falloff would not."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -30,
+        "x_hi": 14,
+        "note": "I don't see a clear line. The points form a single broad cloud, densest around x\u2248-12 to -2, y\u2248-3 to 0. Below that the density thins smoothly down to y\u2248-19, and above it drops off steeply by y\u22482.5. Zooming in shows no narrow crest."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -34,
+        "x_hi": 14,
+        "note": "There may be a weak, nearly horizontal excess of points at y\u2248-2, most noticeable in the sparse far-left and far-right wings. I'm not confident it is real."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:13+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The wings at the far left (x\u2248-33 to -26) and far right (x\u22488 to 14) cluster near y\u2248-2, which could mean a broad, nearly horizontal band at y\u2248-1.5 to -2 sitting on top of the cloud. A fit that finds excess density in a narrow strip at constant y across the full x range would support this; a smooth 2D falloff would not."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.06406764743693497,
+    "x_hi": 1.9237316787251977,
+    "note": "I don't see a clear line. The points form a single broad cloud, densest around x\u2248-12 to -2, y\u2248-3 to 0. Below that the density thins smoothly down to y\u2248-19, and above it drops off steeply by y\u22482.5. Zooming in shows no narrow crest."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.1049927190438162,
+    "x_hi": 1.9237316787251977,
+    "note": "There may be a weak, nearly horizontal excess of points at y\u2248-2, most noticeable in the sparse far-left and far-right wings. I'm not confident it is real."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f1cb040177c88c3a43c7c6633faa7af5c295e6bbee1ac7656e5b8da7da923094",
+  "18c7c46dfc66088edf95410668c08165c0701ca6a06ca6e3af6d41bde6c482c6",
+  "87e87869c81048c5d87df1e104b5e300b7848b988b9e1c285ce94b5fa6edb85d",
+  "6127062fda7676149324388e5b1b5cf9b544f3fe6b936ded65fea026ff8d08ba",
+  "aa66e11ac9a03616bbaa48708d540931dd4645f748da01559b4a79a852cdd425"
+ ],
+ "usage": {
+  "input_tokens": 12483,
+  "output_tokens": 879,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz5cUQxWE7JzYeBkp6x",
+  "req_011Chiz5wHFmXpszVh64TBAi"
+ ]
+}

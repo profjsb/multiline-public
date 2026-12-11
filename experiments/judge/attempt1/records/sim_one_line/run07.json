@@ -1,0 +1,208 @@
+{
+ "dataset": "sim:one_line",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "8f8544e3d8be8f866ae34fbdfe11fbde8044eef96762fab866e80e0b4bc49e33",
+ "blind_map": {
+  "sx": 1.1002266634325388,
+  "tx": 65.27305199990084,
+  "sy": 6.053046865439032,
+  "ty": 49.19863446422457
+ },
+ "box_data": [
+  -0.026945903786732166,
+  2.0576558299951406,
+  -0.2842680572400448,
+  10.229601555716437
+ ],
+ "box_plot": [
+  65.24340539808439,
+  67.53693980822891,
+  47.477946591403274,
+  111.11889209574419
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band looks somewhat wider near x\u224866.2\u201366.4, so it could be two parallel lines very close together. Zooming in there and finding two separate crests would support this; I see only one crest at the current resolution."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 65.5,
+            "y": 94.0
+           },
+           {
+            "x": 66.0,
+            "y": 85.5
+           },
+           {
+            "x": 66.5,
+            "y": 77.3
+           },
+           {
+            "x": 67.0,
+            "y": 69.0
+           },
+           {
+            "x": 67.25,
+            "y": 64.5
+           }
+          ],
+          "width_above": 3.0,
+          "width_below": 3.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single narrow, dense, straight ridge runs from x\u224865.5 to x\u224867.25 with a slope of about -17 y-units per x-unit and is visible at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 65.48,
+        "x_hi": 65.52,
+        "note": "The ridge begins abruptly at x\u224865.5, which looks like a data cut-off rather than a natural fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 67.2,
+        "x_hi": 67.3,
+        "note": "The ridge ends abruptly at x\u224867.25, which looks like a data cut-off."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Line A follows the single diagonal ridge along its whole length, from about (65.5, 94) to (67.25, 64.5). Its dashed curves sit about \u00b13 in y from the crest, which matches where the band thins into the background. The remaining points are sparse uniform background, and no other ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:40:11+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band looks somewhat wider near x\u224866.2\u201366.4, so it could be two parallel lines very close together. Zooming in there and finding two separate crests would support this; I see only one crest at the current resolution."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2062738594164891,
+        "y": 7.401456907855273
+       },
+       {
+        "x": 0.6607256706824299,
+        "y": 5.997205431044101
+       },
+       {
+        "x": 1.1151774819483709,
+        "y": 4.642515771061557
+       },
+       {
+        "x": 1.5696292932143117,
+        "y": 3.2713055054694715
+       },
+       {
+        "x": 1.7968551988472823,
+        "y": 2.527878253040027
+       }
+      ],
+      "width_above": 0.49561816828629623,
+      "width_below": 0.49561816828629623
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single narrow, dense, straight ridge runs from x\u224865.5 to x\u224867.25 with a slope of about -17 y-units per x-unit and is visible at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18809578696585508,
+    "x_hi": 0.22445193186712312,
+    "note": "The ridge begins abruptly at x\u224865.5, which looks like a data cut-off rather than a natural fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7514100177206906,
+    "x_hi": 1.8423003799738737,
+    "note": "The ridge ends abruptly at x\u224867.25, which looks like a data cut-off."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "74576bc2cdda5370baec84595fc9f1f9d6d6a0fcf18fa87a6b21ecb6bbdcea76",
+  "25576f7f587bdb4b0bf9dc20ba7c942a4888c924b91d346d229f5be17f1a6e3f",
+  "f7b6f69eda47defa33b84bad11df8417439096a4547750f036b1813f95ea337b",
+  "74e7ab0d26a88802bf96da6c62bd7c4fb4d19d2cbdc0106a217ecf06269d9eab",
+  "501fcd6c1f4ea1e9164544ad20f13d5533708aa72f570146e6c2dd4cc0baa1c2",
+  "ee47b03dac79a1a8154e9829867535163a2743ab2e6a51e93eee8f105097ff8e",
+  "839253ba3774fc24e6a6b14b70aad763f4e5685af9d679189c2da4ec7c9404cd",
+  "9c9cc83be235688e33e3df1c53615db15e90d57eb1afb0c2550ece45167f926a"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 1115,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1vTJVZQcbTL759vEA4",
+  "req_011Chh1wBNJnxforqzJ2L9ho"
+ ]
+}

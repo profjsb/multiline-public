@@ -1,0 +1,204 @@
+# Run configurations for every analysis reported in writeup/Distance.tex.
+#
+# This file is the single source of truth for run settings. Figure, table and
+# fit scripts read their settings from here, and generate_paper_numbers.py
+# reports them in the paper via writeup/generated/numbers.tex. Never type a
+# run setting into the paper by hand.
+#
+# Conventions
+#   iters          total sampler iterations (per chain)
+#   burnin         iterations discarded before the sampler stores draws
+#   thin           store every thin-th post-burn-in iteration
+#   chains         independent chains (seeds spawned from mcmc_seed)
+#   L, t_max       geometric temperature ladder from 1 to t_max
+#   swap_every     attempt adjacent-rung swaps every this many iterations
+
+[fig2]                       # Two-line illustration (Sec. 4.1)
+data_seed = 42
+n = 2000
+K = 2
+L = 6
+t_max = 2.0                  # below the tempering phase transition (docs/decisions.md D2)
+iters = 3000
+burnin = 1500
+swap_every = 5
+mcmc_seed = 42
+cache = "writeup/results/fig2_mcmc_two_line.nc"
+
+[fig3_4]                     # Four-line EM -> MCMC example (Sec. 5)
+data = "data/sim_4line_v7_bg3pct_realistic_data.txt"
+truth = "data/sim_4line_v7_bg3pct_realistic_pars.txt"
+K = 4
+nu = 5.0
+em_n_starts = 5
+em_maxiter = 500
+iters = 30000
+burnin = 5000
+thin = 5                     # sigma of the faintest-scatter line mixes slowly (docs/decisions.md)
+chains = 4
+L = 12
+t_max = 3.0
+swap_every = 5
+mcmc_seed = 42
+em_cache = "results/em_realistic.nc"
+cache = "results/mcmc_realistic.nc"
+
+[fig5]                       # Simulated two-sample distance modulus (Sec. 6.1)
+data_a = "data/sim_4line_v8a_data.txt"
+data_b = "data/sim_4line_v8b_data.txt"
+truth_a = "data/sim_4line_v8a_pars.txt"
+truth_b = "data/sim_4line_v8b_pars.txt"
+K = 4
+d_true = 2.0
+chains = 4
+iters = 4000
+burnin = 1000
+thin = 1
+n_temperatures = 1           # tempering gains nothing here (docs/decisions.md)
+nu = 5.0
+sigma_mode = "per_sample"
+seed = 20251201
+em_a_cache = "results/em_v8a.nc"   # EM initialization (experiments/fit_v8_datasets_em.py)
+em_b_cache = "results/em_v8b.nc"
+cache = "results/joint_v8.nc"     # experiments/fit_v8_joint.py
+
+[fig5_coverage]              # Calibration of d on 50 v8-like simulated pairs
+n_pairs = 50
+chains = 2
+iters = 2000
+burnin = 500
+seed = 20251202
+cache = "results/joint_v8_coverage.nc"   # experiments/coverage_v8_joint.py
+
+[fig5_coverage_curved]       # Same pairs with curved lines: straight-line fit vs quadratic fit
+n_pairs = 50
+chains = 2
+iters = 2000
+burnin = 500
+seed = 20251204
+curvature = 0.2              # mag / dex^2, added to every line about x_pivot
+x_pivot = 2.3                # middle of the x range [1.3, 3.3]
+x_lo_b = 2.0                 # dataset b covers only x in [2.0, 3.3]
+cache = "results/joint_v8_coverage_curved.nc"   # experiments/coverage_v8_joint.py
+
+[lmc_smc]                    # OGLE LMC/SMC joint fit (Sec. 6.2, Table 2, Fig. 6)
+K = 8
+data_lmc = "data/ogle_cepheids/ogle_lmc_lpvs.parquet"
+data_smc = "data/ogle_cepheids/ogle_smc_lpvs.parquet"
+regions_lmc = "experiments/em_initial_regions_lmc.json"   # hand-drawn (primary)
+regions_smc = "experiments/em_initial_regions_smc.json"
+agent_regions_lmc = "experiments/regions/lmc_agent.json"  # independent check
+agent_regions_smc = "experiments/regions/smc_agent.json"
+em_lmc_cache = "results/em_ogle_lmc_regions.nc"           # initialization
+em_smc_cache = "results/em_ogle_smc_regions.nc"
+w_coef = 0.686
+nu = 5.0
+sigma_mode = "per_sample"
+offset_mode = "per_component"   # each sequence k has offset d + delta_k, delta_k ~ N(0, tau^2)
+chains = 4
+iters = 6000
+burnin = 1500
+thin = 1
+seed = 20251203
+cache = "results/joint_ogle.nc"            # experiments/fit_ogle_joint.py
+# Error budget (Table 3): one alternative analysis choice per variant. The
+# variants use one offset for all sequences, whose small statistical error
+# resolves the shifts; hier_orich repeats the per-sequence model without the
+# carbon-rich stars.
+variants_cache = "results/joint_ogle_variants.nc"
+variant_offset_mode = "shared"
+variant_chains = 2
+variant_iters = 1500
+variant_burnin = 500
+hier_variant_iters = 4000
+hier_variant_burnin = 1000
+tau_scale_factors = [0.5, 2.0]   # prior scale of tau, relative to the default
+variant_workers = 8
+polygon_scale = 0.10         # polygons narrowed / widened by 10%
+nu_alt = [4.0, 7.0]
+logp_trim = [1.0, 2.8]       # period range of the trimmed variant
+w_coef_delta = 0.02
+# Literature: Delta mu (SMC - LMC) from detached eclipsing binaries,
+# Graczyk et al. (2020) minus Pietrzynski et al. (2019); the shared
+# zero-point systematics cancel in the difference.
+lit_delta_mu = 0.500
+lit_delta_mu_err = 0.016
+
+[lmc_smc_ungated]            # Region-free experiment (Sec. 6.2): EM without regions over one box
+box_logp = [0.8, 3.1]        # log10(P / day)
+box_w = [7.5, 14.5]          # W_JK (mag); the background is uniform over this range
+bin_width = 0.15             # mixing proportions per galaxy and per bin of log P (dex)
+K = [6, 7, 8, 9, 10, 12, 14]
+start_slopes = [-3.3, -3.9, -4.5]   # per K: quantile and density-peak starts of each slope
+max_iter = 1500
+tol = 1e-3
+test_fraction = 0.2          # stars held out to score each fit
+seed = 20261203
+workers = 12
+cache = "results/ungated_ogle_scan.nc"     # experiments/ungated_ogle_scan.py
+
+[lmc_smc_conditional]        # Previous method: SMC offset with LMC lines fixed (robustness row)
+K = 8
+n_iter = 100000
+burnin = 50000
+thin = 10
+proposal_sd = 0.01
+prior_mean = 0.5
+prior_sd = 0.2
+em_lmc_cache = "results/em_ogle_lmc_regions.nc"
+em_smc_cache = "results/em_ogle_smc_regions.nc"
+cache = "results/cache/mcmc_distance_modulus.nc"
+
+[cepheids]                   # Region-free cross-check on OGLE classical Cepheids (Sec. 6.3)
+data_lmc = "data/ogle_cepheids/ogle_lmc_cepheids.parquet"
+data_smc = "data/ogle_cepheids/ogle_smc_cepheids.parquet"
+w_coef = 1.55                # W_I = I - 1.55 (V - I)
+K = 2                        # fundamental and first-overtone sequences
+box_w = [9.0, 18.0]          # W_I range of the box (background and truncation)
+logp_min = 0.4               # primary fit: periods above 2.5 d (SMC break at shorter periods)
+nu = 5.0
+sigma_mode = "per_sample"
+chains = 4
+iters = 4000
+burnin = 1000
+thin = 1
+seed = 20261204
+em_start_slopes = [-3.0, -3.4, -3.8]
+em_max_iter = 2000
+em_tol = 1e-6
+cache = "results/joint_cepheids.nc"
+variants_cache = "results/joint_cepheids_variants.nc"
+variant_chains = 2
+variant_iters = 2000
+variant_burnin = 500
+variant_workers = 5
+nu_alt = [3.0, 10.0]
+w_coef_delta = 0.1
+box_w_pad = 0.5
+logp_ref = 1.0               # sequences ordered by brightness at P = 10 d
+
+[judge]                      # Visual judge for sequence identification (docs/PLAN_visual_judge_attempt2.md)
+model = "claude-opus-5-5"    # one model family
+effort = "high"
+max_tokens = 125000
+runs = 8                     # independent runs per dataset (the models take no seed)
+second_role = false          # the reviewing role of the first attempt; off (docs/decisions.md)
+rounds = 3                   # proposer-judge rounds per run, at most (only with second_role)
+repairs = 2                  # chances to fix a record that breaks the rules
+max_zooms = 4                # closer views the proposer may ask for, per run
+bins = [40, 80, 160]         # cells per side of the binned pictures
+picture_seed = 20261205      # blind maps and picture order (not the model's answers)
+sim_seed = 20261205          # the simulation suite (multiline/judge/sims.py)
+realizations = 5             # datasets per kind of simulation
+match_tol = 0.03             # same line across runs: mean gap <= this fraction of the y range
+min_support = 0.5            # a consensus line needs this fraction of the runs
+match_sigma = 3.0            # a true line is found if the mean gap is within this many sigma
+# The bar of the second attempt, fixed before its runs. It is on the consensus
+# of the runs of a dataset, not on single runs.
+consensus_line_sigma = 1.0   # the worst consensus line lies within this many sigma of the truth
+suite_pass_rate = 0.9        # consensus right on this fraction of the separable datasets (41 of 45)
+kind_pass_rate = 0.8         # ... and on this fraction of each kind (4 of 5)
+alt_support = 0.5            # inseparable datasets: this fraction of the runs gives or names the true K
+records = "experiments/judge/records"   # one JSON per run, written by experiments/judge_propose.py
+cache = "results/judge_sims.json"       # scores of the simulation suite (experiments/judge_score_sims.py)
+first_scores = "results/judge_sims_attempt1.json"  # the first attempt's scores, frozen (experiments/judge/attempt1/)

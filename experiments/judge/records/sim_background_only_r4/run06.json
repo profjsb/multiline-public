@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r4",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "103ec251a73e718d178ab33efd3774502160cbc77ec817645f6c18d5738d48e7",
+ "blind_map": {
+  "sx": 27.20920306013711,
+  "tx": 68.99548649309529,
+  "sy": -3.116582816217756,
+  "ty": -7.354590330013387
+ },
+ "box_data": [
+  -0.05614222507250617,
+  2.0598665326193784,
+  -0.2909488727804687,
+  10.297290990678572
+ ],
+ "box_plot": [
+  67.46790129084954,
+  125.04281325591649,
+  -39.44695048515614,
+  -6.447824072707853
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint, low-contrast ridge could be hidden in the uniform scatter. If one is real, it should show up as a coherent dark streak in the 40-cell binning, and none does."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 69,
+        "x_hi": 123,
+        "note": "Points look uniformly scattered over the whole box. The dark cells are isolated and do not line up into a ridge at any of the three bin sizes or in the scatter plot."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint, low-contrast ridge could be hidden in the uniform scatter. If one is real, it should show up as a coherent dark streak in the 40-cell binning, and none does."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.00016588162816600022,
+    "x_hi": 1.984788506577913,
+    "note": "Points look uniformly scattered over the whole box. The dark cells are isolated and do not line up into a ridge at any of the three bin sizes or in the scatter plot."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6eb0fa9a24a3328ad198d7278a7c7051cbfe915187251d24fcca68e9941d033b",
+  "6c0d8e09379013c91d99356b8b7f6db6ccf7608c0c05ce4c62c7ec4a323935b8",
+  "c28840735024fe36277c5fd86e74dafeeebfb61271a8c884ee6e9fd51cd62b73",
+  "14085a3d4b6cd56585aacb59f05461cb129a23c3141056a759516e357e6df418"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 219,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1nHA1YCNKdJikvW8M"
+ ]
+}

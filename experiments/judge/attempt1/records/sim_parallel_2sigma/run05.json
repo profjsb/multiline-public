@@ -1,0 +1,202 @@
+{
+ "dataset": "sim:parallel_2sigma",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1cfed3ea246d1adfe0ecb82a0372445d79668086a99b7c8984ac09cce028816c",
+ "blind_map": {
+  "sx": 51.27067598051445,
+  "tx": -14.255757677230116,
+  "sy": -0.35819671392837504,
+  "ty": 33.07810516975616
+ },
+ "box_data": [
+  -0.0192184283288514,
+  2.053131702984489,
+  -0.23294934572112508,
+  10.207261116977369
+ ],
+ "box_plot": [
+  -15.241099488933397,
+  91.00969261180944,
+  29.421897779445988,
+  33.16154685990523
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "If the clump at the low-x end near x\u2248-3 to 8 were a separate segment, it would show a different slope or an offset. The ridge looks continuous and straight, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -3,
+            "y": 30.4
+           },
+           {
+            "x": 15,
+            "y": 30.78
+           },
+           {
+            "x": 30,
+            "y": 31.07
+           },
+           {
+            "x": 45,
+            "y": 31.37
+           },
+           {
+            "x": 60,
+            "y": 31.7
+           },
+           {
+            "x": 77,
+            "y": 32.04
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In every rendering, a single dense and straight ridge with an even width of about \u00b10.2 in y runs from x\u2248-4 to x\u224878."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -4,
+        "x_hi": -2,
+        "note": "The ridge starts and ends sharply at x\u2248-4 and x\u224878. These are the ends of the data, not fading."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "A single straight dense band runs from about (-3, 30.4) to (78, 32.1). Line A follows its crest along the whole length. The dashed curves at about \u00b10.2 in y enclose the band's edges without reaching far into the background. The rest of the plane holds only sparse uniform background points, with no other ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:09:51+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "If the clump at the low-x end near x\u2248-3 to 8 were a separate segment, it would show a different slope or an offset. The ridge looks continuous and straight, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21953597181960105,
+        "y": 7.476632435806408
+       },
+       {
+        "x": 0.5706138473451928,
+        "y": 6.415762848722515
+       },
+       {
+        "x": 0.8631787436165194,
+        "y": 5.606151848053236
+       },
+       {
+        "x": 1.1557436398878458,
+        "y": 4.768623226671219
+       },
+       {
+        "x": 1.4483085361591725,
+        "y": 3.8473417431510075
+       },
+       {
+        "x": 1.7798820852666757,
+        "y": 2.8981426389180576
+       }
+      ],
+      "width_above": 0.5583524142546767,
+      "width_below": 0.5583524142546767
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In every rendering, a single dense and straight ridge with an even width of about \u00b10.2 in y runs from x\u2248-4 to x\u224878."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20003164540151264,
+    "x_hi": 0.2390402982376895,
+    "note": "The ridge starts and ends sharply at x\u2248-4 and x\u224878. These are the ends of the data, not fading."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7d19e911a2f4b254bba9ee5c99955c41c77b7548645599578a2ca0b9dfdc2110",
+  "7d82b8f2ee4cb17d206ae118d4e08d8eb371a619fd603d7653f6cc0637de4091",
+  "08fb7e6896e3e47366369e9a6ce2e6196bdc4b7fc56aaa17dfe3bdcd25b49eb0",
+  "b4ee74dbf325eb3e1851cd55ae3ef54c055a2997b9ab5dd4da748ea833b4b6f3",
+  "cc23c37d23d3feaa99c97a47d0cd3e97587e82d917e8b3a52a67d8a4e28d828e",
+  "b7e7db9e7358705e11b789aa7502c89e0ab1cf31b8d0e87a09b11679f2e73cc4",
+  "de8d852511dd54d62b7e7e8a38fbd15eaec38976fb89d043095b9a98a483914c",
+  "e8e7ece5d9bb4f4f47e0ec8e65557c651265dc3f1a135370758383998533a3f8"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 774,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmMzH1drLPR6uqGPsVg",
+  "req_011ChhmNX7uS2XjgwraxpzPm"
+ ]
+}

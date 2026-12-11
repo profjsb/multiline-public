@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r4",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "103ec251a73e718d178ab33efd3774502160cbc77ec817645f6c18d5738d48e7",
+ "blind_map": {
+  "sx": 3.1436983209847478,
+  "tx": 24.61280047302485,
+  "sy": 4.134219474590604,
+  "ty": -67.7287471960856
+ },
+ "box_data": [
+  -0.05614222507250617,
+  2.0598665326193784,
+  -0.2909488727804687,
+  10.297290990678572
+ ],
+ "box_plot": [
+  24.436306254328066,
+  31.088399433073064,
+  -68.9315936920448,
+  -25.15748624689588
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint line could be hidden in the uniform scatter. The dark cells near x\u224828.8, y\u2248-33 are isolated, but if a fit found an excess of points along a narrow band through that area it would count as one line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 24.6,
+        "x_hi": 30.9,
+        "note": "The points look uniformly scattered at every binning, with no narrow ridge, dense cloud or density gradient. The occasional dark cells are single-cell fluctuations and do not line up."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:18+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint line could be hidden in the uniform scatter. The dark cells near x\u224828.8, y\u2248-33 are isolated, but if a fit found an excess of points along a narrow band through that area it would count as one line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.0040717879764112334,
+    "x_hi": 1.999937298374646,
+    "note": "The points look uniformly scattered at every binning, with no narrow ridge, dense cloud or density gradient. The occasional dark cells are single-cell fluctuations and do not line up."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1d0ba92a6a1917f5fe5d2341a046fbdb5c08ee36197dd97108c16527a02fe5a5",
+  "f36378dff02a1bbf647c524b650a3f6a9b2dee2095d44bcd326e5bf9ee7f689f",
+  "6ecb001a3526afe1e2c9d75143c5fecc908a9886ff68b2c1ebda09f834bf69f7",
+  "77658f5bf103611fd292ead7249091552a99ef404713b6cfd2460a45d3344eba"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 239,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1YiLMPrW3ds4XthcK"
+ ]
+}

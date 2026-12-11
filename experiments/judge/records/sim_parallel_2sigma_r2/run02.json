@@ -1,0 +1,194 @@
+{
+ "dataset": "sim:parallel_2sigma_r2",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "674bbf3d0c938e5ea19441a9b7e2a9f716105cdac7500675debf33f37df720a5",
+ "blind_map": {
+  "sx": 1.5223581261499413,
+  "tx": 20.121431406202255,
+  "sy": -0.6709089460040997,
+  "ty": -82.76347107998286
+ },
+ "box_data": [
+  -0.04796244507768313,
+  2.0577076921752417,
+  -0.2734600931216591,
+  10.168800732877415
+ ],
+ "box_plot": [
+  20.048415388188225,
+  23.253999432626475,
+  -89.58581046180336,
+  -82.58000425713243
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band might be two closely spaced parallel lines that blend together. That would show up as a dip in density down the middle of the band, but no dip is visible at any cell size."
+       },
+       {
+        "n_lines": 0,
+        "reason": "This would hold only if the elongated band were counted as a broad cloud. It is much longer than it is wide, so it is very unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 20.45,
+            "y": -87.8
+           },
+           {
+            "x": 21.0,
+            "y": -87.1
+           },
+           {
+            "x": 21.5,
+            "y": -86.5
+           },
+           {
+            "x": 22.0,
+            "y": -85.8
+           },
+           {
+            "x": 22.5,
+            "y": -85.2
+           },
+           {
+            "x": 22.85,
+            "y": -84.75
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, straight band rises with a slope of about 1.3 from x\u224820.45 to x\u224822.85, has a single crest at every cell size, and ends sharply at both ends."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 20.4,
+        "x_hi": 20.5,
+        "note": "The ridge stops abruptly at both x\u224820.45 and x\u224822.85. These ends may be where the data were cut off rather than where the line naturally fades."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:31+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band might be two closely spaced parallel lines that blend together. That would show up as a dip in density down the middle of the band, but no dip is visible at any cell size."
+   },
+   {
+    "n_lines": 0,
+    "reason": "This would hold only if the elongated band were counted as a broad cloud. It is much longer than it is wide, so it is very unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21582871214981278,
+        "y": 7.507023046889521
+       },
+       {
+        "x": 0.577110325557662,
+        "y": 6.463662387936964
+       },
+       {
+        "x": 0.9055481559284334,
+        "y": 5.569353251691927
+       },
+       {
+        "x": 1.2339859862992049,
+        "y": 4.52599259273937
+       },
+       {
+        "x": 1.5624238166699764,
+        "y": 3.6316834564943337
+       },
+       {
+        "x": 1.7923302979295175,
+        "y": 2.9609516043105457
+       }
+      ],
+      "width_above": 0.5962060908300301,
+      "width_below": 0.5962060908300301
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, straight band rises with a slope of about 1.3 from x\u224820.45 to x\u224822.85, has a single crest at every cell size, and ends sharply at both ends."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18298492911273517,
+    "x_hi": 0.2486724951868904,
+    "note": "The ridge stops abruptly at both x\u224820.45 and x\u224822.85. These ends may be where the data were cut off rather than where the line naturally fades."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d838d2142922ed84ee857101019fecc5a8a6189e4ed2479fdd452eb6099d9214",
+  "dd87b902cd13abd3089fdb65bfa8205a54a84be39b3cedf10fdae85ce8d9b998",
+  "9a12d340e39eb2309f0206a3bda19b610d85209b0589ef21c0c4ac4a00056905",
+  "2f051600e63f1948fff06ee981eccc2279743ae3eda44c5406c63125f5a1396a",
+  "ede5f51687a98049748f1b26afae3d55ef1378f69e294221d2ed8cb8c9c0249c"
+ ],
+ "usage": {
+  "input_tokens": 12692,
+  "output_tokens": 1057,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizdsxE44xscGA9vuBG5",
+  "req_011ChizeNaAU8Jtqdc21uTUe"
+ ]
+}

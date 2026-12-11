@@ -1,0 +1,402 @@
+{
+ "dataset": "sim:four_lines_r0",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a68f59a56d0a021ef48ba4bb0690f7a84f51c0d2bc6573482ae797c4abee46db",
+ "blind_map": {
+  "sx": 18.910472981950278,
+  "tx": -53.027897954722306,
+  "sy": -0.5081953134874018,
+  "ty": 5.388764873858831
+ },
+ "box_data": [
+  1.2509593141257829,
+  3.3588026150327424,
+  -20.015429482277465,
+  -4.664397969344259
+ ],
+ "box_plot": [
+  -29.371665643427637,
+  10.488648148558312,
+  7.759190062119737,
+  15.560512334189811
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The bottom ridge (D) is sparse and shallow. If its points are taken as background rather than a ridge, there would be 3 lines. A fit could test whether D's points really cluster along a narrow line from about (-26, 8.55) to (8, 9.6)."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line A may have a small step near x\u2248-22, and line D is lumpy. If either is really two offset segments, the count would rise. Both look continuous in the point scatter."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -28,
+            "y": 11.85
+           },
+           {
+            "x": -20,
+            "y": 12.6
+           },
+           {
+            "x": -10,
+            "y": 13.5
+           },
+           {
+            "x": 0,
+            "y": 14.4
+           },
+           {
+            "x": 9,
+            "y": 15.25
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, dense, continuous ridge that crosses the whole x range with a constant slope of about 0.092."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -28,
+            "y": 10.2
+           },
+           {
+            "x": -20,
+            "y": 10.85
+           },
+           {
+            "x": -8,
+            "y": 11.8
+           },
+           {
+            "x": 0,
+            "y": 12.4
+           },
+           {
+            "x": 9,
+            "y": 13.15
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, dense, continuous ridge across the full x range with a slope of about 0.08."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -28,
+            "y": 8.85
+           },
+           {
+            "x": -16,
+            "y": 9.7
+           },
+           {
+            "x": -4,
+            "y": 10.6
+           },
+           {
+            "x": 4,
+            "y": 11.15
+           },
+           {
+            "x": 9,
+            "y": 11.5
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a well-populated, narrow ridge across the full range with a slope of about 0.075. At the left it comes close to line D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -28,
+            "y": 8.55
+           },
+           {
+            "x": -20,
+            "y": 8.85
+           },
+           {
+            "x": -8,
+            "y": 9.1
+           },
+           {
+            "x": 0,
+            "y": 9.35
+           },
+           {
+            "x": 8,
+            "y": 9.6
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparser, shallower ridge (slope about 0.03) that is visible as a consistent band of points across the full x range, but its density is low and patchy."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -29,
+        "x_hi": -24,
+        "note": "Lines C and D come within about 0.3 in y of each other here, so assigning points to one or the other is ambiguous."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -23,
+        "x_hi": -21,
+        "note": "Line A may have a small gap or step here."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:23:55+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The bottom ridge (D) is sparse and shallow. If its points are taken as background rather than a ridge, there would be 3 lines. A fit could test whether D's points really cluster along a narrow line from about (-26, 8.55) to (8, 9.6)."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line A may have a small step near x\u2248-22, and line D is lumpy. If either is really two offset segments, the count would rise. Both look continuous in the point scatter."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3234940225245029,
+        "y": -12.714078533707973
+       },
+       {
+        "x": 1.7465400250034395,
+        "y": -14.189889073662101
+       },
+       {
+        "x": 2.27534752810211,
+        "y": -15.960861721607056
+       },
+       {
+        "x": 2.804155031200781,
+        "y": -17.73183436955201
+       },
+       {
+        "x": 3.2800817839895844,
+        "y": -19.40441964816669
+       }
+      ],
+      "width_above": 1.5741979092844038,
+      "width_below": 0.39354947732110096
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a narrow, dense, continuous ridge that crosses the whole x range with a constant slope of about 0.092."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3234940225245029,
+        "y": -9.467295345808889
+       },
+       {
+        "x": 1.7465400250034395,
+        "y": -10.746331147102469
+       },
+       {
+        "x": 2.3811090287218444,
+        "y": -12.6156911643777
+       },
+       {
+        "x": 2.804155031200781,
+        "y": -13.796339596341003
+       },
+       {
+        "x": 3.2800817839895844,
+        "y": -15.272150136295132
+       }
+      ],
+      "width_above": 1.377423170623853,
+      "width_below": 1.5741979092844038
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, dense, continuous ridge across the full x range with a slope of about 0.08."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3234940225245029,
+        "y": -6.810836373891459
+       },
+       {
+        "x": 1.9580630262429077,
+        "y": -8.483421652506138
+       },
+       {
+        "x": 2.5926320299613126,
+        "y": -10.254394300451093
+       },
+       {
+        "x": 3.015678032440249,
+        "y": -11.336655363084121
+       },
+       {
+        "x": 3.2800817839895844,
+        "y": -12.025366948396048
+       }
+      ],
+      "width_above": 0.7870989546422019,
+      "width_below": 1.377423170623853
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a well-populated, narrow ridge across the full range with a slope of about 0.075. At the left it comes close to line D."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3234940225245029,
+        "y": -6.22051215790981
+       },
+       {
+        "x": 1.7465400250034395,
+        "y": -6.810836373891459
+       },
+       {
+        "x": 2.3811090287218444,
+        "y": -7.302773220542836
+       },
+       {
+        "x": 2.804155031200781,
+        "y": -7.794710067194211
+       },
+       {
+        "x": 3.2272010336797177,
+        "y": -8.286646913845589
+       }
+      ],
+      "width_above": 0.39354947732110096,
+      "width_below": 0.7870989546422019
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparser, shallower ridge (slope about 0.03) that is visible as a consistent band of points across the full x range, but its density is low and patchy."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.270613272214636,
+    "x_hi": 1.5350170237639713,
+    "note": "Lines C and D come within about 0.3 in y of each other here, so assigning points to one or the other is ambiguous."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.5878977740738383,
+    "x_hi": 1.6936592746935724,
+    "note": "Line A may have a small gap or step here."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b392c1776a8aff350359933eba2e651b8915cc656e75ef7c5397e9822468d1fb",
+  "4f649919b968c969c25b3aa0ef70bde9afb34c2012c2f05cba8af4114e7166e8",
+  "41650fd3e85309689a1af2731d08416776f5022867b11be47d6563c671b5de69",
+  "488aef903d616a45d15a9e17e47475b180833f85bc7855fd1258b54829e32108"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1737,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiy4onuae51wFbzdFNPj"
+ ]
+}

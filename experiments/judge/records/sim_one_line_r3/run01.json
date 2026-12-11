@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:one_line_r3",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e03e82992777fe2ea8257be0a47e6a35b8fd9824525cb336ddff52582e08004",
+ "blind_map": {
+  "sx": 2.275969184587715,
+  "tx": -9.11609695981762,
+  "sy": 3.61466996622576,
+  "ty": 48.113946816889225
+ },
+ "box_data": [
+  -0.05839874290604243,
+  2.0486742247855685,
+  -0.026780064416884186,
+  10.205919788170728
+ ],
+ "box_plot": [
+  -9.249010699090432,
+  -4.453377554946541,
+  48.01714572234792,
+  85.00497855289913
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge may have a slight bend in its slope near x\u2248-7.5 to -7.0, so it could be two collinear segments. A clear change of slope in a fit would favour this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -8.6,
+            "y": 74.6
+           },
+           {
+            "x": -7.5,
+            "y": 69.0
+           },
+           {
+            "x": -6.5,
+            "y": 64.6
+           },
+           {
+            "x": -6.0,
+            "y": 62.4
+           },
+           {
+            "x": -5.05,
+            "y": 58.6
+           }
+          ],
+          "width_above": 1.6,
+          "width_below": 1.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is one dense, narrow diagonal ridge from about (-8.6, 75) to (-5.0, 58.5), and it shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -7.6,
+        "x_hi": -6.9,
+        "note": "The slope may change a little here, as the crest seems slightly steeper on the upper-left end."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:15+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge may have a slight bend in its slope near x\u2248-7.5 to -7.0, so it could be two collinear segments. A clear change of slope in a fit would favour this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.226759203644978,
+        "y": 7.3273779987073215
+       },
+       {
+        "x": 0.7100697895039256,
+        "y": 5.778135591426856
+       },
+       {
+        "x": 1.1494430493756962,
+        "y": 4.560873699992202
+       },
+       {
+        "x": 1.3691296793115817,
+        "y": 3.952242754274877
+       },
+       {
+        "x": 1.7865342761897638,
+        "y": 2.900971120763132
+       }
+      ],
+      "width_above": 0.4426406877944191,
+      "width_below": 0.4426406877944191
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is one dense, narrow diagonal ridge from about (-8.6, 75) to (-5.0, 58.5), and it shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.6661324635167487,
+    "x_hi": 0.9736937454269878,
+    "note": "The slope may change a little here, as the crest seems slightly steeper on the upper-left end."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b45539262350e36ce542d7b436e12c6bf20cfdb482248a8d4eda680fc4f4f783",
+  "62d177da6c2ca41c03249c58fe4268e57e94af189a16eecca49276292cdb9da5",
+  "29485ba9b9aa58104e1ceb1834a2b5c291908f4fd72ff1723c7ec743e9179045",
+  "7aa5a9dc9661d88eb6efebd6a2d189ae18875aab01ef38a6c26ad3d9867e8083"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 660,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizEaNASt1UF57dgUDGr"
+ ]
+}

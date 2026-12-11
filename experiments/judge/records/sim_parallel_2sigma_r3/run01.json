@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 59.46689438174758,
+  "tx": -94.09883359039769,
+  "sy": -5.267232143791915,
+  "ty": -41.5548213974924
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  -95.63762207743562,
+  27.201000303648968,
+  -95.03922882487761,
+  -40.12412186005203
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge could be two parallel lines lying very close together. If so, a zoom or a residual histogram across the band would show two crests, but the band looks single-peaked at every bin size."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -81,
+            "y": -81.5
+           },
+           {
+            "x": -60,
+            "y": -75.3
+           },
+           {
+            "x": -30,
+            "y": -66.8
+           },
+           {
+            "x": 0,
+            "y": -58.6
+           },
+           {
+            "x": 13,
+            "y": -55
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, straight ridge with a slope of about 0.29 runs across the panel. It looks the same at all bin sizes and in the point plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -83,
+        "x_hi": -79,
+        "note": "The ridge stops sharply on the left at about x=-82, where the points spread vertically from y=-79 to -83. This is probably an edge where the data are cut off, not a real widening of the line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 12,
+        "x_hi": 14,
+        "note": "The ridge also ends abruptly on the right at about x=13."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:50+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge could be two parallel lines lying very close together. If so, a zoom or a residual histogram across the band would show two crests, but the band looks single-peaked at every bin size."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22027102182787214,
+        "y": 7.583713326474122
+       },
+       {
+        "x": 0.5734086830144569,
+        "y": 6.4066245195364075
+       },
+       {
+        "x": 1.0778910561381496,
+        "y": 4.792873735831478
+       },
+       {
+        "x": 1.582373429261842,
+        "y": 3.236078862139664
+       },
+       {
+        "x": 1.8009824576154423,
+        "y": 2.552607941982282
+       }
+      ],
+      "width_above": 0.341735460078691,
+      "width_below": 0.341735460078691
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, straight ridge with a slope of about 0.29 runs across the panel. It looks the same at all bin sizes and in the point plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18663886361962598,
+    "x_hi": 0.25390318003611834,
+    "note": "The ridge stops sharply on the left at about x=-82, where the points spread vertically from y=-79 to -83. This is probably an edge where the data are cut off, not a real widening of the line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.784166378511319,
+    "x_hi": 1.8177985367195653,
+    "note": "The ridge also ends abruptly on the right at about x=13."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6937c2df9637c3fafc6d3818ab65088f325ba051f68bee142bc7bf97a3c63e2a",
+  "924e2233d04bc596a364fc407390fc58e890f047f1da4ddfeba4a223e94e06a2",
+  "82ff029753ec3ca3eb4ac1858f00e7c440e0bd61f95a65150d80e1238db05204",
+  "edbe458d5c697e0ca09269ef4ad1971fc2ca39cb62b40266c98a6c7f79042d4e"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 698,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizfLqmTQhQ6VWzZDALx"
+ ]
+}

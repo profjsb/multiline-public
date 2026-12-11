@@ -1,0 +1,274 @@
+{
+ "dataset": "sim:crossing_r2",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "364ed1a70e7141d3e34ef09b693fef1dcdc1d95490b9ea1418391f4df6f0ed2d",
+ "blind_map": {
+  "sx": 1.9691022180765265,
+  "tx": 85.73790689790854,
+  "sy": -10.14196546242862,
+  "ty": 141.7745905453167
+ },
+ "box_data": [
+  -0.03436285322377988,
+  1.9735546725428108,
+  -0.2722884902772526,
+  10.124483614071895
+ ],
+ "box_plot": [
+  85.67024292740616,
+  89.62403778110789,
+  39.09242740647504,
+  144.53613100952543
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The two lines could instead be four segments that meet at the crossing, with each one changing slope there. Fitting each side of x\u224887.7 separately would show whether the slopes match; they look continuous by eye."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Only one line if the shallow ridge were a side branch of the steep one. That is unlikely, because the shallow ridge runs well beyond the crossing on both sides."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 86.15,
+            "y": 57
+           },
+           {
+            "x": 86.8,
+            "y": 70
+           },
+           {
+            "x": 87.6,
+            "y": 89
+           },
+           {
+            "x": 88.4,
+            "y": 106
+           },
+           {
+            "x": 89.25,
+            "y": 126
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight ridge with a slope of about 22 y per x, running the full x range from 86.15 to 89.25 in every view."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 86.15,
+            "y": 82
+           },
+           {
+            "x": 86.6,
+            "y": 85
+           },
+           {
+            "x": 87.2,
+            "y": 88
+           },
+           {
+            "x": 88.0,
+            "y": 93
+           },
+           {
+            "x": 88.6,
+            "y": 96
+           },
+           {
+            "x": 89.25,
+            "y": 99
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow ridge with a slope of about 5.5 y per x. It crosses the steep line near x\u224887.7 and continues on both sides of it."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 87.4,
+        "x_hi": 87.95,
+        "note": "The two lines cross near (87.7, 91), so points here cannot be assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 86.1,
+        "x_hi": 89.3,
+        "note": "Both lines stop sharply at about x=86.15 and x=89.25, which looks like a cutoff in the data rather than the ridges fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:47+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The two lines could instead be four segments that meet at the crossing, with each one changing slope there. Fitting each side of x\u224887.7 separately would show whether the slopes match; they look continuous by eye."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Only one line if the shallow ridge were a side branch of the steep one. That is unlikely, because the shallow ridge runs well beyond the crossing on both sides."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2092796901595109,
+        "y": 8.358793062288377
+       },
+       {
+        "x": 0.5393793640275996,
+        "y": 7.076990235394607
+       },
+       {
+        "x": 0.9456558857114049,
+        "y": 5.2035861037806335
+       },
+       {
+        "x": 1.3519324073952175,
+        "y": 3.5273824070733943
+       },
+       {
+        "x": 1.7836012116842594,
+        "y": 1.5553780580060539
+       }
+      ],
+      "width_above": 0.39440086981346806,
+      "width_below": 0.39440086981346806
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow, straight ridge with a slope of about 22 y per x, running the full x range from 86.15 to 89.25 in every view."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2092796901595109,
+        "y": 5.893787625954203
+       },
+       {
+        "x": 0.43781023360664645,
+        "y": 5.597986973594102
+       },
+       {
+        "x": 0.7425176248695059,
+        "y": 5.302186321234001
+       },
+       {
+        "x": 1.1487941465533111,
+        "y": 4.809185233967166
+       },
+       {
+        "x": 1.4535015378161635,
+        "y": 4.513384581607064
+       },
+       {
+        "x": 1.7836012116842594,
+        "y": 4.217583929246963
+       }
+      ],
+      "width_above": 0.29580065236010106,
+      "width_below": 0.29580065236010106
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, narrow ridge with a slope of about 5.5 y per x. It crosses the steep line near x\u224887.7 and continues on both sides of it."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8440867552904591,
+    "x_hi": 1.1234018639480747,
+    "note": "The two lines cross near (87.7, 91), so points here cannot be assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1838874075542672,
+    "x_hi": 1.8089934942894959,
+    "note": "Both lines stop sharply at about x=86.15 and x=89.25, which looks like a cutoff in the data rather than the ridges fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1b5fe3ce4911492052265a364ca7fd6e0fd3a739873c8c7c2e75d7a695206a4b",
+  "d4ae69ffe0a4221e13ae0f47080d0c1ab26559709d84cf0f5cbb51d159413413",
+  "c0cc5562640cf9a3a3a74c0d4500498b64d285bb415755bb1c11fa10a02eee7d",
+  "77fbd8917314852d2602f832a99b1f39be14edf870feef706532d9c70801b0c4"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1152,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizMPaTv1sfBGyfFZrsq"
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 1.8588087741892991,
+  "tx": 15.56070208031537,
+  "sy": -1.9004219261467317,
+  "ty": -13.131804703158682
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  14.862231658468716,
+  19.782557412031384,
+  -30.1968607244119,
+  -17.059131816773746
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part of the cloud, around y\u2248-19.5 to -20.5 for x between 16.5 and 18.5, could be read as a broad, nearly horizontal band. It would count as a line only if a fit found a narrow crest whose vertical width is much smaller than its x extent. The zoomed view shows no such crest."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 16.3,
+        "x_hi": 18.7,
+        "note": "This is a single broad cloud. It is densest at y\u2248-19.5 to -20.5 and x\u224817-18. Its spread in x is about 2.5 units and its spread in y is about 2-3 units in the core. Below the core, density falls off smoothly toward y\u2248-29 with no crest. Neither the zoomed view nor any of the binnings shows a narrow ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:17+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part of the cloud, around y\u2248-19.5 to -20.5 for x between 16.5 and 18.5, could be read as a broad, nearly horizontal band. It would count as a line only if a fit found a narrow crest whose vertical width is much smaller than its x extent. The zoomed view shows no such crest."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.3977267215166168,
+    "x_hi": 1.688876211085136,
+    "note": "This is a single broad cloud. It is densest at y\u2248-19.5 to -20.5 and x\u224817-18. Its spread in x is about 2.5 units and its spread in y is about 2-3 units in the core. Below the core, density falls off smoothly toward y\u2248-29 with no crest. Neither the zoomed view nor any of the binnings shows a narrow ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e12f2e3ff2691b95e6d816339f96f4a84d39c71c0596c5d5ee42f8ae909fcb64",
+  "fa0b737bf844d80e6c75cc9e1b94778980c0c93fc3f41d25bb55ccaea1fe089b",
+  "eca54d9c76bc083cb33f3e170978a091983288997e1faabf0551e14abf3b3eb8",
+  "a87019a2d6aedd7ddcbb90440b48133a2e16421d98a2311cb142312a119a6173",
+  "3efc3ca0ee1dce92c5e58a4d06814aa5ae05dbfb1fe77d827f516c45275ae39a"
+ ],
+ "usage": {
+  "input_tokens": 12521,
+  "output_tokens": 703,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz5uHT74KNTrXzxSnR7",
+  "req_011Chiz6FwAcova61YdCW9yr"
+ ]
+}

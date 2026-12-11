@@ -1,0 +1,434 @@
+{
+ "dataset": "sim:four_lines_r1",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "595740082ea28682f700d0871ce2e177300518022b1202ec6e89b1de5be51675",
+ "blind_map": {
+  "sx": 2.3732425519063858,
+  "tx": 13.198696910014991,
+  "sy": -2.7546939854033923,
+  "ty": -36.36463038661791
+ },
+ "box_data": [
+  1.2549985408946576,
+  3.3594974943620906,
+  -20.81342709909626,
+  -4.873963147975431
+ ],
+ "box_plot": [
+  16.17711284984662,
+  21.17159931665799,
+  -22.93835341781221,
+  20.969992058894526
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest ridge (D) is sparse and has gaps. If those points are a diffuse band rather than a ridge, there are 3 lines. A fit that does or does not find a significant crest along D would settle this."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At x<17 the lower-left area shows two bands, near y\u2248-17.5 and y\u2248-19.5. If the upper band is not the end of line C, it would be a separate short ridge. A fit testing whether C continues linearly below x=16.9 would settle this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 16.3,
+            "y": -2.5
+           },
+           {
+            "x": 17.0,
+            "y": 1.0
+           },
+           {
+            "x": 18.0,
+            "y": 4.8
+           },
+           {
+            "x": 19.0,
+            "y": 9.1
+           },
+           {
+            "x": 20.0,
+            "y": 13.0
+           },
+           {
+            "x": 21.0,
+            "y": 17.3
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 4.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a continuous, well-populated narrow ridge running across the whole x range."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 16.35,
+            "y": -10.5
+           },
+           {
+            "x": 17.0,
+            "y": -8.0
+           },
+           {
+            "x": 18.0,
+            "y": -5.0
+           },
+           {
+            "x": 19.0,
+            "y": -1.5
+           },
+           {
+            "x": 20.0,
+            "y": 2.0
+           },
+           {
+            "x": 21.0,
+            "y": 5.5
+           }
+          ],
+          "width_above": 4.5,
+          "width_below": 4.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge and is continuous from end to end, with a roughly constant slope."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 16.35,
+            "y": -17.6
+           },
+           {
+            "x": 17.0,
+            "y": -15.7
+           },
+           {
+            "x": 18.0,
+            "y": -12.8
+           },
+           {
+            "x": 19.0,
+            "y": -9.5
+           },
+           {
+            "x": 20.0,
+            "y": -6.4
+           },
+           {
+            "x": 21.0,
+            "y": -3.5
+           }
+          ],
+          "width_above": 4.0,
+          "width_below": 2.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge from x\u224816.9 to 21; below x\u224816.9 it seems to continue into the upper of the two lower-left bands."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 16.35,
+            "y": -19.5
+           },
+           {
+            "x": 17.0,
+            "y": -18.8
+           },
+           {
+            "x": 18.0,
+            "y": -17.3
+           },
+           {
+            "x": 19.0,
+            "y": -15.9
+           },
+           {
+            "x": 20.0,
+            "y": -14.5
+           },
+           {
+            "x": 21.0,
+            "y": -13.0
+           }
+          ],
+          "width_above": 2.0,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparser, shallower ridge with gaps near x\u224817.3-17.8 and 19.2-19.5, but points line up consistently along it."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 16.3,
+        "x_hi": 17.0,
+        "note": "Lines C and D are only about 2 units apart here and may blend into each other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 17.2,
+        "x_hi": 17.9,
+        "note": "Line D is very sparse in this range."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:24:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest ridge (D) is sparse and has gaps. If those points are a diffuse band rather than a ridge, there are 3 lines. A fit that does or does not find a significant crest along D would settle this."
+   },
+   {
+    "n_lines": 5,
+    "reason": "At x<17 the lower-left area shows two bands, near y\u2248-17.5 and y\u2248-19.5. If the upper band is not the end of line C, it would be a separate short ridge. A fit testing whether C continues linearly below x=16.9 would settle this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3067788151252322,
+        "y": -12.293427352025397
+       },
+       {
+        "x": 1.6017339175599585,
+        "y": -13.563985903554476
+       },
+       {
+        "x": 2.023098349609568,
+        "y": -14.943449473786046
+       },
+       {
+        "x": 2.4444627816591775,
+        "y": -16.50442140852177
+       },
+       {
+        "x": 2.865827213708787,
+        "y": -17.920186651654173
+       },
+       {
+        "x": 3.2871916457583965,
+        "y": -19.481158586389903
+       }
+      ],
+      "width_above": 1.6335752805373873,
+      "width_below": 0.43562007480996995
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a continuous, well-populated narrow ridge running across the whole x range."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.327847036727713,
+        "y": -9.38929351995893
+       },
+       {
+        "x": 1.6017339175599585,
+        "y": -10.296835342479701
+       },
+       {
+        "x": 2.023098349609568,
+        "y": -11.385885529504625
+       },
+       {
+        "x": 2.4444627816591775,
+        "y": -12.656444081033705
+       },
+       {
+        "x": 2.865827213708787,
+        "y": -13.927002632562784
+       },
+       {
+        "x": 3.2871916457583965,
+        "y": -15.197561184091862
+       }
+      ],
+      "width_above": 1.4520669160332331,
+      "width_below": 1.6335752805373873
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge and is continuous from end to end, with a roughly constant slope."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.327847036727713,
+        "y": -6.811874743999941
+       },
+       {
+        "x": 1.6017339175599585,
+        "y": -7.501606529115727
+       },
+       {
+        "x": 2.023098349609568,
+        "y": -8.554355043239822
+       },
+       {
+        "x": 2.4444627816591775,
+        "y": -9.75231024896724
+       },
+       {
+        "x": 2.865827213708787,
+        "y": -10.877662108892995
+       },
+       {
+        "x": 3.2871916457583965,
+        "y": -11.930410623017089
+       }
+      ],
+      "width_above": 0.7260334580166166,
+      "width_below": 1.4520669160332331
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear ridge from x\u224816.9 to 21; below x\u224816.9 it seems to continue into the upper of the two lower-left bands."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.327847036727713,
+        "y": -6.122142958884155
+       },
+       {
+        "x": 1.6017339175599585,
+        "y": -6.376254669189971
+       },
+       {
+        "x": 2.023098349609568,
+        "y": -6.920779762702433
+       },
+       {
+        "x": 2.4444627816591775,
+        "y": -7.429003183314066
+       },
+       {
+        "x": 2.865827213708787,
+        "y": -7.937226603925697
+       },
+       {
+        "x": 3.2871916457583965,
+        "y": -8.48175169743816
+       }
+      ],
+      "width_above": 0.5445250935124625,
+      "width_below": 0.7260334580166166
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparser, shallower ridge with gaps near x\u224817.3-17.8 and 19.2-19.5, but points line up consistently along it."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3067788151252322,
+    "x_hi": 1.6017339175599585,
+    "note": "Lines C and D are only about 2 units apart here and may blend into each other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.6860068039698801,
+    "x_hi": 1.9809619064046065,
+    "note": "Line D is very sparse in this range."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6e4116f90f30057c08d6b87ff6e79353b4d7a9421e550b9d8b0baad0d9b6d6a9",
+  "b5d12f9b00a556382af449ab2e3995cb35783dd4cad9b4a313743f3d3a939ac6",
+  "3aa0a95d3b9681ca7efb211852a53935357c50f6a213a45daade41c25ba1b438",
+  "47ca6ca79f5cdbc49dd1bfbb9298c25821de2053439ab6c47bb4657fd0f8d493"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 2361,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiy6ofmaFUNmHBg7erQc"
+ ]
+}

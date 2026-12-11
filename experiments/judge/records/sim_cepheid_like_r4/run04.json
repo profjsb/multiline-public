@@ -1,0 +1,352 @@
+{
+ "dataset": "sim:cepheid_like_r4",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "aecc128315bc76f4637decaf921446fe5e9cce717f424cd3f10522949cbd671a",
+ "blind_map": {
+  "sx": 38.65363192038644,
+  "tx": 104.27088656368088,
+  "sy": -0.8395158680344786,
+  "ty": -56.8677189391869
+ },
+ "box_data": [
+  -0.43952250023498884,
+  1.6585643794514064,
+  9.36919341941903,
+  18.24499093897367
+ ],
+ "box_plot": [
+  87.28174561886965,
+  168.3804236032597,
+  -72.18467834460058,
+  -64.7333054854734
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are broader and the gap between them is less clean. If panel 1 were looked at alone it could pass for one wide band, but panel 0 shows two narrow ridges clearly separated and the zoom shows a gap in panel 1 too."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper, short)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 93,
+            "y": -70.75
+           },
+           {
+            "x": 100,
+            "y": -70.2
+           },
+           {
+            "x": 116,
+            "y": -68.95
+           },
+           {
+            "x": 130.5,
+            "y": -67.8
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.25
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 93,
+            "y": -71.15
+           },
+           {
+            "x": 100,
+            "y": -70.6
+           },
+           {
+            "x": 116,
+            "y": -69.35
+           },
+           {
+            "x": 131,
+            "y": -68.1
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This narrow ridge starts at the lower-left end of the data and stops abruptly near x\u2248131 in both panels. It runs parallel to line B and about 0.5 above it."
+       },
+       {
+        "label": "B (lower, long)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 104.5,
+            "y": -70.3
+           },
+           {
+            "x": 120,
+            "y": -69.1
+           },
+           {
+            "x": 132,
+            "y": -68.15
+           },
+           {
+            "x": 145,
+            "y": -67.05
+           },
+           {
+            "x": 155,
+            "y": -66.35
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.15
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 105,
+            "y": -70.7
+           },
+           {
+            "x": 116,
+            "y": -69.85
+           },
+           {
+            "x": 132,
+            "y": -68.55
+           },
+           {
+            "x": 145,
+            "y": -67.5
+           },
+           {
+            "x": 155,
+            "y": -66.75
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge starts abruptly near x\u2248104.5 and runs out to x\u2248155 in both panels. Panel 1 is shifted down by about 0.4 and its ridges are somewhat broader."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 105,
+        "x_hi": 131,
+        "note": "In panel 1 the two lines are broader and the gap between them is narrower. Use care when assigning points that fall between them."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 93,
+        "x_hi": 105,
+        "note": "Only line A is present for x<104.5, and only line B for x>131. Both ends are sharp starts or stops, not gradual fades. The same holds in panel 1."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:48:50+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are broader and the gap between them is less clean. If panel 1 were looked at alone it could pass for one wide band, but panel 0 shows two narrow ridges clearly separated and the zoom shows a gap in panel 1 too."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper, short)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2915867411087045,
+        "y": 16.536055587984382
+       },
+       {
+        "x": -0.11049121004922575,
+        "y": 15.88091609516254
+       },
+       {
+        "x": 0.30344143237243987,
+        "y": 14.391962702385618
+       },
+       {
+        "x": 0.6785678895670744,
+        "y": 13.022125581030842
+       }
+      ],
+      "width_above": 0.2977906785553845,
+      "width_below": 0.17867440713323068
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2915867411087045,
+        "y": 17.012520673673002
+       },
+       {
+        "x": -0.11049121004922575,
+        "y": 16.357381180851146
+       },
+       {
+        "x": 0.30344143237243987,
+        "y": 14.868427788074221
+       },
+       {
+        "x": 0.6915032846427515,
+        "y": 13.379474395297299
+       }
+      ],
+      "width_above": 0.2977906785553845,
+      "width_below": 0.2382325428443076
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This narrow ridge starts at the lower-left end of the data and stops abruptly near x\u2248131 in both panels. It runs parallel to line B and about 0.5 above it."
+   },
+   {
+    "label": "B (lower, long)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.005927345631867707,
+        "y": 16.000032366584687
+       },
+       {
+        "x": 0.40692459297785627,
+        "y": 14.570637109518838
+       },
+       {
+        "x": 0.7173740747941055,
+        "y": 13.43903253100839
+       },
+       {
+        "x": 1.0536943467617088,
+        "y": 12.128753545364688
+       },
+       {
+        "x": 1.3124022482752498,
+        "y": 11.294939645409608
+       }
+      ],
+      "width_above": 0.17867440713323068,
+      "width_below": 0.2977906785553845
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.018862740707544758,
+        "y": 16.476497452273307
+       },
+       {
+        "x": 0.30344143237243987,
+        "y": 15.46400914518499
+       },
+       {
+        "x": 0.7173740747941055,
+        "y": 13.915497616696994
+       },
+       {
+        "x": 1.0536943467617088,
+        "y": 12.664776766764383
+       },
+       {
+        "x": 1.3124022482752498,
+        "y": 11.77140473109823
+       }
+      ],
+      "width_above": 0.2382325428443076,
+      "width_below": 0.2977906785553845
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge starts abruptly near x\u2248104.5 and runs out to x\u2248155 in both panels. Panel 1 is shifted down by about 0.4 and its ridges are somewhat broader."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.018862740707544758,
+    "x_hi": 0.6915032846427515,
+    "note": "In panel 1 the two lines are broader and the gap between them is narrower. Use care when assigning points that fall between them."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.2915867411087045,
+    "x_hi": 0.018862740707544758,
+    "note": "Only line A is present for x<104.5, and only line B for x>131. Both ends are sharp starts or stops, not gradual fades. The same holds in panel 1."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d76b75b6033a00a7c5dcd12c7903f47130e35c5c124d06b8e7edc05273d90a30",
+  "b240593bfe363da4cba72f9e4f5008979781e30cedb020bd1594e49f5806004b",
+  "523f4c1fc98f33e2e8e9ddd77a3f2d2d90b570feb3ef63ec2188a24edb7635d2",
+  "7cd39990cdd79be5446bf1b5df88dbf3dd64752a0c4cba26433d880b67cccb4f",
+  "d53df40707ed8d0cf8966cb8099f59c74e9b6f7196d6aade2944edf5dd7e7e3b"
+ ],
+ "usage": {
+  "input_tokens": 18998,
+  "output_tokens": 2152,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizxynVZDFetJ1Wz5Pr7",
+  "req_011ChizysMKBY3HCQ5QAk13E"
+ ]
+}

@@ -1,0 +1,81 @@
+[project]
+name = "multiline"
+version = "0.1.0"
+description = "Bayesian MCMC framework for fitting mixture models of linear curves"
+authors = [
+    {name = "Paul Baines"},
+    {name = "Nick Ulle"}
+]
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.24.0",
+    "scipy>=1.10.0",
+    "pandas>=2.0.0",
+    "matplotlib>=3.7.0",
+    "scikit-learn>=1.2.0",
+    "statsmodels>=0.14.0",
+    "xarray>=2023.1.0",
+    "arviz>=0.15.0",
+    "netCDF4>=1.6.0",
+    "pyarrow>=22.0.0",
+]
+
+[project.optional-dependencies]
+judge = [
+    "anthropic>=1.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[dependency-groups]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-cov>=4.1.0",
+    "pytest-xdist>=3.3.0",
+    "ruff>=0.8.0",
+]
+
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+extend-exclude = [
+    "archived/",
+]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "N",   # pep8-naming
+    "UP",  # pyupgrade
+    "B",   # flake8-bugbear
+    "C4",  # flake8-comprehensions
+    "SIM", # flake8-simplify
+]
+ignore = [
+    "E501",  # line too long (handled by formatter)
+    "N806",  # Allow uppercase variable names (K, I, X are statistical conventions)
+    "N816",  # Allow mixedCase variable names (true_I is intentional)
+    "E741",  # Allow ambiguous variable name I (indicator matrix convention)
+    "UP038", # Keep tuple syntax for isinstance with numpy types
+]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["N802", "B017", "E402"]  # Allow uppercase function names, generic exceptions, and import order in tests
+"multiline/mcmc.py" = ["N802"]  # Allow fit_multiline_MCMC function name
+"multiline/mcmc_with_constraints.py" = ["N802"]  # Allow sample_Z_constrained and sample_Z_standard function names
+"multiline/pmc.py" = ["N802", "N803", "B008"]  # Allow PMC naming conventions and default args
+"multiline/*_pmc.py" = ["N803", "B008"]  # Allow PMC naming conventions
+"multiline/mixture_distributions.py" = ["F821", "F823"]  # Known bugs in unused code
+"multiline/multiline_distributions.py" = ["N802", "N803"]  # Allow find_K and T parameter names
+"multiline/sim_mixture.py" = ["N803"]  # Allow K parameter name
+"multiline/simulations.py" = ["F821"]  # Known bug in unused code
+"multiline/structures.py" = ["N803"]  # Allow K parameter name
+"multiline/*.py" = ["N803"]  # Allow uppercase X, K parameters (mathematical convention)
+"experiments/*.py" = ["N803", "B007", "SIM108", "C408", "E402"]  # Allow uppercase X, K, N parameters, unused loop vars, if-else blocks, dict() calls, and late imports in experiment scripts

@@ -1,0 +1,334 @@
+{
+ "dataset": "sim:four_lines_r3",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6a69b7561b79734b600a2dca4b979a3eac6689b014c248fdd8289c00e785c8bf",
+ "blind_map": {
+  "sx": 9.458216293095655,
+  "tx": 10.533950224192042,
+  "sy": -0.34538785260283467,
+  "ty": -37.69358524886267
+ },
+ "box_data": [
+  1.25180743530731,
+  3.359211139534297,
+  -21.24979456570088,
+  -4.645143320536172
+ ],
+ "box_plot": [
+  22.373815704633927,
+  42.30609575608375,
+  -36.08920917235028,
+  -30.354164335563855
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The bottom two ridges come together for x<25. If the flatter lowest ridge were only a spread-out part of the third ridge, there would be 3 lines. However, they are clearly separate for x>26 and have different slopes, so this seems unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 23.2,
+            "y": -33.45
+           },
+           {
+            "x": 32,
+            "y": -32.25
+           },
+           {
+            "x": 41.3,
+            "y": -30.95
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous narrow ridge across the whole x range in every panel."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 23,
+            "y": -34.65
+           },
+           {
+            "x": 32,
+            "y": -33.45
+           },
+           {
+            "x": 41.3,
+            "y": -32.4
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, continuous ridge running parallel to A and about 1.2 lower."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24,
+            "y": -35.35
+           },
+           {
+            "x": 30,
+            "y": -34.72
+           },
+           {
+            "x": 36,
+            "y": -34.1
+           },
+           {
+            "x": 41.3,
+            "y": -33.5
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.12
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge with a slightly shallower slope than B. At x<25 it runs into ridge D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24,
+            "y": -35.58
+           },
+           {
+            "x": 30,
+            "y": -35.35
+           },
+           {
+            "x": 36,
+            "y": -35.0
+           },
+           {
+            "x": 41,
+            "y": -34.8
+           }
+          ],
+          "width_above": 0.12,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparser, flatter ridge, with a slope of about 0.05 compared with about 0.1\u20130.14 for the others. It is clearly separate from C for x>26 but sits close to it at the left end."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 22.8,
+        "x_hi": 25.5,
+        "note": "Ridges C and D overlap here, so their points cannot be cleanly assigned to one or the other."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:16+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The bottom two ridges come together for x<25. If the flatter lowest ridge were only a spread-out part of the third ridge, there would be 3 lines. However, they are clearly separate for x>26 and have different slopes, so this seems unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3391583976625667,
+        "y": -12.28643456011295
+       },
+       {
+        "x": 2.2695663865794473,
+        "y": -15.760789523545599
+       },
+       {
+        "x": 3.252838465775696,
+        "y": -19.524674067264296
+       }
+      ],
+      "width_above": 0.4342943704290801,
+      "width_below": 0.4342943704290801
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous narrow ridge across the whole x range in every panel."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3180127615508195,
+        "y": -8.81207959668032
+       },
+       {
+        "x": 2.2695663865794473,
+        "y": -12.28643456011295
+       },
+       {
+        "x": 3.252838465775696,
+        "y": -15.326495153116522
+       }
+      ],
+      "width_above": 0.4342943704290801,
+      "width_below": 0.4342943704290801
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, continuous ridge running parallel to A and about 1.2 lower."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.423740942109556,
+        "y": -6.785372534677939
+       },
+       {
+        "x": 2.0581100254619744,
+        "y": -8.609408890480083
+       },
+       {
+        "x": 2.692479108814393,
+        "y": -10.404492288253607
+       },
+       {
+        "x": 3.252838465775696,
+        "y": -12.14166976996993
+       }
+      ],
+      "width_above": 0.3474354963432641,
+      "width_below": 0.4342943704290801
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear ridge with a slightly shallower slope than B. At x<25 it runs into ridge D."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.423740942109556,
+        "y": -6.119454500020025
+       },
+       {
+        "x": 2.0581100254619744,
+        "y": -6.785372534677939
+       },
+       {
+        "x": 2.692479108814393,
+        "y": -7.79872606567913
+       },
+       {
+        "x": 3.221120011608075,
+        "y": -8.377785226251245
+       }
+      ],
+      "width_above": 0.4342943704290801,
+      "width_below": 0.3474354963432641
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparser, flatter ridge, with a slope of about 0.05 compared with about 0.1\u20130.14 for the others. It is clearly separate from C for x>26 but sits close to it at the left end."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2968671254390722,
+    "x_hi": 1.5823332129476604,
+    "note": "Ridges C and D overlap here, so their points cannot be cleanly assigned to one or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "cecc6524b9a9f8935e51f83a1c91103d4cf0d1358baf8285ed95af6a2274aeaf",
+  "dc61f3a56a6cdb986aee47bfd41878dba7ad9554911f5c3b20d0d5cc3051ccf8",
+  "c78e36b42934b468fd4f4cd145f4da87bf9a3d447d8004e62d6b8700ee91d796",
+  "f74ecd6ab092d97c53b6d5ad244679ed3e5194e71d3b84c756aa42da4ed50df7",
+  "f43ee56a35e25d8809ed95c8a55098b43101a85d91905585336094607f6ec43c"
+ ],
+ "usage": {
+  "input_tokens": 12839,
+  "output_tokens": 2025,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyFBacZdBGUiwnXc8Yq",
+  "req_011ChiyFkntA1HNxrnkuG42z"
+ ]
+}

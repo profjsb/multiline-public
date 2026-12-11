@@ -1,0 +1,122 @@
+{
+ "dataset": "sim:bulk_only_r0",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "845b9f9980b81b08daa6954b330360e277dccfb2b2675cda480bed52916d2824",
+ "blind_map": {
+  "sx": 0.9708133690235285,
+  "tx": -86.59432795326433,
+  "sy": -0.564670895465044,
+  "ty": -11.547249356643118
+ },
+ "box_data": [
+  -0.03815845198447481,
+  2.32661693008285,
+  2.1400786282929207,
+  8.3937698105371
+ ],
+ "box_plot": [
+  -86.6313726885921,
+  -84.33561713294341,
+  -16.286966871886555,
+  -12.755689472046884
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part and the widest part of the cloud both sit at y\u2248-13.45 to -13.6, across x\u2248-86.2 to -84.9, and this could be a weak horizontal ridge. If a fit finds a narrow excess there over a smooth cloud model, with a real crest and density falling off on both sides, it is a line; if the density simply falls off downward from a sharp top edge, it is not."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -86.3,
+        "x_hi": -84.9,
+        "note": "This is one broad cloud, about 1.3 wide in x and 3 tall in y. Its density peaks near y\u2248-13.5 (x\u2248-85.5), falls off smoothly down to about y=-16.1, and is cut fairly sharply at the top near y\u2248-13.15. The zoomed view shows no narrow crest, so this looks like a cloud with an edge rather than a line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -86.3,
+        "x_hi": -84.9,
+        "note": "There may be a faint horizontal excess at y\u2248-13.5, where the cloud is widest. If it is real, it is low-confidence: about 0.15 wide in y, with roughly 0.3 above and 0.15 below."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:24+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part and the widest part of the cloud both sit at y\u2248-13.45 to -13.6, across x\u2248-86.2 to -84.9, and this could be a weak horizontal ridge. If a fit finds a narrow excess there over a smooth cloud model, with a real crest and density falling off on both sides, it is a line; if the density simply falls off downward from a sharp top edge, it is not."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.30317665851714853,
+    "x_hi": 1.7452663996258344,
+    "note": "This is one broad cloud, about 1.3 wide in x and 3 tall in y. Its density peaks near y\u2248-13.5 (x\u2248-85.5), falls off smoothly down to about y=-16.1, and is cut fairly sharply at the top near y\u2248-13.15. The zoomed view shows no narrow crest, so this looks like a cloud with an edge rather than a line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.30317665851714853,
+    "x_hi": 1.7452663996258344,
+    "note": "There may be a faint horizontal excess at y\u2248-13.5, where the cloud is widest. If it is real, it is low-confidence: about 0.15 wide in y, with roughly 0.3 above and 0.15 below."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "39b767c4efd48ef88a7eb45b35eb7b33438790c33767e50adb26694fb1950780",
+  "757b2161bbcc89f4d687d1fca08ea46d014f15b92a8ef037584c53651b9bd531",
+  "4418c231fcb556362e8abddd4d278f5e00a74dd52efb5579a27da7c99bd6cbf0",
+  "15db0ff0f205535cdd01733a0ab02113750a44db0085bc15718e55cdec2096df",
+  "e48956ef52a1ee0244d6393d8540f5a7f3985fd724f6640d1324cd7564a7bdfc"
+ ],
+ "usage": {
+  "input_tokens": 12550,
+  "output_tokens": 956,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz1zNvZ4cfvMUfRrQdG",
+  "req_011Chiz2KxuJgz6TC4cVeagG"
+ ]
+}

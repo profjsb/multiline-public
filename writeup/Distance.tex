@@ -1,0 +1,1857 @@
+% !TEX program = xelatex
+% Build with tectonic (XeTeX-based): cd writeup && tectonic Distance.tex
+\documentclass[onecolumn]{aastex701}
+\bibliographystyle{aasjournalv7}
+
+% Additional packages
+\usepackage{amsmath,amssymb,amsfonts,mathtools}
+\usepackage{booktabs}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,shapes,fit}
+
+% ---- Macros ----
+\DeclareMathOperator{\Dir}{Dir}
+\newcommand{\InvGamma}{\mathrm{InvGamma}}
+\newcommand{\Normal}{\mathcal{N}}
+\newcommand{\ind}{\mathbb{I}}
+\newcommand{\ve}{\varepsilon}
+\newcommand{\vtheta}{\boldsymbol{\theta}}
+\newcommand{\vbeta}{\boldsymbol{\beta}}
+\newcommand{\vSigma}{\boldsymbol{\Sigma}}
+\newcommand{\vp}{\boldsymbol{p}}
+\newcommand{\vx}{\boldsymbol{x}}
+\newcommand{\vy}{\boldsymbol{y}}
+\newcommand{\vz}{\boldsymbol{z}}
+\newcommand{\vlambda}{\boldsymbol{\lambda}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\phig}{\varphi} % Gaussian pdf
+\newcommand{\argmax}{\operatorname*{arg\,max}}
+
+% Every result number in this paper is generated from cached results by
+% figures_and_tables/generate_paper_numbers.py (settings: runs.toml).
+\input{generated/numbers}
+
+\shorttitle{Robust Multi-line Fitting}
+\shortauthors{Bloom, Baines, \& Ulle}
+
+\begin{document}
+
+\title{Robust Multi-line Fitting with Application to the Cosmic Distance Ladder}
+
+\author[0000-0002-7777-216X]{J. S. Bloom}
+\email{joshbloom@berkeley.edu}
+\affiliation{Department of Astronomy, University of California, Berkeley, CA 94720, USA}
+\affiliation{Valency Systems Inc.}
+
+
+\author{P. D. Baines}
+\email{}  % no address listed; AASTeX v7 requires an \email per author
+\affiliation{Apex Ultra}
+
+\author{Nick Ulle}
+\email{naulle@ucdavis.edu}
+\affiliation{DataLab, University of California, Davis, CA 95616, USA}
+
+\begin{abstract}
+The period--luminosity (PL) relation of pulsating variable stars (the Leavitt
+law) is a cornerstone of the extragalactic distance ladder. Untargeted
+time-domain surveys routinely reveal ensembles populating multiple distinct PL
+sequences simultaneously---a structure we term the ``Leavitt comb''---where
+intrinsic scatter, measurement noise, and outliers make individual sequence
+assignments inherently ambiguous. We present a hierarchical Bayesian mixture
+model for jointly fitting multiple linear relations with Student-$t$ robustness,
+analytically marginalized heteroscedastic errors in both coordinates, optional
+background and gating components, and a component-wise truncated likelihood for
+region-selected samples. Inference combines fast expectation--maximization (EM)
+initialization (including annealed and lane-regularized variants) with an exact
+parallel-tempering Markov chain Monte Carlo (MCMC) sampler. Extending the model
+to multiple samples with shared slopes and hierarchically modeled per-sequence
+offsets yields a Bayesian estimator of the relative distance modulus $d$. We
+validate parameter recovery and posterior coverage on simulated datasets and
+evaluate a blinded visual-model procedure for choosing $K$ and starting lines.
+Applied to OGLE-III and 2MASS long-period variables in the Large and Small
+Magellanic Clouds (LMC and SMC), the model reveals sequence-to-sequence offset
+scatter $\tau = \lmcTauMed^{+\lmcTauPlus}_{-\lmcTauMinus}\,\mathrm{mag}$, far
+exceeding the formal uncertainty of a single shared offset. The mean offset is
+$d = \dLMCSMC \pm \dLMCSMCerr\,\mathrm{(stat{+}seq)} \pm \dLMCSMCsys\,\mathrm{(sys)}\,\mathrm{mag}$,
+\dLitVerdict{} the detached eclipsing-binary benchmark
+($\litDelta \pm \litDeltaErr\,\mathrm{mag}$; $\dTension\sigma$). An independent
+region- and label-free fit to Magellanic Cloud classical Cepheids gives
+$d = \cepD \pm \cepDErr\,\mathrm{(stat)} \pm \cepDSys\,\mathrm{(sys)}\,\mathrm{mag}$.
+\end{abstract}
+
+\keywords{\uat{Astrostatistics}{1882} --- \uat{Astrostatistics techniques}{1886} --- \uat{Bayesian statistics}{1900} --- \uat{Hierarchical models}{1925} --- \uat{Markov chain Monte Carlo}{1889} --- \uat{Distance indicators}{394} --- \uat{Long period variable stars}{935} --- \uat{Magellanic Clouds}{990}}
+
+\section{Introduction}
+\label{sec:intro}
+
+A central task in constructing the cosmic distance ladder is comparing standard
+or standardizable candles across near-field anchor systems and far-field target
+galaxies to infer relative distances. Absolute zero points anchored by geometric
+methods such as trigonometric parallax, detached eclipsing binaries, and water
+megamasers are then propagated outward to the Hubble flow
+\citep{Freedman2001,Freedman2010}. Persistent discrepancies between local
+distance-ladder determinations of the Hubble constant and early-universe
+inferences from the cosmic microwave background---the ``Hubble tension''
+\citep{2019NatAs...3..891V,2019ApJ...882...34F,PlanckCollaboration2020,Riess2022,2022ApJ...938..110B,2025arXiv251023823H,2025arXiv251107517P}---place
+stringent demands on the statistical rigor of every rung. Framing distance-ladder
+inference within a hierarchical Bayesian model allows measurement errors,
+intrinsic scatter, classification ambiguity, and parameter covariances to be
+propagated consistently from observations to relative distances.
+
+The period--luminosity (PL) relation of pulsating variable stars \citep[the
+Leavitt law;][]{Leavitt1912} provides one of the primary pathways across the
+distance ladder \citep{1991PASP..103..933M}. Stars pulsating via the $\kappa$
+mechanism in the classical instability strip \citep{1994ApJS...93..233B},
+including Cepheids, RR\,Lyrae, and $\delta$\,Scuti stars, as well as
+long-period variables (LPVs) such as Mira and semiregular variables, follow
+tight power-law relations between pulsation period and luminosity
+\citep{1982ApJ...253..575M,1989MNRAS.241..375F,Soszynski2008,2025A&A...699A.115G}.
+In a conventional analysis, the slope, intercept, and intrinsic scatter of a
+single PL sequence are calibrated in a near-field system of known distance and
+subsequently compared to observations in a far-field galaxy.
+
+Four principal challenges limit the precision and accuracy of PL-based distance
+measurements. First, finite temporal sampling and photometric crowding in dense
+stellar fields degrade period and mean-magnitude estimates; these effects can be
+alleviated through higher-cadence monitoring, deeper photometry, and
+space-based resolution. Second, unknown or imperfectly corrected line-of-sight
+dust extinction introduces systematic brightness biases, which can be mitigated
+via multi-band photometry that constrains reddening simultaneously
+\citep{2014arXiv1404.4870K,2025A&A...699A.115G}, reddening-free Wesenheit
+indices \citep{1982ApJ...253..575M}, or longer-wavelength observations in the
+near- and mid-infrared \citep{1986MNRAS.220..279L,2011ApJ...738..185K,2012ApJ...758...24F,Monson2012,2014MNRAS.441..715G,2018ApJ...857...67H}.
+Third, differences in stellar population properties such as metallicity and age
+can shift PL zero points and slopes \citep{Bono2005,Romaniello2008,Bono2010}, a
+systematics floor that can be reduced when spectroscopic abundances or
+population diagnostics are incorporated into the model.
+
+Fourth, and the primary focus of this paper, the observed PL plane of a galaxy
+rarely contains a single isolated line. Instead, untargeted wide-field surveys
+populate a parallel or intersecting family of PL sequences---which we refer to
+as the ``Leavitt comb''---reflecting distinct pulsation modes (fundamental
+versus first and higher overtones), evolutionary stages and surface chemistries
+(e.g., oxygen-rich versus carbon-rich asymptotic giant branch stars and red
+giant branch pulsators), long secondary periods, or mixtures of distinct
+variable classes \citep[e.g.,][]{2005AJ....129..768F,2009AcA....59..239S}.
+Traditional analyses isolate a single sequence beforehand using hard cuts in
+period, amplitude, color, or light-curve morphology. Such pre-classification
+discards membership uncertainty, can bias slopes and intercepts near sequence
+boundaries or crossings, and becomes increasingly fragile at low signal-to-noise
+ratio in distant galaxies. When noise and intrinsic scatter blur neighboring
+sequences, assigning any individual star to a given relation is inherently
+probabilistic.
+
+The ingredients of such a model have well-established precedents. In astronomy,
+\citet{Kelly2007} developed a Bayesian treatment of a single linear relation
+with heteroscedastic measurement errors in both variables and intrinsic scatter
+(using a Gaussian mixture for the covariate distribution rather than multiple
+relations), and \citet{Hogg2010} modeled a line with a two-component mixture
+likelihood that marginalizes over outlier membership. In statistics, mixture
+models have been made robust with Student-$t$ components
+\citep{PeelMcLachlan2000}, including mixtures of regressions \citep{Yao2014},
+and mixtures of regressions have been extended to covariates observed with
+error \citep{Yao2015}. For LPVs in particular, \citet{2004MNRAS.347L..83K} and
+\citet{Tabur2010} measured the SMC$-$LMC offset from the PL sequences of red
+giants---the latter assigning stars to sequences probabilistically from their
+periods---and \citet{Trabucchi2021} argued that semiregular variables can serve
+as distance indicators alongside Miras. The framework developed here combines
+these elements in a single likelihood: multiple linear components with unknown
+membership, errors in both coordinates, heavy tails, selection cuts, and a
+relative distance modulus inferred jointly with the sequences.
+
+In this paper, we develop a unified multi-line mixture framework to fit the
+Leavitt comb directly without hard pre-classification, and extend it to jointly
+fit near-field and far-field stellar populations for relative distance-modulus
+inference. Our framework accommodates heavy-tailed outlier contamination via
+Student-$t$ residuals, heteroscedastic measurement errors in both coordinates
+via analytical marginalization, optional background and spatial-gating
+components, and a component-wise truncated likelihood that corrects for
+selection cuts in the period--magnitude plane. For inference, we pair fast
+expectation--maximization (EM) point estimation with an exact
+parallel-tempering Markov chain Monte Carlo (MCMC) sampler to recover full
+posterior distributions. We test the methodology on simulated two-line and
+four-line benchmarks and demonstrate it on LPVs in the Large and Small
+Magellanic Clouds (LMC and SMC).
+
+The remainder of this paper is organized as follows. Section~\ref{sec:model}
+formulates the hierarchical mixture model of lines, including marginalized
+measurement errors, Student-$t$ robustness, and label-switching resolution.
+Section~\ref{sec:em} describes our EM algorithms for fast point estimation and
+sampler initialization, including robust, measurement-error, annealed, and
+lane-regularized variants, together with a blinded visual-model procedure for
+selecting $K$ and initial ridges. Section~\ref{sec:mcmc} presents the exact
+parallel-tempering MCMC sampler and illustrates it on an overlapping two-line
+mixture. Section~\ref{sec:examples} validates the full EM-to-MCMC workflow on a
+simulated four-line dataset with realistic heteroscedastic errors and outliers.
+Section~\ref{sec:distance} introduces the joint multi-sample distance-modulus
+model with region-truncated likelihoods, verifies its posterior calibration on
+simulated galaxy pairs, applies it to OGLE-III and 2MASS LPVs in the LMC
+and SMC, cross-checks the result with a region-free fit of the classical
+Cepheids of the two galaxies, and compares both with published determinations.
+Finally, Section~\ref{sec:discussion} summarizes our conclusions,
+evaluates the remaining astrophysical and methodological systematics, and
+outlines future extensions.
+
+\section{A Hierarchical Mixture Model of Lines}
+\label{sec:model}
+
+Building on the classical mixture-of-regressions framework
+\citep{TitteringtonEtAl1985,McLachlanPeel2000}, we consider $n$ paired
+observations $(x_i, y_i)$ ($i=1,\ldots,n$), stacked as vectors
+$\vx = (x_1,\ldots,x_n)^\top$ and $\vy = (y_1,\ldots,y_n)^\top$, where each
+datum is generated from one of $K$ linear components with mixing proportions
+$\vp = (p_1,\ldots,p_K)$ satisfying $p_j \ge 0$ and $\sum_{j=1}^K p_j = 1$.
+Writing the linear predictor for component $j$ as
+$f_j(x;\vbeta_j) = \beta_{0j} + \beta_{1j}x$ with parameter vector
+$\vbeta_j = (\beta_{0j},\beta_{1j})^\top$, and introducing latent component
+indicators $z_i \in \{1,\ldots,K\}$, the baseline Gaussian generative model is
+\begin{equation}
+  y_i = f_{z_i}(x_i;\vbeta_{z_i}) + \ve_i,
+  \qquad \ve_i \mid z_i = j \sim \Normal(0,\sigma_j^2),
+  \label{eq:basic-mixture}
+\end{equation}
+where $\sigma_j$ denotes the intrinsic scatter of component $j$ about the mean
+relation $\mu_{ij} \equiv \beta_{0j} + \beta_{1j}x_i$.
+
+We place independent priors across components: a Dirichlet prior
+$\vp \sim \Dir(\boldsymbol{\alpha}_0)$ on the mixing proportions, a Gaussian
+prior $\vbeta_j \sim \Normal(\vbeta_0,\vSigma_0)$ on the regression
+coefficients (which may optionally vary by component as
+$\vbeta_{0j},\vSigma_{0j}$), and a half-Cauchy prior
+$\sigma_j \sim \mathrm{C}^+(0,s_\sigma)$ on each intrinsic scatter
+(Section~\ref{sec:mcmc}; adopted for every fit reported in this paper). The
+conjugate inverse-gamma alternative $\sigma_j^2 \sim \InvGamma(a_0, b_0)$
+(equivalently, a scaled inverse-$\chi^2$ prior) is also supported in our
+software implementation. Letting $\phig(y;\mu,\sigma^2)$ denote the univariate
+Gaussian probability density function with mean $\mu$ and variance $\sigma^2$,
+the observed-data likelihood for
+$\vtheta = (\vp,\{\vbeta_j,\sigma_j^2\}_{j=1}^K)$ is
+\begin{equation}
+  \mathcal{L}(\vtheta;\vy,\vx)
+  = \prod_{i=1}^n \left\{\sum_{j=1}^K p_j\,\phig\big(y_i;\,\beta_{0j}+\beta_{1j}x_i,\,\sigma_j^2\big)\right\}.
+  \label{eq:obs-likelihood}
+\end{equation}
+By Bayes' rule, the posterior line-assignment probabilities (hereafter
+``responsibilities''; \citealt{McLachlanPeel2000}) are
+\begin{equation}
+  q_{ij} = \Pr(z_i = j \mid x_i, y_i, \vtheta)
+  = \frac{p_j\,\phig\big(y_i;\,\mu_{ij},\,\sigma_j^2\big)}
+         {\sum_{k=1}^K p_k\,\phig\big(y_i;\,\mu_{ik},\,\sigma_k^2\big)}.
+  \label{eq:resp}
+\end{equation}
+For hard point summaries of membership, we take the maximum a posteriori (MAP)
+assignment $\hat z_i = \argmax_j q_{ij}$, or flag an observation as unassigned
+when $\max_j q_{ij} < q_{\min}$ for a chosen confidence threshold
+$q_{\min}$. Figure~\ref{fig:hierarchical} illustrates the hierarchical
+directed graphical model.
+
+\begin{figure}[tbp]
+\centering
+\begin{tikzpicture}[
+    latent/.style={circle, draw, thick, minimum size=1.0cm},
+    observed/.style={circle, draw, thick, fill=gray!20, minimum size=1.0cm},
+    hyperpar/.style={rectangle, rounded corners=2pt, draw, thick, minimum size=0.82cm},
+    plate/.style={draw, thick, rounded corners, inner sep=12pt},
+    arrow/.style={-{Stealth[scale=1.15]}, thick}
+]
+
+% Hyperparameters
+\node[hyperpar] (alpha0) at (-4.0, 3.6) {$\boldsymbol{\alpha}_0$};
+\node[hyperpar] (beta0)  at (0.4, 3.6)  {$\vbeta_0$};
+\node[hyperpar] (Sigma0) at (2.2, 3.6)  {$\vSigma_0$};
+\node[hyperpar] (ssigma) at (4.2, 3.6)  {$s_\sigma$};
+
+% Global and component parameters
+\node[latent] (p)     at (-4.0, 1.9) {$\vp$};
+\node[latent] (beta)  at (1.3, 1.9)  {$\vbeta_j$};
+\node[latent] (sigma) at (4.2, 1.9)  {$\sigma_j^2$};
+
+% Observation-level nodes (n plate)
+\node[latent]   (z) at (-4.0, -0.4) {$z_i$};
+\node[observed] (x) at (-1.6, -0.4) {$x_i$};
+\node[observed] (y) at (-1.6, -2.4) {$y_i$};
+
+% Plates
+\node[plate, fit=(z) (x) (y)] (plate_n) {};
+\node[plate, fit=(beta) (sigma)] (plate_j) {};
+\node[anchor=north west, yshift=-2pt] at (plate_n.south west) {$i=1,\ldots,n$};
+\node[anchor=north east, yshift=-2pt] at (plate_j.south east) {$j=1,\ldots,K$};
+
+% Arrows from hyperparameters
+\draw[arrow] (alpha0) -- (p);
+\draw[arrow] (beta0) -- (beta);
+\draw[arrow] (Sigma0) -- (beta);
+\draw[arrow] (ssigma) -- (sigma);
+
+% Arrows to latent indicators
+\draw[arrow] (p) -- (z);
+
+% Arrows to observed response
+\draw[arrow] (z) -- (y);
+\draw[arrow] (x) -- (y);
+\draw[arrow] (beta) -- (y);
+\draw[arrow] (sigma) -- (y);
+
+\end{tikzpicture}
+\caption{Hierarchical graphical structure of the baseline multi-line mixture
+model. Squares denote fixed hyperparameters ($\boldsymbol{\alpha}_0$,
+$\vbeta_0$, $\vSigma_0$, and the half-Cauchy scale $s_\sigma$), open circles
+denote latent variables (mixing proportions $\vp$, regression coefficient
+vectors $\vbeta_j$, intrinsic variances $\sigma_j^2$, and component indicators
+$z_i \in \{1,\ldots,K\}$), and shaded circles denote observed covariates $x_i$
+and responses $y_i$. Conditional on $z_i = j$, the response is generated as
+$y_i = f_j(x_i;\vbeta_j) + \ve_i$ with $\ve_i \sim \Normal(0,\sigma_j^2)$.
+Plates indicate replication over $n$ observations and $K$ linear components.}
+\label{fig:hierarchical}
+\end{figure}
+
+Two optional extensions allow the model to handle contaminated or spatially
+bounded populations. First, to absorb non-linear contamination or field stars,
+the mixture can be augmented with a background component $j = 0$ having prior
+weight $p_0$ and broad density $g_{\mathrm{bg}}(y\mid x)$ (such as a
+heavy-tailed Student-$t$ or uniform density; \citealt{Hogg2010} model the
+outliers of a single line this way). Second, when component $j$ is physically active only on a restricted covariate
+support $S_j \subset \R$ (or a region of the $(x,y)$ plane, as in
+Section~\ref{sec:distance}), we introduce a gate function $g_j(x) \in [0,1]$
+that modulates the component weights. In our EM implementation, gating replaces
+$p_j$ in Equation~\eqref{eq:resp} with locally normalized mixing weights
+$\tilde p_j(x) = p_j g_j(x) / \sum_{k=1}^K p_k g_k(x)$ following the
+hierarchical mixtures-of-experts formulation of \citet{JordanJacobs1994}
+(preserving the background share $p_0$ when a background component is present,
+or assigning unit weight to the background where all line gates vanish); in the
+joint distance-modulus model of Section~\ref{sec:distance}, hard region gates
+are paired directly with component-wise likelihood truncation without
+renormalizing the mixture weights across allowed components.
+
+\subsection{Measurement Errors in Both Coordinates and Student-\texorpdfstring{$t$}{t} Robustness}
+\label{sec:me}
+
+Astronomical catalogs frequently report independent heteroscedastic
+observational uncertainties $(\sigma_{x,i},\sigma_{y,i})$ in both the covariate
+(e.g., logarithmic period) and the response (e.g., apparent or Wesenheit
+magnitude; \citealt{Fuller1987,York2004,CarrollEtAl2006,Kelly2007}). Introducing
+latent true values $(x_i^{\mathrm{true}}, y_i^{\mathrm{true}})$, the
+observation model conditional on $z_i = j$ is
+\begin{align}
+  x_i^{\mathrm{obs}} &\sim \Normal\big(x_i^{\mathrm{true}},\,\sigma_{x,i}^2\big), \\
+  y_i^{\mathrm{obs}} &\sim \Normal\big(y_i^{\mathrm{true}},\,\sigma_{y,i}^2\big), \\
+  y_i^{\mathrm{true}} &= \beta_{0j} + \beta_{1j}x_i^{\mathrm{true}} + \ve_{ij},
+  \qquad \ve_{ij} \sim \Normal(0,\sigma_j^2).
+\end{align}
+Adopting a locally flat prior on $x_i^{\mathrm{true}}$ (an accurate
+approximation when $\sigma_{x,i}$ is small compared to the covariate spread of
+each sequence) and integrating out both $x_i^{\mathrm{true}}$ and
+$y_i^{\mathrm{true}}$ analytically yields the marginalized Gaussian likelihood
+conditional on $z_i = j$:
+\begin{equation}
+  y_i^{\mathrm{obs}} \mid x_i^{\mathrm{obs}},\, z_i = j
+  \;\sim\; \Normal\big(\mu_{ij},\, V_{ij}\big),
+  \qquad
+  \mu_{ij} = \beta_{0j} + \beta_{1j}x_i^{\mathrm{obs}},
+  \qquad
+  V_{ij} = \sigma_j^2 + \sigma_{y,i}^2 + \beta_{1j}^2\sigma_{x,i}^2.
+  \label{eq:marginal-variance}
+\end{equation}
+Because the covariate uncertainty $\sigma_{x,i}$ propagates through the slope
+$\beta_{1j}$, the effective variance $V_{ij}$ differs across components with
+different slopes. Throughout the remainder of this paper, both our EM and MCMC
+inference algorithms operate directly on the observed pairs $(x_i,y_i)$ using
+the marginalized variance $V_{ij}$ of Equation~\eqref{eq:marginal-variance};
+hereafter we drop the $\mathrm{obs}$ superscript and never sample or estimate
+latent $x_i^{\mathrm{true}}$.
+
+To guard against outlier contamination without requiring a separate background
+model in every application, we replace the Gaussian component density by a
+Student-$t$ distribution with $\nu$ degrees of freedom, location $\mu_{ij}$, and
+squared scale $V_{ij}$, written $t_\nu(y_i;\,\mu_{ij},V_{ij})$ (whose variance
+is $\nu V_{ij}/(\nu-2)$ for $\nu > 2$). Using the Gaussian scale-mixture
+representation \citep{AndrewsMallows1974}, this corresponds to introducing one
+auxiliary precision scale $\lambda_i$ per observation,
+\begin{equation}
+  y_i \mid x_i,\, z_i = j,\, \lambda_i \;\sim\; \Normal\big(\mu_{ij},\, V_{ij}/\lambda_i\big),
+  \qquad
+  \lambda_i \sim \mathrm{Gamma}\!\left(\frac{\nu}{2},\,\frac{\nu}{2}\right),
+  \label{eq:student-t-mixture}
+\end{equation}
+under the shape--rate parameterization of the Gamma distribution (so that
+$\mathbb{E}[\lambda_i] = 1$). Notice that both the intrinsic scatter and the
+measurement-error terms inside $V_{ij}$ are scaled jointly by $1/\lambda_i$.
+This is a deliberate modeling choice---reflecting the physical expectation that
+an outlying source (for instance, a mismeasured period, blended star, or
+non-member contaminant) can deviate in any of its error terms---rather than the
+exact convolution of Student-$t$ intrinsic scatter with strictly Gaussian
+photometric noise.
+
+\subsection{Label Switching and Identifiability}
+\label{sec:label-switching}
+
+Finite mixture models are invariant under permutations of the component indices
+$\{1,\ldots,K\}$, which can cause component labels to swap during MCMC sampling
+and obscure component-wise posterior summaries \citep{Stephens2000}. To resolve
+label switching consistently, we sort the $K$ components within each posterior
+draw by their predicted response $\hat y_j(x_{\mathrm{med}}) = \beta_{0j} +
+\beta_{1j}x_{\mathrm{med}}$ evaluated at the sample median covariate
+$x_{\mathrm{med}}$ prior to computing component-wise means, standard deviations,
+and credible intervals. When benchmarking against synthetic data with known
+ground truth, we align the estimated components to the true generating lines via
+optimal linear assignment \citep[the Hungarian algorithm;][]{Kuhn1955} before
+reporting parameter errors; permutation-invariant partition metrics such as the
+Adjusted Rand Index \citep{HubertArabie1985} and Variation of Information
+\citep{Meila2007} can likewise be used to evaluate hard clusterings without
+reference to label ordering.
+
+\section{Point Estimation via Expectation--Maximization}
+\label{sec:em}
+
+The expectation--maximization (EM) algorithm \citep{DempsterLairdRubin1977}
+provides a fast, deterministic framework for maximum-likelihood and MAP
+estimation in latent-variable models and serves as the standard workhorse for
+mixtures of regressions \citep{TitteringtonEtAl1985,McLachlanPeel2000}.
+Deterministic annealing variants can further reduce sensitivity to poor local
+optima \citep{UedaNakano1998,Rose1998}. In our workflow, EM serves two roles:
+rapid exploratory point estimation and reliable warm-starting of the
+parallel-tempering MCMC sampler described in Section~\ref{sec:mcmc}.
+
+Treating the latent indicators $\vz = (z_1,\ldots,z_n)$ as missing data, the
+complete-data log-likelihood for the baseline Gaussian model of
+Equation~\eqref{eq:basic-mixture} is
+\begin{equation}
+  \log \mathcal{L}_{\mathrm{com}}(\vtheta)
+  = \sum_{i=1}^n \sum_{j=1}^K \ind\{z_i = j\}
+    \left[\log p_j - \tfrac{1}{2}\log(2\pi\sigma_j^2)
+    - \frac{(y_i - \mu_{ij})^2}{2\sigma_j^2}\right],
+  \label{eq:complete-ll}
+\end{equation}
+where $\ind\{\cdot\}$ denotes the indicator function. Let $X \in \R^{n\times 2}$
+be the regression design matrix with $i$th row $(1, x_i)$.
+
+\paragraph{Standard Gaussian EM.}
+In the E-step, we evaluate the posterior responsibilities $q_{ij} \propto
+p_j\,\phig(y_i;\,\mu_{ij},\sigma_j^2)$ normalized so that $\sum_{j=1}^K q_{ij} =
+1$ for each observation $i$. In the M-step, maximizing the expected complete-data log-likelihood yields
+closed-form updates:
+\begin{align}
+  p_j &\leftarrow \frac{1}{n}\sum_{i=1}^n q_{ij},
+  \qquad
+  \vbeta_j \leftarrow \big(X^\top W_j X\big)^{-1} X^\top W_j \vy,
+  \qquad
+  W_j = \operatorname{diag}\!\left(\frac{q_{1j}}{\sigma_j^2},\ldots,\frac{q_{nj}}{\sigma_j^2}\right),
+  \label{eq:em-beta} \\
+  \sigma_j^2 &\leftarrow \frac{\sum_{i=1}^n q_{ij}(y_i - \mu_{ij})^2}{\sum_{i=1}^n q_{ij}},
+  \label{eq:em-p-sigma}
+\end{align}
+with $\mu_{ij} = \beta_{0j} + \beta_{1j}x_i$ in
+Equation~\eqref{eq:em-p-sigma} evaluated at the updated $\vbeta_j$. When
+informative Gaussian priors are included for MAP estimation, the prior
+precision enters Equation~\eqref{eq:em-beta} as a standard ridge penalty.
+
+\paragraph{Robust Student-$t$ and measurement-error EM.}
+To downweight outliers within EM, we adopt the Student-$t$ scale-mixture
+formulation of \citet{AndrewsMallows1974} and \citet{PeelMcLachlan2000}
+(Equation~\ref{eq:student-t-mixture}; \citealt{Yao2014} apply it to mixtures of
+regressions). In the presence of heteroscedastic
+measurement errors, we employ an EM-style approximation based on the
+marginalized effective variance $V_{ij}$ of Equation~\eqref{eq:marginal-variance}.
+In the E-step, responsibilities $q_{ij}$ are computed using the Student-$t$
+marginal density $t_\nu(y_i;\,\mu_{ij},V_{ij})$ for finite $\nu$ (the
+configuration used in all measurement-error EM fits in this paper), reducing to
+the Gaussian density $\phig(y_i;\,\mu_{ij},V_{ij})$ as $\nu \to \infty$. The
+conditional expectation of the latent scale $\lambda_i$ given $z_i = j$ yields
+observation-specific robustness weights
+\begin{equation}
+  u_{ij} = \frac{\nu + 1}{\nu + (y_i - \mu_{ij})^2 / V_{ij}},
+  \label{eq:student-t-weights}
+\end{equation}
+which automatically suppress large residuals ($u_{ij} \to 1$ in the Gaussian
+limit $\nu \to \infty$).
+
+In the M-step, both $q_{ij}$ and $u_{ij}$ are held fixed at their E-step values
+and each component's regression vector $\vbeta_j$ is updated by weighted least
+squares on $(x_i,y_i)$ with composite weights $w_{ij} = q_{ij} u_{ij} / V_{ij}$.
+Because $V_{ij} = \sigma_j^2 + \sigma_{y,i}^2 + \beta_{1j}^2\sigma_{x,i}^2$
+depends on the slope $\beta_{1j}$, we iterate the weighted least-squares solve
+three times per component, holding $V_{ij}$ fixed during each linear solve and
+recomputing $V_{ij}$ from the updated slope. Because this procedure neglects the
+derivative of $V_{ij}$ with respect to $\beta_{1j}$ in the gradient of the
+log-likelihood, it is an approximate M-step and is not strictly guaranteed to
+increase the marginal likelihood monotonically. We therefore rely on it only for
+fast point estimates and to initialize the exact MCMC sampler of
+Section~\ref{sec:mcmc}, which produces all reported posterior inferences and
+uncertainties. Finally, the intrinsic variance is updated via a moment-subtraction heuristic
+that removes the known observational variance from the weighted residual second
+moment so that measurement noise does not inflate $\sigma_j^2$:
+\begin{equation}
+  \sigma_j^2 \leftarrow
+  \max\left\{\sigma_{\min}^2,\;
+    \frac{\sum_{i=1}^n w_{ij}\big[(y_i - \beta_{0j} - \beta_{1j}x_i)^2
+    - \sigma_{y,i}^2 - \beta_{1j}^2\sigma_{x,i}^2\big]}
+    {\sum_{i=1}^n w_{ij}}\right\},
+  \label{eq:em-sigma-me}
+\end{equation}
+with $w_{ij}$ evaluated at the previous $\sigma_j^2$ and a numerical variance
+floor $\sigma_{\min}^2 = 10^{-4}$ (like the slope update, this heuristic is an
+approximation to the exact stationary condition of the $Q$-function, reinforcing
+our reliance on the exact MCMC sampler for final inference).
+
+\paragraph{Assignment-sharpening variants.}
+Near intersections of overlapping components, purely soft responsibilities can
+pull competing lines toward one another. Following the Classification EM (CEM)
+algorithm of \citet{CeleuxGovaert1992} and deterministic annealing
+\citep{UedaNakano1998}, our software implements three assignment schemes in
+addition to standard soft EM: (i) \emph{Threshold-EM}, which sets
+$\tilde q_{ij} = \ind\{j = \argmax_k q_{ik}\}$ whenever
+$\max_k q_{ik} > q_{\mathrm{hard}}$ and retains soft weights otherwise;
+(ii) \emph{Annealed-EM}, which tempers responsibilities as
+$q_{ij}^{(T_{\mathrm{ann}})} \propto q_{ij}^{1/T_{\mathrm{ann}}}$ along a
+cooling schedule $T_{\mathrm{ann}} \downarrow 0$;
+and (iii) \emph{Hard-EM} (generally not recommended), which applies pure
+$\argmax$ allocations at every step.
+
+\subsection{Lane-Regularized Assignments Along Sorted Covariates}
+\label{sec:lane-em}
+
+In multi-line problems with several nearly parallel sequences (such as dense
+Leavitt combs), unconstrained EM can allow adjacent lines to cross or swap
+segments. To stabilize such fits, we introduce an optional first-order chain
+prior over the component labels after sorting the data in ascending order of
+$x$. At each sorted observation $i$, let $r_{i,j} \in \{1,\ldots,K\}$ denote
+the rank of component $j$ among the $K$ predicted responses
+$\{\mu_{i1},\ldots,\mu_{iK}\}$. For labels $z_i \in \{0,1,\ldots,K\}$ (with
+$z_i = 0$ denoting an optional background component), we define the sequential
+log-prior
+\begin{equation}
+  \log \pi(z_{1:n}) =
+  -\sum_{i=1}^{n-1}\Big[\gamma\,\ind\{z_i \neq z_{i+1}\}
+  + \rho\,|r_{i,z_i} - r_{i+1,z_{i+1}}|\Big] + \mathrm{const.},
+  \label{eq:lane-prior}
+\end{equation}
+where $\gamma \ge 0$ penalizes label switches between neighboring observations
+and $\rho \ge 0$ penalizes jumps across vertical sequence ranks (with the
+rank-difference term omitted whenever $z_i = 0$ or $z_{i+1} = 0$, so
+transitions involving the background state incur only the switch penalty
+$\gamma$). This rank-difference
+term encourages the vertical ordering of sequences to remain coherent along $x$.
+We implement three complementary E-step inference algorithms under this chain
+prior:
+\begin{itemize}
+  \item \emph{Viterbi-EM (global hard decoding).} Using dynamic programming via
+  the Viterbi algorithm \citep{Viterbi1967}, we compute the globally optimal
+  label sequence $\argmax_{z_{1:n}} \big[\sum_{i=1}^n e_{i,z_i} -
+  \sum_{i=1}^{n-1} c_i(z_i \to z_{i+1})\big]$, where the emission scores are
+  $e_{ij} = \log p_j + \log \phig(y_i;\,\mu_{ij},\sigma_j^2) + \log g_j(x_i)$
+  (or the corresponding Student-$t$/marginalized log-densities) and
+  $c_i(z_i \to z_{i+1})$ is the pairwise transition penalty from
+  Equation~\eqref{eq:lane-prior}. This yields crisp component boundaries
+  rapidly, at the expense of discarding assignment uncertainty.
+
+  \item \emph{Forward--backward EM (exact soft chain).} To preserve soft
+  responsibilities while enforcing the sequential prior, we evaluate exact
+  marginal posteriors $q_{ij}$ via the forward--backward recursions for hidden
+  Markov models \citep{Rabiner1989} using the position-dependent transition
+  costs from Equation~\eqref{eq:lane-prior}, and pass these marginals directly
+  to the M-step. This scheme is exact for the chain model with $O(nK^2)$ cost
+  per E-step.
+
+  \item \emph{Mean-field MRF-EM (approximate soft inference).} For fast
+  approximate inference, we adopt a mean-field Markov random field (MRF)
+  factorization \citep{Zhang1992,CeleuxForbesPeyrard2003}, iteratively updating
+  \begin{equation}
+    \log q_{ij} \leftarrow e_{ij} - \sum_{i' \in \{i\pm 1\}}
+    \Big[\gamma(1 - q_{i'j}) + \rho\,\mathbb{E}_{k\sim q_{i'}}|r_{i,j} - r_{i',k}|\Big]
+    + \mathrm{const.},
+    \label{eq:mrf-update}
+  \end{equation}
+  followed by normalization over $j$. Each sweep scales as $O(nK^2)$
+  (asymptotically the same as forward--backward, and amenable to synchronous
+  parallel updates across $i$) and typically converges rapidly, although the
+  factorized approximation underestimates assignment uncertainty.
+\end{itemize}
+In practice, ramping the penalties along a short continuation schedule
+$\eta_m \in [0,1]$ over iterations $m$ with $\gamma_{\mathrm{eff}} = \eta_m\gamma/(n-1)$ and
+$\rho_{\mathrm{eff}} = \eta_m\rho/(n-1)$, together with a mildly informative
+symmetric $\Dir(\alpha\mathbf{1})$ prior on $\vp$ ($\alpha > 1$), helps avoid
+premature collapse onto a single component.
+
+\paragraph{Initialization and convergence.}
+For measurement-error EM fits without user-supplied starting values, each
+restart initializes random lines from $\vbeta_j \sim \Normal(\mathbf{0}, 0.1^2\mathbf{I}_2)$,
+unit variances $\sigma_j^2 = 1$, and uniform mixing weights $p_j = 1/K$. We
+execute multiple independent random starts and retain the solution achieving the
+highest observed-data mixture log-likelihood $\log \mathcal{L}(\vtheta)$. Each
+run terminates when the relative log-likelihood change satisfies
+$|\log \mathcal{L}^{(m+1)} - \log \mathcal{L}^{(m)}| < 10^{-6}(1 + |\log \mathcal{L}^{(m)}|)$
+or when the maximum iteration budget is reached.
+
+\subsection{Automated Visual Selection of \texorpdfstring{$K$}{K} and Starting Lines}
+\label{sec:judge}
+
+Both EM and the MCMC sampler treat the number of linear components $K$ as fixed
+and benefit from starting values near the global mode. In practice, an analyst
+typically determines $K$ and rough initial ridges by inspecting the data
+visually. To convert this exploratory step into an explicit, auditable protocol
+whose variance can be measured empirically, we evaluated whether a multimodal
+vision--language model (\texttt{\judgeModel}) can infer $K$ and initial ridge
+trajectories directly from blinded diagnostic plots. For each dataset, the model
+is presented with a scatter plot and two-dimensional log-count histograms at
+\judgeBins{} spatial binnings (one panel per sample) and may request up to
+\judgeMaxZooms{} zoomed subregions. It returns a proposed line count $K$, any
+plausible alternative values of $K$, and two or more anchor points along each
+identified ridge. Deterministic post-processing converts these anchor points
+into slopes and intercepts; the model never observes a regression fit,
+residuals, or a likelihood value. All plots are blinded: axis labels are
+stripped and coordinates are transformed by a random affine map (a shift, a
+rescaling, and an optional vertical reflection) that is inverted after
+extraction. This transformation masks physical units, slopes, and zero points to
+discourage reliance on memorized astrophysical PL relations, although the
+relative geometry of the ridges remains visible.
+
+Because model outputs are non-deterministic and cannot be fixed with a random
+seed, we execute \judgeRuns{} independent runs per dataset under distinct random
+coordinate maps and aggregate them via a deterministic consensus rule. Lines
+from two runs are matched one-to-one, permitting a pair only when their mean
+vertical separation is at most \judgeMatchTolPct\% of the dataset's $y$-span;
+among matchings of maximum cardinality, the one minimizing total vertical
+separation is selected. The modal line count across runs (breaking ties in favor
+of the smaller $K$) selects the candidate pool, within which the reference run
+is the one minimizing total matched distance to all other runs in the pool
+(with each unmatched line penalized at twice the matching tolerance). Every
+run's lines are then matched to this reference, and a line is retained if it
+appears in at least half of all runs; the consensus model comprises these
+retained lines, defining its component count $K$. Within each sample panel, a
+retained line is traced only if at least half of its matched runs trace it
+there (lines left without any traced sample are dropped); its endpoints take the
+medians of the matched runs' $x$-bounds and the medians of the corresponding
+linear fits evaluated at those bounds.
+
+\paragraph{Validation on simulations.}
+All test cases and pass criteria were pre-registered prior to running the
+evaluation. Line separations and errors below are expressed in units of a
+simulated line's total vertical scatter $\sigma_{\mathrm{tot}}$ (the standard
+deviation of its points in $y$, combining intrinsic dispersion and measurement
+error). The simulation suite spans \judgeKinds{} distinct geometries: four lines
+with background contamination modeled on the benchmark of
+Section~\ref{sec:examples}, in both single-sample and offset two-sample
+configurations; two null cases with no linear components ($K = 0$), comprising a
+uniform background and a broad non-linear cloud; a single line; two intersecting
+lines; two parallel lines separated by $5\sigma_{\mathrm{tot}}$; a Cepheid-like
+two-sequence, two-sample plane; an LPV-like plane with five sequences merging
+into a dense faint cloud across two samples of unequal size; and an inseparable
+control consisting of two parallel lines separated by $2\sigma_{\mathrm{tot}}$,
+which blend visually into a single ridge. Generating \judgeRealizations{}
+realizations per geometry---varying sample size and, where applicable, scatter,
+slopes, and background fraction---yields \judgeNDatasets{} datasets and
+\judgeNRuns{} individual runs. Across the separable geometries other than the
+intersecting pair, neighboring lines are separated by at least
+$\judgeMinSep\,\sigma_{\mathrm{tot}}$ at the midpoint of their shared covariate
+range in the lower-scatter sample. For a separable dataset, the consensus
+solution is scored as correct if its $K$ equals the true count, strictly more
+than half of the runs proposed that $K$, and every true line is matched by a
+consensus line within $1\,\sigma_{\mathrm{tot}}$ (mean vertical distance across
+the true line's span). The pre-registered benchmark requires a correct consensus
+on at least \judgeSuitePct\% of all separable datasets (\judgeNSeparableNeed{}
+of \judgeNSeparable) and on at least \judgeKindNeed{} of the
+\judgeRealizations{} realizations within every separable geometry, together with
+either matching the true $K$ or having at least half of runs report or flag the
+true $K$ as a plausible alternative on every inseparable dataset.
+
+The consensus procedure meets all pre-registered criteria, succeeding on
+\judgeNSeparableRight{} of the \judgeNSeparable{} separable datasets. The sole
+failure occurs on one realization of the line-free cloud, where
+\judgeMissLineRuns{} of the \judgeRuns{} runs proposed a single line; the
+consensus itself still correctly retains $K = 0$ by the tie-breaking rule, but
+$K = 0$ lacks a strict majority. No true sequence is missed across the entire
+separable suite, the largest consensus line error is
+$\judgeWorstLine\,\sigma_{\mathrm{tot}}$, and across all two-sample separable
+datasets the implied vertical offset (taken as the median midpoint separation of
+consensus lines traced in both samples) agrees with the truth to better than
+$\judgeOffsetBound$ in $y$. On the inseparable $2\sigma_{\mathrm{tot}}$ control,
+every run reported $K = 1$, yet at least \judgeInsepNamingMin{} of the
+\judgeRuns{} runs on every realization flagged $K = 2$ as a plausible
+alternative. Initializing EM from the consensus lines converges to the same
+log-likelihood (within \judgeEmTol) as EM initialized from the true parameters
+on \judgeEmSame{} of the \judgeEmN{} separable datasets containing at least one
+line; the \judgeEmDiffer{} discrepancies all occur on LPV-like planes, where the
+two initializations settle in distinct local modes (with the consensus start
+achieving the higher likelihood in \judgeEmHigher{} case). Individual runs are
+measurably noisier than the consensus: single-run $K$ accuracy is
+\judgeSingleRight{} of \judgeSingleN{} across separable datasets, with all
+errors concentrated in the line-free cloud (\judgeSingleBulkRight{} of
+\judgeSinglePerKind{} correct) and the LPV-like plane (\judgeSingleLpvRight{} of
+\judgeSinglePerKind{} correct).
+
+This consensus protocol is the second design we evaluated. An earlier design
+paired each proposal with a second reviewing call to the model that could
+request revisions and applied the accuracy bar to single runs. That protocol
+failed across \judgeFirstNRuns{} runs on \judgeFirstCases{} simulated planes:
+although all \judgeRuns{} runs reached an accepted proposal of the true $K$ on
+\judgeFirstClean{} separable planes, only \judgeFirstFailRight{} of \judgeRuns{}
+succeeded on the line-free cloud and on the LPV-like plane. We consequently
+eliminated the reviewing stage, shifted the decision unit to the multi-run
+consensus, and locked the protocol, simulation suite, and acceptance criteria
+prior to executing the evaluation reported above. All prompts and model
+proposals from both experiments are archived with the repository so that every
+metric can be recomputed deterministically without further model calls, although
+the bounding boxes of intermediate zoom requests were not retained.
+
+Finally, this validation establishes performance only for selecting $K$ and
+initial lines on synthetic planes. It does not address region-boundary
+delineation or real astronomical catalogs, and the empirical Magellanic Cloud
+analyses of Section~\ref{sec:distance} do not use this procedure; their
+selection regions and starting values are constructed explicitly as described
+there.
+
+\section{Bayesian Inference via Parallel-Tempering MCMC}
+\label{sec:mcmc}
+
+Mixture posteriors are generically multimodal, so single-chain MCMC samplers can
+become trapped in local modes. To sample the full posterior reliably, we
+implement a hybrid Gibbs and Metropolis--Hastings sampler embedded within an
+exact parallel-tempering scheme \citep{Geyer1991,EarlDeem2005} on a geometric
+temperature ladder $1 = t_1 < t_2 < \cdots < t_L = t_{\max}$. Using the
+Student-$t$ scale-mixture representation of
+Equation~\eqref{eq:student-t-mixture} with auxiliary precision scales
+$\vlambda = (\lambda_1,\ldots,\lambda_n)$, temperature rung $\ell \in
+\{1,\ldots,L\}$ targets the \emph{complete-data} tempered posterior
+\begin{equation}
+  \pi_\ell(\vtheta, \vz, \vlambda \mid \vy)
+  \;\propto\;
+  \big[p(\vy, \vz, \vlambda \mid \vtheta)\big]^{1/t_\ell}\,\pi(\vtheta),
+  \label{eq:tempered-target}
+\end{equation}
+in which the observation likelihood, the discrete allocation probabilities
+$p_{z_i}$, and the Gamma density of $\lambda_i$ are all raised to the power
+$1/t_\ell$, whereas the prior $\pi(\vtheta)$ remains untempered.
+
+Every transition kernel within a sweep leaves $\pi_\ell$ exactly invariant, and
+all log-weights and normalizing constants are evaluated in log space using the
+log-sum-exp identity for numerical stability:
+\begin{enumerate}
+  \item \emph{Collapsed allocation draw.} Each indicator $z_i$ is drawn from
+  its tempered conditional with $\lambda_i$ integrated out analytically:
+  \begin{equation}
+    \Pr\nolimits_\ell(z_i = j \mid x_i, y_i, \vtheta)
+    \;\propto\;
+    \int_0^\infty
+    \left[p_j\,\phig\big(y_i;\,\mu_{ij},\,V_{ij}/\lambda\big)\,
+    \mathrm{Gamma}\!\left(\lambda;\,\tfrac{\nu}{2},\,\tfrac{\nu}{2}\right)\right]^{1/t_\ell} d\lambda,
+    \label{eq:tempered-alloc}
+  \end{equation}
+  where $V_{ij} = \sigma_j^2 + \sigma_{y,i}^2 + \beta_{1j}^2\sigma_{x,i}^2$ is
+  the marginalized variance of Equation~\eqref{eq:marginal-variance}.
+
+  \item \emph{Latent scale and mixing-proportion updates.} Conditional on
+  $z_i = j$ and $\vtheta$, each $\lambda_i$ is drawn directly from its conjugate
+  tempered Gamma full conditional,
+  $\lambda_i \mid z_i = j, x_i, y_i, \vtheta \sim \mathrm{Gamma}\!\big((\nu - 1)/(2t_\ell) + 1,\; [\nu + (y_i - \mu_{ij})^2/V_{ij}]/(2t_\ell)\big)$
+  (converging for all $\nu > 0$ and $t_\ell \ge 1$). Letting
+  $\mathbf{N} = (N_1,\ldots,N_K)$ denote the vector of component allocation
+  counts $N_j = \sum_{i=1}^n \ind\{z_i = j\}$, the mixing proportions are
+  updated by an exact Gibbs step,
+  $\vp \mid \vz \sim \Dir(\boldsymbol{\alpha}_0 + \mathbf{N}/t_\ell)$.
+
+  \item \emph{Line-parameter and scatter updates.} Each regression vector
+  $\vbeta_j$ is proposed from the tempered weighted-regression Gaussian
+  conditional evaluated with $V_{ij}$ held at the current slope $\beta_{1j}$,
+  and accepted or rejected with a Metropolis--Hastings correction (when
+  $\sigma_{x,i} = 0$, $V_{ij}$ is independent of $\beta_{1j}$ and the proposal
+  reduces to an exact Gibbs draw). Each intrinsic variance $\sigma_j^2$ is
+  updated via a random-walk Metropolis step on $\log\sigma_j^2$, with the
+  proposal step size tuned during burn-in only to preserve Markovian invariance
+  thereafter.
+\end{enumerate}
+
+For all fits in this paper, we adopt weakly informative, scale-aware default
+priors: a uniform Dirichlet prior $\vp \sim \Dir(\mathbf{1})$; a broad Gaussian
+prior on each $\vbeta_j$ centered on the pooled ordinary least-squares fit to
+all observations with covariance $100\,\mathrm{Var}(\vy)\,(X^\top X/n)^{-1}$;
+and a half-Cauchy prior $\sigma_j \sim \mathrm{C}^+(0,s_\sigma)$ with scale
+$s_\sigma = 0.1\,\mathrm{sd}(\vy)$, which is nearly flat across plausible
+intrinsic scatters while remaining heavy-tailed above $s_\sigma$
+\citep{Gelman2006}.
+
+Because every sweep begins by redrawing $(\vz,\vlambda)$ conditioned on
+$\vtheta$ alone, the Markov state carried between sweeps is solely $\vtheta$.
+Its exact stationary distribution on rung $\ell$ is therefore the
+$\vtheta$-marginal
+$\pi_\ell(\vtheta) \propto \pi(\vtheta)\,M_\ell(\vtheta)$, where
+\begin{equation}
+  \log M_\ell(\vtheta) = \sum_{i=1}^n \log \sum_{j=1}^K
+  \int_0^\infty
+  \left[p_j\,\phig\big(y_i;\,\mu_{ij},\,V_{ij}/\lambda\big)\,
+  \mathrm{Gamma}\!\left(\lambda;\,\tfrac{\nu}{2},\,\tfrac{\nu}{2}\right)\right]^{1/t_\ell} d\lambda
+  \label{eq:marginal-normalizer}
+\end{equation}
+is the sum over observations of the log-normalizers of
+Equation~\eqref{eq:tempered-alloc} (reducing to the observed-data log-likelihood
+$\log\mathcal{L}(\vtheta)$ at $t_1 = 1$). Adjacent rungs
+$a < b$ propose exchanging parameter states $\vtheta_a \leftrightarrow \vtheta_b$
+with Metropolis acceptance probability
+\begin{equation}
+  \alpha_{\mathrm{swap}} =
+  \min\left\{1,\;
+    \frac{M_a(\vtheta_b)\,M_b(\vtheta_a)}{M_a(\vtheta_a)\,M_b(\vtheta_b)}\right\}.
+  \label{eq:swap-prob}
+\end{equation}
+This exchange rule is exact (the untempered prior $\pi(\vtheta)$ cancels) and,
+because the discrete indicators $\vz$ and scales $\vlambda$ have been summed
+and integrated out, achieves substantially higher swap acceptance rates than
+exchanges evaluated on the complete-data likelihood. Cold-chain draws ($t_1=1$)
+are recorded after each sweep and prior to attempting swaps, and component
+labels are sorted by $\hat y_j(x_{\mathrm{med}})$ in every draw as described in
+Section~\ref{sec:label-switching}.
+
+Tempered mixture posteriors can undergo a structural phase transition at a
+critical temperature above which heated rungs stop exchanging states with colder
+rungs. We choose $t_{\max}$ below this transition where practical and report the
+full range of adjacent-pair swap acceptance rates for each run. Even when a
+high-temperature pair exhibits near-zero swap acceptance (as occurs for the
+hottest rungs of the four-line benchmark in Section~\ref{sec:examples}), the
+impact is strictly on mixing efficiency rather than correctness, because the
+cold rung ($t_1 = 1$) always targets the exact posterior.
+
+\subsection{Illustration: Overlapping Two-Line Mixture}
+\label{sec:two-line}
+
+To illustrate how the parallel-tempering sampler handles geometric overlap,
+Figure~\ref{fig:two-line-mcmc} shows a fit to a simulated two-component dataset
+($n = \figTwoN$, $K = 2$, Gaussian likelihood, no measurement errors) in which
+the two lines intersect across $x \in [3.5, 5.0]$. For numerical conditioning,
+the sampler is
+run in median-normalized coordinates ($x/x_{\mathrm{med}}$,
+$y/y_{\mathrm{med}}$) and transformed back to raw coordinates for display. We
+initialize from a $K$-means partition and run \figTwoIters{} iterations across
+\figTwoRungs{} geometric temperature rungs up to $t_{\max} = \figTwoTmax$,
+achieving adjacent-pair swap acceptance rates of \figTwoSwapRange{}. Discarding
+the first \figTwoBurnin{} iterations as burn-in leaves \figTwoDraws{}
+cold-chain draws whose posterior means recover the true scaled intercepts and
+slopes to within \figTwoMaxErr{}.
+
+In Figure~\ref{fig:two-line-mcmc}, observations are colored by their posterior
+assignment probability $P(\text{Component 1})$, transitioning smoothly from red
+(Component~1) through gray ($P \approx 0.5$) to green (Component~2). One hundred
+posterior draws of the regression lines closely bracket the dashed ground-truth
+relations. The inset zooms into the crossover region with marker sizes
+proportional to assignment ambiguity, illustrating that the sampler propagates
+the irreducible membership uncertainty in the intersection zone rather than
+imposing arbitrary hard boundaries.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig2_mcmc_two_line.pdf}
+  \caption{Two-line parallel-tempering MCMC fit to simulated data
+  ($n=\figTwoN$, no measurement errors) with substantial geometric overlap near
+  $x \in [3.5,5.0]$. Points are colored by their posterior assignment probability
+  $P(\text{Component 1})$ from red (high confidence in Component~1) through gray
+  (ambiguous, $P \approx 0.5$) to green (Component~2). Thin translucent lines
+  display 100 posterior draws of the component regressions, overlaid with thick
+  dashed ground-truth lines. The bottom-right inset magnifies the crossover
+  region ($x \in [3.5,5.0]$, $y \in [3.75,4.95]$), with marker sizes
+  proportional to assignment uncertainty. Results are derived from
+  \figTwoDraws{} post-burn-in cold-chain draws (\figTwoIters{} iterations,
+  \figTwoBurnin{} burn-in, \figTwoRungs{} temperature rungs with
+  $t_{\max}=\figTwoTmax$).}
+  \label{fig:two-line-mcmc}
+\end{figure}
+
+\section{Validation on a Simulated Four-Line Mixture}
+\label{sec:examples}
+
+We next validate the combined EM-to-MCMC workflow on a synthetic four-line
+dataset ($n = \fourN$, $K = 4$) designed to mimic an astrophysical PL plane
+with magnitude-dependent heteroscedastic measurement errors in both coordinates
+and \fourBgPct\% outlier (spurious) observations not drawn from any linear
+sequence. The four true sequences span intrinsic scatters
+$\sigma_j \in [\fourSigIntMin, \fourSigIntMax]\,\mathrm{mag}$, while the
+photometric uncertainties span
+$\sigma_{y,i} \in [\fourSigYMin, \fourSigYMax]\,\mathrm{mag}$. Separating
+intrinsic dispersion from heteroscedastic measurement error in the presence of
+outliers and neighboring sequences makes this a stringent benchmark.
+
+\subsection{EM Initialization and MCMC Refinement}
+\label{sec:four-line-workflow}
+
+Figure~\ref{fig:em-mcmc-comparison} compares the robust EM point estimate (left
+panel) with the parallel-tempering MCMC posterior (right panel). For the EM
+stage, we execute \fourEMStarts{} random starts using Student-$t$ errors
+($\nu = \fourNu$) and standard soft responsibilities (without annealing or lane
+regularization; for more closely packed sequences, additional restarts,
+annealing, or the lane prior of Section~\ref{sec:lane-em} can be enabled). The
+highest log-likelihood EM solution already accounts for measurement errors via
+the marginalized variance $V_{ij}$ and provides stable starting parameters and
+responsibilities without post-processing.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=\linewidth]{figures/fig3_em_mcmc_comparison.pdf}
+  \caption{Comparison of robust EM (left) and parallel-tempering MCMC (right)
+  fits to a simulated four-line mixture ($n=\fourN$) with magnitude-dependent
+  heteroscedastic measurement errors and \fourBgPct\% spurious outlier
+  observations. The EM solution is the best of \fourEMStarts{} random starts
+  with Student-$t$ residuals ($\nu=\fourNu$). The MCMC panel shows posterior
+  mean lines and 68\% credible bands from \fourChains{} chains initialized from
+  the EM solution (\fourIters{} iterations per chain, \fourBurnin{} burn-in,
+  \fourThinNote{}). Marker size and opacity encode assignment confidence:
+  high-responsibility stars appear small and saturated, ambiguous stars appear
+  larger, and low-responsibility outliers are grayed out. Dashed lines indicate
+  true generating relations; MCMC posterior means achieve intercept MAE of
+  $\fourMAEIntercept\,\mathrm{mag}$ and slope MAE of $\fourMAESlope$.}
+  \label{fig:em-mcmc-comparison}
+\end{figure}
+
+We warm-start the parallel-tempering sampler of Section~\ref{sec:mcmc} from
+this EM solution across \fourChains{} independent chains, adding random
+per-chain jitter to verify multi-chain convergence. Each chain runs for
+\fourIters{} iterations with \fourRungs{} temperature rungs up to
+$t_{\max} = \fourTmax$ (adjacent-pair swap acceptance rates \fourSwapRange{}),
+updating $\vz$, $\vlambda$, and $\vp$ by Gibbs steps and $(\vbeta_j,\sigma_j^2)$
+by Metropolis--Hastings steps under the marginalized Student-$t$ likelihood
+($\nu = \fourNu$, with no latent $x_i^{\mathrm{true}}$ sampled). Although the
+hottest rung pairs sit near the tempering transition and rarely exchange with
+the colder rungs, the cold chain remains exact and mixes cleanly. Discarding
+the first \fourBurnin{} iterations of each chain and thinning (\fourThinNote{})
+yields \fourDraws{} retained cold-chain draws in total. Across all intercepts,
+slopes, variances, and mixing proportions, the maximum rank-normalized
+Gelman--Rubin statistic is $\hat R = \fourRhatMax$ and the minimum bulk
+effective sample size (ESS) is \fourMinBulkESS{} (Table~\ref{tab:convergence}).
+
+\subsection{Posterior Recovery and Convergence Diagnostics}
+\label{sec:four-line-posteriors}
+
+Figure~\ref{fig:corner-mcmc} presents the joint posterior corner plot over all
+16 model parameters---intercepts, slopes, intrinsic scatters ($\sigma_j$), and
+mixing proportions ($\vp$)---with true values marked by red dashed lines. Table~\ref{tab:convergence} summarizes the bulk and tail ESS, within-chain
+Geweke stationarity $z$-scores, and mean absolute error (MAE) against ground
+truth after optimal component matching.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/fig4_corner_plot.pdf}
+  \caption{Corner plot of the MCMC posterior for the four-line simulation,
+  showing two-dimensional contours and one-dimensional marginals for intercepts
+  (apparent magnitude), slopes, intrinsic scatters ($\sigma$), and mixing
+  proportions ($\vp$) across all four components. Red dashed lines mark true
+  parameter values; titles above each marginal state the posterior median,
+  10th--90th percentile credible interval, and true value. Based on
+  \fourDraws{} post-burn-in draws across \fourChains{} chains despite
+  \fourBgPct\% outlier contamination and heteroscedastic measurement errors.}
+  \label{fig:corner-mcmc}
+\end{figure}
+
+All four parameter groups are accurately recovered:
+\begin{itemize}
+  \item \emph{Intercepts and slopes.} Posterior distributions concentrate
+  tightly around the true values, with mean posterior standard deviations of
+  $\fourSDIntercept\,\mathrm{mag}$ in intercept and $\fourSDSlope$ in slope,
+  and MAEs of $\fourMAEIntercept\,\mathrm{mag}$ and $\fourMAESlope$,
+  respectively. Within each component, the intercept and slope display the
+  expected negative regression covariance, whereas cross-component correlations
+  are negligible, confirming that label switching is cleanly resolved.
+  \item \emph{Intrinsic scatter $\sigma_j$.} Sampled jointly under the
+  half-Cauchy prior with measurement errors marginalized, posterior-mean
+  intrinsic scatters recover the true values to an MAE of
+  $\fourMAESigma\,\mathrm{mag}$.
+  \item \emph{Mixing proportions $\vp$.} Population fractions are recovered to
+  an MAE of $\fourMAEMix$ relative to the true proportions (\fourTrueP).
+\end{itemize}
+Bulk ESS is at least \fourMinBulkESS{} for every parameter (with the smallest
+ESS occurring in the intrinsic variance of the tightest-scatter sequence, where
+the half-Cauchy prior allows exploration down to small $\sigma_j$). Across all
+\fourChains{} chains and four components (16 scores per parameter family), the
+largest autocorrelation-corrected Geweke $|z|$-scores comparing the first 10\%
+and last 50\% of each post-burn-in chain are \fourGewekeIntercept{}
+(intercepts), \fourGewekeSlope{} (slopes), \fourGewekeSigma{} (variances), and
+\fourGewekeMix{} (mixing proportions)---fully consistent with stationary chains
+at this multiplicity.
+
+\begin{table}[tbp]
+  \centering
+  \caption{MCMC convergence diagnostics and parameter recovery for the
+  four-line simulation (\fourChains{} chains, \fourIters{} iterations,
+  \fourBurnin{} burn-in per chain, \fourThinNote{}, yielding \fourDraws{}
+  retained cold-chain draws).}
+  \label{tab:convergence}
+  \small
+  \begin{tabular}{@{}lrrrr@{}}
+    \toprule
+    Parameter & ESS (bulk) & ESS (tail) & Geweke & MAE \\
+              & min / mean & min / mean & max $|z|$ & (vs.\ truth) \\
+    \midrule
+    \csname @@input\endcsname generated/table1_rows.tex
+    \bottomrule
+  \end{tabular}
+  \vspace{0.5em}
+
+  \footnotesize
+  \emph{Note.}---Bulk and tail ESS are computed with ArviZ to assess posterior
+  mean and extreme-quantile precision, respectively. Geweke $z$-scores compare
+  the first 10\% against the last 50\% of each post-burn-in chain using
+  autocorrelation-corrected standard errors; the maximum $|z|$ is taken over all
+  \fourChains{} chains and 4 components (16 tests per row, where values modestly
+  above 2 are expected by chance under stationarity). MAE is evaluated against
+  true parameters after optimal component matching via the Hungarian algorithm
+  \citep{Kuhn1955}.
+\end{table}
+
+\paragraph{Practical workflow guidelines.}
+Experience from these benchmarks suggests four general guidelines for practical
+applications: (i) initialize with 5--10 random EM restarts (or more for tightly
+crowded sequences), keeping the highest log-likelihood solution; (ii) use
+Student-$t$ residuals with $\nu \in [4,7]$ to ensure robustness against outliers
+without excessive loss of statistical efficiency; (iii) gauge MCMC run length by
+achieving a bulk ESS of at least several hundred and $\hat R < 1.01$ on every
+reported parameter rather than relying on a fixed iteration count; and (iv)
+enable parallel tempering primarily when posterior multimodality is suspected,
+selecting $t_{\max}$ below the temperature at which adjacent-rung swap rates
+collapse. Accounting for measurement errors via Equation~\eqref{eq:marginal-variance}
+is especially critical whenever $\sigma_{y,i}$ or $|\beta_{1j}|\sigma_{x,i}$ is
+comparable to the intrinsic scatter $\sigma_j$.
+
+\section{Application: Relative Distance-Modulus Estimation}
+\label{sec:distance}
+
+We now extend the mixture model to $S$ distinct stellar samples (e.g., anchor
+and target galaxies) indexed by $s \in \{1,\ldots,S\}$, with $n_s$ observations
+$(x_{is}, y_{is})$ ($i=1,\ldots,n_s$) in sample $s$. All samples share the same
+$K$ linear slopes and reference intercepts $\vbeta_j = (\beta_{0j},\beta_{1j})^\top$,
+while sample $s$ is offset vertically by a relative distance modulus $d_s$ with
+$d_1 \equiv 0$ fixed for the reference sample (for $S=2$ samples, we write
+$d \equiv d_2$). Intrinsic scatters $\sigma_{sj}$ and mixing proportions
+$p_{sj}$ are allowed to vary by sample to accommodate differences in depth,
+crowding, and population demographics (a model variant with shared scatter
+$\sigma_{sj} = \sigma_j$ is also tested below).
+
+Denoting latent component assignments by $z_{is} \in \{1,\ldots,K\}$ and
+Student-$t$ latent scales by $\lambda_{is} \sim \mathrm{Gamma}(\nu/2,\nu/2)$,
+the untruncated multi-sample model is
+\begin{equation}
+  y_{is} = \mu_{isj} + \ve_{is},
+  \qquad
+  \mu_{isj} = d_s + \beta_{0j} + \beta_{1j}x_{is},
+  \qquad
+  \ve_{is} \mid z_{is} = j,\, \lambda_{is} \sim \Normal\!\left(0,\, V_{isj}/\lambda_{is}\right),
+  \label{eq:joint-model}
+\end{equation}
+where the marginalized effective variance follows
+Equation~\eqref{eq:marginal-variance},
+\begin{equation}
+  V_{isj} = \sigma_{sj}^2 + \sigma_{y,is}^2 + \beta_{1j}^2\sigma_{x,is}^2,
+  \label{eq:variance-inflation}
+\end{equation}
+and $\lambda_{is} = 1$ recovers the Gaussian limit.
+
+\paragraph{Per-sequence offsets.}
+A single offset $d_s$ assumes that every sequence is displaced by the same
+amount between samples. Differences in metallicity, age, or pulsation physics
+can displace individual sequences by different amounts; a single $d_s$ is then
+a pooled estimate, dominated by the sequences whose stars carry the most
+information, whose formal uncertainty ignores the disagreement among
+sequences. We therefore also allow each sequence its own
+offset,
+\begin{equation}
+  \mu_{isj} = d_s + \delta_{sj} + \beta_{0j} + \beta_{1j}x_{is},
+  \qquad
+  \delta_{sj} \sim \Normal(0, \tau_s^2),
+  \qquad
+  \tau_s \sim \mathrm{C}^+(0, s_\tau),
+  \label{eq:hier-offset}
+\end{equation}
+with $\delta_{1j} \equiv 0$ for the reference sample (for $S = 2$, we drop the
+sample subscript and write $\delta_j \equiv \delta_{2j}$ and $\tau \equiv \tau_2$).
+Here $d_s$ is the mean of the population from which the sequence offsets
+$d_s + \delta_{sj}$ are drawn and $\tau_s$ is their spread; $\tau_s \to 0$
+recovers Equation~\eqref{eq:joint-model}. The posterior of $d_s$ now carries the
+sequence-to-sequence spread: when the individual offsets are well measured its
+width is approximately $\tau_s/\sqrt{K}$, however many stars each sequence
+contains. By default the half-Cauchy scale $s_\tau$ follows the same rule as
+$s_\sigma$ (one tenth of the standard deviation of $y$ in the reference
+sample).
+
+\paragraph{Selection by region and truncated likelihood.}
+In crowded real catalogs such as the OGLE-III Magellanic Cloud LPV samples
+(Section~\ref{sec:lmc-smc}), stars often enter the analysis only if they fall
+inside designated selection polygons in the $(x,y)$ plane. Because such cuts
+select directly on the response $y$, an untruncated likelihood is pulled toward
+the centerlines of the polygons, causing inferred offsets $d_s$ to track
+where the polygons were drawn. Conditional on $x_{is}$, polygon $j$ in sample
+$s$ defines an admitted vertical interval $[l_{isj}, u_{isj}]$ in $y$ and a
+hard binary region gate $g_{isj} \in \{0,1\}$ indicating whether observation
+$(x_{is}, y_{is})$ is permitted to belong to component $j$. We therefore
+normalize each component's marginal Student-$t$ density over its admitted slice:
+\begin{equation}
+  p(y_{is} \mid x_{is},\, z_{is} = j,\, \vtheta)
+  = \frac{t_\nu(y_{is};\,\mu_{isj},V_{isj})}{T_{isj}},
+  \qquad
+  T_{isj} = \int_{l_{isj}}^{u_{isj}} t_\nu(y;\,\mu_{isj},V_{isj})\,dy,
+  \label{eq:truncation}
+\end{equation}
+with $T_{isj} = 1$ wherever $g_{isj} = 0$ (or where no vertical bounds are
+imposed). Observation $i$ of sample $s$ then contributes
+\begin{equation}
+  \sum_{j=1}^K p_{sj}\,g_{isj}\,\frac{t_\nu(y_{is};\,\mu_{isj},V_{isj})}{T_{isj}}
+  \label{eq:gated-likelihood}
+\end{equation}
+to the observed-data likelihood, with the gated weights $p_{sj} g_{isj}$
+\emph{not} renormalized across allowed components.
+
+This formulation defines a component-wise truncation model with hard region
+gates: each component density is renormalized over its own polygon slice, while
+the gates restrict which components an observation may occupy. It is distinct
+from conditioning the parent mixture on an observation falling anywhere within
+the union of all polygons (which would divide the full mixture sum by its total
+probability mass inside that union; for instance, where only one polygon covers
+a star's period, Equation~\eqref{eq:gated-likelihood} integrates to $p_{sj}$
+rather than unity). Crucially, Equation~\eqref{eq:gated-likelihood} retains the
+per-component truncation correction that removes bias from off-center slice
+boundaries, while remaining sensitive to the choice of region set---an effect
+we quantify explicitly in our systematic error budget
+(Section~\ref{sec:lmc-smc}, Table~\ref{tab:lmc-smc-budget}). The cold-rung
+responsibilities are the normalized terms of
+Equation~\eqref{eq:gated-likelihood}:
+\begin{equation}
+  q_{isj} =
+  \frac{p_{sj}\,g_{isj}\,t_\nu(y_{is};\,\mu_{isj},V_{isj})/T_{isj}}
+       {\sum_{k=1}^K p_{sk}\,g_{isk}\,t_\nu(y_{is};\,\mu_{isk},V_{isk})/T_{isk}},
+  \label{eq:joint-resp}
+\end{equation}
+reducing to $g_{isj} = T_{isj} = 1$ in the absence of region cuts and to
+$\phig$ in the Gaussian limit.
+
+\paragraph{Joint MCMC inference.}
+Because the shared intercepts $\beta_{0j}$ and sample offsets $d_s$ are
+strongly anticorrelated in the posterior, updating them separately leads to slow
+mixing. Our joint sampler therefore updates all $2K + S - 1$ linear parameters
+$(\{\vbeta_j\}_{j=1}^K, \{d_s\}_{s=2}^S)$ simultaneously in a single Gaussian
+block under the broad prior $d_s \sim \Normal(0, 10^2)$ (with the default
+priors on $\vbeta_j$ and $\sigma_{sj}$ following Section~\ref{sec:mcmc}
+evaluated on the reference sample), using the exact tempering framework of
+Section~\ref{sec:mcmc}. When there are no $x$-errors and
+no region truncation, this block draw is an exact Gibbs update. Because the
+truncation mass $T_{isj}$ applies to the marginal Student-$t$ density, it does
+not depend on $\lambda_{is}$, so the latent scale conditional remains conjugate.
+When $x$-errors or truncation are present, the block update uses a Newton-type
+Gaussian proposal (combining the weighted-regression conditional with a
+second-order expansion of $-\log T_{isj}$ around the current state) followed by
+a Metropolis--Hastings accept/reject step. Intrinsic variances $\sigma_{sj}^2$
+are updated by random-walk Metropolis on $\log\sigma_{sj}^2$. With per-sequence
+offsets (Equation~\ref{eq:hier-offset}), the $\delta_{sj}$ join the same
+Gaussian block, so the near-degeneracy between $d_s$ and the mean of the
+$\delta_{sj}$ does not slow mixing; $\tau_s^2$ is drawn by a conjugate Gibbs
+step (writing the half-Cauchy prior as an inverse-gamma scale mixture),
+followed by a Metropolis--Hastings move that rescales $\tau_s$ and the
+$\delta_{sj}$ together. We initialize the
+joint sampler from separate EM fits to each sample (Section~\ref{sec:em}),
+which also supply a data-driven starting estimate for $d_s$. In controlled
+simulation tests whose selection bands are shifted asymmetrically relative to
+the true lines in the two samples, the untruncated fit is biased by several
+standard deviations, whereas the truncated likelihood of
+Equation~\eqref{eq:truncation} recovers $d$ accurately.
+
+\subsection{Validation and Posterior Calibration on Simulated Samples}
+\label{sec:sim-distance}
+
+Figure~\ref{fig:distance} demonstrates the joint estimator on a pair of
+simulated four-line catalogs---Dataset~1 ($n_1 = \fiveNa$) and Dataset~2
+($n_2 = \fiveNb$)---sharing four PL sequences separated by a true relative
+distance modulus $d_{\mathrm{true}} = \fiveDTrue\,\mathrm{mag}$. Both datasets
+include magnitude-dependent heteroscedastic measurement errors in both
+coordinates and $\approx\fiveBgPct\%$ outlier points, with no region cuts
+($g_{isj} = T_{isj} = 1$) and no separate background component (Student-$t$
+tails with $\nu = \fiveNu$ absorb the outliers). Starting from per-sample EM
+fits, we run \fiveChains{} chains of \fiveIters{} iterations on a single
+temperature rung ($L = \fiveRungs$; tempering is unnecessary because these
+well-separated sequences present no competing posterior modes), discard the
+first \fiveBurnin{} iterations per chain, and retain \fiveDraws{} draws ($\hat R = \fiveRhat$, bulk ESS of
+\fiveESS{} for $d$). The posterior mean is
+$d = \fiveDMean \pm \fiveDSD\,\mathrm{mag}$ (95\% credible interval [CI]:
+$[\fiveDLo, \fiveDHi]\,\mathrm{mag}$), recovering the true offset to
+$\fiveDErrPct\%$.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/fig5_distance_modulus.pdf}
+  \caption{Validation of the joint distance-modulus model on simulated
+  four-line datasets. \emph{Left:} Posterior distribution of the relative
+  distance modulus $d$, showing the posterior mean $\fiveDMean \pm
+  \fiveDSD\,\mathrm{mag}$ (red dashed line), 95\% credible interval
+  $[\fiveDLo, \fiveDHi]\,\mathrm{mag}$ (shaded band), and true value
+  $d_{\mathrm{true}} = \fiveDTrue\,\mathrm{mag}$ (green solid line; fractional
+  error $\fiveDErrPct\%$). \emph{Right top:} Joint MCMC fit to Dataset~1
+  ($n_1 = \fiveNa$) with magnitude-dependent heteroscedastic measurement errors
+  and $\approx\fiveBgPct\%$ outlier points (gray crosses). \emph{Right bottom:}
+  Joint fit to Dataset~2 ($n_2 = \fiveNb$), where all four components share
+  identical slopes with Dataset~1 and are shifted vertically by $d$.}
+  \label{fig:distance}
+\end{figure}
+
+To verify that the posterior uncertainty on $d$ is well calibrated rather than
+merely narrow, we perform a simulation-based coverage test over \fiveCovPairs{}
+independent dataset pairs generated with the same noise and outlier recipe. To
+isolate posterior calibration from EM initialization, each replicate is
+initialized at the true slopes with intercepts and $d$ randomly jittered by
+$0.05\,\mathrm{mag}$. Across the \fiveCovPairs{} replicates, the central 68\%
+and 95\% credible intervals contain $d_{\mathrm{true}}$ in
+\fiveCovSixtyEight\% and \fiveCovNinetyFive\% of trials, respectively; the mean
+estimation error is $\fiveCovBias\,\mathrm{mag}$, and the standardized residuals
+$(\hat d - d_{\mathrm{true}})/\mathrm{sd}(d)$ have standard deviation
+\fiveCovZsd{}, confirming accurate uncertainty calibration.
+
+Calibration holds only if the model can represent the data, so we repeat the
+test with a deliberate misspecification: in \fiveCurvPairs{} further pairs every
+sequence is curved, $y \rightarrow y + c\,(x - x_0)^2$ with
+$c = \fiveCurvature\,\mathrm{mag\,dex^{-2}}$ about $x_0 = \fiveCurvPivot$, and
+Dataset~2 covers only $x \ge \fiveCurvXloB$ (two galaxies need not populate the
+same periods). Straight shared lines then misestimate the offset: the mean
+error is $\fiveCurvStraightBias\,\mathrm{mag}$ ($\fiveCurvStraightBiasSigma$
+posterior standard deviations), and the 68\% and 95\% intervals contain
+$d_{\mathrm{true}}$ in only \fiveCurvStraightCovSixtyEight\% and
+\fiveCurvStraightCovNinetyFive\% of trials. Adding a shared quadratic term to
+each sequence,
+$\mu_{isj} = d_s + \beta_{0j} + \beta_{1j}x_{is} + \beta_{2j}(x_{is} - x_0)^2$,
+restores calibration (mean error $\fiveCurvQuadBias\,\mathrm{mag}$;
+\fiveCurvQuadCovSixtyEight\% and \fiveCurvQuadCovNinetyFive\% coverage).
+Curvature therefore matters when the samples differ in period coverage, and we
+test for it in the application below.
+
+Sharing the linear slopes $\beta_{1j}$ across samples is essential to defining
+$d$ as a single, period-independent relative distance modulus. If slopes were
+left independent between samples, the individual sequences would remain
+identifiable, but their vertical separation would vary with $x$ and could only
+be quoted at a chosen reference period.
+
+\subsection{Relative Distance Modulus Between the LMC and SMC from OGLE-III LPVs}
+\label{sec:lmc-smc}
+
+We apply the joint truncated-likelihood model to LPVs in the LMC and SMC from
+the Optical Gravitational Lensing Experiment (OGLE-III) Catalog of Variable
+Stars \citep{2009AcA....59..239S,2011AcA....61..217S}. We retrieve the primary
+pulsation periods $P$ (in days) and sky coordinates from the OGLE-III catalogs
+and cross-match them against the Two Micron All Sky Survey (2MASS) All-Sky Point
+Source Catalog \citep{2006AJ....131.1163S} to obtain near-infrared $J$ and $K_s$
+photometry. To mitigate differential line-of-sight dust extinction, we work in
+the reddening-free Wesenheit magnitude \citep{1982ApJ...253..575M}
+\begin{equation}
+  W_{JK} = K_s - \lmcWcoef\,(J - K_s),
+  \label{eq:wesenheit}
+\end{equation}
+following \citet{2005AcA....55..331S}, where the extinction coefficient
+$A_{K_s}/E(J - K_s) = \lmcWcoef$ derives from the \citet{Schlegel1998}
+extinction law. Propagating the 2MASS photometric uncertainties yields
+$\sigma_W^2 = (1 + \lmcWcoef)^2\sigma_{K_s}^2 + \lmcWcoef^2\sigma_J^2$.
+Throughout this application, the regression coordinates are
+$x = \log_{10}(P/\mathrm{day})$ and $y = W_{JK}$.
+
+\paragraph{Region selection and EM initialization.}
+Stars enter the analysis if they fall within at least one of \lmcK{} hand-drawn
+polygons per galaxy delineating the principal OGLE-III LPV period--luminosity
+sequences, matched across both galaxies (with the primary SMC polygons obtained
+by shifting the LMC polygons vertically). This selection retains $n = \lmcN$
+LMC stars and $n = \smcN$ SMC stars. To initialize the joint sampler, we run
+separate region-gated, lane-regularized EM fits on each galaxy
+(\lmcEMMaxiter{} EM iteration per galaxy on stratified subsamples of
+$n = \lmcEMN$ LMC and $n = \smcEMN$ SMC stars from the most populous regions,
+sufficient because the polygon gates already isolate each sequence cleanly).
+
+\paragraph{Joint fit.}
+We fit all \lmcK{} sequences across both galaxies jointly under the model of
+Equations~\eqref{eq:joint-model}--\eqref{eq:gated-likelihood}: shared slopes
+and reference intercepts, per-galaxy intrinsic scatters and mixing proportions,
+Student-$t$ errors with $\nu = \lmcNu$, exact periods ($\sigma_{x,is} = 0$),
+hard polygon gates $g_{isj}$, and component-wise likelihood truncation over each
+polygon's vertical $W_{JK}$ slice (Equation~\ref{eq:truncation}). Each sequence
+has its own SMC$-$LMC offset $d + \delta_j$ (Equation~\ref{eq:hier-offset}),
+with $s_\tau = \lmcTauPriorScale\,\mathrm{mag}$. Because
+adjacent tempered rungs do not exchange states at $n \sim 10^5$ and the polygon
+gates already eliminate label multimodality, we run a single cold rung across
+\lmcChains{} independent chains of \lmcIters{} iterations each, discarding
+\lmcBurnin{} burn-in iterations per chain to retain \lmcDraws{} posterior draws.
+The largest $\hat R$ across all parameters is \lmcRhat{} (occurring in an
+intrinsic scatter $\sigma_{sj}^2$, with $\hat R \le \lmcRhatOffsets$ among $d$,
+$\tau$, and the per-sequence offsets), the bulk ESS is
+\lmcESS{} for $d$ and \lmcTauESS{} for $\tau$, and the Newton-type block update
+accepts \lmcAcceptBlock\% of proposals.
+
+The sequences are not offset by a common amount. Their individual offsets
+range from $\lmcSeqOffsetMin$ to $\lmcSeqOffsetMax\,\mathrm{mag}$
+(Table~\ref{tab:lmc-smc-params}), and their spread is
+$\tau = \lmcTauMed^{+\lmcTauPlus}_{-\lmcTauMinus}\,\mathrm{mag}$ (posterior
+median and 68\% interval). A fit with one offset for all sequences gives
+$d = \dShared \pm \dSharedErr\,\mathrm{mag}$: a single parameter estimated
+from the pooled likelihood, in which each sequence counts according to the
+information its stars carry, and whose formal uncertainty is an order of
+magnitude smaller than the disagreement among the sequences it pools. The mean of the population of
+sequence offsets is
+\begin{equation}
+  d = \dLMCSMC \pm \dLMCSMCerr\,\mathrm{(stat{+}seq)} \pm \dLMCSMCsys\,\mathrm{(sys)}\,\mathrm{mag},
+  \qquad
+  \mathrm{CI}_{95} = [\dLMCSMCciLo,\,\dLMCSMCciHi]\,\mathrm{mag},
+  \label{eq:lmc-smc-result}
+\end{equation}
+where the first uncertainty is the posterior standard deviation of $d$ (which
+includes the sequence-to-sequence spread, as does the credible interval) and
+the second is the analysis systematic derived below; together they amount to
+$\pm \dLMCSMCtot\,\mathrm{mag}$. Table~\ref{tab:lmc-smc-params} reports the
+fitted sequence parameters, quoting slopes $b \equiv \beta_{1j}$ and reference
+intercepts evaluated at $P_0 = 30\,\mathrm{days}$,
+$a_{30} \equiv \beta_{0j} + \beta_{1j}\log_{10}(30)$, in the LMC frame (so the
+corresponding SMC intercept is $a_{30} + d + \delta_j$).
+Figure~\ref{fig:lmc-smc-posterior} displays the marginal posterior for $d$ and
+the per-sequence offsets alongside the fitted LMC and SMC period--Wesenheit
+planes.
+
+\begin{table*}[tbp]
+  \centering
+  \caption{Posterior summaries for the \lmcK{} OGLE-III LPV sequences from the
+  joint LMC--SMC fit.}
+  \label{tab:lmc-smc-params}
+  \small
+  \begin{tabular}{cccccccc}
+    \toprule
+    Seq. & $a_{30}$ & $b$ & $\sigma_{\mathrm{LMC}}$ & $\sigma_{\mathrm{SMC}}$ & $p_{\mathrm{LMC}}$ & $p_{\mathrm{SMC}}$ & $d + \delta_j$ \\
+         & (mag) & ($\mathrm{mag\,dex^{-1}}$) & (mag) & (mag) & & & (mag) \\
+    \midrule
+    \csname @@input\endcsname generated/table2_rows.tex
+    \bottomrule
+  \end{tabular}
+  \vspace{0.5em}
+
+  \footnotesize
+  \emph{Note.}---Columns list posterior means and standard deviations of the
+  shared reference intercept $a_{30} \equiv \beta_{0j} + \beta_{1j}\log_{10}(30)$
+  at $P = 30\,\mathrm{days}$ (in the LMC frame; the SMC intercept is
+  $a_{30}+d+\delta_j$) and shared slope $b \equiv \beta_{1j}$, together with
+  posterior means of the per-galaxy intrinsic scatters ($\sigma_{\mathrm{LMC}}$,
+  $\sigma_{\mathrm{SMC}}$) and mixing proportions ($p_{\mathrm{LMC}}$,
+  $p_{\mathrm{SMC}}$). The rightmost column reports the posterior mean and
+  standard deviation of the sequence's own SMC$-$LMC offset $d + \delta_j$
+  (Equation~\ref{eq:hier-offset}).
+\end{table*}
+
+\paragraph{Error budget.}
+The posterior standard deviation of $d$ ($\pm \dLMCSMCerr\,\mathrm{mag}$) is
+governed by the scatter among the \lmcK{} sequences rather than by counting
+statistics: with more than $8 \times 10^4$ stars, a single shared offset has a
+formal uncertainty of only $\pm \dSharedErr\,\mathrm{mag}$. To quantify
+sensitivity to analysis choices, we run a suite of alternative joint fits
+varying one assumption at a time (Table~\ref{tab:lmc-smc-budget}). These
+variants adopt a single shared offset (\lmcVariantChains{} chains of
+\lmcVariantIters{} iterations, \lmcVariantBurnin{} burn-in each), whose
+posterior mean is pinned down far more precisely in a short run than that of
+the hierarchical per-sequence model (for which even the longer variant chains
+below carry a Monte Carlo error of $\approx\dHierMcse\,\mathrm{mag}$,
+comparable to several of the smaller shifts). Each systematic term is taken as
+the largest absolute shift relative to the shared-offset fit of the primary
+sample ($d = \dShared\,\mathrm{mag}$). Applying these shifts to the
+per-sequence result treats the shared-offset response as a proxy for the
+hierarchical mean; this approximation is not exact, as the two models respond
+differently on the one subset fitted both ways (the oxygen-rich sample below),
+and the dominant systematic (the independent region set) has not been
+re-evaluated under per-sequence offsets. The six systematic terms are:
+\begin{enumerate}
+  \item \emph{Polygon width scaling} ($\pm \sysPolygons\,\mathrm{mag}$):
+  narrowing and widening all selection polygons vertically by
+  $\pm\lmcPolygonPct\%$ about their slice midpoints.
+  \item \emph{Independent region set} ($\pm \sysRegions\,\mathrm{mag}$):
+  replacing the primary hand-drawn polygons with an independently constructed
+  set delineated separately for the LMC and SMC by an AI agent from
+  two-dimensional density maps of their period--Wesenheit planes without
+  reference to the primary polygons (yielding $d = \dAgentRegions\,\mathrm{mag}$).
+  \item \emph{Tail heaviness, period cut, reddening law, and scatter sharing}:
+  varying the Student-$t$ degrees of freedom to $\nu = \lmcNuLo$ and
+  $\nu = \lmcNuHi$; trimming the period domain to
+  $\lmcLogPLo \le \log_{10}(P/\mathrm{day}) \le \lmcLogPHi$; perturbing the
+  Wesenheit coefficient by $\pm\lmcWdelta$; and tying intrinsic scatters across
+  both galaxies ($\sigma_{\mathrm{LMC},j} = \sigma_{\mathrm{SMC},j}$).
+\end{enumerate}
+Combining these six systematic terms in quadrature yields
+$\pm \dLMCSMCsys\,\mathrm{mag}$, dominated by the independent region-set
+comparison ($\pm \sysRegions\,\mathrm{mag}$).
+
+Table~\ref{tab:lmc-smc-budget} also reports robustness checks excluded from the
+systematic budget. Under the shared-offset model, omitting the truncation
+correction of Equation~\eqref{eq:truncation} shifts $d$ by only
+$\dNoTruncShift\,\mathrm{mag}$ because the primary polygons are wide relative
+to the sequence scatters (whereas truncation is decisive whenever selection
+boundaries clip the flanks of a sequence, as verified by our asymmetric-band
+simulation tests above). A simplified conditional fit that fixes the LMC line
+parameters at their EM estimates while sampling only $d$ via random-walk
+Metropolis yields $d = \dConditional \pm \dConditionalErr\,\mathrm{mag}$;
+excluding stars classified by OGLE as carbon-rich (\lmcCrichPct\% of the LMC
+sample and \smcCrichPct\% of the SMC sample) shifts $d$ by
+$\dOrichShift\,\mathrm{mag}$; and adding a shared quadratic term to every
+sequence shifts $d$ by $\dQuadraticShift\,\mathrm{mag}$. To probe spatial
+dependence, we split each galaxy along its median right ascension and along its
+median angular distance from the galaxy center. The eastern and western halves
+yield $d = \dSkyEast\,\mathrm{mag}$ and $d = \dSkyWest\,\mathrm{mag}$,
+respectively, whereas the inner and outer halves yield
+$d = \dSkyInner\,\mathrm{mag}$ and $d = \dSkyOuter\,\mathrm{mag}$. The
+$\dSkyInnerOuterDiff\,\mathrm{mag}$ inner--outer difference indicates that the
+inferred offset depends on the spatial footprint sampled, so the primary $d$
+represents an average over the OGLE-III survey footprints. Although the
+three-dimensional geometry of the Magellanic Clouds
+(Section~\ref{sec:limitations}) may contribute, the inner and outer subsamples
+also differ in stellar population mix and relative sequence weights, which this
+split does not disentangle.
+
+We perform two additional robustness tests directly under the hierarchical
+per-sequence model (\lmcVariantChains{} chains of \lmcHierVariantIters{}
+iterations, \lmcHierVariantBurnin{} burn-in each). First, restricting the
+sample to oxygen-rich stars gives
+$d = \dHierOrich \pm \dHierOrichErr\,\mathrm{mag}$ and
+$\tau = \tauHierOrich \pm \tauHierOrichErr\,\mathrm{mag}$---a shift of
+$\dHierOrichShift\,\mathrm{mag}$ (Monte Carlo standard error
+$\dHierOrichShiftMcse\,\mathrm{mag}$), comparable to the posterior standard
+deviation of $d$ and larger than the $\dOrichShift\,\mathrm{mag}$ shift seen
+when all sequences are pooled under one shared offset. Second, scaling the
+half-Cauchy prior scale $s_\tau$ by factors of \lmcTauFactorLo{} and
+\lmcTauFactorHi{} yields $d = \dHierTauLo \pm \dHierTauLoErr\,\mathrm{mag}$
+($\tau = \tauHierTauLo \pm \tauHierTauLoErr\,\mathrm{mag}$) and
+$d = \dHierTauHi \pm \dHierTauHiErr\,\mathrm{mag}$
+($\tau = \tauHierTauHi \pm \tauHierTauHiErr\,\mathrm{mag}$), confirming mild
+prior sensitivity in $\tau$ and negligible impact on $d$.
+
+\begin{table}[tbp]
+  \centering
+  \caption{Error budget for the LMC--SMC relative distance modulus
+  ($d = \dLMCSMC\,\mathrm{mag}$).}
+  \label{tab:lmc-smc-budget}
+  \small
+  \begin{tabular}{lc}
+    \toprule
+    Source & $\Delta d$ (mag) \\
+    \midrule
+    \csname @@input\endcsname generated/table3_rows.tex
+    \bottomrule
+  \end{tabular}
+  \vspace{0.5em}
+
+  \footnotesize
+  \emph{Note.}---The first row is the posterior standard deviation of $d$ in
+  the primary fit with per-sequence offsets; it includes the spread among the
+  \lmcK{} sequences. Each systematic entry gives the maximum absolute shift in
+  posterior-mean $d$ across the corresponding alternative fits, which use one
+  shared offset, relative to the shared-offset fit of the primary sample
+  ($d = \dShared\,\mathrm{mag}$). Systematic terms are summed in quadrature to
+  form the total systematic uncertainty, and combined in quadrature with the
+  first row to obtain the total uncertainty. The lower blocks list checks
+  excluded from the budget: for shared-offset fits, shifts relative to the
+  shared-offset fit of the primary sample (the first row of that block is its
+  own shift from the primary $d$); for per-sequence fits, shifts relative to
+  the primary fit.
+\end{table}
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.92\linewidth]{figures/fig6_lmc_smc_distance.pdf}
+  \caption{Joint LMC--SMC fit to OGLE-III and 2MASS LPVs. \emph{Left:}
+  Posterior histogram of the relative distance modulus
+  $d = \dLMCSMCfine \pm \dLMCSMCerrFine\,\mathrm{mag}$ (the mean of the
+  per-sequence offsets) across all \lmcDraws{} retained draws, with its
+  posterior standard deviation and the total uncertainty including analysis
+  systematics (Table~\ref{tab:lmc-smc-budget}) as error bars, the detached
+  eclipsing-binary benchmark of $\litDelta \pm \litDeltaErr\,\mathrm{mag}$
+  (orange band), and the offset $d + \delta_j$ of each sequence (colored
+  points, numbered as in Table~\ref{tab:lmc-smc-params}; posterior mean and
+  standard deviation). \emph{Right:} Period--Wesenheit planes for the LMC (top) and
+  SMC (bottom). Stars inside the \lmcK{} selection polygons are colored by
+  sequence; unselected stars are shown in gray. Solid lines indicate the
+  posterior-mean shared relations over each polygon's period range, shifted
+  vertically by the posterior-mean offset $d + \delta_j$ of each sequence for
+  the SMC.}
+  \label{fig:lmc-smc-posterior}
+\end{figure}
+
+\paragraph{A region-free test on the LPV plane.}
+Because the selection polygons encode a prior identification of the LPV
+sequences, we tested whether an unconstrained mixture model can recover the
+comb directly without polygons. We include every star in the rectangular box
+$\ungBoxPLo \le \log_{10}(P/\mathrm{day}) \le \ungBoxPHi$ and
+$\ungBoxWLo \le W_{JK} \le \ungBoxWHi\,\mathrm{mag}$ (\ungLmcN{} LMC and
+\ungSmcN{} SMC stars) and fit $K$ shared lines with a single offset $d$, a
+background component uniform in $W_{JK}$, likelihood truncation to the box, and
+mixing proportions allowed to vary independently by galaxy and by
+\ungBinWidth-dex bin of $\log_{10}P$ (accommodating sequences that span only
+part of the period range). Across component counts $K$ of \ungKlist{}, we run
+joint EM from \ungStartsPerK{} starting configurations each (parallel lines
+through quantiles or density peaks of $W_{JK} - b\log_{10}P$ for three trial
+slopes $b$), training on a random \ungTrainPct\% of the stars and scoring the
+held-out \ungTestPct\%. Convergence is slow in this high-dimensional model
+(only \ungConverged{} of the \ungFits{} runs satisfied the objective-change
+tolerance within \ungMaxIter{} iterations), and because the joint-EM M-step
+omits the truncation normalization, meeting the tolerance does not certify a
+stationary point of the truncated likelihood; the reached log-likelihoods
+therefore serve as lower bounds on the true maxima, and the comparisons below
+apply to those achieved solutions.
+
+Two diagnostics show that this unconstrained mixture fails to isolate the
+Leavitt comb. First, model selection does not converge on a preferred $K$: the
+best held-out log-likelihood increases monotonically from $K = \ungKmin$ to
+$K = \ungKmax$ (by \ungHeldOutGain{} overall), while variation across initial
+starts at fixed $K$ is of comparable magnitude (median range
+\ungHeldOutSpread{}). Similarly, the Bayesian information criterion attains its
+minimum at $K = \ungBicBestK$ by only \ungBicMargin{} over $K = \ungBicNextK$,
+which is dwarfed by the median spread of \ungBicSpread{} among starts at fixed
+$K$. Second, the fitted components do not correspond to physical PL sequences:
+the highest-scoring solution at each $K$ allocates between \ungFlatMin{} and
+\ungFlatMax{} broad components with slopes shallower than
+$\ungFlatSlope\,\mathrm{mag\,dex^{-1}}$, capturing the diffuse red-giant
+luminosity distribution rather than narrow pulsation ridges. Consequently, the
+inferred offset is strongly initialization-dependent, spanning $\ungDMin$ to
+$\ungDMax\,\mathrm{mag}$ across all \ungFits{} runs and $\ungBestDMin$ to
+$\ungBestDMax\,\mathrm{mag}$ among the best runs at each $K$. Although these
+intervals bracket the region-based estimate, an unconstrained mixture of lines
+does not reliably recover the dense LPV comb on its own; until a more complete
+background and finite-domain sequence model is formulated
+(Section~\ref{sec:next-steps}), the polygons carry the sequence identification
+and the independent region set quantifies the resulting systematic uncertainty.
+
+\paragraph{Comparison with eclipsing-binary distances.}
+Detached eclipsing binaries calibrated with a common surface-brightness--color
+relation give $(m-M)_{\mathrm{LMC}} = 18.477 \pm 0.004\,\mathrm{(stat)} \pm
+0.026\,\mathrm{(sys)}\,\mathrm{mag}$ (\citealt{2019Natur.567..200P}; see also
+\citealt{2013Natur.495...76P}) and
+$(m-M)_{\mathrm{SMC}} = 18.977 \pm 0.016\,\mathrm{(stat)} \pm
+0.028\,\mathrm{(sys)}\,\mathrm{mag}$ \citep{2020ApJ...904...13G}. Because the
+shared calibration systematics largely cancel in the difference, combining the
+statistical errors in quadrature yields a geometric relative distance modulus of
+$d_{\mathrm{ecl}} = \litDelta \pm \litDeltaErr\,\mathrm{mag}$
+(\citealt{2020ApJ...904...13G} report $\pm\debPrintedErr\,\mathrm{mag}$ for the
+difference directly; using either uncertainty leaves the comparison below
+unchanged). Our LPV measurement differs from $d_{\mathrm{ecl}}$ by
+$\dMinusLit\,\mathrm{mag}$; combining our total uncertainty
+($\dLMCSMCtot\,\mathrm{mag}$) and the eclipsing-binary uncertainty
+($\litDeltaErr\,\mathrm{mag}$) in quadrature ($\dLitTotErr\,\mathrm{mag}$)
+gives a difference of $\dTension\sigma$, so our result is \dLitVerdict{} the
+geometric benchmark. Physically, the LPV sequences need not share an identical
+zero point between the two galaxies: the SMC is more metal-poor than the LMC,
+and population-driven shifts in metallicity or age displace the sequences. The
+per-sequence offsets measure the part of this effect that varies from sequence
+to sequence ($\tau \approx \lmcTauMed\,\mathrm{mag}$), and that dispersion,
+rather than counting statistics, limits the precision of the LPV-based $d$. Any
+displacement common to all sequences remains degenerate with distance in a
+purely photometric model.
+
+\subsection{A Region-Free Cross-Check: Classical Cepheids}
+\label{sec:cepheids}
+
+Because the crowded LPV plane prevents an unconstrained mixture from recovering
+the sequences without polygons (Section~\ref{sec:lmc-smc}), the classical
+Cepheids of the same two galaxies provide both a cleaner test of the
+region-free model and an independent tracer of the SMC$-$LMC offset. From the
+OGLE-III catalogs of classical Cepheids \citep{Soszynski2008,Soszynski2010}, we
+select every single-mode pulsator with a measured period and mean $V$ and $I$
+magnitudes and form the standard optical Wesenheit index
+$W_I = I - \cepWcoef\,(V - I)$ \citep{1999AcA....49..201U,Soszynski2008}. No
+selection polygons are drawn and the catalog pulsation-mode classifications are
+withheld from the fit. Every star within
+$\cepBoxLo \le W_I \le \cepBoxHi\,\mathrm{mag}$ enters a joint fit with
+$K = \cepK$ shared linear sequences (corresponding to the fundamental and
+first-overtone modes), a single offset $d$, per-galaxy intrinsic scatters and
+mixing proportions, Student-$t$ errors ($\nu = \cepNu$), a uniform background
+component in $W_I$, and likelihood truncation to the $W_I$ box. Because the
+catalog omits per-star photometric uncertainties, $\sigma_{sj}$ absorbs both
+intrinsic scatter and measurement noise.
+
+As shown by \citet{Soszynski2010} and visible in the lower right panel of
+Figure~\ref{fig:cepheids}, the SMC fundamental-mode Cepheid PL relation changes
+slope near $P \approx 2\,\mathrm{days}$, a feature that straight lines shared
+between both galaxies cannot capture. Following \citet{Soszynski2010} (who
+restrict linear fits to $\log_{10}P > 0.4$), our primary fit retains stars with
+$P \ge \cepPMin\,\mathrm{days}$ ($\log_{10}P \ge \cepLogPMin$; \cepLmcN{} LMC
+and \cepSmcN{} SMC stars). In contrast to the crowded LPV plane, joint EM
+initialized from parallel lines through quantiles of $W_I - b\log_{10}P$ across
+\cepEmStarts{} trial slopes $b$ converges to the same offset (within
+$\cepEmSpread\,\mathrm{mag}$) and the same log-likelihood from every start.
+Initializing from this EM solution, we run \cepChains{} MCMC chains of
+\cepIters{} iterations (\cepBurnin{} burn-in each), achieving a maximum
+$\hat R$ of \cepRhat{} across all parameters and a bulk ESS of \cepESS{} for
+$d$. The inferred slopes are
+$\cepSlopeFO \pm \cepSlopeFOErr\,\mathrm{mag\,dex^{-1}}$ (first overtone) and
+$\cepSlopeF \pm \cepSlopeFErr\,\mathrm{mag\,dex^{-1}}$ (fundamental), and each
+star's MAP component agrees with its withheld OGLE pulsation mode for
+\cepAgreeLmcPct\% of LMC stars and \cepAgreeSmcPct\% of SMC stars labeled as
+fundamental or first overtone, with \cepBgN{} stars assigned to the background.
+The resulting offset is
+\begin{equation}
+  d_{\mathrm{Cep}} = \cepD \pm \cepDErr\,\mathrm{(stat)} \pm \cepDSys\,\mathrm{(sys)}\,\mathrm{mag},
+  \label{eq:cepheid-result}
+\end{equation}
+where the systematic uncertainty combines in quadrature the largest shifts
+under four alternative specifications: varying $\nu$ to $\cepNuLo$ or
+$\cepNuHi$ ($\cepSysNu\,\mathrm{mag}$), tying intrinsic scatters across both
+galaxies ($\cepSysSigma\,\mathrm{mag}$), expanding the $W_I$ box by
+$\cepBoxPad\,\mathrm{mag}$ on each side ($\cepSysBox\,\mathrm{mag}$), and
+perturbing the Wesenheit coefficient by $\pm\cepWdelta$
+($\cepSysW\,\mathrm{mag}$). The shared-scatter variant dominates because the
+SMC sequences are roughly twice as broad as those in the LMC
+($\cepSigmaSmc$ versus $\cepSigmaLmc\,\mathrm{mag}$ for the fundamental mode),
+consistent with the greater line-of-sight depth of the SMC; enforcing equal
+scatters alters star allocations between the two sequences. Adding a shared
+quadratic term to both sequences shifts $d$ by $\cepQuadShift\,\mathrm{mag}$.
+
+Three findings from this cross-check bear directly on the LPV analysis. First,
+without any selection regions or mode labels, the Cepheid offset agrees closely
+with both the LPV determination of Equation~\eqref{eq:lmc-smc-result}
+(difference $\cepMinusLpv\,\mathrm{mag}$, $\cepLpvTension\sigma$) and the
+eclipsing-binary benchmark ($\cepMinusLit\,\mathrm{mag}$,
+$\cepLitTension\sigma$). Published Cepheid determinations of the SMC$-$LMC
+offset
+\citep{1999AcA....49..201U,2013ApJ...764...84I,2016ApJ...816...49S,2016ApJS..224...21R,2017ApJ...842..116W}
+span $\cepPubLo$ to $\cepPubHi\,\mathrm{mag}$, and our measurement lies within
+$\cepPubMaxTension\sigma$ of every published value when uncertainties are
+combined in quadrature. Because those studies differ in passbands (near- and
+mid-infrared or alternative Wesenheit indices), sample definitions, period
+ranges, and reddening treatments, this comparison is strictly a consistency
+check; the closest precedent---using the same $W_I$ index on OGLE-II
+photometry---found $\cepPubWesenheit \pm \cepPubWesenheitErr\,\mathrm{mag}$
+\citep{1999AcA....49..201U}. Second, allowing per-sequence offsets yields
+$\cepOffsetF \pm \cepOffsetFErr\,\mathrm{mag}$ for the fundamental mode and
+$\cepOffsetFO \pm \cepOffsetFOErr\,\mathrm{mag}$ for the first overtone; from
+paired posterior draws, they differ by
+$\cepOffsetDiff \pm \cepOffsetDiffErr\,\mathrm{mag}$ (first overtone minus
+fundamental; $\cepOffsetDiffSigma\sigma$), hinting at---though not firmly
+establishing---a mode-dependent offset analogous to the LPV dispersion. With
+only $K = 2$ sequences, the hyperparameter $\tau$ is poorly constrained, so we
+do not report a hierarchical population mean for the Cepheids. Third, the
+inferred offset exhibits the exact period-range sensitivity predicted by the
+misspecification test in Section~\ref{sec:sim-distance}: fitting all periods
+(\cepAllLmcN{} LMC and \cepAllSmcN{} SMC stars) gives
+$d = \cepDAll \pm \cepDAllErr\,\mathrm{mag}$, a shift of
+$\cepAllShift\,\mathrm{mag}$ (\cepAllShiftSigma{} times the formal uncertainty
+of the primary fit). Adding a shared quadratic term does not remove this bias
+($d = \cepDAllQuad \pm \cepDAllQuadErr\,\mathrm{mag}$) because the bend occurs
+only in the SMC fundamental-mode relation: below the period cut, stars labeled
+fundamental-mode by OGLE lie a median of $\cepShortResidSmc\,\mathrm{mag}$
+fainter than the extrapolated relation in the SMC, compared with only
+$\cepShortResidLmc\,\mathrm{mag}$ in the LMC. Thus, a shared-sequence model
+yields unbiased distances only over domains where the underlying relations are
+genuinely shared across populations.
+
+\begin{figure}[tbp]
+  \centering
+  \includegraphics[width=0.95\linewidth]{figures/fig7_cepheid_distance.pdf}
+  \caption{Region-free joint fit of the OGLE-III classical Cepheids.
+  \emph{Left:} Posterior distribution of the SMC$-$LMC offset $d$ from the
+  primary fit (histogram, with the vertical line marking the mean), compared
+  with the eclipsing-binary benchmark (orange line and shaded band), the LPV
+  result with its total uncertainty (square), and the individual sequence
+  offsets from the per-sequence fit (circles).
+  \emph{Right:} Period--Wesenheit planes of the LMC (top) and SMC (bottom).
+  Stars entering the fit are colored by their most probable component (blue:
+  brighter, first-overtone line; red: fundamental line; crosses: background);
+  stars with periods below the cut (dotted line) are shown in gray. Solid black
+  lines show the posterior-mean relations, shifted by $d$ for the SMC, and
+  dashed extensions extrapolate them below the cut, where SMC fundamental-mode
+  Cepheids fall fainter than the linear relation while LMC stars follow it.}
+  \label{fig:cepheids}
+\end{figure}
+
+\subsection{Comparison with Published Determinations}
+\label{sec:tracers}
+
+Figure~\ref{fig:tracers} places our two measurements alongside \tracerN{}
+published determinations of $\mu_{\mathrm{SMC}} - \mu_{\mathrm{LMC}}$ spanning
+\tracerKinds{} classes of distance tracer: eclipsing binaries
+\citep{2014ApJ...780...59G,2020ApJ...904...13G}, classical Cepheids
+\citep{1999AcA....49..201U,2013ApJ...764...84I,2016ApJ...816...49S,2016ApJS..224...21R,2017ApJ...842..116W},
+Type~II Cepheids \citep{2011MNRAS.413..223M}, RR\,Lyrae stars
+\citep{1999AcA....49..201U}, the tip of the red giant branch
+\citep{2000A&A...359..601C}, the red clump \citep{2003AJ....125.2494P}, and
+LPVs \citep{2004MNRAS.347L..83K,Tabur2010}. Each literature point is plotted
+with the uncertainty quoted by its authors for the difference itself; studies
+that report separate LMC and SMC moduli without an uncertainty on their
+difference are omitted. The published values span $\tracerLo$ to
+$\tracerHi\,\mathrm{mag}$---a spread exceeding most individual error bars---in
+part because the reported uncertainties are not directly comparable, with
+several reflecting only formal statistical fit errors rather than full
+systematic budgets. Our LPV error bar incorporates both the
+sequence-to-sequence spread and the analysis systematics of
+Table~\ref{tab:lmc-smc-budget}, whereas our Cepheid error bar combines the
+shared-offset statistical uncertainty with the four systematic terms of
+Section~\ref{sec:cepheids}.
+
+Both earlier LPV determinations lie below our measurement:
+$\lpvPubKiss \pm \lpvPubKissErr\,\mathrm{mag}$ from the PL ridges of red
+variables in OGLE-II and 2MASS photometry \citep{2004MNRAS.347L..83K}, and
+$\lpvPubTabur \pm \lpvPubTaburErr\,\mathrm{mag}$ from the $K_s$ sequences of
+semiregular M giants with probabilistic period-based assignments
+\citep{Tabur2010}. Our hierarchical mean offset exceeds these values by
+$\lpvPubKissDiff$ and $\lpvPubTaburDiff\,\mathrm{mag}$, corresponding to
+$\lpvPubKissTension\sigma$ and $\lpvPubTaburTension\sigma$ when combined in
+quadrature with our total uncertainty. Given the inferred sequence-to-sequence
+offset dispersion of $\tau \approx \lmcTauMed\,\mathrm{mag}$
+(Section~\ref{sec:lmc-smc}), LPV analyses that rely on different subsets of
+sequences or weight them differently are naturally expected to differ at this
+level.
+
+\begin{figure}[htbp]
+  \centering
+  \includegraphics[width=0.8\linewidth]{figures/fig8_tracer_comparison.pdf}
+  \caption{The SMC$-$LMC distance-modulus difference by tracer. Open circles
+  are published determinations, each with the uncertainty its authors give
+  for the difference; filled squares are the two results of this paper with
+  their total uncertainties. The vertical line and band mark the
+  eclipsing-binary value of \citet{2020ApJ...904...13G} with the uncertainty
+  printed there ($\pm\debPrintedErr\,\mathrm{mag}$; the text uses the
+  quadrature of the statistical errors of the two distances,
+  $\pm\litDeltaErr\,\mathrm{mag}$).}
+  \label{fig:tracers}
+\end{figure}
+
+\section{Discussion, Conclusions, and Future Work}
+\label{sec:discussion}
+
+\subsection{Summary of Method and Key Findings}
+\label{sec:summary}
+
+We have presented a hierarchical Bayesian mixture framework for fitting
+multiple linear relations simultaneously---the ``Leavitt comb''---and for
+inferring relative distance moduli across stellar populations without requiring
+hard pre-classification of individual stars. By analytically marginalizing
+heteroscedastic measurement errors in both coordinates
+(Equation~\ref{eq:marginal-variance}), incorporating heavy-tailed Student-$t$
+residuals via a Gaussian scale mixture, and combining multi-start EM
+initialization with exact parallel-tempering MCMC, the method separates
+intrinsic scatter from observational noise while propagating membership
+ambiguity directly into parameter posteriors.
+
+Validation on synthetic benchmarks confirms accurate parameter recovery and
+calibrated uncertainty estimation. On an overlapping two-line dataset, the
+tempered sampler characterizes membership ambiguity smoothly across the
+intersection zone; on a four-line mixture with realistic heteroscedastic errors
+and \fourBgPct\% outliers, the EM-to-MCMC pipeline achieves high sampling
+efficiency (maximum $\hat R = \fourRhatMax$, minimum bulk ESS of
+\fourMinBulkESS{}) and recovers intercepts, slopes, intrinsic scatters, and
+mixing proportions accurately (Table~\ref{tab:convergence}). A blinded
+multi-run visual-model protocol (Section~\ref{sec:judge}) also meets
+pre-registered accuracy criteria for selecting $K$ and starting lines on
+synthetic planes (\judgeNSeparableRight{} of \judgeNSeparable{} separable
+datasets correct). Extending the model to joint multi-sample inference with
+shared slopes and a block-updated offset yields well-calibrated
+distance-modulus posteriors across \fiveCovPairs{} simulated pairs
+(\fiveCovSixtyEight\% and \fiveCovNinetyFive\% empirical coverage at the 68\%
+and 95\% nominal levels).
+
+Applying the joint truncated-likelihood model to \lmcN{} LMC and \smcN{} SMC
+LPVs from OGLE-III and 2MASS, we find that the \lmcK{} sequences are not offset
+by a common amount between the two galaxies: their offsets spread by
+$\tau \approx \lmcTauMed\,\mathrm{mag}$. Modeling the offsets hierarchically
+yields a mean relative distance modulus of
+$d = \dLMCSMC \pm \dLMCSMCerr\,\mathrm{(stat{+}seq)} \pm \dLMCSMCsys\,\mathrm{(sys)}\,\mathrm{mag}$,
+\dLitVerdict{} the detached eclipsing-binary value of
+$\litDelta \pm \litDeltaErr\,\mathrm{mag}$ at $\dTension\sigma$. With tens of
+thousands of stars, the precision is limited not by counting statistics (one
+shared offset has a formal error of only $\pm \dSharedErr\,\mathrm{mag}$) but by
+this sequence-to-sequence spread and by the delineation of the sequence
+selection regions ($\pm \sysRegions\,\mathrm{mag}$;
+Table~\ref{tab:lmc-smc-budget}). The classical Cepheids of the same galaxies,
+fitted without regions or mode labels (Section~\ref{sec:cepheids}), give
+$d = \cepD \pm \cepDErr\,\mathrm{(stat)} \pm \cepDSys\,\mathrm{(sys)}\,\mathrm{mag}$,
+in agreement with both values, provided the short periods at which the SMC
+relation bends are excluded.
+
+\subsection{Limitations and Astrophysical Systematics}
+\label{sec:limitations}
+
+Several methodological and astrophysical limitations warrant explicit
+consideration when applying this framework to precision cosmology:
+\begin{enumerate}
+  \item \emph{Region definition and selection modeling.} Although
+  component-wise likelihood truncation (Equation~\ref{eq:truncation}) prevents
+  bias when polygon edges clip a sequence (and shifts $d$ by only
+  $\dNoTruncShift\,\mathrm{mag}$ for the wide primary polygons used here),
+  replacing the hand-drawn polygons with an independent region set remains the
+  single largest contributor to the systematic budget, and a mixture fitted
+  without regions does not recover the sequences (Section~\ref{sec:lmc-smc}).
+  Moreover, our gated
+  likelihood models per-component slice truncation rather than conditioning the
+  full mixture on the union of selection regions, and does not yet include
+  survey-level flux limits, period-dependent detection efficiencies, or
+  Malmquist bias.
+  \item \emph{Three-dimensional galaxy structure.} Our joint model assigns a
+  single distance modulus to every star within a given galaxy. In reality, the
+  LMC disk is inclined along the line of sight, and the SMC exhibits substantial
+  line-of-sight depth and tidal elongation. Neglecting spatial structure absorbs
+  geometric depth into the inferred intrinsic scatter $\sigma_{sj}$ and can bias
+  mean offsets if the two catalogs sample different spatial footprints: the
+  inner and outer halves of the two galaxies give offsets that differ by
+  $\dSkyInnerOuterDiff\,\mathrm{mag}$ (Table~\ref{tab:lmc-smc-budget}).
+  \item \emph{Population effects and non-linearities.} The shared-line
+  assumption forces identical PL slopes across galaxies. The per-sequence
+  offsets absorb zero-point differences that vary from sequence to sequence
+  and propagate their spread into the uncertainty of $d$, but a metallicity or
+  age effect common to all sequences remains degenerate with distance, and
+  with only \lmcK{} sequences the spread $\tau$ itself is uncertain and
+  depends mildly on its prior (Table~\ref{tab:lmc-smc-budget}).
+  Likewise, linear predictors approximate sequences that can exhibit mild
+  curvature or breaks (for example, the long-period Mira sequence; a
+  quadratic term shifts $d$ by $\dQuadraticShift\,\mathrm{mag}$ here), and
+  collapsing multi-band photometry into a single fixed Wesenheit index relies on
+  an assumed reddening law.
+\end{enumerate}
+
+\subsection{Next Steps and Broader Applications}
+\label{sec:next-steps}
+
+The modular structure of the model and its open-source implementation
+(\url{https://github.com/profjsb/multiline-public}) point directly to several
+high-value methodological extensions and observational applications:
+\begin{itemize}
+  \item \emph{Automated, region-free multi-line fitting.} Eliminating manual
+  polygon selection is the highest-priority step toward reducing the dominant
+  analysis systematic. Our experiment (Section~\ref{sec:lmc-smc}) shows that a
+  uniform background and period-dependent mixing proportions are insufficient:
+  the fit also requires an explicit model for stars between the sequences (such
+  as the red-giant luminosity function) and sequences of finite period extent.
+  Combining such components with data-driven ridge initialization (such as
+  lane-regularized EM, density-ridge detection, or consensus visual selection
+  as in Section~\ref{sec:judge}) and mixture-level selection normalization
+  would allow dense Leavitt combs to be modeled end-to-end from unclipped
+  catalogs.
+  \item \emph{Spatial, metallicity, and non-linear extensions.} Replacing the
+  scalar offset $d_s$ with a low-order parametric surface $d_s(\alpha,\delta)$
+  on the sky would allow disk inclination and three-dimensional structure to be
+  inferred jointly alongside the mean relative distance. Similarly, augmenting
+  the linear predictor $\mu_{isj}$ with spectroscopic metallicities
+  $\mathrm{[Fe/H]}$ (or color terms) and piecewise-linear or spline basis
+  functions will directly break metallicity--distance degeneracies and capture
+  curved PL relations.
+  \item \emph{Joint multi-band dust--distance inference and survey
+  completeness.} Extending the scalar response $y_{is}$ to multi-band
+  photometry vectors will enable simultaneous inference of per-star extinction,
+  reddening-law slope, and relative distance modulus, while incorporating
+  empirical completeness functions into the likelihood normalization will
+  account for Malmquist bias in flux-limited far-field samples.
+  \item \emph{Application to next-generation time-domain surveys.} Beyond
+  Magellanic Cloud LPVs, this framework applies directly to multi-mode Cepheids,
+  RR\,Lyrae stars, and $\delta$\,Scuti variables across Local Group galaxies and
+  primary distance-ladder anchors (such as NGC\,4258, M31, and M33). As
+  untargeted deep time-domain surveys---including the Vera C.\ Rubin Observatory
+  Legacy Survey of Space and Time (LSST), the Nancy Grace Roman Space Telescope,
+  and future \emph{Gaia} data releases---deliver vast, heterogeneous variable-star
+  catalogs, joint probabilistic modeling of the full Leavitt comb offers a
+  principled route to propagating classification and measurement uncertainties
+  throughout the cosmic distance ladder.
+\end{itemize}
+
+\begin{acknowledgments}
+We thank our collaborators and colleagues for helpful discussions and feedback
+on earlier drafts and experiments. Every numerical result in this paper is
+generated programmatically from committed analysis outputs via
+\texttt{generate\_paper\_numbers.py} and verified with
+\texttt{check\_paper\_consistency.py}, accompanied by a machine-readable
+provenance table (\texttt{provenance.csv}) tracing each value, table, and
+figure to its source files, their SHA-256 checksums, and the code that
+produced it; the analysis code, run settings, committed posterior samples,
+OGLE-III/2MASS input catalogs, provenance table, and \LaTeX{} source are
+publicly available at \url{https://github.com/profjsb/multiline-public}. The
+analysis code and manuscript were prepared with the assistance of generative AI
+tools (OpenAI Codex; Claude Code, with the Claude Opus~5.5 and Claude
+Fable~5.2 models; GitHub Copilot; and Gemini~5 Neon); the authors reviewed and
+take full responsibility for all content.
+\end{acknowledgments}
+
+\software{ArviZ, matplotlib, \texttt{multiline} (\url{https://github.com/profjsb/multiline-public}), NumPy, pandas, SciPy, xarray.}
+
+\bibliography{references}
+\end{document}

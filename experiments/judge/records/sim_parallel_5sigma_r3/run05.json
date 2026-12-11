@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:parallel_5sigma_r3",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0b21f8c0f8432693e778e47856123c8628a409339db0ebfa01aee83fb568e0a5",
+ "blind_map": {
+  "sx": 35.38906932594157,
+  "tx": 100.02089501076114,
+  "sy": -0.4811930274376087,
+  "ty": 16.495942793282545
+ },
+ "box_data": [
+  -0.05853533127817176,
+  2.037200908258982,
+  -0.2110161704107134,
+  10.236138546220742
+ ],
+ "box_plot": [
+  97.94938411414095,
+  172.11553918400938,
+  11.570384296955783,
+  16.597482303160767
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two ridges were one broad band split by a chance gap. The empty gap runs all the way along, about 0.6 in y across x 107\u2013163, so this is very unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Possible only if one of the bands were itself a close pair. No band looks split at any of the three cell sizes."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 107.5,
+            "y": 13.05
+           },
+           {
+            "x": 120,
+            "y": 13.5
+           },
+           {
+            "x": 136,
+            "y": 14.1
+           },
+           {
+            "x": 152,
+            "y": 14.75
+           },
+           {
+            "x": 163,
+            "y": 15.2
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear dense straight ridge in every panel, separated from the lower ridge by an empty gap along its whole length."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 107.5,
+            "y": 12.45
+           },
+           {
+            "x": 120,
+            "y": 12.85
+           },
+           {
+            "x": 136,
+            "y": 13.5
+           },
+           {
+            "x": 152,
+            "y": 14.1
+           },
+           {
+            "x": 163,
+            "y": 14.6
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear dense straight ridge parallel to the upper one, about 0.6 lower in y, and visible at every cell size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 106.5,
+        "x_hi": 108.5,
+        "note": "Both ridges start abruptly near x\u2248107. This looks like the data being cut off, not the ridges fading."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 162,
+        "x_hi": 164,
+        "note": "Both ridges end abruptly near x\u2248163. This also looks like a cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two ridges were one broad band split by a chance gap. The empty gap runs all the way along, about 0.6 in y across x 107\u2013163, so this is very unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Possible only if one of the bands were itself a close pair. No band looks split at any of the three cell sizes."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21133940879751778,
+        "y": 7.161248390552259
+       },
+       {
+        "x": 0.5645558182168243,
+        "y": 6.226072745143834
+       },
+       {
+        "x": 1.0166728222735366,
+        "y": 4.979171884599268
+       },
+       {
+        "x": 1.468789826330249,
+        "y": 3.6283626190093186
+       },
+       {
+        "x": 1.7796202666192389,
+        "y": 2.6931869736008944
+       }
+      ],
+      "width_above": 0.6234504302722838,
+      "width_below": 0.5195420252269032
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear dense straight ridge in every panel, separated from the lower ridge by an empty gap along its whole length."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21133940879751778,
+        "y": 8.408149251096829
+       },
+       {
+        "x": 0.5645558182168243,
+        "y": 7.576882010733783
+       },
+       {
+        "x": 1.0166728222735366,
+        "y": 6.226072745143834
+       },
+       {
+        "x": 1.468789826330249,
+        "y": 4.979171884599268
+       },
+       {
+        "x": 1.7796202666192389,
+        "y": 3.9400878341454613
+       }
+      ],
+      "width_above": 0.5195420252269032,
+      "width_below": 0.6234504302722838
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear dense straight ridge parallel to the upper one, about 0.6 lower in y, and visible at every cell size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18308209604397327,
+    "x_hi": 0.23959672155106232,
+    "note": "Both ridges start abruptly near x\u2248107. This looks like the data being cut off, not the ridges fading."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7513629538656943,
+    "x_hi": 1.8078775793727833,
+    "note": "Both ridges end abruptly near x\u2248163. This also looks like a cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2a7a1b1b5aae004e46b81cd5b7f34ddf421bda84d9b6c259c9a02389f79a6c22",
+  "fc30b2041823ae15c5c46e043403b02e03756cb5adde90c11bac4fa141197b03",
+  "7cbfafeebca2ef44e103f619bfd181e44a93f51da7dd9f261608b403e65f8be0",
+  "42f0b78c6712a5b559b3cbc85a22b029d1683091570640cb568c17a6c1236669"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 951,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizYjYpErrRRFvA6evDL"
+ ]
+}

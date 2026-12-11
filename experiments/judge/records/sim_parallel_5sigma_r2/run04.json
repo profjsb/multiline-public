@@ -1,0 +1,269 @@
+{
+ "dataset": "sim:parallel_5sigma_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5830d23099e0c72cfda0f33ffa33e5665ee3a4c4ce2f6c522b3dfee557c11d76",
+ "blind_map": {
+  "sx": 5.256308655106472,
+  "tx": 56.993094082538455,
+  "sy": -3.929247141215041,
+  "ty": 120.06595416523986
+ },
+ "box_data": [
+  -0.022937652927303778,
+  2.05891437958866,
+  -0.10141090564415267,
+  10.256052962821526
+ ],
+ "box_plot": [
+  56.87252669892884,
+  67.81538355609351,
+  79.76738738092332,
+  120.46442267633017
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two bands could be one wide band with a gap down the middle. A clear dip in density between them along their whole length, which the zooms show, argues against this."
+       },
+       {
+        "n_lines": 16,
+        "reason": "Each band is made of short, steeper segments (about 0.4-0.5 in x, slope about 4) offset in a sawtooth. If those segments are the real objects, there are many short lines. A fit of the overall slope (about 2.4) against the segment slope would tell the two readings apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.1,
+            "y": 90.8
+           },
+           {
+            "x": 60.0,
+            "y": 95.3
+           },
+           {
+            "x": 62.0,
+            "y": 99.8
+           },
+           {
+            "x": 64.0,
+            "y": 104.8
+           },
+           {
+            "x": 66.4,
+            "y": 110.8
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear dense band with a steady slope of about 2.4 runs from x=58 to x=66.4, and an empty gap below it separates it from the lower band."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58.1,
+            "y": 87.0
+           },
+           {
+            "x": 60.0,
+            "y": 92.0
+           },
+           {
+            "x": 62.0,
+            "y": 96.6
+           },
+           {
+            "x": 64.0,
+            "y": 101.8
+           },
+           {
+            "x": 66.4,
+            "y": 107.3
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second band runs parallel to the upper one, about 3.5 lower in y, over the same x range with similar density."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 58.0,
+        "x_hi": 66.5,
+        "note": "Both bands have a regular sawtooth inside them: short segments steeper than the band (slope about 4) that each step back down about every 0.5 in x. Each crest wanders by about \u00b10.7 in y around a straight line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 58.0,
+        "x_hi": 58.2,
+        "note": "Both bands start sharply at x\u224858.0 and end at x\u224866.4. These look like cutoffs in the data, not ridges fading out."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:47+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two bands could be one wide band with a gap down the middle. A clear dip in density between them along their whole length, which the zooms show, argues against this."
+   },
+   {
+    "n_lines": 16,
+    "reason": "Each band is made of short, steeper segments (about 0.4-0.5 in x, slope about 4) offset in a sawtooth. If those segments are the real objects, there are many short lines. A fit of the overall slope (about 2.4) against the segment slope would tell the two readings apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21058617179685477,
+        "y": 7.448234512474557
+       },
+       {
+        "x": 0.5720565733027024,
+        "y": 6.302976950841908
+       },
+       {
+        "x": 0.9525517327825423,
+        "y": 5.157719389209257
+       },
+       {
+        "x": 1.3330468922623824,
+        "y": 3.885210987395201
+       },
+       {
+        "x": 1.7896410836381913,
+        "y": 2.358200905218334
+       }
+      ],
+      "width_above": 0.432652856616779,
+      "width_below": 0.38175252054421677
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear dense band with a steady slope of about 2.4 runs from x=58 to x=66.4, and an empty gap below it separates it from the lower band."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21058617179685477,
+        "y": 8.41534089785324
+       },
+       {
+        "x": 0.5720565733027024,
+        "y": 7.142832496039183
+       },
+       {
+        "x": 0.9525517327825423,
+        "y": 5.9721247663702535
+       },
+       {
+        "x": 1.3330468922623824,
+        "y": 4.648716028483634
+       },
+       {
+        "x": 1.7896410836381913,
+        "y": 3.2489567864881734
+       }
+      ],
+      "width_above": 0.38175252054421677,
+      "width_below": 0.432652856616779
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second band runs parallel to the upper one, about 3.5 lower in y, over the same x range with similar density."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1915614138228625,
+    "x_hi": 1.8086658416121821,
+    "note": "Both bands have a regular sawtooth inside them: short segments steeper than the band (slope about 4) that each step back down about every 0.5 in x. Each crest wanders by about \u00b10.7 in y around a straight line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1915614138228625,
+    "x_hi": 0.22961092977084702,
+    "note": "Both bands start sharply at x\u224858.0 and end at x\u224866.4. These look like cutoffs in the data, not ridges fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9be54bb1163c94ff2bf58b3d686761aedf729346d9760d3eccc79e80e1cf305a",
+  "5556e5afe87851e04428a1e6864a1ebf3ee6a70a355db99efa9d6eac6ea78874",
+  "83e422594ae03ae6bdd2663b6490e59f08302a3bf4ff8efe35bff83ce5c22ff7",
+  "ac2d1b254a18be507919ada64a0181df5edbd9a003433b3aa1577de3cd5dc311",
+  "1b4c6bb2dc737a5637d78489242bf40da3388550c49d656b2403e6806a7980bf",
+  "133a679375904ae3fad9d68125e2a58464753b07f61bf10400a690c2a5a5c478"
+ ],
+ "usage": {
+  "input_tokens": 13721,
+  "output_tokens": 2143,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizWGCiB864UquDBsz6J",
+  "req_011ChizWtewwVQPeE4di8uUg"
+ ]
+}

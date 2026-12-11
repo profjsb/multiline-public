@@ -1,0 +1,242 @@
+{
+ "dataset": "sim:parallel_5sigma_r4",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a5c9570109e8b524293cc9c27c667905fcafe59cc717e85688edb65488b9011b",
+ "blind_map": {
+  "sx": 4.189781055349653,
+  "tx": -45.81162304062878,
+  "sy": 0.2480936832588202,
+  "ty": -28.390308004653704
+ },
+ "box_data": [
+  -0.05231328457602683,
+  2.056946969241094,
+  -0.2502158516487779,
+  10.189209175854284
+ ],
+ "box_plot": [
+  -46.030804249288536,
+  -37.19346559704356,
+  -28.45238497689899,
+  -25.862429570721446
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two could be read as one broad band only if the empty gap between them were not real. The 160-cell panel and the scatter both show a clear empty strip about 0.3 wide along the whole length, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -44.9,
+            "y": -26.3
+           },
+           {
+            "x": -42.0,
+            "y": -26.78
+           },
+           {
+            "x": -40.0,
+            "y": -27.1
+           },
+           {
+            "x": -38.3,
+            "y": -27.4
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the upper of two parallel ridges. It is dense and continuous from x\u2248-44.9 to -38.3, with a constant slope of about -0.167."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -44.9,
+            "y": -26.6
+           },
+           {
+            "x": -42.0,
+            "y": -27.08
+           },
+           {
+            "x": -40.0,
+            "y": -27.42
+           },
+           {
+            "x": -38.3,
+            "y": -27.7
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the lower parallel ridge, about 0.3 below line A. It spans the same x range and is just as clear in every panel."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -45.0,
+        "x_hi": -44.8,
+        "note": "Both ridges start abruptly at x\u2248-44.9, which looks like a cutoff in the data rather than the ridges fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -38.4,
+        "x_hi": -38.2,
+        "note": "Both ridges stop sharply at x\u2248-38.3, which also looks like a data cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:44+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two could be read as one broad band only if the empty gap between them were not real. The 160-cell panel and the scatter both show a clear empty strip about 0.3 wide along the whole length, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21758250099126106,
+        "y": 8.425478541801564
+       },
+       {
+        "x": 0.9097427742105935,
+        "y": 6.490725533603257
+       },
+       {
+        "x": 1.3870946867756506,
+        "y": 5.200890194804385
+       },
+       {
+        "x": 1.7928438124559498,
+        "y": 3.9916695646804556
+       }
+      ],
+      "width_above": 0.403073543374647,
+      "width_below": 0.6046103150619705
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the upper of two parallel ridges. It is dense and continuous from x\u2248-44.9 to -38.3, with a constant slope of about -0.167."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21758250099126106,
+        "y": 7.21625791167762
+       },
+       {
+        "x": 0.9097427742105935,
+        "y": 5.281504903479327
+       },
+       {
+        "x": 1.3870946867756506,
+        "y": 3.9110548560055136
+       },
+       {
+        "x": 1.7928438124559498,
+        "y": 2.7824489345565113
+       }
+      ],
+      "width_above": 0.6046103150619705,
+      "width_below": 0.403073543374647
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the lower parallel ridge, about 0.3 below line A. It spans the same x range and is just as clear in every panel."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19371490536300787,
+    "x_hi": 0.24145009661951425,
+    "note": "Both ridges start abruptly at x\u2248-44.9, which looks like a cutoff in the data rather than the ridges fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7689762168276966,
+    "x_hi": 1.8167114080842013,
+    "note": "Both ridges stop sharply at x\u2248-38.3, which also looks like a data cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a959edcea48fc541495483b935ff7df01fc0e5ec67c26314b685b4cf4a0dfe3b",
+  "ae69a52910d1575a363b5a2dfed1994dc5f3c681949904dda4c15d5a4a7101e0",
+  "21170e6fb674597d93cad3dae46d349f914bc6da89646cd7f6af6dc32c1a628c",
+  "fd02c1ff5e01e5db6d938f886e38943d937726269f6fe3650f0391463f47b98f"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1054,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizaR6MkLdnjiU1kRpnV"
+ ]
+}

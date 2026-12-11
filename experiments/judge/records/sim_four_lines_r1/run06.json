@@ -1,0 +1,404 @@
+{
+ "dataset": "sim:four_lines_r1",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "595740082ea28682f700d0871ce2e177300518022b1202ec6e89b1de5be51675",
+ "blind_map": {
+  "sx": 11.187296455119876,
+  "tx": 75.59350841868755,
+  "sy": 0.6548232539897993,
+  "ty": 89.20053024382095
+ },
+ "box_data": [
+  1.2549985408946576,
+  3.3594974943620906,
+  -20.81342709909626,
+  -4.873963147975431
+ ],
+ "box_plot": [
+  89.63354914641897,
+  113.17720282834867,
+  75.57141418411126,
+  86.00894583543732
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top ridge (D) is sparse and wobbly, and its slope is shallower than the other three. If it is treated as scatter or as an extension of the upper cloud instead of a ridge, three lines remain. A fit that tests whether the points near y\u224884\u201385 are clustered around a line would settle it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At x<95 the top region is a broad patch spanning y 84.2\u201385.3. It may hold two short separate segments rather than D plus the start of C. The current points are too sparse to tell these apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 90.5,
+            "y": 81.05
+           },
+           {
+            "x": 95,
+            "y": 80.0
+           },
+           {
+            "x": 100,
+            "y": 79.0
+           },
+           {
+            "x": 105,
+            "y": 78.1
+           },
+           {
+            "x": 112.5,
+            "y": 76.35
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a continuous, narrow and well-populated ridge across the full x range with a constant slope of about -0.21."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 90.5,
+            "y": 83.1
+           },
+           {
+            "x": 95,
+            "y": 82.3
+           },
+           {
+            "x": 100,
+            "y": 81.35
+           },
+           {
+            "x": 105,
+            "y": 80.5
+           },
+           {
+            "x": 112.5,
+            "y": 79.2
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge: it is narrow and continuous over the full range, with a slope of about -0.18, parallel to A and about 2 units above it."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 91,
+            "y": 84.7
+           },
+           {
+            "x": 95,
+            "y": 84.05
+           },
+           {
+            "x": 100,
+            "y": 83.3
+           },
+           {
+            "x": 105,
+            "y": 82.5
+           },
+           {
+            "x": 112.5,
+            "y": 81.4
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge is clear and narrow from x\u224893 to 112.5 with a slope of about -0.15. It is less certain at x<93, where it mixes with the scatter at the top."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 90.5,
+            "y": 85.2
+           },
+           {
+            "x": 95,
+            "y": 84.95
+           },
+           {
+            "x": 100,
+            "y": 84.55
+           },
+           {
+            "x": 105,
+            "y": 84.1
+           },
+           {
+            "x": 112,
+            "y": 83.65
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse, wider band of points with a shallower slope of about -0.075. It is visible at most x, but it has gaps and wobbles, and it gets close to C at the left."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 90,
+        "x_hi": 94,
+        "note": "Lines C and D come within about 0.5 of each other here, and the scattered points in y 84.2\u201385.3 make it unclear which points belong to which line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 103,
+        "x_hi": 105.5,
+        "note": "Line D has a gap here."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:24:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top ridge (D) is sparse and wobbly, and its slope is shallower than the other three. If it is treated as scatter or as an extension of the upper cloud instead of a ridge, three lines remain. A fit that tests whether the points near y\u224884\u201385 are clustered around a line would settle it."
+   },
+   {
+    "n_lines": 5,
+    "reason": "At x<95 the top region is a broad patch spanning y 84.2\u201385.3. It may hold two short separate segments rather than D plus the start of C. The current points are too sparse to tell these apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3324480709984656,
+        "y": -12.44691631544887
+       },
+       {
+        "x": 1.7346900262423146,
+        "y": -14.050402437241901
+       },
+       {
+        "x": 2.1816255320688134,
+        "y": -15.577532077044793
+       },
+       {
+        "x": 2.6285610378953126,
+        "y": -16.951948752867406
+       },
+       {
+        "x": 3.2989642966350607,
+        "y": -19.624425622522466
+       }
+      ],
+      "width_above": 0.38178240995072305,
+      "width_below": 0.38178240995072305
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a continuous, narrow and well-populated ridge across the full x range with a constant slope of about -0.21."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3324480709984656,
+        "y": -9.316300553852946
+       },
+       {
+        "x": 1.7346900262423146,
+        "y": -10.538004265695255
+       },
+       {
+        "x": 2.1816255320688134,
+        "y": -11.988777423508006
+       },
+       {
+        "x": 2.6285610378953126,
+        "y": -13.286837617340456
+       },
+       {
+        "x": 3.2989642966350607,
+        "y": -15.27210614908421
+       }
+      ],
+      "width_above": 0.38178240995072305,
+      "width_below": 0.38178240995072305
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge: it is narrow and continuous over the full range, with a slope of about -0.18, parallel to A and about 2 units above it."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3771416215811156,
+        "y": -6.872893130168305
+       },
+       {
+        "x": 1.7346900262423146,
+        "y": -7.865527396040194
+       },
+       {
+        "x": 2.1816255320688134,
+        "y": -9.010874625892363
+       },
+       {
+        "x": 2.6285610378953126,
+        "y": -10.232578337734672
+       },
+       {
+        "x": 3.2989642966350607,
+        "y": -11.912420941517844
+       }
+      ],
+      "width_above": 0.38178240995072305,
+      "width_below": 0.38178240995072305
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge is clear and narrow from x\u224893 to 112.5 with a slope of about -0.15. It is less certain at x<93, where it mixes with the scatter at the top."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3324480709984656,
+        "y": -6.109328310266859
+       },
+       {
+        "x": 1.7346900262423146,
+        "y": -6.4911107202175815
+       },
+       {
+        "x": 2.1816255320688134,
+        "y": -7.101962576138748
+       },
+       {
+        "x": 2.6285610378953126,
+        "y": -7.789170914050053
+       },
+       {
+        "x": 3.254270746052411,
+        "y": -8.476379251961337
+       }
+      ],
+      "width_above": 0.4581388919408676,
+      "width_below": 0.4581388919408676
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a sparse, wider band of points with a shallower slope of about -0.075. It is visible at most x, but it has gaps and wobbles, and it gets close to C at the left."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2877545204158158,
+    "x_hi": 1.6453029250770148,
+    "note": "Lines C and D come within about 0.5 of each other here, and the scattered points in y 84.2\u201385.3 make it unclear which points belong to which line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.449786835564713,
+    "x_hi": 2.6732545884779624,
+    "note": "Line D has a gap here."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "afe49775fab95df5e34c0567d8f976b99db82020e08ecc76a3a9e285c5c51eac",
+  "96da079536f630e5129212f20962fd8dd95efa65ef5ec3c5b4e51aac58543152",
+  "687fde66773ad53772984ab7d940ce1df7ea31feccfa1154fb3c13e02872bd90",
+  "8edbb3bbe2aad562b46111c3fd39c67f25e1108989a05fc9b10392787e9119ab",
+  "ebfbbf1090340fbb40cf73ad8a658bade110db9e91011a7d961454b5dd15e0f8"
+ ],
+ "usage": {
+  "input_tokens": 13115,
+  "output_tokens": 2747,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiy9Vn5ZN8hBYEsvUYJB",
+  "req_011ChiyAEjV44cDkH1iNbYZp"
+ ]
+}

@@ -1,0 +1,626 @@
+{
+ "dataset": "sim:four_lines_pair_r0",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4be02b826b8dfc5d315226d9da05682b15e28d98136b4572ce6fb0f79bfb2529",
+ "blind_map": {
+  "sx": 1.5698707057882866,
+  "tx": 51.242272105715784,
+  "sy": 6.841231897068738,
+  "ty": 64.09887763773739
+ },
+ "box_data": [
+  1.2654762096354526,
+  3.358816970707465,
+  -20.691119792343216,
+  -2.795223937603268
+ ],
+ "box_plot": [
+  53.22890613609448,
+  56.515180474133984,
+  -77.45387107171129,
+  44.976102476355834
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top line D is sparse and less steep than the others, and in panel 1 it is diffuse near the upper data edge. If it is really background or an edge effect, only A, B and C remain. A fit that finds no narrow crest along D would favour 3."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C has a small step near x=55.0-55.2 in panel 0 (from about -47 to -52). If that step is a real offset, C could be two segments rather than one line. Panel 1 shows C as one continuous line, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 53.45,
+            "y": 16.5
+           },
+           {
+            "x": 54.0,
+            "y": 9.5
+           },
+           {
+            "x": 54.9,
+            "y": 0
+           },
+           {
+            "x": 55.6,
+            "y": -8
+           },
+           {
+            "x": 56.4,
+            "y": -17
+           }
+          ],
+          "width_above": 6,
+          "width_below": 10
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 53.45,
+            "y": 30.5
+           },
+           {
+            "x": 54.1,
+            "y": 22
+           },
+           {
+            "x": 54.8,
+            "y": 14
+           },
+           {
+            "x": 55.6,
+            "y": 5
+           },
+           {
+            "x": 56.4,
+            "y": -2
+           }
+          ],
+          "width_above": 6,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge with slope about -11 across the full x range in both panels, and panel 1 matches panel 0 shifted up by about 14.5."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 53.4,
+            "y": -3
+           },
+           {
+            "x": 54.0,
+            "y": -11
+           },
+           {
+            "x": 54.8,
+            "y": -20
+           },
+           {
+            "x": 55.6,
+            "y": -29
+           },
+           {
+            "x": 56.4,
+            "y": -38
+           }
+          ],
+          "width_above": 10,
+          "width_below": 11
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 53.4,
+            "y": 12.5
+           },
+           {
+            "x": 54.1,
+            "y": 2
+           },
+           {
+            "x": 54.8,
+            "y": -5
+           },
+           {
+            "x": 55.6,
+            "y": -15
+           },
+           {
+            "x": 56.4,
+            "y": -24
+           }
+          ],
+          "width_above": 10,
+          "width_below": 11
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest and most continuous ridge in both panels, with slope about -12."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 53.4,
+            "y": -25
+           },
+           {
+            "x": 53.8,
+            "y": -30
+           },
+           {
+            "x": 54.6,
+            "y": -42
+           },
+           {
+            "x": 55.2,
+            "y": -52
+           },
+           {
+            "x": 56.0,
+            "y": -62
+           },
+           {
+            "x": 56.4,
+            "y": -67
+           }
+          ],
+          "width_above": 11,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 53.4,
+            "y": -8
+           },
+           {
+            "x": 54.0,
+            "y": -18
+           },
+           {
+            "x": 54.8,
+            "y": -31
+           },
+           {
+            "x": 55.6,
+            "y": -42
+           },
+           {
+            "x": 56.4,
+            "y": -54
+           }
+          ],
+          "width_above": 11,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear lower ridge with slope about -14 that runs across the full x range in both panels."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 53.45,
+            "y": 22
+           },
+           {
+            "x": 54.4,
+            "y": 17
+           },
+           {
+            "x": 55.2,
+            "y": 13.5
+           },
+           {
+            "x": 56.3,
+            "y": 7.5
+           }
+          ],
+          "width_above": 4,
+          "width_below": 6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 53.4,
+            "y": 34
+           },
+           {
+            "x": 54.4,
+            "y": 31
+           },
+           {
+            "x": 55.2,
+            "y": 28
+           },
+           {
+            "x": 56.2,
+            "y": 22.5
+           }
+          ],
+          "width_above": 4,
+          "width_below": 6
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse, less steep ridge (slope about -5) along the top of the data. It is fairly coherent in panel 0 and more scattered in panel 1, but it is consistent between the panels given the shift of about 15."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.08
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 53.3,
+        "x_hi": 56.5,
+        "note": "Panel 1 sits about 14 to 16 higher in y than panel 0 for every line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 55.0,
+        "x_hi": 55.25,
+        "note": "Line C may have a small step or a gap here, with only a few points."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 53.3,
+        "x_hi": 55.0,
+        "note": "Line D runs near the upper edge of the data and is diffuse here, so it may be confused with an edge or background."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:28:18+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top line D is sparse and less steep than the others, and in panel 1 it is diffuse near the upper data edge. If it is really background or an edge effect, only A, B and C remain. A fit that finds no narrow crest along D would favour 3."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line C has a small step near x=55.0-55.2 in panel 0 (from about -47 to -52). If that step is a real offset, C could be two segments rather than one line. Panel 1 shows C as one continuous line, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4063119250165521,
+        "y": -6.957647153889356
+       },
+       {
+        "x": 1.7566592485076435,
+        "y": -7.980854685123503
+       },
+       {
+        "x": 2.3299548687657956,
+        "y": -9.369493477512702
+       },
+       {
+        "x": 2.7758514622999164,
+        "y": -10.53887351320887
+       },
+       {
+        "x": 3.2854475691960503,
+        "y": -11.854426053367057
+       }
+      ],
+      "width_above": 0.8770350267721255,
+      "width_below": 1.4617250446202092
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.4063119250165521,
+        "y": -4.911232091421064
+       },
+       {
+        "x": 1.8203587618696615,
+        "y": -6.153698379348241
+       },
+       {
+        "x": 2.2662553554037776,
+        "y": -7.323078415044408
+       },
+       {
+        "x": 2.7758514622999164,
+        "y": -8.638630955202597
+       },
+       {
+        "x": 3.2854475691960503,
+        "y": -9.661838486436743
+       }
+      ],
+      "width_above": 0.8770350267721255,
+      "width_below": 1.4617250446202092
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear narrow ridge with slope about -11 across the full x range in both panels, and panel 1 matches panel 0 shifted up by about 14.5."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3744621683355407,
+        "y": -9.808010990898765
+       },
+       {
+        "x": 1.7566592485076435,
+        "y": -10.977391026594931
+       },
+       {
+        "x": 2.2662553554037776,
+        "y": -12.29294356675312
+       },
+       {
+        "x": 2.7758514622999164,
+        "y": -13.608496106911309
+       },
+       {
+        "x": 3.2854475691960503,
+        "y": -14.924048647069498
+       }
+      ],
+      "width_above": 1.4617250446202092,
+      "width_below": 1.6078975490822303
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3744621683355407,
+        "y": -7.54233717173744
+       },
+       {
+        "x": 1.8203587618696615,
+        "y": -9.07714846858866
+       },
+       {
+        "x": 2.2662553554037776,
+        "y": -10.100355999822806
+       },
+       {
+        "x": 2.7758514622999164,
+        "y": -11.562081044443016
+       },
+       {
+        "x": 3.2854475691960503,
+        "y": -12.877633584601204
+       }
+      ],
+      "width_above": 1.4617250446202092,
+      "width_below": 1.6078975490822303
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest and most continuous ridge in both panels, with slope about -12."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3744621683355407,
+        "y": -13.023806089063225
+       },
+       {
+        "x": 1.6292602217836079,
+        "y": -13.75466861137333
+       },
+       {
+        "x": 2.1388563286797466,
+        "y": -15.508738664917582
+       },
+       {
+        "x": 2.5210534088518495,
+        "y": -16.97046370953779
+       },
+       {
+        "x": 3.0306495157479834,
+        "y": -18.432188754158
+       },
+       {
+        "x": 3.2854475691960503,
+        "y": -19.163051276468103
+       }
+      ],
+      "width_above": 1.6078975490822303,
+      "width_below": 0.5846900178480837
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3744621683355407,
+        "y": -10.53887351320887
+       },
+       {
+        "x": 1.7566592485076435,
+        "y": -12.000598557829079
+       },
+       {
+        "x": 2.2662553554037776,
+        "y": -13.90084111583535
+       },
+       {
+        "x": 2.7758514622999164,
+        "y": -15.508738664917582
+       },
+       {
+        "x": 3.2854475691960503,
+        "y": -17.26280871846183
+       }
+      ],
+      "width_above": 1.6078975490822303,
+      "width_below": 0.5846900178480837
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear lower ridge with slope about -14 that runs across the full x range in both panels."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4063119250165521,
+        "y": -6.153698379348241
+       },
+       {
+        "x": 2.0114573019557107,
+        "y": -6.884560901658346
+       },
+       {
+        "x": 2.5210534088518495,
+        "y": -7.3961646672754195
+       },
+       {
+        "x": 3.2217480558340323,
+        "y": -8.273199694047545
+       }
+      ],
+      "width_above": 0.5846900178480837,
+      "width_below": 0.8770350267721255
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3744621683355407,
+        "y": -4.39962832580399
+       },
+       {
+        "x": 2.0114573019557107,
+        "y": -4.838145839190053
+       },
+       {
+        "x": 2.5210534088518495,
+        "y": -5.276663352576116
+       },
+       {
+        "x": 3.1580485424720193,
+        "y": -6.080612127117231
+       }
+      ],
+      "width_above": 0.5846900178480837,
+      "width_below": 0.8770350267721255
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a sparse, less steep ridge (slope about -5) along the top of the data. It is fairly coherent in panel 0 and more scattered in panel 1, but it is consistent between the panels given the shift of about 15."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.08
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 1.310762654973523,
+    "x_hi": 3.3491470825580683,
+    "note": "Panel 1 sits about 14 to 16 higher in y than panel 0 for every line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.3936543821278136,
+    "x_hi": 2.552903165532856,
+    "note": "Line C may have a small step or a gap here, with only a few points."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 1.310762654973523,
+    "x_hi": 2.3936543821278136,
+    "note": "Line D runs near the upper edge of the data and is diffuse here, so it may be confused with an edge or background."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "64989d95b97490192a7f0b0aff4c3e23826733e9b4a33d6f5fdf34252faa0b25",
+  "538fa9af3ab43103bb7b48ec4ef58605d19ed02df00339c1a16245d5f7462356",
+  "1a9a28d1dd65ac0c1d07abbbf94adfb582a35307d0df09f9c4136950bd813373",
+  "7b777213a8cbb9e365cf23aad3bc257a054a6f47cb0491b1532d28674cee87c4",
+  "a98a7063792acf69e7e940aa2b6fabc3cf464756e2e128b7219601026520792b"
+ ],
+ "usage": {
+  "input_tokens": 20483,
+  "output_tokens": 5405,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyQDyyayk4t2XVPVR81",
+  "req_011ChiyS9EHjYtUWbYB7rnsM"
+ ]
+}

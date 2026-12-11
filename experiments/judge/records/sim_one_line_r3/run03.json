@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r3",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e03e82992777fe2ea8257be0a47e6a35b8fd9824525cb336ddff52582e08004",
+ "blind_map": {
+  "sx": 22.75726570464547,
+  "tx": -13.547292356947283,
+  "sy": 1.1129102187221072,
+  "ty": -64.89808464283139
+ },
+ "box_data": [
+  -0.05839874290604243,
+  2.0486742247855685,
+  -0.026780064416884186,
+  10.205919788170728
+ ],
+ "box_plot": [
+  -14.87628806607737,
+  33.07493131875648,
+  -64.92788845017898,
+  -53.539812219118026
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The left part (x<5) looks slightly steeper than the right part, so the band could be two segments meeting near x\u22485\u201310. A fit preferring two slopes over one would separate them, but the band looks continuous and of constant width, so this seems unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -8.5,
+            "y": -56.9
+           },
+           {
+            "x": 0,
+            "y": -58.0
+           },
+           {
+            "x": 10,
+            "y": -59.4
+           },
+           {
+            "x": 20,
+            "y": -60.8
+           },
+           {
+            "x": 27,
+            "y": -61.7
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, narrow band runs from x\u2248-9 to x\u224827 with a steady downward slope in every panel, and nothing runs alongside it."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -9,
+        "x_hi": -8,
+        "note": "The ridge starts sharply at x\u2248-9, and the left end may be truncated."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 26,
+        "x_hi": 28,
+        "note": "The ridge ends sharply at x\u224827.5, which may be a cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:19+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The left part (x<5) looks slightly steeper than the right part, so the band could be two segments meeting near x\u22485\u201310. A fit preferring two slopes over one would separate them, but the band looks continuous and of constant width, so this seems unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.221788171850407,
+        "y": 7.186639594355732
+       },
+       {
+        "x": 0.5952952579088557,
+        "y": 6.198240007852636
+       },
+       {
+        "x": 1.0347153591540896,
+        "y": 4.940276897757789
+       },
+       {
+        "x": 1.4741354603993233,
+        "y": 3.6823137876629417
+       },
+       {
+        "x": 1.781729531270987,
+        "y": 2.873623216887677
+       }
+      ],
+      "width_above": 0.44927253931958877,
+      "width_below": 0.44927253931958877
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, narrow band runs from x\u2248-9 to x\u224827 with a steady downward slope in every panel, and nothing runs alongside it."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19981716678814532,
+    "x_hi": 0.24375917691266868,
+    "note": "The ridge starts sharply at x\u2248-9, and the left end may be truncated."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7377875211464637,
+    "x_hi": 1.8256715413955105,
+    "note": "The ridge ends sharply at x\u224827.5, which may be a cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "46c7ea9d949ad94df2abd787ed834dde4666a0d11a3e32a8dc031fe895001cf8",
+  "fb7fcfc9fb25adc8a220187fe166f958d74ee1b8b5e2adb7862492baa4b74379",
+  "a9108915fe4675d240c699b7addcb14203ed7b1f9fd2272b5fee95015b839e46",
+  "9e1798f4d9e88d2831a34b56c4f65a6fdae8f3d3ec0d0441f876d34cecdcd864"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 454,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizEt6m2SuRcCMYivPy8"
+ ]
+}

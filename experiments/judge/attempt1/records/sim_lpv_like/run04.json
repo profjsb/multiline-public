@@ -1,0 +1,839 @@
+{
+ "dataset": "sim:lpv_like",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "389392240fb95923ad88332727439d5b26f40d6b4cf323e6f0dc4f4f3f639411",
+ "blind_map": {
+  "sx": 0.8634176231418698,
+  "tx": 85.70161545023865,
+  "sy": 2.981912732850088,
+  "ty": -59.885072398450184
+ },
+ "box_data": [
+  0.42193410257664177,
+  2.9720779595784146,
+  8.728817202995657,
+  14.82176024923523
+ ],
+ "box_plot": [
+  86.06592079020787,
+  88.26775993789018,
+  -33.85650123811654,
+  -15.68787678800436
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 7,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 5,
+        "reason": "The two faint lower ridges (F and G) could be one diffuse spray of points below line D rather than separate lines. Showing that each has its own crest and its own sharp end near x\u224887.48 and x\u224887.66 would settle it."
+       },
+       {
+        "n_lines": 6,
+        "reason": "F is the weakest feature and may not be real, while G looks somewhat more coherent."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 86.18,
+            "y": -17.9
+           },
+           {
+            "x": 86.4,
+            "y": -20.5
+           },
+           {
+            "x": 86.55,
+            "y": -22.2
+           },
+           {
+            "x": 86.72,
+            "y": -24.2
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.0
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 86.3,
+            "y": -17.5
+           },
+           {
+            "x": 86.5,
+            "y": -20.0
+           },
+           {
+            "x": 86.71,
+            "y": -23.0
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a broad ridge at the lower left of the dense group. It ends abruptly at a vertical cut at x\u224886.72 in both panels, and its upper part is broad and partly blends with B."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 86.45,
+            "y": -17.8
+           },
+           {
+            "x": 86.6,
+            "y": -20.0
+           },
+           {
+            "x": 86.75,
+            "y": -21.8
+           },
+           {
+            "x": 86.92,
+            "y": -24.3
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 86.5,
+            "y": -16.6
+           },
+           {
+            "x": 86.7,
+            "y": -19.6
+           },
+           {
+            "x": 86.91,
+            "y": -22.8
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, with a clear crest. It ends sharply at x\u224886.93 in both panels."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 86.7,
+            "y": -17.8
+           },
+           {
+            "x": 86.85,
+            "y": -19.8
+           },
+           {
+            "x": 87.0,
+            "y": -21.8
+           },
+           {
+            "x": 87.13,
+            "y": -23.8
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 86.78,
+            "y": -17.6
+           },
+           {
+            "x": 86.95,
+            "y": -20.3
+           },
+           {
+            "x": 87.12,
+            "y": -22.6
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear separate ridge, divided from B by a gap. It ends sharply at x\u224887.13 in both panels."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87.05,
+            "y": -20.0
+           },
+           {
+            "x": 87.3,
+            "y": -23.7
+           },
+           {
+            "x": 87.6,
+            "y": -27.5
+           },
+           {
+            "x": 87.87,
+            "y": -31.6
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 87.25,
+            "y": -21.7
+           },
+           {
+            "x": 87.5,
+            "y": -25.0
+           },
+           {
+            "x": 87.7,
+            "y": -28.0
+           },
+           {
+            "x": 87.87,
+            "y": -30.8
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a long thin ridge that is clear in panel 0 from y\u2248-20 to its cut at x\u224887.87. In panel 1 it is sparse but still traceable."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87.25,
+            "y": -20.5
+           },
+           {
+            "x": 87.5,
+            "y": -23.0
+           },
+           {
+            "x": 87.75,
+            "y": -26.5
+           },
+           {
+            "x": 87.9,
+            "y": -28.5
+           },
+           {
+            "x": 88.1,
+            "y": -31.5
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 87.5,
+            "y": -22.5
+           },
+           {
+            "x": 87.7,
+            "y": -25.3
+           },
+           {
+            "x": 87.9,
+            "y": -27.8
+           },
+           {
+            "x": 88.06,
+            "y": -30.2
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the uppermost and longest ridge, sharp in panel 0 and ending at x\u224888.1. It is also visible in panel 1, where it sits about one unit higher."
+       },
+       {
+        "label": "G",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87.35,
+            "y": -27.0
+           },
+           {
+            "x": 87.55,
+            "y": -29.5
+           },
+           {
+            "x": 87.66,
+            "y": -31.3
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a faint, diffuse band below D that seems to end near x\u224887.66. Panel 1 has a similar cluster near (87.65,-30)."
+       },
+       {
+        "label": "F",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87.25,
+            "y": -28.0
+           },
+           {
+            "x": 87.4,
+            "y": -30.0
+           },
+           {
+            "x": 87.48,
+            "y": -31.8
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is the faintest band, at the lower left of the right-hand group. It appears to end near x\u224887.48 and may just be scattered points."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 86.7,
+        "x_hi": 88.12,
+        "note": "Every ridge ends at a sharp vertical cut (x\u224886.72, 86.93, 87.13, 87.48, 87.66, 87.87, 88.1). These are data edges, not where the ridges fade out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 86.1,
+        "x_hi": 88.2,
+        "note": "There is a sharp horizontal cut at the top, at y\u2248-17.6 in panel 0 and y\u2248-16.3 in panel 1. Panel 1 is shifted up by about 1 to 1.2 units relative to panel 0."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 86.15,
+        "x_hi": 86.55,
+        "note": "In the upper parts, A and B overlap heavily and their boundary is uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 87.2,
+        "x_hi": 88.2,
+        "note": "Panel 1 is sparse here, and the lines on the right are hard to separate from the background."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "E",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "G",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "F",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All seven lines follow visible bands in both panels where drawn. A, B and C end at sharp vertical cut-offs near x\u224886.72, 86.92 and 87.13; these are edges, not separate ridges. G and F are faint but real narrow bands below D in panel 0. In panel 1 the lower part of D (x 87.6\u201387.87) is weaker than E but still traceable. The E start near (87.25,-20.5) in panel 0 is weak. The diffuse cloud at upper right (x>87.5, y -18 to -26) is a broad background, not a ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:22:59+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 7,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 5,
+    "reason": "The two faint lower ridges (F and G) could be one diffuse spray of points below line D rather than separate lines. Showing that each has its own crest and its own sharp end near x\u224887.48 and x\u224887.66 would settle it."
+   },
+   {
+    "n_lines": 6,
+    "reason": "F is the weakest feature and may not be real, while G looks somewhat more coherent."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5540592836414159,
+        "y": 14.079913183214183
+       },
+       {
+        "x": 0.8088606614491171,
+        "y": 13.207989611690028
+       },
+       {
+        "x": 0.9825888735907224,
+        "y": 12.63788573800116
+       },
+       {
+        "x": 1.1794808473512217,
+        "y": 11.967175298367195
+       }
+      ],
+      "width_above": 0.4024262637803789,
+      "width_below": 0.3353552198169824
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.6930418533546969,
+        "y": 14.214055271140975
+       },
+       {
+        "x": 0.9246794695435206,
+        "y": 13.375667221598519
+       },
+       {
+        "x": 1.1678989665417747,
+        "y": 12.369601562147572
+       }
+      ],
+      "width_above": 0.4024262637803789,
+      "width_below": 0.4024262637803789
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a broad ridge at the lower left of the dense group. It ends abruptly at a vertical cut at x\u224886.72 in both panels, and its upper part is broad and partly blends with B."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8667700654963189,
+        "y": 14.113448705195879
+       },
+       {
+        "x": 1.0404982776379244,
+        "y": 13.375667221598519
+       },
+       {
+        "x": 1.214226489779546,
+        "y": 12.77202782592795
+       },
+       {
+        "x": 1.4111184635400456,
+        "y": 11.933639776385494
+       }
+      ],
+      "width_above": 0.4359617857620771,
+      "width_below": 0.4024262637803789
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.9246794695435206,
+        "y": 14.51587496897626
+       },
+       {
+        "x": 1.1563170857323444,
+        "y": 13.509809309525311
+       },
+       {
+        "x": 1.3995365827305986,
+        "y": 12.436672606110967
+       }
+      ],
+      "width_above": 0.4359617857620771,
+      "width_below": 0.4024262637803789
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, with a clear crest. It ends sharply at x\u224886.93 in both panels."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1563170857323444,
+        "y": 14.113448705195879
+       },
+       {
+        "x": 1.3300452978739497,
+        "y": 13.442738265561914
+       },
+       {
+        "x": 1.5037735100155716,
+        "y": 12.77202782592795
+       },
+       {
+        "x": 1.6543379605382995,
+        "y": 12.101317386293985
+       }
+      ],
+      "width_above": 0.4024262637803789,
+      "width_below": 0.5030328297254736
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.2489721322078704,
+        "y": 14.180519749159275
+       },
+       {
+        "x": 1.44586410596837,
+        "y": 13.275060655653423
+       },
+       {
+        "x": 1.6427560797288692,
+        "y": 12.503743650074364
+       }
+      ],
+      "width_above": 0.4024262637803789,
+      "width_below": 0.5030328297254736
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear separate ridge, divided from B by a gap. It ends sharply at x\u224887.13 in both panels."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5616829140627735,
+        "y": 13.375667221598519
+       },
+       {
+        "x": 1.851229934298799,
+        "y": 12.134852908275686
+       },
+       {
+        "x": 2.198686358582026,
+        "y": 10.86050307297115
+       },
+       {
+        "x": 2.5113971404369457,
+        "y": 9.485546671721522
+       }
+      ],
+      "width_above": 0.5030328297254736,
+      "width_below": 0.4359617857620771
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.793320530251597,
+        "y": 12.80556334790965
+       },
+       {
+        "x": 2.082867550487623,
+        "y": 11.698891122513606
+       },
+       {
+        "x": 2.3145051666764465,
+        "y": 10.69282546306266
+       },
+       {
+        "x": 2.5113971404369457,
+        "y": 9.75383084757511
+       }
+      ],
+      "width_above": 0.5030328297254736,
+      "width_below": 0.4359617857620771
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a long thin ridge that is clear in panel 0 from y\u2248-20 to its cut at x\u224887.87. In panel 1 it is sparse but still traceable."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.793320530251597,
+        "y": 13.207989611690028
+       },
+       {
+        "x": 2.082867550487623,
+        "y": 12.369601562147572
+       },
+       {
+        "x": 2.372414570723648,
+        "y": 11.195858292788133
+       },
+       {
+        "x": 2.54614278286527,
+        "y": 10.525147853154168
+       },
+       {
+        "x": 2.7777803990540773,
+        "y": 9.519082193703222
+       }
+      ],
+      "width_above": 0.5030328297254736,
+      "width_below": 0.5030328297254736
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.082867550487623,
+        "y": 12.537279172056063
+       },
+       {
+        "x": 2.3145051666764465,
+        "y": 11.59828455656851
+       },
+       {
+        "x": 2.54614278286527,
+        "y": 10.759896507026054
+       },
+       {
+        "x": 2.7314528758163226,
+        "y": 9.955043979465298
+       }
+      ],
+      "width_above": 0.5030328297254736,
+      "width_below": 0.5030328297254736
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the uppermost and longest ridge, sharp in panel 0 and ending at x\u224888.1. It is also visible in panel 1, where it sits about one unit higher."
+   },
+   {
+    "label": "G",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.9091393383460007,
+        "y": 11.028180682879642
+       },
+       {
+        "x": 2.1407769545348243,
+        "y": 10.189792633337186
+       },
+       {
+        "x": 2.268177643438675,
+        "y": 9.586153237666618
+       }
+      ],
+      "width_above": 0.4359617857620771,
+      "width_below": 0.4024262637803789
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a faint, diffuse band below D that seems to end near x\u224887.66. Panel 1 has a similar cluster near (87.65,-30)."
+   },
+   {
+    "label": "F",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.793320530251597,
+        "y": 10.69282546306266
+       },
+       {
+        "x": 1.967048742393219,
+        "y": 10.022115023428695
+       },
+       {
+        "x": 2.0597037888687453,
+        "y": 9.418475627758127
+       }
+      ],
+      "width_above": 0.4024262637803789,
+      "width_below": 0.3353552198169824
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is the faintest band, at the lower left of the right-hand group. It appears to end near x\u224887.48 and may just be scattered points."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.15
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.1563170857323444,
+    "x_hi": 2.8009441606729713,
+    "note": "Every ridge ends at a sharp vertical cut (x\u224886.72, 86.93, 87.13, 87.48, 87.66, 87.87, 88.1). These are data edges, not where the ridges fade out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.46140423716587325,
+    "x_hi": 2.8935992071484975,
+    "note": "There is a sharp horizontal cut at the top, at y\u2248-17.6 in panel 0 and y\u2248-16.3 in panel 1. Panel 1 is shifted up by about 1 to 1.2 units relative to panel 0."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.5193136412130915,
+    "x_hi": 0.9825888735907224,
+    "note": "In the upper parts, A and B overlap heavily and their boundary is uncertain."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 1.7354111262043954,
+    "x_hi": 2.8935992071484975,
+    "note": "Panel 1 is sparse here, and the lines on the right are hard to separate from the background."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8fe75feb0a188661e23ce981ccc60ed47abeca6ae6b40adb884803e1fa5037c5",
+  "e9f4e7f8ea6a4a8f1bdc3c3807fc4c31a75e96188df5bc0cc1898c1f9a6f02a4",
+  "617d1318ad90567354b3092b757d095f2dbaff10f7215d454a7f3140c6667ed9",
+  "0d5f1fd781b88f1025c75a0424727bd70047f5943c7af91608c4c24439c27945",
+  "20a26d507f2b2aa52a2a85ad67780063623955ab37d55baaa0923fb4727ee03e",
+  "d800c6d96bef2bae9c365f5d2cbecadbb14f464266a47938ca1887a251253bbe",
+  "6f5692e5051250c0f96448de764b3a29ef5f2cddcec9be0fb8a89adc4b131814",
+  "8242ee06798b9b0ac6fa5ed0a929a30fa2fc6cedf54ab212e7170c6b5b21cb0c",
+  "d046e8a86a39c6139e1fd4f82ec55e56567b6eed51805c4548f3092345e86a85",
+  "80154db075ed538f01c655f43bf08761002ffb163e402ce23018fd5b186c3087"
+ ],
+ "usage": {
+  "input_tokens": 27302,
+  "output_tokens": 9051,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChhnN9bieuRUrcdfnMw6h",
+  "req_011ChhnNtGW2U9XHcGUCmcHZ",
+  "req_011ChhnSeSuwRXRYiwcpaoXY"
+ ]
+}

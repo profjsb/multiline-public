@@ -1,0 +1,116 @@
+{
+ "dataset": "sim:background_only",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "72a05a95072b9ee849dcbd75b1ce5847af8d7da4b45943fa5c10f0a0605db189",
+ "blind_map": {
+  "sx": 27.45646647097287,
+  "tx": -16.102074434617975,
+  "sy": 0.2829562780369667,
+  "ty": -1.5421343331072563
+ },
+ "box_data": [
+  -0.0589037919756401,
+  2.059749108100918,
+  -0.2977255114536527,
+  10.299026716857385
+ ],
+ "box_plot": [
+  -17.719364424010298,
+  40.45135789057115,
+  -1.6263776357048343,
+  1.3720399340979905
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A very faint, low-contrast ridge could be hidden in the uniform scatter, but none of the three bin sizes shows a coherent straight band of higher density. A fit that finds a significant excess along one direction would support one line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16,
+        "x_hi": 39,
+        "note": "The points look evenly scattered over the whole box, from x about -16 to 39 and y about -1.55 to 1.3. The darker cells are isolated and do not line up into any ridge at any bin size."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [],
+    "comment": "No lines proposed. All four views show points spread roughly uniformly over x from about -15 to 39 and y from -1.55 to 1.3. The scattered dark cells are isolated, and no elongated concentration persists across the 80, 160 and 40-cell binnings or in the point plot. No ridge has been missed."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:29:55+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A very faint, low-contrast ridge could be hidden in the uniform scatter, but none of the three bin sizes shows a coherent straight band of higher density. A fit that finds a significant excess along one direction would support one line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.003717682853541589,
+    "x_hi": 2.0068887776536064,
+    "note": "The points look evenly scattered over the whole box, from x about -16 to 39 and y about -1.55 to 1.3. The darker cells are isolated and do not line up into any ridge at any bin size."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e8baa795e821c7a63468f9683e63234308849fd55cb98e694795e83981c06a1e",
+  "c989721410871110bc026acec1e75f9a33c33062fd0ef00d632504aaf6fbeddc",
+  "8068933aa56502adb2e2c6aabdf6ab2c4dfaa89dd6d8b1beb3b99272531c2ce5",
+  "28bdda4a0332ceac72b731abe3d44ce96111dcd08650d7e9da08899f767aaada",
+  "e8baa795e821c7a63468f9683e63234308849fd55cb98e694795e83981c06a1e",
+  "c989721410871110bc026acec1e75f9a33c33062fd0ef00d632504aaf6fbeddc",
+  "8068933aa56502adb2e2c6aabdf6ab2c4dfaa89dd6d8b1beb3b99272531c2ce5",
+  "28bdda4a0332ceac72b731abe3d44ce96111dcd08650d7e9da08899f767aaada"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 460,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh194R5Luh6oRWmJzzJX",
+  "req_011Chh19WppMAGktV5yGMXrZ"
+ ]
+}

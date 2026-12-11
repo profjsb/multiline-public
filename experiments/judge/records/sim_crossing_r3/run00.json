@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:crossing_r3",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8c52fe5865e76e283e18ca28c21a6bec27d92529620b92bfae3fe13e89f7244f",
+ "blind_map": {
+  "sx": 2.672485922388322,
+  "tx": 61.95254780221259,
+  "sy": 4.392424849217567,
+  "ty": 22.448467647791237
+ },
+ "box_data": [
+  -0.05886982448363655,
+  2.0482994566993993,
+  -0.23789371071929438,
+  10.202695515565377
+ ],
+ "box_plot": [
+  61.795219025026604,
+  67.42659926507739,
+  21.403537401355234,
+  67.26304095936123
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge may bend near x\u224863.3, steep at first and then flatter. If that bend is a separate segment, the count would be 3. A zoom on x 62.4\u201364 showing two distinct slopes would support this, but it looks like one gently curving band."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 62.5,
+            "y": 57.8
+           },
+           {
+            "x": 63.6,
+            "y": 50.9
+           },
+           {
+            "x": 64.8,
+            "y": 43.6
+           },
+           {
+            "x": 65.7,
+            "y": 37.9
+           },
+           {
+            "x": 66.7,
+            "y": 31.5
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with slope about -6.2, clearly visible in every panel across its whole length."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 62.5,
+            "y": 47.9
+           },
+           {
+            "x": 63.6,
+            "y": 46.2
+           },
+           {
+            "x": 64.8,
+            "y": 44.3
+           },
+           {
+            "x": 66.0,
+            "y": 42.4
+           },
+           {
+            "x": 66.8,
+            "y": 41.2
+           }
+          ],
+          "width_above": 1.4,
+          "width_below": 1.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, narrow ridge with slope about -1.5. It crosses ridge A near x\u224864.7 and continues on both sides."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 64.3,
+        "x_hi": 65.1,
+        "note": "The two ridges cross here, so points cannot be assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 62.4,
+        "x_hi": 62.6,
+        "note": "Both ridges start abruptly at x\u224862.45, which looks like a sharp cutoff in the data rather than the lines fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:57+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge may bend near x\u224863.3, steep at first and then flatter. If that bend is a separate segment, the count would be 3. A zoom on x 62.4\u201364 showing two distinct slopes would support this, but it looks like one gently curving band."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20484755156284065,
+        "y": 8.048295318815988
+       },
+       {
+        "x": 0.6164493455273767,
+        "y": 6.477409023236198
+       },
+       {
+        "x": 1.0654694843977777,
+        "y": 4.815456855448884
+       },
+       {
+        "x": 1.4022345885505816,
+        "y": 3.5177681764916664
+       },
+       {
+        "x": 1.7764180376092502,
+        "y": 2.060714221171282
+       }
+      ],
+      "width_above": 0.2959640846744532,
+      "width_below": 0.2959640846744532
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with slope about -6.2, clearly visible in every panel across its whole length."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20484755156284065,
+        "y": 5.794414981679767
+       },
+       {
+        "x": 0.6164493455273767,
+        "y": 5.407385024797791
+       },
+       {
+        "x": 1.0654694843977777,
+        "y": 4.974822131812051
+       },
+       {
+        "x": 1.514489623268181,
+        "y": 4.542259238826312
+       },
+       {
+        "x": 1.8138363825151151,
+        "y": 4.269061622203741
+       }
+      ],
+      "width_above": 0.31873055272633416,
+      "width_below": 0.31873055272633416
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, narrow ridge with slope about -1.5. It crosses ridge A near x\u224864.7 and continues on both sides."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8783777598684432,
+    "x_hi": 1.1777245191153771,
+    "note": "The two ridges cross here, so points cannot be assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16742920665697325,
+    "x_hi": 0.24226589646870805,
+    "note": "Both ridges start abruptly at x\u224862.45, which looks like a sharp cutoff in the data rather than the lines fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "be921ff1baa9b95388e448be058746a2b2637038ecd89b46103941ce0effba3a",
+  "36750db7482b66d8a0a03677e09c8937135b751fffd1aca3188279723fa76894",
+  "df65a22ff325346c670dc28875bd9d78327a50785b724b1eedd5b32148476fdc",
+  "c63b12a689d2b6d6fec6fe4a24c208e2c49d01df851928ab6c7c9cc5bb6381ed"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 969,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizN7DVs8gSF7QA9fi6i"
+ ]
+}

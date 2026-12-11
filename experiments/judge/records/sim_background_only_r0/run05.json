@@ -1,0 +1,120 @@
+{
+ "dataset": "sim:background_only_r0",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "87e63d444d5695a324f8f3c50c44e109d21a089e939958932b6e7599caa8309e",
+ "blind_map": {
+  "sx": 12.067417938097586,
+  "tx": -87.41347731877629,
+  "sy": 0.4336253740700865,
+  "ty": 89.4377522487608
+ },
+ "box_data": [
+  -0.05946116537571933,
+  2.0588015398066943,
+  -0.29303044796947214,
+  10.263341974313917
+ ],
+ "box_plot": [
+  -88.13102005245143,
+  -62.56905868633005,
+  89.31068681114611,
+  93.8881977515819
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint, broad line could be hidden in the uniform scatter. A fit that finds a significant narrow overdensity along any straight path would show it, but none is visible at any bin size."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -87.5,
+        "x_hi": -63.5,
+        "note": "The points look evenly spread across the whole box, from x about -87.5 to -63.5 and y about 89.45 to 93.75. They form small vertical and horizontal clumps a few points long, which look like rounding or grid artefacts, not ridges. No crest holds up across the 40, 80 and 160 cell binnings."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -87.5,
+        "x_hi": -63.5,
+        "note": "The data end sharply at the edges of the box. These are cutoffs, not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:36+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint, broad line could be hidden in the uniform scatter. A fit that finds a significant narrow overdensity along any straight path would show it, but none is visible at any bin size."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.007169941545701759,
+    "x_hi": 1.9816565102365402,
+    "note": "The points look evenly spread across the whole box, from x about -87.5 to -63.5 and y about 89.45 to 93.75. They form small vertical and horizontal clumps a few points long, which look like rounding or grid artefacts, not ridges. No crest holds up across the 40, 80 and 160 cell binnings."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.007169941545701759,
+    "x_hi": 1.9816565102365402,
+    "note": "The data end sharply at the edges of the box. These are cutoffs, not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "44915fb6701d7616585a32b41f1636437729f4623dceff0a377d731f2bf67f1d",
+  "b8e7ad768602d2ece26fa1ecb906e108382bb2c431dc3a8ad2f3955a0787f94e",
+  "41b2e56333b7248c710662ee93174938f15e309090c5a51624b3567024df617d",
+  "1310e682ea51d186aab99330aeb0c476e6ce7aafa8bec70879ed7c6bd4c2d4d3"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 467,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyxS8NEfLt15a7Afr7C"
+ ]
+}

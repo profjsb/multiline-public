@@ -1,0 +1,242 @@
+{
+ "dataset": "sim:crossing_r0",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "93bad53732bc1da7663e21b7bf7a613677a95874f9a73ac5e5bfb253d9b32643",
+ "blind_map": {
+  "sx": 15.86494141076127,
+  "tx": 4.30293333844355,
+  "sy": -0.33806899818653835,
+  "ty": -87.97959267514858
+ },
+ "box_data": [
+  -0.042297872276610735,
+  1.9951845887604083,
+  -0.16035610515461152,
+  10.02138928733255
+ ],
+ "box_plot": [
+  3.631880072975257,
+  35.956419942781245,
+  -91.3675137119544,
+  -87.92538124732586
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "Each arm of the X could be a separate segment that ends at the crossing near x\u224820. The ridges keep the same slope and line up on both sides of the crossing, which favours two continuous lines."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 7.8,
+            "y": -90.83
+           },
+           {
+            "x": 16,
+            "y": -90.08
+           },
+           {
+            "x": 24,
+            "y": -89.33
+           },
+           {
+            "x": 32.6,
+            "y": -88.55
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with slope about 0.093 runs continuously from x\u22488 to x\u224832.6 and stands out clearly in every panel."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 7.5,
+            "y": -89.93
+           },
+           {
+            "x": 16,
+            "y": -89.76
+           },
+           {
+            "x": 24,
+            "y": -89.6
+           },
+           {
+            "x": 32.8,
+            "y": -89.42
+           }
+          ],
+          "width_above": 0.09,
+          "width_below": 0.09
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow straight ridge with slope about 0.02 runs from x\u22487.5 to x\u224832.8, crossing line A near x\u224820, and is clearly visible at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 18,
+        "x_hi": 22.5,
+        "note": "The two lines cross near (20, -89.68), so points in this range cannot be assigned to either line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 7.5,
+        "x_hi": 8.5,
+        "note": "Both lines start sharply at x\u22487.5\u20138 and end near x\u224832.8, which looks like a cutoff in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:57+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "Each arm of the X could be a separate segment that ends at the crossing near x\u224820. The ridges keep the same slope and line up on both sides of the crossing, which favours two continuous lines."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22042732910342624,
+        "y": 8.431436600639232
+       },
+       {
+        "x": 0.7372902526839633,
+        "y": 6.2129545628802765
+       },
+       {
+        "x": 1.2415467634942432,
+        "y": 3.994472525121322
+       },
+       {
+        "x": 1.7836225126152943,
+        "y": 1.6872512058520055
+       }
+      ],
+      "width_above": 0.29579760503452734,
+      "width_below": 0.29579760503452734
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with slope about 0.093 runs continuously from x\u22488 to x\u224832.6 and stands out clearly in every panel."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20151770994804075,
+        "y": 5.769258155328511
+       },
+       {
+        "x": 0.7372902526839633,
+        "y": 5.266402226769809
+       },
+       {
+        "x": 1.2415467634942432,
+        "y": 4.793126058714534
+       },
+       {
+        "x": 1.796228925385551,
+        "y": 4.260690369652407
+       }
+      ],
+      "width_above": 0.26621784453107455,
+      "width_below": 0.26621784453107455
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow straight ridge with slope about 0.02 runs from x\u22487.5 to x\u224832.8, crossing line A near x\u224820, and is clearly visible at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8633543803865333,
+    "x_hi": 1.1469986677173156,
+    "note": "The two lines cross near (20, -89.68), so points in this range cannot be assigned to either line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20151770994804075,
+    "x_hi": 0.26454977379932576,
+    "note": "Both lines start sharply at x\u22487.5\u20138 and end near x\u224832.8, which looks like a cutoff in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d5ddf04fd5a05ac82bd4cbeb78266336ef8d86c89964f45b5c32b37b267e156e",
+  "be4e6b5b9bd02716000f3aa1b19ff790d0168551c3f9e81a79f39a70e24908ff",
+  "9a20dd79b8fbe2b4f1907f14ca461f497f5dc045323a7c07c873f9236e8c6a3f",
+  "1e19b1cb610d4f3469417b517f0e6778039e85bb5c55586320c6c848a23b760e"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1030,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizHk2vCojA91UfUjbPp"
+ ]
+}

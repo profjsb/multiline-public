@@ -1,0 +1,390 @@
+{
+ "dataset": "sim:four_lines_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a68f59a56d0a021ef48ba4bb0690f7a84f51c0d2bc6573482ae797c4abee46db",
+ "blind_map": {
+  "sx": 55.59053494436662,
+  "tx": -169.2122725716946,
+  "sy": -0.4094762235343545,
+  "ty": 30.863845799312625
+ },
+ "box_data": [
+  1.2509593141257829,
+  3.3588026150327424,
+  -20.015429482277465,
+  -4.664397969344259
+ ],
+ "box_plot": [
+  -99.67077510580437,
+  17.50536157051303,
+  32.773805864861025,
+  39.059688276133784
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The bottom ridge (D) is sparse and could be mistaken for scatter below line C. It is counted as a line because it shows a consistent, shallower slope over the whole x range."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line B looks somewhat broad near x=-95 to -80. A two-line split there would need a visible double crest, and I do not see one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -96,
+            "y": 36.05
+           },
+           {
+            "x": -60,
+            "y": 36.95
+           },
+           {
+            "x": -30,
+            "y": 37.72
+           },
+           {
+            "x": 0,
+            "y": 38.45
+           },
+           {
+            "x": 14,
+            "y": 38.75
+           }
+          ],
+          "width_above": 0.18,
+          "width_below": 0.18
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a continuous, narrow, well-populated ridge across the whole x range."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -96,
+            "y": 34.75
+           },
+           {
+            "x": -60,
+            "y": 35.5
+           },
+           {
+            "x": -30,
+            "y": 36.1
+           },
+           {
+            "x": 0,
+            "y": 36.8
+           },
+           {
+            "x": 14,
+            "y": 37.15
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, continuous and roughly parallel to A."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -96,
+            "y": 33.6
+           },
+           {
+            "x": -60,
+            "y": 34.35
+           },
+           {
+            "x": -30,
+            "y": 34.95
+           },
+           {
+            "x": 0,
+            "y": 35.5
+           },
+           {
+            "x": 14,
+            "y": 35.85
+           }
+          ],
+          "width_above": 0.18,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear continuous ridge parallel to A and B. Below x=-85 it comes close to D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -92,
+            "y": 33.38
+           },
+           {
+            "x": -60,
+            "y": 33.65
+           },
+           {
+            "x": -30,
+            "y": 33.88
+           },
+           {
+            "x": 0,
+            "y": 34.13
+           },
+           {
+            "x": 14,
+            "y": 34.25
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse but consistent band whose slope is shallower than the other three, so it pulls away from C at larger x."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -98,
+        "x_hi": -84,
+        "note": "Ridges C and D are only about 0.25 apart in y here, so their points may be confused."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:23:36+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The bottom ridge (D) is sparse and could be mistaken for scatter below line C. It is counted as a line because it shows a consistent, shallower slope over the whole x range."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line B looks somewhat broad near x=-95 to -80. A two-line split there would need a visible double crest, and I do not see one."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.316991690131482,
+        "y": -12.665336599823998
+       },
+       {
+        "x": 1.9645839472671212,
+        "y": -14.863266414238478
+       },
+       {
+        "x": 2.5042441615468203,
+        "y": -16.743717477681955
+       },
+       {
+        "x": 3.0439043758265196,
+        "y": -18.52648277159592
+       },
+       {
+        "x": 3.295745809157046,
+        "y": -19.259126043067404
+       }
+      ],
+      "width_above": 0.43958596288289314,
+      "width_below": 0.43958596288289314
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a continuous, narrow, well-populated ridge across the whole x range."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.316991690131482,
+        "y": -9.490549090114222
+       },
+       {
+        "x": 1.9645839472671212,
+        "y": -11.322157268792942
+       },
+       {
+        "x": 2.5042441615468203,
+        "y": -12.787443811735924
+       },
+       {
+        "x": 3.0439043758265196,
+        "y": -14.49694477850272
+       },
+       {
+        "x": 3.295745809157046,
+        "y": -15.351695261886126
+       }
+      ],
+      "width_above": 0.4884288476476591,
+      "width_below": 0.4884288476476591
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, continuous and roughly parallel to A."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.316991690131482,
+        "y": -6.682083216140185
+       },
+       {
+        "x": 1.9645839472671212,
+        "y": -8.513691394818906
+       },
+       {
+        "x": 2.5042441615468203,
+        "y": -9.978977937761888
+       },
+       {
+        "x": 3.0439043758265196,
+        "y": -11.322157268792942
+       },
+       {
+        "x": 3.295745809157046,
+        "y": -12.17690775217635
+       }
+      ],
+      "width_above": 0.3663216357357443,
+      "width_below": 0.43958596288289314
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear continuous ridge parallel to A and B. Below x=-85 it comes close to D."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3889463853687751,
+        "y": -6.144811483727763
+       },
+       {
+        "x": 1.9645839472671212,
+        "y": -6.8041904280520935
+       },
+       {
+        "x": 2.5042441615468203,
+        "y": -7.365883602846911
+       },
+       {
+        "x": 3.0439043758265196,
+        "y": -7.976419662406485
+       },
+       {
+        "x": 3.295745809157046,
+        "y": -8.269476970995074
+       }
+      ],
+      "width_above": 0.3663216357357443,
+      "width_below": 0.3663216357357443
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparse but consistent band whose slope is shallower than the other three, so it pulls away from C at larger x."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2810143425128353,
+    "x_hi": 1.5328557758433616,
+    "note": "Ridges C and D are only about 0.25 apart in y here, so their points may be confused."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "79c994089e8630c6be94a651d7b632ff863220f59e12ae36898ea98bd7f162a6",
+  "d52dc1ac8ed31b9af055723091df9143b4569f0fb3176b59d51707d735846a93",
+  "d09c7496f2ace203450a6ad09b237332b9bfde1db67e0aee2e703ea9c2e38834",
+  "5bebc8c5a6082f7597ced94de4e670d1783b5fe8ea6320ef67da48c725f60386",
+  "bd37bac609e3cd39fba7803a2b44b89fea742b287f98da852b2ee27bcc1a0ee9"
+ ],
+ "usage": {
+  "input_tokens": 12772,
+  "output_tokens": 2023,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiy3YAmxsaS7xS8z3Y7b",
+  "req_011Chiy44p1goopQmeRnuw15"
+ ]
+}

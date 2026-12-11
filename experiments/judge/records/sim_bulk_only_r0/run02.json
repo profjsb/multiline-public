@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r0",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "845b9f9980b81b08daa6954b330360e277dccfb2b2675cda480bed52916d2824",
+ "blind_map": {
+  "sx": 30.478153464940153,
+  "tx": 87.41370360731719,
+  "sy": -4.5391073802043325,
+  "ty": 68.51024549220234
+ },
+ "box_data": [
+  -0.03815845198447481,
+  2.32661693008285,
+  2.1400786282929207,
+  8.3937698105371
+ ],
+ "box_plot": [
+  86.25070445174981,
+  158.3246914565102,
+  30.410022997457077,
+  58.79619879630038
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest band, near y\u224853 for x\u2248104\u2013134, could be read as a broad horizontal ridge. That reading would need a real crest with density dropping on both sides. What I see instead is a fairly sharp upper edge near y\u224855.5 and a slow fall-off below, which looks more like the cap of a cloud than a line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 100,
+        "x_hi": 140,
+        "note": "The densest part is a broad dome-shaped cloud, highest at y\u224851\u201355 and x\u2248108\u2013128, with an upper edge near y\u224855.5\u201356. Density falls off smoothly down to y\u224831. If a horizontal ridge is fitted at y\u224853, its widths would be about 2.5 above and 4 below, but I see no narrow crest."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:27+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest band, near y\u224853 for x\u2248104\u2013134, could be read as a broad horizontal ridge. That reading would need a real crest with density dropping on both sides. What I see instead is a fairly sharp upper edge near y\u224855.5 and a slow fall-off below, which looks more like the cap of a cloud than a line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4129612513160015,
+    "x_hi": 1.7253767178898898,
+    "note": "The densest part is a broad dome-shaped cloud, highest at y\u224851\u201355 and x\u2248108\u2013128, with an upper edge near y\u224855.5\u201356. Density falls off smoothly down to y\u224831. If a horizontal ridge is fitted at y\u224853, its widths would be about 2.5 above and 4 below, but I see no narrow crest."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "995db09b76a622b0850ef1276d603a3bec39121935efda1a677db75a4a198bd7",
+  "fe4915a3dd86df7e229e5d0f435238fe326ca597140e553ded98db9d4af09f8e",
+  "40dc094b63165ec5b0201887e2e6542b32f980c54d938d358dfc07658a0ebb8d",
+  "4588105d6ad9124bdb8da8f775ea0c2a6c4e2cebc37cb1946e677ec782831840",
+  "6699d25bebcadefba2953baaee3f068e946f05107c26216296553603d403bb58"
+ ],
+ "usage": {
+  "input_tokens": 12609,
+  "output_tokens": 826,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz2DcQSjoZd1gE4hFs3",
+  "req_011Chiz2csdtKBg5jncYr8Ph"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 2.0354321726261704,
+  "tx": 58.929269470124076,
+  "sy": 10.694511175033014,
+  "ty": 15.196015549871198
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  58.87659983559974,
+  63.08111878072023,
+  12.291144115771925,
+  123.78997482625329
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "A slight change in slope near x\u224860.7 could mean two segments, but the ridge is continuous and the binned panels show no gap or offset, so one line fits best."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 59.35,
+            "y": 95.5
+           },
+           {
+            "x": 60.0,
+            "y": 86
+           },
+           {
+            "x": 60.75,
+            "y": 74.5
+           },
+           {
+            "x": 61.5,
+            "y": 61.5
+           },
+           {
+            "x": 62.55,
+            "y": 45
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow ridge runs from x\u224859.35 to x\u224862.6 and looks the same at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 59.3,
+        "x_hi": 59.4,
+        "note": "The ridge starts abruptly at x\u224859.35 and stops abruptly at x\u224862.6. These look like cut-offs in the data, not places where the ridge fades out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:00+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "A slight change in slope near x\u224860.7 could mean two segments, but the ridge is continuous and the binned panels show no gap or offset, so one line fits best."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20670329158307796,
+        "y": 7.508897146940511
+       },
+       {
+        "x": 0.5260457922773413,
+        "y": 6.620591001431183
+       },
+       {
+        "x": 0.8945179084630304,
+        "y": 5.545273035814629
+       },
+       {
+        "x": 1.2629900246487196,
+        "y": 4.3296962051176555
+       },
+       {
+        "x": 1.778850987308683,
+        "y": 2.786848689233035
+       }
+      ],
+      "width_above": 0.37402364021445345,
+      "width_below": 0.37402364021445345
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow ridge runs from x\u224859.35 to x\u224862.6 and looks the same at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18213848383736325,
+    "x_hi": 0.2312680993287892,
+    "note": "The ridge starts abruptly at x\u224859.35 and stops abruptly at x\u224862.6. These look like cut-offs in the data, not places where the ridge fades out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1c6ab228463f01aa5ca2b5940877d1b92c6c178e1a4421f969234b75a2a33e0d",
+  "8e068bf601d7620666a2f4b17eec8f7e602f094edd9e60e9d7b91c8b1d521a97",
+  "1d498bd3ae222c7b0d8cc4b0042aaa780dee0d0f740aa7bb9894a02b2117bead",
+  "73b4613c3e5fd5333cba8fa563343a477e125658b26103def590dd9ebcfbf2d8"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 383,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizg5P7Y97MDJCYkAT73"
+ ]
+}

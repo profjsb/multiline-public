@@ -1,0 +1,116 @@
+{
+ "dataset": "sim:background_only",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "72a05a95072b9ee849dcbd75b1ce5847af8d7da4b45943fa5c10f0a0605db189",
+ "blind_map": {
+  "sx": 1.6631657674244655,
+  "tx": -46.25307585585708,
+  "sy": 0.7359173212093859,
+  "ty": 94.79823186254221
+ },
+ "box_data": [
+  -0.0589037919756401,
+  2.059749108100918,
+  -0.2977255114536527,
+  10.299026716857385
+ ],
+ "box_plot": [
+  -46.35104262624245,
+  -42.82737164978055,
+  94.57913050169755,
+  102.37746401507579
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge hidden in the uniform scatter is possible, but none of the binnings shows a crest that holds across scales. A fit that finds a narrow overdensity well above the background level would favour this."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -46.3,
+        "x_hi": -42.9,
+        "note": "The points look uniformly spread over the whole box. The dark cells at every bin size are isolated and consistent with Poisson noise, and I see no straight ridge at any slope. I did not use the zoom tool, so this is based on the full-view pictures only."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [],
+    "comment": "No lines proposed. The points are spread roughly uniformly over the whole panel (x -46.3 to -42.9, y 94.9 to 102.3). The dark cells are isolated, and at none of the three binnings do they line up into an elongated concentration. No ridge has been missed."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:30:12+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge hidden in the uniform scatter is possible, but none of the binnings shows a crest that holds across scales. A fit that finds a narrow overdensity well above the background level would favour this."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.02821375058457699,
+    "x_hi": 2.0160803700580985,
+    "note": "The points look uniformly spread over the whole box. The dark cells at every bin size are isolated and consistent with Poisson noise, and I see no straight ridge at any slope. I did not use the zoom tool, so this is based on the full-view pictures only."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "3704e0ea8dbf771897229794ab4b4441e6513eea7e146c59ab0ba751ec906064",
+  "3a0c127c944b40dff03d2dc8c8fed22af83913d430b8fad3c3010c27806d7eed",
+  "ed848fda9a459e99188c3358fa6381953f82fc67f272e2df2a5b9f3b4bfd352b",
+  "8e89647feeab96d26aa78eafe28f595b29ea62767cbe35d88ba3f302555a0a0c",
+  "3704e0ea8dbf771897229794ab4b4441e6513eea7e146c59ab0ba751ec906064",
+  "3a0c127c944b40dff03d2dc8c8fed22af83913d430b8fad3c3010c27806d7eed",
+  "ed848fda9a459e99188c3358fa6381953f82fc67f272e2df2a5b9f3b4bfd352b",
+  "8e89647feeab96d26aa78eafe28f595b29ea62767cbe35d88ba3f302555a0a0c"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 416,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1AJ87J51vKjMFUYn7P",
+  "req_011Chh1AhDAUYX7bevC2R6WY"
+ ]
+}

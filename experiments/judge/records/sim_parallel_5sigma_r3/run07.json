@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:parallel_5sigma_r3",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0b21f8c0f8432693e778e47856123c8628a409339db0ebfa01aee83fb568e0a5",
+ "blind_map": {
+  "sx": 1.0225836128769328,
+  "tx": -45.48998836181724,
+  "sy": 17.459996476401596,
+  "ty": -43.82269549707434
+ },
+ "box_data": [
+  -0.05853533127817176,
+  2.037200908258982,
+  -0.2110161704107134,
+  10.236138546220742
+ ],
+ "box_plot": [
+  -45.54984563235662,
+  -43.4067800968936,
+  -47.50703708890916,
+  134.90024745189837
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "This would hold only if the empty band about 20 units wide between the two ridges were not real, but it shows clearly at every bin size, so one line is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -45.25,
+            "y": 104
+           },
+           {
+            "x": -45.0,
+            "y": 92
+           },
+           {
+            "x": -44.5,
+            "y": 67
+           },
+           {
+            "x": -44.0,
+            "y": 42
+           },
+           {
+            "x": -43.67,
+            "y": 25
+           }
+          ],
+          "width_above": 8,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight upper ridge that runs the full x range parallel to line B, with a clear gap between them."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -45.27,
+            "y": 85
+           },
+           {
+            "x": -45.0,
+            "y": 71
+           },
+           {
+            "x": -44.5,
+            "y": 46
+           },
+           {
+            "x": -44.0,
+            "y": 21
+           },
+           {
+            "x": -43.68,
+            "y": 3
+           }
+          ],
+          "width_above": 10,
+          "width_below": 8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow lower ridge, parallel to line A and about 21 units below it, and it shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -45.3,
+        "x_hi": -45.2,
+        "note": "Both ridges start abruptly near x=-45.27, which looks like a cut-off edge in the data rather than the ridges fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:23+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "This would hold only if the empty band about 20 units wide between the two ridges were not real, but it shows clearly at every bin size, so one line is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23468825316108602,
+        "y": 8.466364566388489
+       },
+       {
+        "x": 0.47916703890717377,
+        "y": 7.779079204319897
+       },
+       {
+        "x": 0.9681246103993493,
+        "y": 6.347234700010332
+       },
+       {
+        "x": 1.457082181891525,
+        "y": 4.915390195700766
+       },
+       {
+        "x": 1.779794179076359,
+        "y": 3.9417359327702624
+       }
+      ],
+      "width_above": 0.4581902413790609,
+      "width_below": 0.5727378017238262
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow, straight upper ridge that runs the full x range parallel to line B, with a clear gap between them."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21512995030139595,
+        "y": 7.378162743113219
+       },
+       {
+        "x": 0.47916703890717377,
+        "y": 6.576329820699862
+       },
+       {
+        "x": 0.9681246103993493,
+        "y": 5.144485316390297
+       },
+       {
+        "x": 1.457082181891525,
+        "y": 3.712640812080732
+       },
+       {
+        "x": 1.7700150276465174,
+        "y": 2.681712768977845
+       }
+      ],
+      "width_above": 0.5727378017238262,
+      "width_below": 0.4581902413790609
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow lower ridge, parallel to line A and about 21 units below it, and it shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18579249601187126,
+    "x_hi": 0.2835840103103008,
+    "note": "Both ridges start abruptly near x=-45.27, which looks like a cut-off edge in the data rather than the ridges fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "78dec96f52f554553a162373ba8934490945db220c0afb4d99f5f1cb9dfa2178",
+  "3ea8537b7dafd8a7c5972e05e7afc59b53e0f10f3f5d2e01417da2e4344fb1c9",
+  "277740c17d3f4d3c687d0af62b8ec155fb78c2c3e781dc938681e42790edf819",
+  "a7900914292d382ad05b849ca6baa29a34f8100dab0ce61c3ac93eb57cd1ff54"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 822,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizYtU618xkYsAvVkpHn"
+ ]
+}

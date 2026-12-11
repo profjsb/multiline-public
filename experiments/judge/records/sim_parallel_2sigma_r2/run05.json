@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:parallel_2sigma_r2",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "674bbf3d0c938e5ea19441a9b7e2a9f716105cdac7500675debf33f37df720a5",
+ "blind_map": {
+  "sx": 1.3069072167793079,
+  "tx": 87.38276614686734,
+  "sy": 13.71039442202432,
+  "ty": 47.89052815959691
+ },
+ "box_data": [
+  -0.04796244507768313,
+  2.0577076921752417,
+  -0.2734600931216591,
+  10.168800732877415
+ ],
+ "box_plot": [
+  87.32008368126094,
+  90.07199917979345,
+  44.14128242421547,
+  187.30879700631624
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is about 14 units thick. If its cross-section had two separate crests it would be two close parallel lines, but every binning shows one fairly even band with no gap through the middle."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87.65,
+            "y": 151
+           },
+           {
+            "x": 88.2,
+            "y": 136
+           },
+           {
+            "x": 88.8,
+            "y": 117
+           },
+           {
+            "x": 89.4,
+            "y": 99
+           },
+           {
+            "x": 89.73,
+            "y": 88
+           }
+          ],
+          "width_above": 7,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One narrow band runs from about (87.65,151) down to about (89.73,88), is the same width along its whole length and is clearly denser than the sparse background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 87.6,
+        "x_hi": 89.8,
+        "note": "The band ends abruptly at about x=87.65 and x=89.75, which suggests the data are cut off there. The slope may steepen slightly toward the right end, but this is weak."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:40+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is about 14 units thick. If its cross-section had two separate crests it would be two close parallel lines, but every binning shows one fairly even band with no gap through the middle."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20447806064704943,
+        "y": 7.520532864814484
+       },
+       {
+        "x": 0.6253189535111933,
+        "y": 6.426472436041986
+       },
+       {
+        "x": 1.0844181093629846,
+        "y": 5.040662559596821
+       },
+       {
+        "x": 1.5435172652147868,
+        "y": 3.7277900450698227
+       },
+       {
+        "x": 1.7960218009332731,
+        "y": 2.9254790639699904
+       }
+      ],
+      "width_above": 0.5105615334271659,
+      "width_below": 0.5105615334271659
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One narrow band runs from about (87.65,151) down to about (89.73,88), is the same width along its whole length and is clearly denser than the sparse background."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1662197976593911,
+    "x_hi": 1.8495833691159775,
+    "note": "The band ends abruptly at about x=87.65 and x=89.75, which suggests the data are cut off there. The slope may steepen slightly toward the right end, but this is weak."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "098e68ae7c40c95be34d94a50458cd93941aec65c795c63d825bbd007681a998",
+  "4cf0924c42dc1da1f3c44170dfc53811385fa7e9c3a0a0397900c3f84fc70aa1",
+  "78c23b307d39eed3cb8a5694c3206a24c584cf69000afbbc085f16160521080e",
+  "45701e06c117adf8ce668b62e2f061c27d08640b04c2abc516cc058c263d847f"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 775,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizebATESYFK6tVaurm3"
+ ]
+}

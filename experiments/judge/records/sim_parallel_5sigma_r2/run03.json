@@ -1,0 +1,242 @@
+{
+ "dataset": "sim:parallel_5sigma_r2",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5830d23099e0c72cfda0f33ffa33e5665ee3a4c4ce2f6c522b3dfee557c11d76",
+ "blind_map": {
+  "sx": 1.4400209404942301,
+  "tx": 79.00460979736954,
+  "sy": 10.385744531746049,
+  "ty": -96.55227033051261
+ },
+ "box_data": [
+  -0.022937652927303778,
+  2.05891437958866,
+  -0.10141090564415267,
+  10.256052962821526
+ ],
+ "box_plot": [
+  78.97157909682844,
+  81.9694896186619,
+  -97.60549808926578,
+  9.96447564540891
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "It could be one broad band with a gap down the middle. A clear empty gap of about 10 y units runs the full length, so two separate lines fit much better."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 79.32,
+            "y": -8
+           },
+           {
+            "x": 80.1,
+            "y": -27
+           },
+           {
+            "x": 80.7,
+            "y": -41
+           },
+           {
+            "x": 81.58,
+            "y": -62
+           }
+          ],
+          "width_above": 3,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, straight, dense ridge with a slope of about -24 that is clear in every panel from x=79.3 to x=81.6."
+       },
+       {
+        "label": "B (lower)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 79.3,
+            "y": -18
+           },
+           {
+            "x": 80.1,
+            "y": -37
+           },
+           {
+            "x": 80.7,
+            "y": -51
+           },
+           {
+            "x": 81.58,
+            "y": -72
+           }
+          ],
+          "width_above": 5,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge, parallel to A and about 10 y units below it, running over the same x range and clearly separated from A by a mostly empty gap."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 79.25,
+        "x_hi": 79.35,
+        "note": "Both lines start abruptly near x=79.3, which looks like a cut in the data rather than the lines fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 81.55,
+        "x_hi": 81.62,
+        "note": "Both lines stop sharply at x\u224881.6, which also looks like a data cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:42+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "It could be one broad band with a gap down the middle. A clear empty gap of about 10 y units runs the full length, so two separate lines fit much better."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2190177890900728,
+        "y": 8.526328570843946
+       },
+       {
+        "x": 0.7606765789492654,
+        "y": 6.696897860130544
+       },
+       {
+        "x": 1.1773371865332651,
+        "y": 5.348896283815406
+       },
+       {
+        "x": 1.788439410989786,
+        "y": 3.3268939193426985
+       }
+      ],
+      "width_above": 0.28885748063895816,
+      "width_below": 0.4814291343982636
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, straight, dense ridge with a slope of about -24 that is clear in every panel from x=79.3 to x=81.6."
+   },
+   {
+    "label": "B (lower)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20512910217060912,
+        "y": 7.563470302047419
+       },
+       {
+        "x": 0.7606765789492654,
+        "y": 5.7340395913340165
+       },
+       {
+        "x": 1.1773371865332651,
+        "y": 4.386038015018879
+       },
+       {
+        "x": 1.788439410989786,
+        "y": 2.3640356505461715
+       }
+      ],
+      "width_above": 0.4814291343982636,
+      "width_below": 0.28885748063895816
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge, parallel to A and about 10 y units below it, running over the same x range and clearly separated from A by a mostly empty gap."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17040738487194496,
+    "x_hi": 0.23985081946927328,
+    "note": "Both lines start abruptly near x=79.3, which looks like a cut in the data rather than the lines fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7676063806105855,
+    "x_hi": 1.8162167848287234,
+    "note": "Both lines stop sharply at x\u224881.6, which also looks like a data cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4d26bfe47e229ebb6d86d78a0f55876fc91920eced1a31a00042bb5ea082f0f6",
+  "2c9b79522d8ac0357bc33385b61c949eb9f6d845f574d08f657f49b4d48294c2",
+  "97d424977b919d551de260089be709fa8eeb370d61d53113d2f94ba6076ff711",
+  "db6ce4724516f147916238d41d3345e7061352a2a7345fc73b09e3bb9484a834"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1047,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizVtPYRTbCgSoL1pDCs"
+ ]
+}

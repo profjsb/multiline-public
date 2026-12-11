@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:parallel_5sigma_r1",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "54a570423d2a0a819e353f79417ae180e435528f557ea3b04046666f7ffd31a4",
+ "blind_map": {
+  "sx": 1.514768541937431,
+  "tx": 62.638722003021165,
+  "sy": -6.897918316965832,
+  "ty": 61.5475030710238
+ },
+ "box_data": [
+  -0.049309984169728885,
+  2.0518238069471875,
+  -0.24711087254643388,
+  10.25481658587586
+ ],
+ "box_plot": [
+  62.564028790197426,
+  65.74676015938306,
+  -9.189384093814311,
+  63.252053685083254
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the two ridges were really one broad band with a dip down the middle, it would be one line. The 80- and 160-cell maps show a clear empty strip between them along their whole length, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 62.97,
+            "y": 10.5
+           },
+           {
+            "x": 63.6,
+            "y": 19
+           },
+           {
+            "x": 64.4,
+            "y": 30.5
+           },
+           {
+            "x": 65.0,
+            "y": 39
+           },
+           {
+            "x": 65.35,
+            "y": 44
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, continuous straight ridge that is clearly separated from the lower ridge at every bin size."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 62.97,
+            "y": 3.5
+           },
+           {
+            "x": 63.6,
+            "y": 13.5
+           },
+           {
+            "x": 64.4,
+            "y": 24.5
+           },
+           {
+            "x": 65.0,
+            "y": 33
+           },
+           {
+            "x": 65.35,
+            "y": 37.5
+           }
+          ],
+          "width_above": 3.2,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge parallel to the upper one, about 6.5 lower in y, seen clearly over the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 62.95,
+        "x_hi": 63.0,
+        "note": "Both ridges stop sharply at x\u224862.97 and x\u224865.37. These look like cut-offs in the data, not the ridges fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 62.95,
+        "x_hi": 63.15,
+        "note": "At the far left the lower ridge may be a little steeper than elsewhere."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:26+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If the two ridges were really one broad band with a dip down the middle, it would be one line. The 80- and 160-cell maps show a clear empty strip between them along their whole length, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2186987568114664,
+        "y": 7.400421507669856
+       },
+       {
+        "x": 0.6346038819563384,
+        "y": 6.16816568650512
+       },
+       {
+        "x": 1.1627373742037956,
+        "y": 4.500996046105773
+       },
+       {
+        "x": 1.5588374933893827,
+        "y": 3.2687402249410376
+       },
+       {
+        "x": 1.7898958962476401,
+        "y": 2.543883859550017
+       }
+      ],
+      "width_above": 0.4639080738502533,
+      "width_below": 0.4349138192346125
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, continuous straight ridge that is clearly separated from the lower ridge at every bin size."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2186987568114664,
+        "y": 8.415220419217285
+       },
+       {
+        "x": 0.6346038819563384,
+        "y": 6.965507688435244
+       },
+       {
+        "x": 1.1627373742037956,
+        "y": 5.370823684574998
+       },
+       {
+        "x": 1.5588374933893827,
+        "y": 4.1385678634102625
+       },
+       {
+        "x": 1.7898958962476401,
+        "y": 3.486197134558344
+       }
+      ],
+      "width_above": 0.4349138192346125,
+      "width_below": 0.4639080738502533
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge parallel to the upper one, about 6.5 lower in y, seen clearly over the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20549541950528266,
+    "x_hi": 0.23850376277074667,
+    "note": "Both ridges stop sharply at x\u224862.97 and x\u224865.37. These look like cut-offs in the data, not the ridges fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20549541950528266,
+    "x_hi": 0.3375287925671434,
+    "note": "At the far left the lower ridge may be a little steeper than elsewhere."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c1b7c5e8c28b34f4c287b545f18cc3a7b129543900ed82ed2957e189a0e9fb57",
+  "ae5bbdd928c8de218fa0494a73520cd6b4de4d9988b0a2121d8e2c896f60c3c7",
+  "bf10a1c845521bfea4db7796eeaee6aabcb5fc85ff6265f14d41ff6cf9331186",
+  "19463cb8c240b83a3a5366d98ea6e7c0b2c58dc7dc0e053789c80ea5e4d693a8"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1095,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizUh5sWZH9MtsjaUzZT"
+ ]
+}

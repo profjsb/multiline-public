@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:parallel_5sigma_r1",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "54a570423d2a0a819e353f79417ae180e435528f557ea3b04046666f7ffd31a4",
+ "blind_map": {
+  "sx": 2.9331634013809125,
+  "tx": 78.16713672945936,
+  "sy": 4.298026805160182,
+  "ty": -85.12851304102979
+ },
+ "box_data": [
+  -0.049309984169728885,
+  2.0518238069471875,
+  -0.24711087254643388,
+  10.25481658587586
+ ],
+ "box_plot": [
+  78.02250248857004,
+  84.1854712260789,
+  -86.19060219508088,
+  -41.053036472934124
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two ridges were really the two edges of one wide band with a hollow middle. The empty gap between them runs the full length and stays the same width, and each ridge has its own crest, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 78.9,
+            "y": -49.0
+           },
+           {
+            "x": 80.0,
+            "y": -54.7
+           },
+           {
+            "x": 81.2,
+            "y": -60.3
+           },
+           {
+            "x": 82.4,
+            "y": -66.0
+           },
+           {
+            "x": 83.45,
+            "y": -70.2
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 2.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, narrow, straight ridge that runs the full x-range from 78.9 to 83.5 and stays separated from the parallel ridge below it by an empty gap."
+       },
+       {
+        "label": "B_lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 78.9,
+            "y": -53.5
+           },
+           {
+            "x": 80.0,
+            "y": -58.7
+           },
+           {
+            "x": 81.2,
+            "y": -64.0
+           },
+           {
+            "x": 82.4,
+            "y": -69.6
+           },
+           {
+            "x": 83.45,
+            "y": -74.3
+           }
+          ],
+          "width_above": 2.0,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, narrow, straight ridge parallel to A and about 4 y-units below it, with the same density and the same end points in x."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 78.8,
+        "x_hi": 78.95,
+        "note": "Both ridges start abruptly at x\u224878.85. This looks like a cutoff of the data, not the natural end of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 83.4,
+        "x_hi": 83.55,
+        "note": "Both ridges stop sharply at x\u224883.5, which also looks like a cutoff edge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:42:30+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two ridges were really the two edges of one wide band with a hollow middle. The empty gap between them runs the full length and stays the same width, and each ridge has its own crest, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.24985422571262852,
+        "y": 8.405837068687925
+       },
+       {
+        "x": 0.624875951226496,
+        "y": 7.079647107946726
+       },
+       {
+        "x": 1.0339905608779907,
+        "y": 5.776723637744848
+       },
+       {
+        "x": 1.4431051705294855,
+        "y": 4.450533677003649
+       },
+       {
+        "x": 1.8010804539745418,
+        "y": 3.473341074352239
+       }
+      ],
+      "width_above": 0.3024643770111505,
+      "width_below": 0.46532981078638536
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, narrow, straight ridge that runs the full x-range from 78.9 to 83.5 and stays separated from the parallel ridge below it by an empty gap."
+   },
+   {
+    "label": "B_lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.24985422571262852,
+        "y": 7.358844994418558
+       },
+       {
+        "x": 0.624875951226496,
+        "y": 6.148987486373954
+       },
+       {
+        "x": 1.0339905608779907,
+        "y": 4.915863487790034
+       },
+       {
+        "x": 1.4431051705294855,
+        "y": 3.6129400175881563
+       },
+       {
+        "x": 1.8010804539745418,
+        "y": 2.51941496224015
+       }
+      ],
+      "width_above": 0.46532981078638536,
+      "width_below": 0.3024643770111505
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, narrow, straight ridge parallel to A and about 4 y-units below it, with the same density and the same end points in x."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.21576134157500113,
+    "x_hi": 0.2669006677814398,
+    "note": "Both ridges start abruptly at x\u224878.85. This looks like a cutoff of the data, not the natural end of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7840340119057305,
+    "x_hi": 1.8351733381121642,
+    "note": "Both ridges stop sharply at x\u224883.5, which also looks like a cutoff edge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "3a689c83cec397d1904fb764898daa4f434b2f696727102264f7db5866186888",
+  "3d90d9a0948c79dfaef594322bab7cd653f182a8efa2b445f2ef18ddef62869b",
+  "c7c0c1b6f83a2974a2a1674e61d22524d240531216e986d8c7d125df71f646f9",
+  "0c69b81c28476884091c397757a7f2df6def1eb9ee861bab43628b99ab94741e"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1182,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizUyhFhDq14dZxj9svu"
+ ]
+}

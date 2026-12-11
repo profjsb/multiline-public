@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 2.7957957408291256,
+  "tx": -99.67706822060697,
+  "sy": -1.7692862315750841,
+  "ty": -56.63636386509414
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  -99.84387398549434,
+  -93.94928973151204,
+  -74.81829185255884,
+  -56.201827855835596
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only plausible if the two bands were the edges of one broad band, but the scatter and the 160-cell panel show an empty gap between two separate crests along the whole length."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -99.05,
+            "y": -69.0
+           },
+           {
+            "x": -97.8,
+            "y": -67.0
+           },
+           {
+            "x": -96.6,
+            "y": -65.0
+           },
+           {
+            "x": -95.4,
+            "y": -63.0
+           },
+           {
+            "x": -94.75,
+            "y": -61.9
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The upper of two parallel narrow ridges is clearly visible in every panel from x\u2248-99.05 to x\u2248-94.75."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -99.05,
+            "y": -70.6
+           },
+           {
+            "x": -97.8,
+            "y": -68.5
+           },
+           {
+            "x": -96.6,
+            "y": -66.4
+           },
+           {
+            "x": -95.4,
+            "y": -64.5
+           },
+           {
+            "x": -94.75,
+            "y": -63.2
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The lower parallel ridge runs about 1.4\u20131.6 below the upper one, with a visible gap between them over the full x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -99.1,
+        "x_hi": -98.9,
+        "note": "Both ridges end abruptly at x\u2248-99.05, so the data look cut off here rather than fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -94.85,
+        "x_hi": -94.65,
+        "note": "Both ridges end abruptly at x\u2248-94.75, so the data look cut off here as well."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:57+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only plausible if the two bands were the edges of one broad band, but the scatter and the 160-cell panel show an empty gap between two separate crests along the whole length."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22428971167293069,
+        "y": 6.987923103826617
+       },
+       {
+        "x": 0.6713896130517409,
+        "y": 5.857523757294922
+       },
+       {
+        "x": 1.1006055183754,
+        "y": 4.727124410763227
+       },
+       {
+        "x": 1.5298214236990537,
+        "y": 3.5967250642315323
+       },
+       {
+        "x": 1.7623133724160371,
+        "y": 2.9750054236390993
+       }
+      ],
+      "width_above": 0.3956397712860932,
+      "width_below": 0.2825998366329237
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The upper of two parallel narrow ridges is clearly visible in every panel from x\u2248-99.05 to x\u2248-94.75."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22428971167293069,
+        "y": 7.89224258105197
+       },
+       {
+        "x": 0.6713896130517409,
+        "y": 6.705323267193693
+       },
+       {
+        "x": 1.1006055183754,
+        "y": 5.518403953335417
+       },
+       {
+        "x": 1.5298214236990537,
+        "y": 4.444524574130304
+       },
+       {
+        "x": 1.7623133724160371,
+        "y": 3.7097649988847032
+       }
+      ],
+      "width_above": 0.2825998366329237,
+      "width_below": 0.3956397712860932
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The lower parallel ridge runs about 1.4\u20131.6 below the upper one, with a visible gap between them over the full x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2064057156177793,
+    "x_hi": 0.27794169983838485,
+    "note": "Both ridges end abruptly at x\u2248-99.05, so the data look cut off here rather than fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7265453803057345,
+    "x_hi": 1.79808136452634,
+    "note": "Both ridges end abruptly at x\u2248-94.75, so the data look cut off here as well."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c9d13a64b10374da954101c4b3e8b1f4307ac87dbb510386adbd955ceaa3b56f",
+  "a77c32510e0dd16222f4595cb363580b2204fcadbcea6e1ec52e815e3c0c0dad",
+  "7103ad6418adc30735b90248c9e0f35ed994d6e761528d2d9d27bf8151dd36b4",
+  "73b75b396acd16cc2a4c3273aa3d094aa62b1f02baa0804d755ade2a038fc105"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1062,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizSYz9br3PoUigLxwg9"
+ ]
+}

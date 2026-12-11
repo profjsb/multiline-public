@@ -1,0 +1,404 @@
+{
+ "dataset": "sim:four_lines_r1",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "595740082ea28682f700d0871ce2e177300518022b1202ec6e89b1de5be51675",
+ "blind_map": {
+  "sx": 4.236060655352441,
+  "tx": -103.22614341788618,
+  "sy": 1.5220440944427471,
+  "ty": 34.412094435958444
+ },
+ "box_data": [
+  1.2549985408946576,
+  3.3594974943620906,
+  -20.81342709909626,
+  -4.873963147975431
+ ],
+ "box_plot": [
+  -97.9098934762776,
+  -88.99510826026382,
+  2.7331406346643448,
+  26.99370761005086
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top ridge (D) is sparse and diffuse. On the left it lies only about 1 unit above line C. If D is only scatter or a broad edge, there would be 3 lines. A fit that finds a tight, coherent residual ridge along y\u224825\u219221.5 would support 4."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The D points at x>-92 (y\u224822\u201322.8) may be a separate short segment, not a continuation of the upper-left D points. Matching slopes across the x\u2248-92.5 gap would make it one line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -97.7,
+            "y": 15.6
+           },
+           {
+            "x": -96.0,
+            "y": 13.1
+           },
+           {
+            "x": -94.0,
+            "y": 10.8
+           },
+           {
+            "x": -92.0,
+            "y": 8.4
+           },
+           {
+            "x": -89.3,
+            "y": 4.6
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous narrow ridge across the full x range in every panel."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -97.7,
+            "y": 20.2
+           },
+           {
+            "x": -95.0,
+            "y": 17.3
+           },
+           {
+            "x": -93.0,
+            "y": 15.2
+           },
+           {
+            "x": -91.0,
+            "y": 13.0
+           },
+           {
+            "x": -89.3,
+            "y": 11.0
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, continuous and narrow across the full x range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -97.5,
+            "y": 24.0
+           },
+           {
+            "x": -96.0,
+            "y": 22.5
+           },
+           {
+            "x": -94.0,
+            "y": 20.6
+           },
+           {
+            "x": -92.0,
+            "y": 18.8
+           },
+           {
+            "x": -89.3,
+            "y": 16.0
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge from x\u2248-96.5 to -89.3. Its left end, near y\u224824, is close to D and less certain."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -97.6,
+            "y": 25.0
+           },
+           {
+            "x": -95.0,
+            "y": 24.4
+           },
+           {
+            "x": -93.5,
+            "y": 23.5
+           },
+           {
+            "x": -91.0,
+            "y": 22.5
+           },
+           {
+            "x": -89.5,
+            "y": 21.6
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse, shallower band of points near the top. It looks like a ridge but is diffuse and has a gap near x\u2248-92.5."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -97.8,
+        "x_hi": -96.5,
+        "note": "Lines C and D lie within about 1 unit of each other here, so their points may be mixed."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -92.8,
+        "x_hi": -92.2,
+        "note": "Line D has a gap here, so its continuity is uncertain."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:24:33+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top ridge (D) is sparse and diffuse. On the left it lies only about 1 unit above line C. If D is only scatter or a broad edge, there would be 3 lines. A fit that finds a tight, coherent residual ridge along y\u224825\u219221.5 would support 4."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The D points at x>-92 (y\u224822\u201322.8) may be a separate short segment, not a continuation of the upper-left D points. Matching slopes across the x\u2248-92.5 gap would make it one line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3045477549769406,
+        "y": -12.359756530474206
+       },
+       {
+        "x": 1.7058640104115699,
+        "y": -14.002284502645278
+       },
+       {
+        "x": 2.1780007815111326,
+        "y": -15.513410237042663
+       },
+       {
+        "x": 2.650137552610696,
+        "y": -17.090237090326895
+       },
+       {
+        "x": 3.2875221935951062,
+        "y": -19.58687960802692
+       }
+      ],
+      "width_above": 0.3942067133210571,
+      "width_below": 0.3942067133210571
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous narrow ridge across the full x range in every panel."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3045477549769406,
+        "y": -9.337505061679437
+       },
+       {
+        "x": 1.9419323959613513,
+        "y": -11.242837509397878
+       },
+       {
+        "x": 2.4140691670609145,
+        "y": -12.622561006021579
+       },
+       {
+        "x": 2.886205938160477,
+        "y": -14.06798562153212
+       },
+       {
+        "x": 3.2875221935951062,
+        "y": -15.382007999268978
+       }
+      ],
+      "width_above": 0.3942067133210571,
+      "width_below": 0.3942067133210571
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, continuous and narrow across the full x range."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3517614320868976,
+        "y": -6.840862543979407
+       },
+       {
+        "x": 1.7058640104115699,
+        "y": -7.82637932728205
+       },
+       {
+        "x": 2.1780007815111326,
+        "y": -9.074700586132064
+       },
+       {
+        "x": 2.650137552610696,
+        "y": -10.257320726095235
+       },
+       {
+        "x": 3.2875221935951062,
+        "y": -12.096952054926835
+       }
+      ],
+      "width_above": 0.3285055944342143,
+      "width_below": 0.3942067133210571
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear ridge from x\u2248-96.5 to -89.3. Its left end, near y\u224824, is close to D and less certain."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3281545935319208,
+        "y": -6.183851355110979
+       },
+       {
+        "x": 1.9419323959613513,
+        "y": -6.578058068432036
+       },
+       {
+        "x": 2.2960349742860235,
+        "y": -7.169368138413621
+       },
+       {
+        "x": 2.886205938160477,
+        "y": -7.82637932728205
+       },
+       {
+        "x": 3.2403085164851495,
+        "y": -8.417689397263635
+       }
+      ],
+      "width_above": 0.2628044755473714,
+      "width_below": 0.3285055944342143
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a sparse, shallower band of points near the top. It looks like a ridge but is diffuse and has a gap near x\u2248-92.5."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2809409164219638,
+    "x_hi": 1.5878298176366792,
+    "note": "Lines C and D lie within about 1 unit of each other here, so their points may be mixed."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.461282844170871,
+    "x_hi": 2.6029238755007387,
+    "note": "Line D has a gap here, so its continuity is uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a2a08b623a15fcbb2d422a554f585285f02aa7fe7f994c521b83d220827665c4",
+  "5988fb49c65cd9a252f1159124041598706b582699d4a4c207ee9d2caf7ddd28",
+  "1a2a2278f7f702a413df7cae635deae6cb6c0d4f6b0b2f7b72126fabaeb4fa70",
+  "514538b9c2caec70c633266bce5e8ec1da1ffa7928dee96426fe5c8646d3e43e",
+  "3bbf7cfb96cbdaf50386494735b2c53ea5b9c502726acd015b8ba164d0143acb"
+ ],
+ "usage": {
+  "input_tokens": 13249,
+  "output_tokens": 2730,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiy7aV3kN17C9Mx8yahV",
+  "req_011Chiy8UasSvYABiV3XUe3X"
+ ]
+}

@@ -1,0 +1,8 @@
+{
+  "inputs": {
+    "data/sim_4line_v7_bg3pct_realistic_pars.txt": "5f19c51c1f4678ec3aeccf2b1d64515fbf1540a02406d77562ca084f1a47f4d3",
+    "results/em_realistic.nc": "d35c89718007daf08917c3a25196df9dfe05e443001ddd77e5054e72d6588f0c",
+    "results/mcmc_realistic.nc": "69a30dc8f2613ef7621fd9ddb611875af33dafd769b78fbd783f8eea9cede181"
+  },
+  "output": "2f71dbf7c3f87c494088cd86fe14dbd6b03fe9918666012ac022feebec953326"
+}

@@ -1,0 +1,340 @@
+{
+  "galaxy": "SMC",
+  "n_regions": 8,
+  "selected_by": "AI agent (Claude), from gridded log-density images; see make_agent_regions.py",
+  "independent_of": "experiments/em_initial_regions_smc.json",
+  "regions": [
+    {
+      "region_number": 1,
+      "sequence": "A' (below TRGB)",
+      "reasoning": "Faint left wing of the A ridge at log P 0.85-1.25, offset ~0.14 dex as in the LMC; weaker and less separated than in the LMC.",
+      "centerline": [
+        [
+          0.85,
+          13.535
+        ],
+        [
+          1.25,
+          12.135
+        ]
+      ],
+      "half_width_mag": 0.18,
+      "points": [
+        [
+          0.85,
+          13.355
+        ],
+        [
+          1.25,
+          11.955
+        ],
+        [
+          1.25,
+          12.315
+        ],
+        [
+          0.85,
+          13.715
+        ]
+      ],
+      "x_min": 0.85,
+      "x_max": 1.25,
+      "y_min": 11.955,
+      "y_max": 13.715,
+      "slope_estimate": -3.5,
+      "intercept_estimate": 16.51
+    },
+    {
+      "region_number": 2,
+      "sequence": "A (below TRGB)",
+      "reasoning": "Densest SMC ridge, through (1.25, 12.63), ending at the SMC TRGB (W ~ 12.0) near log P 1.42.",
+      "centerline": [
+        [
+          0.98,
+          13.57
+        ],
+        [
+          1.42,
+          12.03
+        ]
+      ],
+      "half_width_mag": 0.2,
+      "points": [
+        [
+          0.98,
+          13.37
+        ],
+        [
+          1.42,
+          11.83
+        ],
+        [
+          1.42,
+          12.23
+        ],
+        [
+          0.98,
+          13.77
+        ]
+      ],
+      "x_min": 0.98,
+      "x_max": 1.42,
+      "y_min": 11.83,
+      "y_max": 13.77,
+      "slope_estimate": -3.5,
+      "intercept_estimate": 17.0
+    },
+    {
+      "region_number": 3,
+      "sequence": "A (above TRGB)",
+      "reasoning": "Sparse continuation of A above the TRGB to log P 1.68.",
+      "centerline": [
+        [
+          1.42,
+          11.95
+        ],
+        [
+          1.68,
+          10.86
+        ]
+      ],
+      "half_width_mag": 0.18,
+      "points": [
+        [
+          1.42,
+          11.77
+        ],
+        [
+          1.68,
+          10.68
+        ],
+        [
+          1.68,
+          11.04
+        ],
+        [
+          1.42,
+          12.13
+        ]
+      ],
+      "x_min": 1.42,
+      "x_max": 1.68,
+      "y_min": 10.68,
+      "y_max": 12.13,
+      "slope_estimate": -4.1923,
+      "intercept_estimate": 17.9031
+    },
+    {
+      "region_number": 4,
+      "sequence": "B (below TRGB)",
+      "reasoning": "Second dense ridge through (1.48, 12.5), ending at the TRGB near log P 1.62.",
+      "centerline": [
+        [
+          1.33,
+          13.055
+        ],
+        [
+          1.62,
+          11.98
+        ]
+      ],
+      "half_width_mag": 0.2,
+      "points": [
+        [
+          1.33,
+          12.855
+        ],
+        [
+          1.62,
+          11.78
+        ],
+        [
+          1.62,
+          12.18
+        ],
+        [
+          1.33,
+          13.255
+        ]
+      ],
+      "x_min": 1.33,
+      "x_max": 1.62,
+      "y_min": 11.78,
+      "y_max": 13.255,
+      "slope_estimate": -3.7069,
+      "intercept_estimate": 17.9852
+    },
+    {
+      "region_number": 5,
+      "sequence": "C' (above TRGB)",
+      "reasoning": "Shallow ridge (slope ~ -2.5) continuing B above the TRGB to log P 2.02.",
+      "centerline": [
+        [
+          1.66,
+          11.85
+        ],
+        [
+          2.02,
+          10.95
+        ]
+      ],
+      "half_width_mag": 0.13,
+      "points": [
+        [
+          1.66,
+          11.72
+        ],
+        [
+          2.02,
+          10.82
+        ],
+        [
+          2.02,
+          11.08
+        ],
+        [
+          1.66,
+          11.98
+        ]
+      ],
+      "x_min": 1.66,
+      "x_max": 2.02,
+      "y_min": 10.82,
+      "y_max": 11.98,
+      "slope_estimate": -2.5,
+      "intercept_estimate": 16.0
+    },
+    {
+      "region_number": 6,
+      "sequence": "C (Mira)",
+      "reasoning": "Ridge just brighter than C' that steepens past log P 2.03 and continues to W 9.05 at log P 2.38; overlaps C' more than in the LMC, so both bands are narrow.",
+      "centerline": [
+        [
+          1.78,
+          11.28
+        ],
+        [
+          2.03,
+          10.62
+        ],
+        [
+          2.38,
+          9.05
+        ]
+      ],
+      "half_width_mag": 0.14,
+      "points": [
+        [
+          1.78,
+          11.14
+        ],
+        [
+          2.03,
+          10.48
+        ],
+        [
+          2.38,
+          8.91
+        ],
+        [
+          2.38,
+          9.19
+        ],
+        [
+          2.03,
+          10.76
+        ],
+        [
+          1.78,
+          11.42
+        ]
+      ],
+      "x_min": 1.78,
+      "x_max": 2.38,
+      "y_min": 8.91,
+      "y_max": 11.42,
+      "slope_estimate": -3.7167,
+      "intercept_estimate": 17.8957
+    },
+    {
+      "region_number": 7,
+      "sequence": "Long-period bright ridge",
+      "reasoning": "Steep isolated ridge through (2.4, 10.4) and (2.6, 9.3).",
+      "centerline": [
+        [
+          2.28,
+          11.04
+        ],
+        [
+          2.74,
+          8.6
+        ]
+      ],
+      "half_width_mag": 0.2,
+      "points": [
+        [
+          2.28,
+          10.84
+        ],
+        [
+          2.74,
+          8.4
+        ],
+        [
+          2.74,
+          8.8
+        ],
+        [
+          2.28,
+          11.24
+        ]
+      ],
+      "x_min": 2.28,
+      "x_max": 2.74,
+      "y_min": 8.4,
+      "y_max": 11.24,
+      "slope_estimate": -5.3043,
+      "intercept_estimate": 23.1339
+    },
+    {
+      "region_number": 8,
+      "sequence": "D (long secondary periods)",
+      "reasoning": "Broad clump at log P 2.45-2.7, W 11.5-13 with an extension to (3.05, 10.2).",
+      "centerline": [
+        [
+          2.4,
+          13.16
+        ],
+        [
+          3.1,
+          9.94
+        ]
+      ],
+      "half_width_mag": 0.4,
+      "points": [
+        [
+          2.4,
+          12.76
+        ],
+        [
+          3.1,
+          9.54
+        ],
+        [
+          3.1,
+          10.34
+        ],
+        [
+          2.4,
+          13.56
+        ]
+      ],
+      "x_min": 2.4,
+      "x_max": 3.1,
+      "y_min": 9.54,
+      "y_max": 13.56,
+      "slope_estimate": -4.6,
+      "intercept_estimate": 24.2
+    }
+  ]
+}

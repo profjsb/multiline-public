@@ -1,0 +1,401 @@
+{
+ "dataset": "sim:cepheid_like",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "d20baf0fec4e9d0071d8884ad50aef9ea7adc7f1ff3ab96504cec3c178657831",
+ "blind_map": {
+  "sx": 22.56266423600829,
+  "tx": -1.0668355745510194,
+  "sy": 0.3599752587757852,
+  "ty": 53.457292804641206
+ },
+ "box_data": [
+  -0.4587560887948855,
+  1.6551291556613696,
+  9.513505392683244,
+  18.160158655180343
+ ],
+ "box_plot": [
+  -11.417595172254424,
+  36.277287831864356,
+  56.881919370237185,
+  59.994500615949065
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are broad and close together, so they could look like one wide band. Panel 0 clearly shows two parallel crests that start at different x and are about 0.2 apart in y, and panel 1 shows the same two starting points."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The lower ridge's left part (x<0) could be a separate line from its right part. Its slope and position match the right part with no offset, so treating it as one line is preferred."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -7.5,
+            "y": 59.36
+           },
+           {
+            "x": 0,
+            "y": 58.93
+           },
+           {
+            "x": 6,
+            "y": 58.6
+           },
+           {
+            "x": 12,
+            "y": 58.28
+           },
+           {
+            "x": 15,
+            "y": 58.12
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.07
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -7,
+            "y": 59.52
+           },
+           {
+            "x": 0,
+            "y": 59.1
+           },
+           {
+            "x": 6,
+            "y": 58.79
+           },
+           {
+            "x": 12,
+            "y": 58.46
+           },
+           {
+            "x": 15,
+            "y": 58.3
+           }
+          ],
+          "width_above": 0.09,
+          "width_below": 0.12
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a clean narrow ridge that runs from x=-7.5 to about x=15, and panel 1 shows the same ridge shifted up by about 0.17 and broadened."
+       },
+       {
+        "label": "B_upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -0.4,
+            "y": 59.17
+           },
+           {
+            "x": 6,
+            "y": 58.81
+           },
+           {
+            "x": 15,
+            "y": 58.33
+           },
+           {
+            "x": 22,
+            "y": 57.95
+           },
+           {
+            "x": 28,
+            "y": 57.63
+           }
+          ],
+          "width_above": 0.06,
+          "width_below": 0.1
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -0.3,
+            "y": 59.36
+           },
+           {
+            "x": 6,
+            "y": 58.98
+           },
+           {
+            "x": 15,
+            "y": 58.5
+           },
+           {
+            "x": 22,
+            "y": 58.12
+           },
+           {
+            "x": 29,
+            "y": 57.75
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.09
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge starts sharply at x\u22480 and continues alone past where line A ends, reaching x\u224828; panel 1 shows the same ridge offset upward and wider."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -1,
+        "x_hi": 15,
+        "note": "In panel 1 the two ridges are broad and partly overlap, so the crest positions are less precise there than in panel 0."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -1,
+        "x_hi": 1,
+        "note": "Line B begins abruptly at x\u2248-0.4 just above line A. This is the start of a ridge, not a change of slope in A."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_lower",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_upper",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "There are two parallel diagonal ridges in each panel, and both are traced correctly. In panel 0 the lower ridge (A) runs from about (-7.5, 59.37) and fades near x\u224815 (y\u224858.12). The upper ridge (B) runs from about (-0.5, 59.17) to (28, 57.63). In panel 1 the ridges are broader and closer together: A runs from (-7, 59.52) to about (15, 58.3), and B from (0, 59.36) to (29, 57.75). In both panels the inner dashed curves sit roughly at the midpoint of the gap between the ridges, and the outer ones sit where the bands fade. The ends of the lines match where the bands start and stop. Apart from the scattered background points, no further ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:14:08+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are broad and close together, so they could look like one wide band. Panel 0 clearly shows two parallel crests that start at different x and are about 0.2 apart in y, and panel 1 shows the same two starting points."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The lower ridge's left part (x<0) could be a separate line from its right part. Its slope and position match the right part with no offset, so treating it as one line is preferred."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2851243256628418,
+        "y": 16.39753580685767
+       },
+       {
+        "x": 0.047283226989143924,
+        "y": 15.20300926783286
+       },
+       {
+        "x": 0.3132092691107325,
+        "y": 14.286279598348706
+       },
+       {
+        "x": 0.5791353112323211,
+        "y": 13.397329615818611
+       },
+       {
+        "x": 0.7120983322931154,
+        "y": 12.952854624553554
+       }
+      ],
+      "width_above": 0.27779686954065413,
+      "width_below": 0.1944578086784579
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2629638221527094,
+        "y": 16.84201079812273
+       },
+       {
+        "x": 0.047283226989143924,
+        "y": 15.675263946051976
+       },
+       {
+        "x": 0.3132092691107325,
+        "y": 14.814093650475941
+       },
+       {
+        "x": 0.5791353112323211,
+        "y": 13.897363980991788
+       },
+       {
+        "x": 0.7120983322931154,
+        "y": 13.45288898972673
+       }
+      ],
+      "width_above": 0.25001718258658867,
+      "width_below": 0.33335624344878495
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a clean narrow ridge that runs from x=-7.5 to about x=15, and panel 1 shows the same ridge shifted up by about 0.17 and broadened."
+   },
+   {
+    "label": "B_upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.029554824181038015,
+        "y": 15.869721754730435
+       },
+       {
+        "x": 0.3132092691107325,
+        "y": 14.869653024384082
+       },
+       {
+        "x": 0.7120983322931154,
+        "y": 13.53622805058893
+       },
+       {
+        "x": 1.0223453814349688,
+        "y": 12.480599946334458
+       },
+       {
+        "x": 1.2882714235565573,
+        "y": 11.591649963804363
+       }
+      ],
+      "width_above": 0.16667812172439248,
+      "width_below": 0.27779686954065413
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.03398692488306449,
+        "y": 16.39753580685767
+       },
+       {
+        "x": 0.3132092691107325,
+        "y": 15.341907702603178
+       },
+       {
+        "x": 0.7120983322931154,
+        "y": 14.008482728808048
+       },
+       {
+        "x": 1.0223453814349688,
+        "y": 12.952854624553554
+       },
+       {
+        "x": 1.332592430576822,
+        "y": 11.92500620725314
+       }
+      ],
+      "width_above": 0.27779686954065413,
+      "width_below": 0.25001718258658867
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge starts sharply at x\u22480 and continues alone past where line A ends, reaching x\u224828; panel 1 shows the same ridge offset upward and wider."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.00296221996887916,
+    "x_hi": 0.7120983322931154,
+    "note": "In panel 1 the two ridges are broad and partly overlap, so the crest positions are less precise there than in panel 0."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.00296221996887916,
+    "x_hi": 0.09160423400940869,
+    "note": "Line B begins abruptly at x\u2248-0.4 just above line A. This is the start of a ridge, not a change of slope in A."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d81799d6876afe5077efa9549f2afe81940217d5532e1495f174bb502c02a15f",
+  "60cdf658ccf3e44b67e41679dfdf8614038e4e0d6e384f7a5742ac2bf6e0bb4c",
+  "d57c445e277199c8ab4ed18c5b90e089c12f836944288d9db4cdee07198d230c",
+  "222b7a3731c5eac72c4cd198045a145513f1ca2f3c3485a37bbc439f129eb33f",
+  "bdddbbd49ed3914407897033e57933ef5133a96688a89962b882a971d39fb248",
+  "7677d9d87d2942ce2ecf58e6f3ab15679d4972bdf5aa47dab3db2fa4fbfa574f",
+  "5cbe27a27cb480b5355901aa9535c7b8c9300e90eb9c9f414045661cca8073fe",
+  "aa2320d5d72a75eedcce58542a4f9f086362946cfb4e5d771034ddb4d84ba0ae",
+  "9bc8dbe4a85945fcf6dcd4d5169187278297986eeda05147de467a20857088c5"
+ ],
+ "usage": {
+  "input_tokens": 25786,
+  "output_tokens": 3461,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chhmh1PGf4Lsaaw5BRyQq",
+  "req_011ChhmhmnF8VRAbBssn2yqK",
+  "req_011Chhmis8Ega4sXuHvanNQu"
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "dataset": "sim:crossing_r3",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8c52fe5865e76e283e18ca28c21a6bec27d92529620b92bfae3fe13e89f7244f",
+ "blind_map": {
+  "sx": 12.07543247890376,
+  "tx": 45.282981486088744,
+  "sy": 6.93316345177424,
+  "ty": -11.852657639053591
+ },
+ "box_data": [
+  -0.05886982448363655,
+  2.0482994566993993,
+  -0.23789371071929438,
+  10.202695515565377
+ ],
+ "box_plot": [
+  44.572102895491675,
+  70.0170832720376,
+  -13.502013619619557,
+  58.88429801904522
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "For x below 52 the shallow ridge is wider (y from about 24 to 29), so it could be two close parallel strands. If a zoom showed two separate crests there, the count would be 3."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 48,
+            "y": 44
+           },
+           {
+            "x": 54,
+            "y": 30.5
+           },
+           {
+            "x": 60,
+            "y": 17
+           },
+           {
+            "x": 66.8,
+            "y": 2
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense, continuous ridge with a slope of about -2.2 runs from (48,44) to (66.8,2) at all bin sizes."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 48,
+            "y": 27.5
+           },
+           {
+            "x": 54,
+            "y": 24.5
+           },
+           {
+            "x": 60,
+            "y": 21.5
+           },
+           {
+            "x": 67.2,
+            "y": 18
+           }
+          ],
+          "width_above": 2,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear ridge with a slope of about -0.5 runs from (48,27.5) to (67.2,18) and crosses the steep line; it is slightly wider at the left end."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 56,
+        "x_hi": 59,
+        "note": "The two lines cross near (57.5,23), so points there cannot be assigned to either line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 48,
+        "x_hi": 52,
+        "note": "The shallow ridge is wider here (y about 24 to 29). This may be ordinary spread or a second, parallel strand."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:01+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "For x below 52 the shallow ridge is wider (y from about 24 to 29), so it could be two close parallel strands. If a zoom showed two separate crests there, the count would be 3."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22500382645987965,
+        "y": 8.055869160961516
+       },
+       {
+        "x": 0.7218804402360097,
+        "y": 6.108706066667919
+       },
+       {
+        "x": 1.2187570540121397,
+        "y": 4.161542972374323
+       },
+       {
+        "x": 1.78188388295842,
+        "y": 1.998028423159216
+       }
+      ],
+      "width_above": 0.36058575820251787,
+      "width_below": 0.36058575820251787
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense, continuous ridge with a slope of about -2.2 runs from (48,44) to (66.8,2) at all bin sizes."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22500382645987965,
+        "y": 5.676003156824898
+       },
+       {
+        "x": 0.7218804402360097,
+        "y": 5.243300246981876
+       },
+       {
+        "x": 1.2187570540121397,
+        "y": 4.810597337138855
+       },
+       {
+        "x": 1.8150089905434958,
+        "y": 4.30577727565533
+       }
+      ],
+      "width_above": 0.2884686065620143,
+      "width_below": 0.36058575820251787
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear ridge with a slope of about -0.5 runs from (48,27.5) to (67.2,18) and crosses the steep line; it is slightly wider at the left end."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8875059781613863,
+    "x_hi": 1.1359442850494514,
+    "note": "The two lines cross near (57.5,23), so points there cannot be assigned to either line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.22500382645987965,
+    "x_hi": 0.556254902310633,
+    "note": "The shallow ridge is wider here (y about 24 to 29). This may be ordinary spread or a second, parallel strand."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a8dcd2dc004f1272dbba3e08d83db2c8c0c90b1f391fe740e839f10eb7147d1e",
+  "b5d072020c696427b3e3b54a8f763e4c5a6be5b830a2b6c85549be58a25f9288",
+  "36b16e93961d0f319337754c17a9509d756801746bbc5135d7d5bf58b37bf2fb",
+  "bf1e186cb027be18d9dd2f547fecd46e4803528f248358a0b750b4c60ff86a88"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 994,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizNPbF1kykvLb2RvWRW"
+ ]
+}

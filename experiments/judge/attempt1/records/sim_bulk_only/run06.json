@@ -1,0 +1,180 @@
+{
+ "dataset": "sim:bulk_only",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "ff1ab6720da91a8cc234b7e1d46adbfb21cd4b974db2f47e5d05946b9d82b031",
+ "blind_map": {
+  "sx": 1.728520827341726,
+  "tx": -3.0006928547636424,
+  "sy": 0.9712825782018182,
+  "ty": -101.06598179882248
+ },
+ "box_data": [
+  -0.39071714304506805,
+  2.3202301450533738,
+  2.059171364445154,
+  10.007442123726204
+ ],
+ "box_plot": [
+  -3.676055574116499,
+  1.009873275187228,
+  -99.06594452700483,
+  -91.34592761168422
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The dense region may be just a broad cloud with a soft upper side and a cut-off lower edge, not a ridge. It is only about twice as wide as it is thick, so a fit that finds no narrow horizontal crest would favour this reading."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -2.4,
+            "y": -97.75
+           },
+           {
+            "x": -1.3,
+            "y": -97.7
+           },
+           {
+            "x": -0.3,
+            "y": -97.8
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "There is a horizontal band of highest density near y\u2248-97.7 for x from about -2.4 to -0.3, but density thins out gradually upward with no clear crest, so it may be a cloud rather than a line."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.5
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -3.0,
+        "x_hi": 0.5,
+        "note": "A broad diffuse cloud reaches upward from the dense band to y\u2248-92, and the lower edge near y\u2248-98.5 is fairly sharp, so it could be a cut-off rather than the side of a ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "The densest points form a horizontal band at y\u2248-97.5 to -97.7 for x\u2248-2.4 to -0.3. Line A follows this crest well. Below about -98.4 the density cuts off sharply, which matches the lower dashed curve. Above the band the density falls off smoothly towards -92; this is a diffuse halo, not a separate ridge. The upper dashed curve at about -96.9 is a reasonable edge for the core, and it could be moved slightly outwards to about -96.6 at most. No other ridges are visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:38:08+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "The dense region may be just a broad cloud with a soft upper side and a cut-off lower edge, not a ridge. It is only about twice as wide as it is thick, so a fit that finds no narrow horizontal crest would favour this reading."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.3475184361460323,
+        "y": 3.414023759142795
+       },
+       {
+        "x": 0.9839007016068878,
+        "y": 3.4655020839085546
+       },
+       {
+        "x": 1.5624300338440293,
+        "y": 3.362545434377036
+       }
+      ],
+      "width_above": 0.9266098457837193,
+      "width_below": 0.6177398971891461
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "There is a horizontal band of highest density near y\u2248-97.7 for x from about -2.4 to -0.3, but density thins out gradually upward with no clear crest, so it may be a cloud rather than a line."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.5
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.00040083680374738766,
+    "x_hi": 2.025253499633742,
+    "note": "A broad diffuse cloud reaches upward from the dense band to y\u2248-92, and the lower edge near y\u2248-98.5 is fairly sharp, so it could be a cut-off rather than the side of a ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "fdda68ad16df6dc35e7780aaca8ec633bf0fbf92da8f5358523853045e521ab8",
+  "b373598767f4e3741f4e57906c025ac11ad0ca19c46f7430019a0f9dae32cd03",
+  "9d1d5ba5bb341ba624041584653145e899a741dd0c83aea858594150e53f0b64",
+  "e412b7e3a0dd0dd1b11c42e41e1d6fc90fe7ff4d38c0d31528c47057e06f69b4",
+  "f815a19774fbd428f835aa17da105c54e9b5c3403501dcf18cfde0e702f6dfa7",
+  "e86ac121300eba15351032922b2d197a88c80ce0401525e0ab1f5be9e21aec56",
+  "e5ca0d19133f27f4d49dfb0736158b9304a591061dd49b6c6f75ae6a5bd9a3f6",
+  "8c035b302c8192dd066c68f3a8e5e650a416cac497bc1f1b1f0f4d99310eedf6",
+  "10ace00ad786a2b7647ab72455deda1bcef9fb9ac1129d1457f15158541894cd"
+ ],
+ "usage": {
+  "input_tokens": 16722,
+  "output_tokens": 2049,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chh1mMwGsoew1tQkU9FuL",
+  "req_011Chh1miMMohgNaQWLrHqwu",
+  "req_011Chh1nXRocPT9WdMwEENRd"
+ ]
+}

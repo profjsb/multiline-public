@@ -1,0 +1,261 @@
+{
+ "dataset": "sim:crossing",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "5dee73666cb1ac4a8b065cf785acca40ec6ef0604eaa5e0dbf7b7a1165f510a7",
+ "blind_map": {
+  "sx": 1.1484767749460218,
+  "tx": -41.831019731436335,
+  "sy": 1.3557944078893471,
+  "ty": 94.6758361966211
+ },
+ "box_data": [
+  -0.021691751737003814,
+  2.057186561566467,
+  -0.14438180391222816,
+  9.969984554481073
+ ],
+ "box_plot": [
+  -41.855932204514176,
+  -39.46838874374618,
+  94.48008415427593,
+  108.19308550232971
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The steep line might be two segments with a gap or kink where it crosses the shallow line. A clear change in slope or offset on either side of x\u2248-40.75 would support this. The crest positions fit one straight line well, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -41.6,
+            "y": 105.6
+           },
+           {
+            "x": -41.25,
+            "y": 104.0
+           },
+           {
+            "x": -40.75,
+            "y": 101.7
+           },
+           {
+            "x": -40.25,
+            "y": 99.4
+           },
+           {
+            "x": -39.78,
+            "y": 97.3
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with a slope of about -4.5 runs across the whole x range and is clear at every bin size."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -41.6,
+            "y": 102.4
+           },
+           {
+            "x": -41.0,
+            "y": 101.8
+           },
+           {
+            "x": -40.5,
+            "y": 101.2
+           },
+           {
+            "x": -39.78,
+            "y": 100.5
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second straight ridge with a slope of about -1 crosses line A near x=-40.75 and continues clearly on both sides of the crossing."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -40.95,
+        "x_hi": -40.55,
+        "note": "The two lines cross here, so their points cannot be told apart."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_steep",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_shallow",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two crossing linear ridges. A_steep runs from about (-41.6, 105.6) to (-39.75, 97.3) and B_shallow from about (-41.6, 102.4) to (-39.75, 100.5). Both follow the dense crests over their full length, including through the crossing near (-40.75, 101.6). Both sets of dashed curves sit at roughly \u00b10.45 in y, which matches the edges of each band. The remaining scattered points are uniform background; I see no other ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:40:43+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The steep line might be two segments with a gap or kink where it crosses the shallow line. A clear change in slope or offset on either side of x\u2248-40.75 would support this. The crest positions fit one straight line well, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2011531591025787,
+        "y": 8.057389630619026
+       },
+       {
+        "x": 0.5059046417927283,
+        "y": 6.877269701897077
+       },
+       {
+        "x": 0.9412639027786546,
+        "y": 5.18084730435927
+       },
+       {
+        "x": 1.3766231637645807,
+        "y": 3.484424906821464
+       },
+       {
+        "x": 1.7858608690913504,
+        "y": 1.9355175003738931
+       }
+      ],
+      "width_above": 0.33190872995304954,
+      "width_below": 0.33190872995304954
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with a slope of about -4.5 runs across the whole x range and is clear at every bin size."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2011531591025787,
+        "y": 5.697149773175127
+       },
+       {
+        "x": 0.7235842722856914,
+        "y": 5.254604799904389
+       },
+       {
+        "x": 1.1589435332716176,
+        "y": 4.81205982663366
+       },
+       {
+        "x": 1.7858608690913504,
+        "y": 4.295757357817803
+       }
+      ],
+      "width_above": 0.33190872995304954,
+      "width_below": 0.33190872995304954
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second straight ridge with a slope of about -1 crosses line A near x=-40.75 and continues clearly on both sides of the crossing."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.7671201983842816,
+    "x_hi": 1.1154076071730274,
+    "note": "The two lines cross here, so their points cannot be told apart."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0f6e5554203d27dbe8b00e9b2a9a009e7f19f3a91ca5c16de677d2289c73bfea",
+  "aefc7b1d0ea7960f8dde0939df73ca21d8a261204d143e18121c153bdec5e8a5",
+  "6c0aaaf8507a97e8070b690de3d04db90bae9d2039ae332ca4ea4e6fd6fad7cd",
+  "e9ea99c36c380a90f70b13dfbcec973bb49690fbdb87b558780edb3d42bf7862",
+  "a3ec7eaafebd06addd116e8a2771aba02a804eff3d33a58147165ed85475bfc0",
+  "eca276bb21000fe801fe96e3d3700f34aa929b4747e1d225338339278fe8852b",
+  "30b28d26f405c6521b2de0541b849ea887c534a40fb04805e0e8e443cfc6ea63",
+  "fde31205f0836de4adf64173fc9ac7a14f2ce67ef49171f4f231d5c0f0bf406e"
+ ],
+ "usage": {
+  "input_tokens": 9959,
+  "output_tokens": 1536,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1xr5Vhq9j5J3S1UrMJ",
+  "req_011Chh1yeAvJYRddM26Jq2D8"
+ ]
+}

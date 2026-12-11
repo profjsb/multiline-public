@@ -1,0 +1,118 @@
+{
+ "dataset": "sim:bulk_only",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "ff1ab6720da91a8cc234b7e1d46adbfb21cd4b974db2f47e5d05946b9d82b031",
+ "blind_map": {
+  "sx": 4.6639510210120285,
+  "tx": 74.98059520067473,
+  "sy": 8.722985778924146,
+  "ty": 61.108961768385115
+ },
+ "box_data": [
+  -0.39071714304506805,
+  2.3202301450533738,
+  2.059171364445154,
+  10.007442123726204
+ ],
+ "box_plot": [
+  73.15830958244278,
+  85.8020349546793,
+  79.07108429680802,
+  148.40373709705523
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part, near y\u224891 and x\u224877.5\u201382, could be read as a short, thick horizontal ridge. It would count as a line if a fit showed a narrow crest in y (width well under 4) that stays at roughly constant y across x, rather than a blob that thins out in x at the same rate as in y."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 77.0,
+        "x_hi": 82.5,
+        "note": "There is a broad, dense cloud centred near (79.8, 92). It is densest at y\u224888\u201396, falls off fairly sharply below y\u224885 and tails off smoothly upward to y\u2248144. It covers about the same x range at every y. No narrow ridge is visible, and the zoomed view shows a rounded blob, not a crest."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [],
+    "comment": "No lines are proposed, and I see no missed ridge. The data form a single broad cloud. Its densest part lies at about x 78-81.5, y 87-97, and it has a fairly sharp lower edge near y\u224884. Above that core, density falls off smoothly upward to y\u2248144. Across x, every height spans roughly the same 76-83 range. Neither the dense core nor the upward fall-off forms an elongated, narrow concentration separated by valleys, so neither counts as a ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:37:46+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part, near y\u224891 and x\u224877.5\u201382, could be read as a short, thick horizontal ridge. It would count as a line if a fit showed a narrow crest in y (width well under 4) that stays at roughly constant y across x, rather than a blob that thins out in x at the same rate as in y."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4329815622478563,
+    "x_hi": 1.6122392292390841,
+    "note": "There is a broad, dense cloud centred near (79.8, 92). It is densest at y\u224888\u201396, falls off fairly sharply below y\u224885 and tails off smoothly upward to y\u2248144. It covers about the same x range at every y. No narrow ridge is visible, and the zoomed view shows a rounded blob, not a crest."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8043e4e73ad207ed1beafe943c8c901603b36f559d029c1daedf716aa3d543d8",
+  "1294d7ae129e15a50a53203868ccb53430586763e09d2adecd75a85db8bee868",
+  "d790083dbd1c7e9615a84d41a941b148af9ac525dd3fb1f4ba38d5fd6c822800",
+  "452f95bbaa68153abbf01a65ac8fa9e08916c13d92843415a707c8520e3ff56c",
+  "9ec081f9698992bbe26f61cfdb83342f4acde88139665e9deea381af6332b879",
+  "8043e4e73ad207ed1beafe943c8c901603b36f559d029c1daedf716aa3d543d8",
+  "1294d7ae129e15a50a53203868ccb53430586763e09d2adecd75a85db8bee868",
+  "d790083dbd1c7e9615a84d41a941b148af9ac525dd3fb1f4ba38d5fd6c822800",
+  "452f95bbaa68153abbf01a65ac8fa9e08916c13d92843415a707c8520e3ff56c"
+ ],
+ "usage": {
+  "input_tokens": 17035,
+  "output_tokens": 1437,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chh1jmeVNPQw3SgpYpNSU",
+  "req_011Chh1kPTXoAJff6UbAfQAx",
+  "req_011Chh1kpoGhDfrxrP2mZtA3"
+ ]
+}

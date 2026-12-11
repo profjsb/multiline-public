@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3531188ab3b1c392cdfff02e2997aaa7ea3629169082dda5b208492b0ae4a544",
+ "blind_map": {
+  "sx": 0.7515081744781507,
+  "tx": 18.021575511052042,
+  "sy": 4.94974951163118,
+  "ty": 6.569634585054564
+ },
+ "box_data": [
+  -0.458125061483494,
+  2.6160292259535076,
+  1.9339401097429036,
+  8.419051138689934
+ ],
+ "box_plot": [
+  17.67729078241389,
+  19.98754285902985,
+  16.14215369877845,
+  48.241828847182994
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part of the cloud is a band about 5 units tall, roughly y=22\u201327, across x\u224818.4\u201319.2. If a fit prefers a broad horizontal component near y\u224824 over a smooth 2D blob, that would count as one wide line. In the zoom there is no narrow crest, so this is unlikely."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 18.3,
+        "x_hi": 19.3,
+        "note": "There is one broad cloud centred near (18.8, 24) with a tail that thins out upward to y\u224846. It is about as wide as it is long at its core and has no narrow ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:53+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part of the cloud is a band about 5 units tall, roughly y=22\u201327, across x\u224818.4\u201319.2. If a fit prefers a broad horizontal component near y\u224824 over a smooth 2D blob, that would count as one wide line. In the zoom there is no narrow crest, so this is unlikely."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.37048763859594414,
+    "x_hi": 1.7011451536581093,
+    "note": "There is one broad cloud centred near (18.8, 24) with a tail that thins out upward to y\u224846. It is about as wide as it is long at its core and has no narrow ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2074d6e7fa3aac0515118d0b3df093d701f157a5df01bd9415b3671428a68c8a",
+  "0033c0033aff6b8fa75565608651f5a199bfb4e202784ae0fbcf25718cc6cd64",
+  "971963553f7b7b6e03cff92441bc62a23b2cab34b8c544e03687213cda3fca84",
+  "7f789e7d03a3902885bd7c787a94591f0bdf1586342cb53853dabddd5ed3f77c",
+  "76d5ff65d40ac06999baeb86a4858cccc65563480e7e95ed1a707e35887f3ff6"
+ ],
+ "usage": {
+  "input_tokens": 12493,
+  "output_tokens": 551,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz47fHC8ZhYCKtJHA46",
+  "req_011Chiz4SoxjaH55NkGE2vHL"
+ ]
+}

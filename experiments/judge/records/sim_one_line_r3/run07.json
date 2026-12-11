@@ -1,0 +1,182 @@
+{
+ "dataset": "sim:one_line_r3",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e03e82992777fe2ea8257be0a47e6a35b8fd9824525cb336ddff52582e08004",
+ "blind_map": {
+  "sx": 1.282425535116326,
+  "tx": -22.698353716237484,
+  "sy": 0.5257368540058681,
+  "ty": 89.12185908956225
+ },
+ "box_data": [
+  -0.05839874290604243,
+  2.0486742247855685,
+  -0.026780064416884186,
+  10.205919788170728
+ ],
+ "box_plot": [
+  -22.773245755358886,
+  -20.071081577237827,
+  89.10777982274564,
+  94.48748725123136
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "Only if the band counted as an elongated cloud, but it is much longer (about 2 x units) than it is wide (about 0.5 y units) and has a clear crest, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -22.45,
+            "y": 92.95
+           },
+           {
+            "x": -21.8,
+            "y": 92.12
+           },
+           {
+            "x": -21.0,
+            "y": 91.27
+           },
+           {
+            "x": -20.4,
+            "y": 90.68
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In every binning there is one dense, narrow, straight band with a slope of about -1.1 and a clear crest, and no parallel ridge next to it."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -20.45,
+        "x_hi": -20.38,
+        "note": "The ridge ends abruptly near x = -20.4, and the points there pile up along a vertical edge, which looks like the data being cut off rather than the line actually ending."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -22.5,
+        "x_hi": -22.4,
+        "note": "The ridge starts abruptly near x = -22.45. Beyond this point there are only background points."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:25+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "Only if the band counted as an elongated cloud, but it is much longer (about 2 x units) than it is wide (about 0.5 y units) and has a clear crest, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.19365936612838694,
+        "y": 7.28147719009827
+       },
+       {
+        "x": 0.7005114072030669,
+        "y": 5.702740615563334
+       },
+       {
+        "x": 1.3243293039103674,
+        "y": 4.085962195858861
+       },
+       {
+        "x": 1.7921927264408433,
+        "y": 2.963727763358141
+       }
+      ],
+      "width_above": 0.5706276775427493,
+      "width_below": 0.5706276775427493
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In every binning there is one dense, narrow, straight band with a slope of about -1.1 and a clear crest, and no parallel ridge next to it."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7532041078966365,
+    "x_hi": 1.8077881738585255,
+    "note": "The ridge ends abruptly near x = -20.4, and the points there pile up along a vertical edge, which looks like the data being cut off rather than the line actually ending."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.15467074758418015,
+    "x_hi": 0.23264798467259373,
+    "note": "The ridge starts abruptly near x = -22.45. Beyond this point there are only background points."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "cdcabad07ba3c45a84b7b3869e47de732606d57968d574737d4eb20f5a7ee469",
+  "6ec0f2d586e11ccf6b0b172c5afcc88394e41bbd54c611785049a9a1ed9d225d",
+  "f1727a68cac6a320b8fa85a3edf4b95e742e7c260aebe050001f7c5b265a5ae3",
+  "cf7c8113ac739d624ace1421490e26e0a63c62103a9b86976d5d9b95381b1461"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 738,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizFKVjMuRcCDNvtuAtP"
+ ]
+}

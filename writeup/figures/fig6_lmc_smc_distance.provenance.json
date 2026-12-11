@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "data/ogle_cepheids/ogle_lmc_lpvs.parquet": "7d3c8875dcc3bb9c7faa437f5617aea0ac24e58980aefb8bf809d14735150d42",
+    "data/ogle_cepheids/ogle_smc_lpvs.parquet": "eb7530d5e08183fde9f4ad62c663b22101d9f6ef0b4dd450cdfd36c35a4c6627",
+    "experiments/em_initial_regions_lmc.json": "77107b5a46e06d3f30de7f53756f47e8aa9c812827d04f4b465d46779a9420ea",
+    "experiments/em_initial_regions_smc.json": "075d4007424c713061ab0c77f6145c546a68a4ce9765ad3afafee2dd04ef63bf",
+    "results/joint_ogle.nc": "6799a2ac71b3f5c61adeaddb6f290b3f481f1e732b8c0ffacb3711e63339694b",
+    "results/joint_ogle_variants.nc": "3ce1b5c97afb0e978d36ba4015c604811483675e1cba827396c4a8e25b04db7c"
+  },
+  "output": "36e4b4fb1cf97c069f34c93529c703f257be08bc46b5edee2e3a7cf1d92fb213",
+  "settings": {
+    "lmc_smc.lit_delta_mu": 0.5,
+    "lmc_smc.lit_delta_mu_err": 0.016,
+    "lmc_smc.w_coef": 0.686
+  }
+}

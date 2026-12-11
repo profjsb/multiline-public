@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r1",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "fe231174553b0fa509b59221f1fb02e2e55774cc1f1b2dbebe8790459cff09c3",
+ "blind_map": {
+  "sx": 84.08921423526276,
+  "tx": -81.29294745329682,
+  "sy": -11.849037185424493,
+  "ty": 139.73369454381836
+ },
+ "box_data": [
+  -0.05207209076932382,
+  2.027762539907226,
+  -0.2871350465747807,
+  10.271275797041929
+ ],
+ "box_plot": [
+  -85.67164864967654,
+  89.22001118320247,
+  18.028965682917956,
+  143.13596838792154
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The slope looks a little steeper on the left (about 0.47) than on the right (about 0.40), so the ridge might be two segments that meet near x=0. A fit comparing one straight line with a bent line would settle this. Nothing in the pictures shows a parallel or crossing ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -64,
+            "y": 50
+           },
+           {
+            "x": -40,
+            "y": 60
+           },
+           {
+            "x": 0,
+            "y": 80
+           },
+           {
+            "x": 40,
+            "y": 97
+           },
+           {
+            "x": 70,
+            "y": 110
+           }
+          ],
+          "width_above": 6,
+          "width_below": 6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In every binning there is one dense, narrow, continuous ridge running diagonally from about x=-64 to x=70, with uniform scatter around it."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.1
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -66,
+        "x_hi": -62,
+        "note": "The ridge stops abruptly at its left end near x=-64 and its right end near x=70. These may be cutoffs in the data rather than places where the line actually fades out."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": -10,
+        "x_hi": 10,
+        "note": "There is a possible slight slope change near x=0, but the evidence is weak."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:58+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The slope looks a little steeper on the left (about 0.47) than on the right (about 0.40), so the ridge might be two segments that meet near x=0. A fit comparing one straight line with a bent line would settle this. Nothing in the pictures shows a parallel or crossing ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20565000649090417,
+        "y": 7.573078988578062
+       },
+       {
+        "x": 0.4910611643696469,
+        "y": 6.729128560917913
+       },
+       {
+        "x": 0.9667464275008848,
+        "y": 5.041227705597617
+       },
+       {
+        "x": 1.4424316906321226,
+        "y": 3.606511978575365
+       },
+       {
+        "x": 1.7991956379805512,
+        "y": 2.509376422617172
+       }
+      ],
+      "width_above": 0.5063702565960889,
+      "width_below": 0.5063702565960889
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In every binning there is one dense, narrow, continuous ridge running diagonally from about x=-64 to x=70, with uniform scatter around it."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.1
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1818657433343423,
+    "x_hi": 0.22943426964746608,
+    "note": "The ridge stops abruptly at its left end near x=-64 and its right end near x=70. These may be cutoffs in the data rather than places where the line actually fades out."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 0.8478251117180753,
+    "x_hi": 1.0856677432836943,
+    "note": "There is a possible slight slope change near x=0, but the evidence is weak."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "da6bc4178448cc7aaee8cb035aaa89d4252a4e8e51e9e978ecda6e0725dec9bf",
+  "212d20b5a7617bd1ead164821b25e7bb682f4f117fe5aa5a36bf048b5a6395a1",
+  "c89d8111ed0843b03092f7e98a713d8ca73e94a0c53263e027945ba5fed76d40",
+  "689917c0c44b74a2ffa4dc9175d26e88e19c62fe10de603323c0c211e9921339"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 719,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizDLnpDwDDhTBW45Lr5"
+ ]
+}

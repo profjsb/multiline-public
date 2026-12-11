@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:crossing_r2",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "364ed1a70e7141d3e34ef09b693fef1dcdc1d95490b9ea1418391f4df6f0ed2d",
+ "blind_map": {
+  "sx": 1.1370501864267948,
+  "tx": -33.3982287141754,
+  "sy": -1.9258387766645717,
+  "ty": -15.699898821649825
+ },
+ "box_data": [
+  -0.03436285322377988,
+  1.9735546725428108,
+  -0.2722884902772526,
+  10.124483614071895
+ ],
+ "box_plot": [
+  -33.43730100283966,
+  -31.154198005837127,
+  -35.19802195933455,
+  -15.175515088634437
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge could be two segments with slightly different slopes on either side of the crossing (about 2.0 on the left, 1.7 on the right). Fitting the two halves separately would show whether they share one slope and intercept."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -33.15,
+            "y": -31.8
+           },
+           {
+            "x": -32.75,
+            "y": -28.9
+           },
+           {
+            "x": -32.25,
+            "y": -25.4
+           },
+           {
+            "x": -31.75,
+            "y": -21.7
+           },
+           {
+            "x": -31.38,
+            "y": -18.8
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with slope about 7.4 runs the full x range of the data in every rendering."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -33.15,
+            "y": -27.0
+           },
+           {
+            "x": -32.75,
+            "y": -26.2
+           },
+           {
+            "x": -32.25,
+            "y": -25.3
+           },
+           {
+            "x": -31.75,
+            "y": -24.4
+           },
+           {
+            "x": -31.38,
+            "y": -23.8
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge with slope about 1.8 crosses the steep line near x=-32.3 and continues on both sides without changing direction."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -32.5,
+        "x_hi": -32.1,
+        "note": "The two lines cross here, so points cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:35+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge could be two segments with slightly different slopes on either side of the crossing (about 2.0 on the left, 1.7 on the right). Fitting the two halves separately would show whether they share one slope and intercept."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21830937379771112,
+        "y": 8.360046216451467
+       },
+       {
+        "x": 0.5700968364575673,
+        "y": 6.854208845670818
+       },
+       {
+        "x": 1.009831164782389,
+        "y": 5.03681891541831
+       },
+       {
+        "x": 1.4495654931072108,
+        "y": 3.115578132008517
+       },
+       {
+        "x": 1.7749688960675798,
+        "y": 1.6097407612278691
+       }
+      ],
+      "width_above": 0.3115525594718584,
+      "width_below": 0.3115525594718584
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with slope about 7.4 runs the full x range of the data in every rendering."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21830937379771112,
+        "y": 5.8676257406766
+       },
+       {
+        "x": 0.5700968364575673,
+        "y": 5.452222328047456
+       },
+       {
+        "x": 1.009831164782389,
+        "y": 4.984893488839669
+       },
+       {
+        "x": 1.4495654931072108,
+        "y": 4.51756464963188
+       },
+       {
+        "x": 1.7749688960675798,
+        "y": 4.206012090160023
+       }
+      ],
+      "width_above": 0.2336644196038938,
+      "width_below": 0.2336644196038938
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear narrow ridge with slope about 1.8 crosses the steep line near x=-32.3 and continues on both sides without changing direction."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.7899640006199782,
+    "x_hi": 1.1417514632798345,
+    "note": "The two lines cross here, so points cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8e8905a4727dd9ed32e8fe979f946aff752de2a42fbca5894d69013e7cca932d",
+  "d771a76bf44e82f7d07ae33655685ef7655c5bf7e086ce686cdc957c95c8fe42",
+  "9a77c37ed8f17b5b994415d03fb9d8434972a135e67350344368ee301d9015e8",
+  "1103a1a65ba69c05e94d3e9c59643e2ac90b24cbcd603785eaad6bdda40f1735"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1126,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizLW47zi2HEDUgGJoA1"
+ ]
+}

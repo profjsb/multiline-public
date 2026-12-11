@@ -1,0 +1,228 @@
+{
+ "dataset": "sim:crossing_r3",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8c52fe5865e76e283e18ca28c21a6bec27d92529620b92bfae3fe13e89f7244f",
+ "blind_map": {
+  "sx": 65.71859222288906,
+  "tx": -77.3492838144213,
+  "sy": 1.2445368780766273,
+  "ty": 82.07304986039354
+ },
+ "box_data": [
+  -0.05886982448363655,
+  2.0482994566993993,
+  -0.23789371071929438,
+  10.202695515565377
+ ],
+ "box_plot": [
+  -81.21812580389445,
+  57.26207293077174,
+  81.77698236434088,
+  94.77068068530168
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge could be two pieces, one from x\u2248-63 to -20 and one from x\u22480 to 40, that only look joined through the crossing. They would count as separate lines if their offsets didn't match across x=-20..0. On these pictures they look collinear."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -63,
+            "y": 92.0
+           },
+           {
+            "x": -30,
+            "y": 89.6
+           },
+           {
+            "x": 0,
+            "y": 87.45
+           },
+           {
+            "x": 40,
+            "y": 84.6
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, dense, straight ridge running from the upper left to the lower right, and it shows clearly at every bin size and in the point plot."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -63,
+            "y": 89.2
+           },
+           {
+            "x": -30,
+            "y": 88.65
+           },
+           {
+            "x": 0,
+            "y": 88.1
+           },
+           {
+            "x": 40,
+            "y": 87.4
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a second straight ridge with a gentle slope. It is clearly separate from the steep ridge on both sides of where they cross near x\u2248-10, y\u224888.3."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -20,
+        "x_hi": 0,
+        "note": "The two ridges cross and merge here, around x\u2248-10, y\u224888.3, so points in this range can't be assigned reliably to either line."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:11+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge could be two pieces, one from x\u2248-63 to -20 and one from x\u22480 to 40, that only look joined through the crossing. They would count as separate lines if their offsets didn't match across x=-20..0. On these pictures they look collinear."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2183443577999165,
+        "y": 7.976421040209023
+       },
+       {
+        "x": 0.7204853636218043,
+        "y": 6.047992849548179
+       },
+       {
+        "x": 1.1769771870962475,
+        "y": 4.320442595414518
+       },
+       {
+        "x": 1.7856329517288387,
+        "y": 2.0304341190047634
+       }
+      ],
+      "width_above": 0.32140469844347325,
+      "width_below": 0.32140469844347325
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a narrow, dense, straight ridge running from the upper left to the lower right, and it shows clearly at every bin size and in the point plot."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2183443577999165,
+        "y": 5.726588151104712
+       },
+       {
+        "x": 0.7204853636218043,
+        "y": 5.2846566907449395
+       },
+       {
+        "x": 1.1769771870962475,
+        "y": 4.842725230385154
+       },
+       {
+        "x": 1.7856329517288387,
+        "y": 4.280267008109085
+       }
+      ],
+      "width_above": 0.32140469844347325,
+      "width_below": 0.3615802857489074
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a second straight ridge with a gentle slope. It is clearly separate from the steep ridge on both sides of where they cross near x\u2248-10, y\u224888.3."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8726493047799521,
+    "x_hi": 1.1769771870962475,
+    "note": "The two ridges cross and merge here, around x\u2248-10, y\u224888.3, so points in this range can't be assigned reliably to either line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9df655871c1b0b41d9f037ddcbe83d29eef1c97adf6da217c26482bb2fd6869e",
+  "21dcd8f8c79b8d7f626eef7311fec7c1f8252d5535749399e9583f8c118faf12",
+  "d51adbd2c975f062daf134683b889c073f558bcf30a98e7194cdc49af52a8405",
+  "c1e51d011c8896c1ffd81ab73283d101ae216467c0d9001e926ae68027296fcc"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 901,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizPAsYQghgjbACFpaGU"
+ ]
+}

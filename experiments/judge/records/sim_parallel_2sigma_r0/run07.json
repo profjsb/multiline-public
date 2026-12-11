@@ -1,0 +1,212 @@
+{
+ "dataset": "sim:parallel_2sigma_r0",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3e3549b6a7b82c613212e54be25a4e37550bb5c3b24dcb3026a4a8f0f26e22d3",
+ "blind_map": {
+  "sx": 7.588934754364427,
+  "tx": -25.780761187186403,
+  "sy": 5.498345769409863,
+  "ty": -11.679525991009411
+ },
+ "box_data": [
+  -0.03470753772364074,
+  2.0565714041261756,
+  -0.25315973581536994,
+  10.285523258570993
+ ],
+ "box_plot": [
+  -26.044154426455755,
+  -10.17357498358122,
+  -13.07148575341477,
+  44.873837303921164
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "A slight bend or doubling near x=-14 to -12 (dense clump near y\u22486 with extra points near y\u22482\u20134) could be a second short ridge; a zoom showing two separate parallel crests there would support this, but the views show one continuous band."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -24.1,
+            "y": 31.0
+           },
+           {
+            "x": -22.0,
+            "y": 26.0
+           },
+           {
+            "x": -20.0,
+            "y": 21.5
+           },
+           {
+            "x": -16.0,
+            "y": 12.0
+           },
+           {
+            "x": -14.0,
+            "y": 7.0
+           },
+           {
+            "x": -12.3,
+            "y": 3.2
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, straight band runs from about (-24,31) to (-12.3,3) with a slope of about -2.35, and it shows clearly at all bin sizes."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -24.3,
+        "x_hi": -24.0,
+        "note": "The ridge stops sharply at x\u2248-24.2, so the data look cut off here rather than fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -12.4,
+        "x_hi": -12.1,
+        "note": "The ridge stops sharply at x\u2248-12.2, so the data look cut off here rather than fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -14.5,
+        "x_hi": -12.2,
+        "note": "The band widens a little at the low-right end (points spread down to y\u22481), so the slope may steepen slightly here."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:03+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "A slight bend or doubling near x=-14 to -12 (dense clump near y\u22486 with extra points near y\u22482\u20134) could be a second short ridge; a zoom showing two separate parallel crests there would support this, but the views show one continuous band."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22147524541830976,
+        "y": 7.7622484617933
+       },
+       {
+        "x": 0.4981939243860375,
+        "y": 6.852884043895543
+       },
+       {
+        "x": 0.7617355234029208,
+        "y": 6.03445606778756
+       },
+       {
+        "x": 1.2888187214366875,
+        "y": 4.306663673781821
+       },
+       {
+        "x": 1.552360320453571,
+        "y": 3.3972992558840627
+       },
+       {
+        "x": 1.7763706796179217,
+        "y": 2.7061822982817665
+       }
+      ],
+      "width_above": 0.6365550925284305,
+      "width_below": 0.6365550925284305
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, straight band runs from about (-24,31) to (-12.3,3) with a slope of about -2.35, and it shows clearly at all bin sizes."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19512108551662152,
+    "x_hi": 0.23465232536915412,
+    "note": "The ridge stops sharply at x\u2248-24.2, so the data look cut off here rather than fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7631935996670776,
+    "x_hi": 1.80272483951961,
+    "note": "The ridge stops sharply at x\u2248-12.2, so the data look cut off here rather than fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.4864749206993502,
+    "x_hi": 1.789547759568766,
+    "note": "The band widens a little at the low-right end (points spread down to y\u22481), so the slope may steepen slightly here."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "db666cbc9b7eb49e6fb3d8ccc140ae68d52dbdf1d7ea4770fe646db6c182820b",
+  "6e8dbccd3355903fa4d3cee9389bc5efda1654c8f4b68f988bc5469810fa5fe5",
+  "0942b549ccebb1a46c5b5c02727067c7e3dc9dc3e054fe899aded7524e13ce68",
+  "f82bc9079ff491b19a5362acaf9c1050d2f930b8b6475ba58349fd7641f40517"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 863,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizbrtB3qap5wzWS2BND"
+ ]
+}

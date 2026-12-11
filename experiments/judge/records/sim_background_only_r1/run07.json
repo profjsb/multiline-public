@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r1",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "021e482a44efb03e139f00bdca38b0a0f13b24347e900dfa9e29979b6c2fb81f",
+ "blind_map": {
+  "sx": 73.4548445690876,
+  "tx": -92.00578526370245,
+  "sy": -0.6423222045107183,
+  "ty": 79.93675428081325
+ },
+ "box_data": [
+  -0.05968824867662123,
+  2.0597477635236285,
+  -0.28084691292492375,
+  10.297368272855213
+ ],
+ "box_plot": [
+  -96.39017629284471,
+  59.29266655745147,
+  73.32252599113416,
+  80.1171484890532
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge could be hidden in the noise. If one shows up as a consistent band in both the coarse 40-cell map and the scatter, rather than as isolated dark cells, it would count as a line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -92,
+        "x_hi": 54,
+        "note": "The points look roughly uniform over the whole box from y 73.6 to 80. The dark cells are scattered at random, and no narrow straight ridge appears at any bin size or in the scatter. I did not zoom in to check closer."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:53+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge could be hidden in the noise. If one shows up as a consistent band in both the coarse 40-cell map and the scatter, rather than as isolated dark cells, it would count as a line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 7.87594574107128e-05,
+    "x_hi": 1.9876944280561022,
+    "note": "The points look roughly uniform over the whole box from y 73.6 to 80. The dark cells are scattered at random, and no narrow straight ridge appears at any bin size or in the scatter. I did not zoom in to check closer."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a2e17accc029800cb8e53d41a57c5b30d598f6f01e58f97e28219dd843b96a17",
+  "cccae0ddb2a0d935f64ed476846501750f8c2eed3452d2005139265132d8de17",
+  "6c4e35a25915f8fd03fa18284fb64ab8e38b7c3cbd9a7600f9dcbcf86d8c3499",
+  "4f03a8642b9c49785c3d80ca57656c2628e2487f40dbd5a10f237d079c1a8473"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 303,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyyhTdwVDBcEff9bd7L"
+ ]
+}

@@ -1,0 +1,1066 @@
+{
+ "dataset": "sim:lpv_like_r0",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6137f433568344fd9cb91d955933ced451aaac9e0649fccdb1e3dee67d061d6c",
+ "blind_map": {
+  "sx": 6.8648658177052955,
+  "tx": 58.17205429835543,
+  "sy": -22.798595657337877,
+  "ty": 403.5160294079346
+ },
+ "box_data": [
+  0.33561083832039507,
+  2.9745943623742006,
+  8.869831972227516,
+  14.818042868089208
+ ],
+ "box_plot": [
+  60.475977670392524,
+  78.59224545815695,
+  65.68546162526945,
+  201.2963167245917
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "The faint ridge near (73.5,185) might be a separate line rather than the continuation of L3. It is collinear with L3 at slope ~14, which is why I merged them; a fit with separate intercepts would tell them apart."
+       },
+       {
+        "n_lines": 4,
+        "reason": "L1 is broader and fainter than L2/L3 and sits on the edge of the dense lower-left region. It could be the lower-left flank of the L2 population rather than a line of its own."
+       },
+       {
+        "n_lines": 7,
+        "reason": "There are hints of sparse parallel continuations above y~135 at x 69-72 (e.g. L1/L2 extended), and of extra faint ridges below D/E. They would count as separate lines only if they are not collinear with the ridges already listed."
+       }
+      ],
+      "lines": [
+       {
+        "label": "L1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 62.3,
+            "y": 85
+           },
+           {
+            "x": 63,
+            "y": 93
+           },
+           {
+            "x": 64,
+            "y": 104
+           },
+           {
+            "x": 65,
+            "y": 116
+           },
+           {
+            "x": 66,
+            "y": 130
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 62,
+            "y": 73
+           },
+           {
+            "x": 63.5,
+            "y": 88
+           },
+           {
+            "x": 64.8,
+            "y": 104
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the broad leftmost ridge in panel 0, separated from L2 by a visible gap. In panel 1 it shows only as a vague left edge of the cloud."
+       },
+       {
+        "label": "L2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 64,
+            "y": 82
+           },
+           {
+            "x": 65,
+            "y": 93
+           },
+           {
+            "x": 66,
+            "y": 106
+           },
+           {
+            "x": 67,
+            "y": 118
+           },
+           {
+            "x": 67.8,
+            "y": 130
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 64.5,
+            "y": 74
+           },
+           {
+            "x": 66,
+            "y": 96
+           },
+           {
+            "x": 67.6,
+            "y": 117
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest, narrowest ridge in panel 0 and is clearly crested. In panel 1 it appears only as a diffuse diagonal concentration ending in the blob near (67.5,115)."
+       },
+       {
+        "label": "L3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 66.5,
+            "y": 86
+           },
+           {
+            "x": 68,
+            "y": 108
+           },
+           {
+            "x": 69.3,
+            "y": 126
+           },
+           {
+            "x": 71.5,
+            "y": 158
+           },
+           {
+            "x": 73.6,
+            "y": 188
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 67.3,
+            "y": 95
+           },
+           {
+            "x": 68.5,
+            "y": 107
+           },
+           {
+            "x": 69.4,
+            "y": 119
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "The ridge is clear and dense below y=135. It continues faintly and collinearly at slope ~14 up to the sparse ridge near (73.5,185), which supports joining them, though the middle section is sparse."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 69.4,
+            "y": 92
+           },
+           {
+            "x": 70.3,
+            "y": 112
+           },
+           {
+            "x": 72,
+            "y": 139
+           },
+           {
+            "x": 74,
+            "y": 166
+           },
+           {
+            "x": 75.5,
+            "y": 188
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 70.5,
+            "y": 108
+           },
+           {
+            "x": 72,
+            "y": 130
+           },
+           {
+            "x": 73.5,
+            "y": 150
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a well-defined narrow ridge from about y=112 to 188, with a fainter extension below. In panel 1 it is sparse but visible, shifted about 5 lower."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 71,
+            "y": 100
+           },
+           {
+            "x": 72.3,
+            "y": 115
+           },
+           {
+            "x": 74,
+            "y": 140
+           },
+           {
+            "x": 76,
+            "y": 167
+           },
+           {
+            "x": 77.4,
+            "y": 188
+           }
+          ],
+          "width_above": 9,
+          "width_below": 10
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 73,
+            "y": 118
+           },
+           {
+            "x": 74,
+            "y": 133
+           },
+           {
+            "x": 75,
+            "y": 148
+           },
+           {
+            "x": 76,
+            "y": 162
+           },
+           {
+            "x": 77.2,
+            "y": 177
+           }
+          ],
+          "width_above": 8,
+          "width_below": 10
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.3,
+            "y": 115
+           },
+           {
+            "x": 77.4,
+            "y": 188
+           }
+          ],
+          "width_above": 9,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost, clean narrow ridge in panel 0, and it is also the clearest ridge in panel 1, where it sits about 5 lower."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.3
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 62,
+        "x_hi": 70,
+        "note": "Point density drops sharply above y~135 and is cut at y~80. These are edges of the data, not ridge ends; L1-L3 likely continue sparsely above y=135."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 64,
+        "x_hi": 70,
+        "note": "Panel 1 is a broad, dense cloud here and the individual ridges L1-L3 are barely resolved. Its traces are tentative."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 61,
+        "x_hi": 78,
+        "note": "Panel 1 appears shifted about 5 units lower in y than panel 0 and is much sparser."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 75,
+        "x_hi": 78,
+        "note": "There is a diffuse background patch at y 85-135 to the right of E, with no ridge."
+       }
+      ]
+     },
+     "zooms": 3,
+     "problems": [
+      "line 4 (E): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "The faint ridge near (73.5,185) might be a separate line rather than the continuation of L3. It is collinear with L3 at slope ~14, which is why I merged them; a fit with separate intercepts would tell them apart."
+       },
+       {
+        "n_lines": 4,
+        "reason": "L1 is broader and fainter than L2/L3 and sits on the edge of the dense lower-left region. It could be the lower-left flank of the L2 population rather than a line of its own."
+       },
+       {
+        "n_lines": 7,
+        "reason": "There are hints of sparse parallel continuations above y~135 at x 69-72 (e.g. L1/L2 extended), and of extra faint ridges below D/E. They would count as separate lines only if they are not collinear with the ridges already listed."
+       }
+      ],
+      "lines": [
+       {
+        "label": "L1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 62.3,
+            "y": 85
+           },
+           {
+            "x": 63,
+            "y": 93
+           },
+           {
+            "x": 64,
+            "y": 104
+           },
+           {
+            "x": 65,
+            "y": 116
+           },
+           {
+            "x": 66,
+            "y": 130
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 62,
+            "y": 73
+           },
+           {
+            "x": 63.5,
+            "y": 88
+           },
+           {
+            "x": 64.8,
+            "y": 104
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is the broad leftmost ridge in panel 0, separated from L2 by a visible gap. In panel 1 it shows only as a vague left edge of the cloud."
+       },
+       {
+        "label": "L2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 64,
+            "y": 82
+           },
+           {
+            "x": 65,
+            "y": 93
+           },
+           {
+            "x": 66,
+            "y": 106
+           },
+           {
+            "x": 67,
+            "y": 118
+           },
+           {
+            "x": 67.8,
+            "y": 130
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 64.5,
+            "y": 74
+           },
+           {
+            "x": 66,
+            "y": 96
+           },
+           {
+            "x": 67.6,
+            "y": 117
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest, narrowest ridge in panel 0 and is clearly crested. In panel 1 it appears only as a diffuse diagonal concentration ending in the blob near (67.5,115)."
+       },
+       {
+        "label": "L3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 66.5,
+            "y": 86
+           },
+           {
+            "x": 68,
+            "y": 108
+           },
+           {
+            "x": 69.3,
+            "y": 126
+           },
+           {
+            "x": 71.5,
+            "y": 158
+           },
+           {
+            "x": 73.6,
+            "y": 188
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 67.3,
+            "y": 95
+           },
+           {
+            "x": 68.5,
+            "y": 107
+           },
+           {
+            "x": 69.4,
+            "y": 119
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "The ridge is clear and dense below y=135. It continues faintly and collinearly at slope ~14 up to the sparse ridge near (73.5,185), which supports joining them, though the middle section is sparse."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 69.4,
+            "y": 92
+           },
+           {
+            "x": 70.3,
+            "y": 112
+           },
+           {
+            "x": 72,
+            "y": 139
+           },
+           {
+            "x": 74,
+            "y": 166
+           },
+           {
+            "x": 75.5,
+            "y": 188
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 70.5,
+            "y": 108
+           },
+           {
+            "x": 72,
+            "y": 130
+           },
+           {
+            "x": 73.5,
+            "y": 150
+           }
+          ],
+          "width_above": 9,
+          "width_below": 9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a well-defined narrow ridge from about y=112 to 188, with a fainter extension below. In panel 1 it is sparse but visible, shifted about 5 lower."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 71,
+            "y": 100
+           },
+           {
+            "x": 72.3,
+            "y": 115
+           },
+           {
+            "x": 74,
+            "y": 140
+           },
+           {
+            "x": 76,
+            "y": 167
+           },
+           {
+            "x": 77.4,
+            "y": 188
+           }
+          ],
+          "width_above": 9,
+          "width_below": 10
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 73,
+            "y": 118
+           },
+           {
+            "x": 74,
+            "y": 133
+           },
+           {
+            "x": 75,
+            "y": 148
+           },
+           {
+            "x": 76,
+            "y": 162
+           },
+           {
+            "x": 77.2,
+            "y": 177
+           }
+          ],
+          "width_above": 8,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the rightmost, clean narrow ridge in panel 0, and it is also the clearest ridge in panel 1, where it sits about 5 lower."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.3
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 62,
+        "x_hi": 70,
+        "note": "Point density drops sharply above y~135 and is cut at y~80. These are edges of the data, not ridge ends; L1-L3 likely continue sparsely above y=135."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 64,
+        "x_hi": 70,
+        "note": "Panel 1 is a broad, dense cloud here and the individual ridges L1-L3 are barely resolved. Its traces are tentative."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 61,
+        "x_hi": 78,
+        "note": "Panel 1 appears shifted about 5 units lower in y than panel 0 and is much sparser."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 75,
+        "x_hi": 78,
+        "note": "There is a diffuse background patch at y 85-135 to the right of E, with no ridge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:49:08+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 6,
+    "reason": "The faint ridge near (73.5,185) might be a separate line rather than the continuation of L3. It is collinear with L3 at slope ~14, which is why I merged them; a fit with separate intercepts would tell them apart."
+   },
+   {
+    "n_lines": 4,
+    "reason": "L1 is broader and fainter than L2/L3 and sits on the edge of the dense lower-left region. It could be the lower-left flank of the L2 population rather than a line of its own."
+   },
+   {
+    "n_lines": 7,
+    "reason": "There are hints of sparse parallel continuations above y~135 at x 69-72 (e.g. L1/L2 extended), and of extra faint ridges below D/E. They would count as separate lines only if they are not collinear with the ridges already listed."
+   }
+  ],
+  "lines": [
+   {
+    "label": "L1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.6013148415804593,
+        "y": 13.970861810754476
+       },
+       {
+        "x": 0.703283331364283,
+        "y": 13.619963004519226
+       },
+       {
+        "x": 0.8489526024840306,
+        "y": 13.137477145945759
+       },
+       {
+        "x": 0.9946218736037781,
+        "y": 12.611128936592884
+       },
+       {
+        "x": 1.1402911447235256,
+        "y": 11.997056025681198
+       }
+      ],
+      "width_above": 0.3508988062352493,
+      "width_below": 0.3508988062352493
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.5576140602445355,
+        "y": 14.49721002010735
+       },
+       {
+        "x": 0.7761179669241568,
+        "y": 13.839274758416257
+       },
+       {
+        "x": 0.9654880193798282,
+        "y": 13.137477145945759
+       }
+      ],
+      "width_above": 0.3508988062352493,
+      "width_below": 0.3508988062352493
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is the broad leftmost ridge in panel 0, separated from L2 by a visible gap. In panel 1 it shows only as a vague left edge of the cloud."
+   },
+   {
+    "label": "L2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8489526024840306,
+        "y": 14.102448863092695
+       },
+       {
+        "x": 0.9946218736037781,
+        "y": 13.619963004519226
+       },
+       {
+        "x": 1.1402911447235256,
+        "y": 13.049752444386947
+       },
+       {
+        "x": 1.2859604158432731,
+        "y": 12.523404235034072
+       },
+       {
+        "x": 1.4024958327390709,
+        "y": 11.997056025681198
+       }
+      ],
+      "width_above": 0.3947611570146555,
+      "width_below": 0.3947611570146555
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.9217872380439044,
+        "y": 14.453347669327943
+       },
+       {
+        "x": 1.1402911447235256,
+        "y": 13.488375952181007
+       },
+       {
+        "x": 1.3733619785151208,
+        "y": 12.567266585813478
+       }
+      ],
+      "width_above": 0.3947611570146555,
+      "width_below": 0.3947611570146555
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest, narrowest ridge in panel 0 and is clearly crested. In panel 1 it appears only as a diffuse diagonal concentration ending in the blob near (67.5,115)."
+   },
+   {
+    "label": "L3",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.2131257802833995,
+        "y": 13.92699945997507
+       },
+       {
+        "x": 1.4316296869630207,
+        "y": 12.962027742828134
+       },
+       {
+        "x": 1.6209997394186921,
+        "y": 12.172505428798823
+       },
+       {
+        "x": 1.941472135882137,
+        "y": 10.768910203857827
+       },
+       {
+        "x": 2.247377605233606,
+        "y": 9.45303968047564
+       }
+      ],
+      "width_above": 0.3947611570146555,
+      "width_below": 0.3947611570146555
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.329661197179197,
+        "y": 13.532238302960414
+       },
+       {
+        "x": 1.5044643225228944,
+        "y": 13.00589009360754
+       },
+       {
+        "x": 1.635566666530668,
+        "y": 12.479541884254667
+       }
+      ],
+      "width_above": 0.3508988062352493,
+      "width_below": 0.3508988062352493
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "The ridge is clear and dense below y=135. It continues faintly and collinearly at slope ~14 up to the sparse ridge near (73.5,185), which supports joining them, though the middle section is sparse."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.635566666530668,
+        "y": 13.663825355298632
+       },
+       {
+        "x": 1.7666690105384395,
+        "y": 12.786578339710509
+       },
+       {
+        "x": 2.0143067714420106,
+        "y": 11.602294868666544
+       },
+       {
+        "x": 2.305645313681506,
+        "y": 10.418011397622577
+       },
+       {
+        "x": 2.524149220361127,
+        "y": 9.45303968047564
+       }
+      ],
+      "width_above": 0.3947611570146555,
+      "width_below": 0.3947611570146555
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.7958028647623896,
+        "y": 12.962027742828134
+       },
+       {
+        "x": 2.0143067714420106,
+        "y": 11.997056025681198
+       },
+       {
+        "x": 2.232810678121632,
+        "y": 11.119809010093075
+       }
+      ],
+      "width_above": 0.3947611570146555,
+      "width_below": 0.3947611570146555
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a well-defined narrow ridge from about y=112 to 188, with a fainter extension below. In panel 1 it is sparse but visible, shifted about 5 lower."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.8686375003222633,
+        "y": 13.312926549063384
+       },
+       {
+        "x": 2.0580075527779345,
+        "y": 12.65499128737229
+       },
+       {
+        "x": 2.305645313681506,
+        "y": 11.558432517887137
+       },
+       {
+        "x": 2.596983855921001,
+        "y": 10.37414904684317
+       },
+       {
+        "x": 2.800920835488648,
+        "y": 9.45303968047564
+       }
+      ],
+      "width_above": 0.4386235077940616,
+      "width_below": 0.3947611570146555
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.1599760425617585,
+        "y": 12.523404235034072
+       },
+       {
+        "x": 2.305645313681506,
+        "y": 11.86546897334298
+       },
+       {
+        "x": 2.451314584801253,
+        "y": 11.207533711651887
+       },
+       {
+        "x": 2.596983855921001,
+        "y": 10.593460800740202
+       },
+       {
+        "x": 2.7717869812646985,
+        "y": 9.93552553904911
+       }
+      ],
+      "width_above": 0.4386235077940616,
+      "width_below": 0.3508988062352493
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the rightmost, clean narrow ridge in panel 0, and it is also the clearest ridge in panel 1, where it sits about 5 lower."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.3
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5576140602445355,
+    "x_hi": 1.7229682292025157,
+    "note": "Point density drops sharply above y~135 and is cut at y~80. These are edges of the data, not ridge ends; L1-L3 likely continue sparsely above y=135."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.8489526024840306,
+    "x_hi": 1.7229682292025157,
+    "note": "Panel 1 is a broad, dense cloud here and the individual ridges L1-L3 are barely resolved. Its traces are tentative."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.411944789124788,
+    "x_hi": 2.888322398160496,
+    "note": "Panel 1 appears shifted about 5 units lower in y than panel 0 and is much sparser."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.451314584801253,
+    "x_hi": 2.888322398160496,
+    "note": "There is a diffuse background patch at y 85-135 to the right of E, with no ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "03fbf5a9564401046ef2f58c2140a6e73e19af680e9b598a659137d374ad8e85",
+  "7c3554883148f5e4bac666e0ab33c0b906626ed3e958b9e9069ca48eee479f6f",
+  "a6c8b3f53c5c9284e47b2537c79ffbc15f3f47b83d1177c4d29ff64f906f3695",
+  "a8f92336ce44f6cef03773c12097e95b5da6265d19d0dff1be18707888b33281",
+  "1e1e64e231975a1ca236d81d96272169b3f66173668105db814f05a1512ab3e9",
+  "c8f3518e27853a2cb38a1680c1cf52d74d6441090427613e164b03986459ebef",
+  "a859446725eaf142618cfe5f0fb26be3c8abcce5e923cd28e52eb5d739b2a54d"
+ ],
+ "usage": {
+  "input_tokens": 56393,
+  "output_tokens": 8790,
+  "requests": 4
+ },
+ "request_ids": [
+  "req_011ChizzMLZHGX5Njko22kAp",
+  "req_011Chj11RBWhMU2XuZwML1P2",
+  "req_011Chj138fQ4Apm14MhVNhHv",
+  "req_011Chj15nmQTb7HxjKEEBb8X"
+ ]
+}

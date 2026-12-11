@@ -1,0 +1,577 @@
+{
+ "dataset": "sim:four_lines_r0",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a68f59a56d0a021ef48ba4bb0690f7a84f51c0d2bc6573482ae797c4abee46db",
+ "blind_map": {
+  "sx": 4.483975311856108,
+  "tx": 33.193455629462996,
+  "sy": -0.36665801310637136,
+  "ty": 50.95673596627458
+ },
+ "box_data": [
+  1.2509593141257829,
+  3.3588026150327424,
+  -20.015429482277465,
+  -4.664397969344259
+ ],
+ "box_plot": [
+  38.802726310139455,
+  48.254243632667546,
+  52.66697485805174,
+  58.29555357171712
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest structure (D) is sparse and has a shallower slope, so it might be a scattered band and not a true ridge. If a fit finds no significant narrow crest there, 3 lines is right."
+       },
+       {
+        "n_lines": 5,
+        "reason": "D might be two short segments (x 39.5-43 and x 43.5-48) and not one straight line. Checking whether a single slope fits all of D would settle this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.1,
+            "y": 55.65
+           },
+           {
+            "x": 41,
+            "y": 56.15
+           },
+           {
+            "x": 43,
+            "y": 56.75
+           },
+           {
+            "x": 45.5,
+            "y": 57.4
+           },
+           {
+            "x": 48,
+            "y": 58.05
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.6
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.1,
+            "y": 55.65
+           },
+           {
+            "x": 48,
+            "y": 58.05
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, continuous ridge that crosses the whole x range with slope about 0.27."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.1,
+            "y": 54.4
+           },
+           {
+            "x": 41,
+            "y": 54.9
+           },
+           {
+            "x": 43,
+            "y": 55.35
+           },
+           {
+            "x": 45,
+            "y": 55.8
+           },
+           {
+            "x": 48,
+            "y": 56.55
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, continuous, narrow ridge parallel to A, visible at all three bin sizes."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.2,
+            "y": 53.45
+           },
+           {
+            "x": 41,
+            "y": 53.85
+           },
+           {
+            "x": 43,
+            "y": 54.3
+           },
+           {
+            "x": 45,
+            "y": 54.75
+           },
+           {
+            "x": 48,
+            "y": 55.35
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge parallel to B that runs the full width, with slope about 0.23."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.6,
+            "y": 53.2
+           },
+           {
+            "x": 41,
+            "y": 53.35
+           },
+           {
+            "x": 43,
+            "y": 53.5
+           },
+           {
+            "x": 45,
+            "y": 53.78
+           },
+           {
+            "x": 47.8,
+            "y": 53.95
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparser, more scattered band with a shallower slope (about 0.09) below C; it may be a real line or just a scattered population."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 39,
+        "x_hi": 40.5,
+        "note": "C and D are only about 0.3-0.4 apart here, so their points may mix."
+       }
+      ]
+     },
+     "zooms": 1,
+     "problems": [
+      "line 0 (A): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest structure (D) is sparse and has a shallower slope, so it might be a scattered band and not a true ridge. If a fit finds no significant narrow crest there, 3 lines is right."
+       },
+       {
+        "n_lines": 5,
+        "reason": "D might be two short segments (x 39.5-43 and x 43.5-48) and not one straight line. Checking whether a single slope fits all of D would settle this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.1,
+            "y": 55.65
+           },
+           {
+            "x": 41,
+            "y": 56.15
+           },
+           {
+            "x": 43,
+            "y": 56.75
+           },
+           {
+            "x": 45.5,
+            "y": 57.4
+           },
+           {
+            "x": 48,
+            "y": 58.05
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, continuous ridge that crosses the whole x range with slope about 0.27."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.1,
+            "y": 54.4
+           },
+           {
+            "x": 41,
+            "y": 54.9
+           },
+           {
+            "x": 43,
+            "y": 55.35
+           },
+           {
+            "x": 45,
+            "y": 55.8
+           },
+           {
+            "x": 48,
+            "y": 56.55
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, continuous, narrow ridge parallel to A, visible at all three bin sizes."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.2,
+            "y": 53.45
+           },
+           {
+            "x": 41,
+            "y": 53.85
+           },
+           {
+            "x": 43,
+            "y": 54.3
+           },
+           {
+            "x": 45,
+            "y": 54.75
+           },
+           {
+            "x": 48,
+            "y": 55.35
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge parallel to B that runs the full width, with slope about 0.23."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 39.6,
+            "y": 53.2
+           },
+           {
+            "x": 41,
+            "y": 53.35
+           },
+           {
+            "x": 43,
+            "y": 53.5
+           },
+           {
+            "x": 45,
+            "y": 53.78
+           },
+           {
+            "x": 47.8,
+            "y": 53.95
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparser, more scattered band with a shallower slope (about 0.09) below C; it may be a real line or just a scattered population."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 39,
+        "x_hi": 40.5,
+        "note": "C and D are only about 0.3-0.4 apart here, so their points may mix."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:24:00+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest structure (D) is sparse and has a shallower slope, so it might be a scattered band and not a true ridge. If a fit finds no significant narrow crest there, 3 lines is right."
+   },
+   {
+    "n_lines": 5,
+    "reason": "D might be two short segments (x 39.5-43 and x 43.5-48) and not one straight line. Checking whether a single slope fits all of D would settle this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.317256220148999,
+        "y": -12.800113091661396
+       },
+       {
+        "x": 1.7409873667001845,
+        "y": -14.163781638719565
+       },
+       {
+        "x": 2.187020152543538,
+        "y": -15.800183895189368
+       },
+       {
+        "x": 2.74456113484773,
+        "y": -17.572953006364983
+       },
+       {
+        "x": 3.302102117151922,
+        "y": -19.345722117540596
+       }
+      ],
+      "width_above": 1.636402256469801,
+      "width_below": 0.40910056411745027
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, continuous ridge that crosses the whole x range with slope about 0.27."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.317256220148999,
+        "y": -9.390941724015978
+       },
+       {
+        "x": 1.7409873667001845,
+        "y": -10.754610271074146
+       },
+       {
+        "x": 2.187020152543538,
+        "y": -11.981911963426503
+       },
+       {
+        "x": 2.6330529383868915,
+        "y": -13.209213655778843
+       },
+       {
+        "x": 3.302102117151922,
+        "y": -15.254716476366093
+       }
+      ],
+      "width_above": 1.3636685470581675,
+      "width_below": 1.636402256469801
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, continuous, narrow ridge parallel to A, visible at all three bin sizes."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.339557859441167,
+        "y": -6.799971484605471
+       },
+       {
+        "x": 1.7409873667001845,
+        "y": -7.890906322252
+       },
+       {
+        "x": 2.187020152543538,
+        "y": -9.11820801460434
+       },
+       {
+        "x": 2.6330529383868915,
+        "y": -10.3455097069567
+       },
+       {
+        "x": 3.302102117151922,
+        "y": -11.981911963426503
+       }
+      ],
+      "width_above": 0.8182011282349005,
+      "width_below": 1.3636685470581675
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear narrow ridge parallel to B that runs the full width, with slope about 0.23."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4287644166098374,
+        "y": -6.1181372110763865
+       },
+       {
+        "x": 1.7409873667001845,
+        "y": -6.527237775193833
+       },
+       {
+        "x": 2.187020152543538,
+        "y": -6.93633833931128
+       },
+       {
+        "x": 2.6330529383868915,
+        "y": -7.699992725663857
+       },
+       {
+        "x": 3.257498838567586,
+        "y": -8.163640031663638
+       }
+      ],
+      "width_above": 0.40910056411745027,
+      "width_below": 0.6818342735290838
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparser, more scattered band with a shallower slope (about 0.09) below C; it may be a real line or just a scattered population."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.294954580856831,
+    "x_hi": 1.629479170239346,
+    "note": "C and D are only about 0.3-0.4 apart here, so their points may mix."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c8fc9bbae64e04c8dc3d3e3a841641bfe625228544a751ad7f234e8d737e76f5",
+  "84292d4b9a289e86591ffdc439573805ec5ee2f877d1862afb0e23117e926879",
+  "bdf668f7b57c684bfadad4927ed2ec270be80410a88b1c4058738e8a7bf48c30",
+  "2e8f7f7d990e6c7448ff28cc4078f301fbb0d96b2a82d665c22222c6985ed891",
+  "e2906474e3df615883f65706710605e3b16fd6c8171fa62975e3c008a69503e3"
+ ],
+ "usage": {
+  "input_tokens": 22170,
+  "output_tokens": 3312,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chiy5AdY25gA7w5E2RYed",
+  "req_011Chiy6FM5fbgXcmGubs8sd",
+  "req_011Chiy7DbgoAStNnCQYbatc"
+ ]
+}

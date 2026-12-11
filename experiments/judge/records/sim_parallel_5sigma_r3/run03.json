@@ -1,0 +1,252 @@
+{
+ "dataset": "sim:parallel_5sigma_r3",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0b21f8c0f8432693e778e47856123c8628a409339db0ebfa01aee83fb568e0a5",
+ "blind_map": {
+  "sx": 2.2355227714222132,
+  "tx": 8.698036527678674,
+  "sy": 0.2391860910127794,
+  "ty": -10.383236843061574
+ },
+ "box_data": [
+  -0.05853533127817176,
+  2.037200908258982,
+  -0.2110161704107134,
+  10.236138546220742
+ ],
+ "box_plot": [
+  8.567179461673579,
+  13.252245548053644,
+  -10.433708976002599,
+  -7.934894877125801
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two bands were really the edges of one wide band with a hollow middle. The clear empty gap of about 0.3 in y, seen at every x and every bin size, rules this out."
+       },
+       {
+        "n_lines": 3,
+        "reason": "A third line would need a faint extra crest inside one of the bands. None is visible in any of the binned panels."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 9.15,
+            "y": -8.3
+           },
+           {
+            "x": 10.0,
+            "y": -8.6
+           },
+           {
+            "x": 11.0,
+            "y": -8.92
+           },
+           {
+            "x": 12.0,
+            "y": -9.22
+           },
+           {
+            "x": 12.7,
+            "y": -9.43
+           }
+          ],
+          "width_above": 0.12,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense, straight ridge running from about x=9.15 to x=12.7, clearly separated from the lower band at every bin size."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 9.15,
+            "y": -8.63
+           },
+           {
+            "x": 10.0,
+            "y": -8.92
+           },
+           {
+            "x": 11.0,
+            "y": -9.21
+           },
+           {
+            "x": 12.0,
+            "y": -9.52
+           },
+           {
+            "x": 12.7,
+            "y": -9.75
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.12
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second ridge parallel to the upper one and about 0.3 lower in y, covering the same x range and about as dense."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 9.1,
+        "x_hi": 9.2,
+        "note": "Both ridges start abruptly near x=9.15 and end near x=12.75. These look like cut-offs in the data, not places where the ridges fade."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:12+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two bands were really the edges of one wide band with a hollow middle. The clear empty gap of about 0.3 in y, seen at every x and every bin size, rules this out."
+   },
+   {
+    "n_lines": 3,
+    "reason": "A third line would need a faint extra crest inside one of the bands. None is visible in any of the binned panels."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2021735041570578,
+        "y": 8.709690577075692
+       },
+       {
+        "x": 0.582397767969517,
+        "y": 7.455437042809896
+       },
+       {
+        "x": 1.0297204312782928,
+        "y": 6.117566606259708
+       },
+       {
+        "x": 1.4770430945870685,
+        "y": 4.863313071993905
+       },
+       {
+        "x": 1.7901689589032113,
+        "y": 3.9853355980078478
+       }
+      ],
+      "width_above": 0.5017014137063202,
+      "width_below": 0.6271267671329003
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense, straight ridge running from about x=9.15 to x=12.7, clearly separated from the lower band at every bin size."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2021735041570578,
+        "y": 7.330011689383311
+       },
+       {
+        "x": 0.582397767969517,
+        "y": 6.117566606259708
+       },
+       {
+        "x": 1.0297204312782928,
+        "y": 4.9051215231360965
+       },
+       {
+        "x": 1.4770430945870685,
+        "y": 3.6090595377281085
+       },
+       {
+        "x": 1.7901689589032113,
+        "y": 2.6474651614576596
+       }
+      ],
+      "width_above": 0.6271267671329003,
+      "width_below": 0.5017014137063202
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second ridge parallel to the upper one and about 0.3 lower in y, covering the same x range and about as dense."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.17980737099161867,
+    "x_hi": 0.2245396373224961,
+    "note": "Both ridges start abruptly near x=9.15 and end near x=12.75. These look like cut-offs in the data, not places where the ridges fade."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1a067f50f0f56f32ef366113cb905d04983793d42b3a987ed5b4228960593b01",
+  "d47857ec102c0451ba9a3a78f493b5d94bf57dd234c6cb115128a131ea8341f6",
+  "90a615bcf40ec8d144374429197e30376d0d874e0bcf6625efbfab7038f03aac",
+  "d893f3a4b3ecd4a8cb16b5dc5d33a1979981b8e61b3ba5acefe84f215a53f499"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1014,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizY5mDAi6uUpLRrCVtN"
+ ]
+}

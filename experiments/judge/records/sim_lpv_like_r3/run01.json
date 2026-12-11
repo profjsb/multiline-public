@@ -1,0 +1,693 @@
+{
+ "dataset": "sim:lpv_like_r3",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b263018534a50f0d5e524bc73671fc2edd3a3f2cfe0755ebefce2f4d91b48e81",
+ "blind_map": {
+  "sx": 4.064322705296792,
+  "tx": 30.95220704186201,
+  "sy": -1.292064997556798,
+  "ty": -31.74433072684423
+ },
+ "box_data": [
+  0.3188457819182863,
+  3.0054875525914846,
+  8.854186947822527,
+  14.815641057330666
+ ],
+ "box_plot": [
+  32.24809919280061,
+  43.16747834234647,
+  -50.88710195338657,
+  -43.184515763949975
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 6,
+        "reason": "Above y\u2248-47.2 in panel 0 there is faint, broad emission between x\u224837.5 and 39.5 that could be a separate ridge rather than the faint continuation of lines B/C. A sixth line would show up as a crest there that does not line up with the extrapolation of C."
+       },
+       {
+        "n_lines": 4,
+        "reason": "If the sparse upper part of D is not counted as its own ridge, D might be taken as part of the cloud. Panel 0 clearly separates D from E, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 33.5,
+            "y": -50.0
+           },
+           {
+            "x": 34.4,
+            "y": -49.0
+           },
+           {
+            "x": 35.1,
+            "y": -48.0
+           },
+           {
+            "x": 35.6,
+            "y": -47.2
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 33.5,
+            "y": -50.5
+           },
+           {
+            "x": 34.4,
+            "y": -49.5
+           },
+           {
+            "x": 35.1,
+            "y": -48.5
+           },
+           {
+            "x": 35.6,
+            "y": -47.7
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 A is the leftmost of three dense parallel bands, clearly separated from B. In panel 1 it shows as a blob at the top of the dense region, shifted down by about 0.5."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34.5,
+            "y": -50.0
+           },
+           {
+            "x": 35.3,
+            "y": -49.0
+           },
+           {
+            "x": 36.0,
+            "y": -48.0
+           },
+           {
+            "x": 36.6,
+            "y": -47.2
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 34.5,
+            "y": -50.5
+           },
+           {
+            "x": 35.3,
+            "y": -49.5
+           },
+           {
+            "x": 36.0,
+            "y": -48.5
+           },
+           {
+            "x": 36.6,
+            "y": -47.7
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "B is the densest band in panel 0, and the densest blob in panel 1 sits at the matching position."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 35.5,
+            "y": -50.0
+           },
+           {
+            "x": 36.2,
+            "y": -49.0
+           },
+           {
+            "x": 36.9,
+            "y": -48.0
+           },
+           {
+            "x": 37.6,
+            "y": -47.2
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 35.6,
+            "y": -50.3
+           },
+           {
+            "x": 36.3,
+            "y": -49.4
+           },
+           {
+            "x": 37.0,
+            "y": -48.5
+           },
+           {
+            "x": 37.6,
+            "y": -47.7
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 C is a distinct third dense band. In panel 1 the matching blob is near (37.6,-48.0), but its lower part is smeared."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 37.0,
+            "y": -49.4
+           },
+           {
+            "x": 38.0,
+            "y": -48.2
+           },
+           {
+            "x": 38.6,
+            "y": -47.4
+           },
+           {
+            "x": 39.6,
+            "y": -46.1
+           },
+           {
+            "x": 41.2,
+            "y": -44.1
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.7
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 38.0,
+            "y": -48.7
+           },
+           {
+            "x": 38.6,
+            "y": -47.9
+           },
+           {
+            "x": 39.6,
+            "y": -46.6
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "In panel 0 D is a clear narrow ridge running from a dense patch near (38.6,-47.4) up to (41.2,-44.1). In panel 1 only a faint patch near (38.6,-48.0) is visible."
+       },
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 38.8,
+            "y": -48.8
+           },
+           {
+            "x": 40.2,
+            "y": -47.0
+           },
+           {
+            "x": 41.5,
+            "y": -45.2
+           },
+           {
+            "x": 42.4,
+            "y": -44.0
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 40.0,
+            "y": -47.6
+           },
+           {
+            "x": 40.6,
+            "y": -46.7
+           },
+           {
+            "x": 41.3,
+            "y": -45.8
+           },
+           {
+            "x": 42.1,
+            "y": -44.8
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "E is the rightmost narrow ridge in panel 0 and is also clearly visible as the upper ridge in panel 1, offset by about -0.5 in y."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.2
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 33.0,
+        "x_hi": 38.0,
+        "note": "The dense parts of A\u2013C stop sharply at y\u2248-47.2 (top) and y\u2248-50.1 (bottom); these look like data cut-off edges, not ridge ends. Faint continuations above -47.2 may exist."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 33.0,
+        "x_hi": 38.5,
+        "note": "Panel 1 is shifted down by about 0.5 relative to panel 0, with edges at -47.6 and -50.6. Below y\u2248-48.5, A\u2013C are poorly separated."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 37.5,
+        "x_hi": 39.5,
+        "note": "Between y\u2248-46.5 and -44, broad faint emission may be the continuation of C (and possibly B), or a diffuse cloud."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 33.0,
+        "x_hi": 36.0,
+        "note": "Ridges overlap and blur in the lower-left region."
+       }
+      ]
+     },
+     "zooms": 3
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:56:14+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 6,
+    "reason": "Above y\u2248-47.2 in panel 0 there is faint, broad emission between x\u224837.5 and 39.5 that could be a separate ridge rather than the faint continuation of lines B/C. A sixth line would show up as a crest there that does not line up with the extrapolation of C."
+   },
+   {
+    "n_lines": 4,
+    "reason": "If the sparse upper part of D is not counted as its own ridge, D might be taken as part of the cloud. Panel 0 clearly separates D from E, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.6268677816398784,
+        "y": 14.129064178408926
+       },
+       {
+        "x": 0.8483068909967909,
+        "y": 13.355109306253944
+       },
+       {
+        "x": 1.0205373093855015,
+        "y": 12.581154434098961
+       },
+       {
+        "x": 1.1435590368060087,
+        "y": 11.961990536374977
+       }
+      ],
+      "width_above": 0.3869774360774915,
+      "width_below": 0.4643729232929898
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.6268677816398784,
+        "y": 14.516041614486419
+       },
+       {
+        "x": 0.8483068909967909,
+        "y": 13.742086742331436
+       },
+       {
+        "x": 1.0205373093855015,
+        "y": 12.968131870176451
+       },
+       {
+        "x": 1.1435590368060087,
+        "y": 12.348967972452467
+       }
+      ],
+      "width_above": 0.4643729232929898,
+      "width_below": 0.4643729232929898
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 A is the leftmost of three dense parallel bands, clearly separated from B. In panel 1 it shows as a blob at the top of the dense region, shifted down by about 0.5."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8729112364808926,
+        "y": 14.129064178408926
+       },
+       {
+        "x": 1.0697460003537034,
+        "y": 13.355109306253944
+       },
+       {
+        "x": 1.241976418742414,
+        "y": 12.581154434098961
+       },
+       {
+        "x": 1.3896024916470229,
+        "y": 11.961990536374977
+       }
+      ],
+      "width_above": 0.4643729232929898,
+      "width_below": 0.4643729232929898
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8729112364808926,
+        "y": 14.516041614486419
+       },
+       {
+        "x": 1.0697460003537034,
+        "y": 13.742086742331436
+       },
+       {
+        "x": 1.241976418742414,
+        "y": 12.968131870176451
+       },
+       {
+        "x": 1.3896024916470229,
+        "y": 12.348967972452467
+       }
+      ],
+      "width_above": 0.4643729232929898,
+      "width_below": 0.4643729232929898
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "B is the densest band in panel 0, and the densest blob in panel 1 sits at the matching position."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1189546913219068,
+        "y": 14.129064178408926
+       },
+       {
+        "x": 1.2911851097106175,
+        "y": 13.355109306253944
+       },
+       {
+        "x": 1.4634155280993264,
+        "y": 12.581154434098961
+       },
+       {
+        "x": 1.635645946488037,
+        "y": 11.961990536374977
+       }
+      ],
+      "width_above": 0.4643729232929898,
+      "width_below": 0.4643729232929898
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.1435590368060087,
+        "y": 14.361250640055419
+       },
+       {
+        "x": 1.3157894551947176,
+        "y": 13.664691255115935
+       },
+       {
+        "x": 1.4880198735834282,
+        "y": 12.968131870176451
+       },
+       {
+        "x": 1.635645946488037,
+        "y": 12.348967972452467
+       }
+      ],
+      "width_above": 0.4643729232929898,
+      "width_below": 0.4643729232929898
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 C is a distinct third dense band. In panel 1 the matching blob is near (37.6,-48.0), but its lower part is smeared."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4880198735834282,
+        "y": 13.664691255115935
+       },
+       {
+        "x": 1.7340633284244424,
+        "y": 12.73594540852996
+       },
+       {
+        "x": 1.8816894013290513,
+        "y": 12.11678151080597
+       },
+       {
+        "x": 2.1277328561700655,
+        "y": 11.110640177004495
+       },
+       {
+        "x": 2.5214023839156887,
+        "y": 9.562730432694527
+       }
+      ],
+      "width_above": 0.5417684105084881,
+      "width_below": 0.4643729232929898
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.7340633284244424,
+        "y": 13.122922844607452
+       },
+       {
+        "x": 1.8816894013290513,
+        "y": 12.503758946883462
+       },
+       {
+        "x": 2.1277328561700655,
+        "y": 11.497617613081985
+       }
+      ],
+      "width_above": 0.4643729232929898,
+      "width_below": 0.3869774360774915
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "In panel 0 D is a clear narrow ridge running from a dense patch near (38.6,-47.4) up to (41.2,-44.1). In panel 1 only a faint patch near (38.6,-48.0) is visible."
+   },
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.930898092297253,
+        "y": 13.200318331822945
+       },
+       {
+        "x": 2.2753589290746743,
+        "y": 11.807199561943978
+       },
+       {
+        "x": 2.595215420367992,
+        "y": 10.414080792065011
+       },
+       {
+        "x": 2.8166545297249046,
+        "y": 9.485334945479028
+       }
+      ],
+      "width_above": 0.3869774360774915,
+      "width_below": 0.5417684105084881
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.2261502381064706,
+        "y": 12.271572485236968
+       },
+       {
+        "x": 2.3737763110110794,
+        "y": 11.575013100297484
+       },
+       {
+        "x": 2.5460067293997883,
+        "y": 10.878453715357995
+       },
+       {
+        "x": 2.742841493272601,
+        "y": 10.104498843203013
+       }
+      ],
+      "width_above": 0.4643729232929898,
+      "width_below": 0.4643729232929898
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "E is the rightmost narrow ridge in panel 0 and is also clearly visible as the upper ridge in panel 1, offset by about -0.5 in y."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.2
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5038460542193713,
+    "x_hi": 1.7340633284244424,
+    "note": "The dense parts of A\u2013C stop sharply at y\u2248-47.2 (top) and y\u2248-50.1 (bottom); these look like data cut-off edges, not ridge ends. Faint continuations above -47.2 may exist."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.5038460542193713,
+    "x_hi": 1.8570850558449494,
+    "note": "Panel 1 is shifted down by about 0.5 relative to panel 0, with edges at -47.6 and -50.6. Below y\u2248-48.5, A\u2013C are poorly separated."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.6110416010039352,
+    "x_hi": 2.1031285106859636,
+    "note": "Between y\u2248-46.5 and -44, broad faint emission may be the continuation of C (and possibly B), or a diffuse cloud."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.5038460542193713,
+    "x_hi": 1.241976418742414,
+    "note": "Ridges overlap and blur in the lower-left region."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "6c8a9a2876f5c389e262549f96da6a8ba16d1d451437964f1d5999961709aa58",
+  "7b9b9356b6d03d429e005ed0fa621124387f0841d7f91da788fad37e19fcd44b",
+  "23920cbe15fd1b1923d6545c84ccba9ac9d4e8ff13c914da66f3bd00e8ecd039",
+  "91f44989b701869059f38083dbb2d7230485b9e17c803405a1c5d5ef1fc6b35a",
+  "c531596e643aecf8173fe57ad72d3873ff7900284078a179de0d97259cea9875",
+  "3b879fb2181bf0111c4d24b69c70d561ed8311bc30718445974db8b6f35897ab",
+  "f4af2a63a91d78ba1659271afdb68f513447790b4065a8f315e78575d820f5cb"
+ ],
+ "usage": {
+  "input_tokens": 36985,
+  "output_tokens": 6608,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chj1XkJJEymR34UaYvPqd",
+  "req_011Chj1Yu6uVNqbRYgGc8Dry",
+  "req_011Chj1aVZ7bbEXcSnB4jrPY"
+ ]
+}

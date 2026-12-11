@@ -1,0 +1,402 @@
+{
+ "dataset": "sim:four_lines_r0",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a68f59a56d0a021ef48ba4bb0690f7a84f51c0d2bc6573482ae797c4abee46db",
+ "blind_map": {
+  "sx": 5.515230307475477,
+  "tx": 26.7755798950369,
+  "sy": -1.2533739460219555,
+  "ty": 66.5964270211011
+ },
+ "box_data": [
+  1.2509593141257829,
+  3.3588026150327424,
+  -20.015429482277465,
+  -4.664397969344259
+ ],
+ "box_plot": [
+  33.67490861772215,
+  45.30014987429337,
+  72.44266190975492,
+  91.6832448526274
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest shallow line (D) is sparser than the others. If it were taken as scattered background, there would be three lines, but its points follow a consistent crest across the whole x range."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C looks a little steeper left of x\u224839 than right of it. A two-piece fit would only matter if the slope change turned out to be a real break."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34.0,
+            "y": 82.5
+           },
+           {
+            "x": 36.5,
+            "y": 84.3
+           },
+           {
+            "x": 39.0,
+            "y": 86.4
+           },
+           {
+            "x": 42.0,
+            "y": 88.7
+           },
+           {
+            "x": 45.0,
+            "y": 90.8
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, continuous ridge runs across the whole panel at the top."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34.0,
+            "y": 78.4
+           },
+           {
+            "x": 36.5,
+            "y": 80.0
+           },
+           {
+            "x": 39.0,
+            "y": 81.6
+           },
+           {
+            "x": 42.0,
+            "y": 83.6
+           },
+           {
+            "x": 45.0,
+            "y": 85.7
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, dense ridge runs parallel to A, about 4 units below it, across the full x range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34.2,
+            "y": 74.9
+           },
+           {
+            "x": 36.0,
+            "y": 76.2
+           },
+           {
+            "x": 39.0,
+            "y": 78.1
+           },
+           {
+            "x": 42.0,
+            "y": 79.8
+           },
+           {
+            "x": 45.0,
+            "y": 81.7
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge parallel to B. It may be slightly steeper on the left."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 34.4,
+            "y": 74.2
+           },
+           {
+            "x": 37.0,
+            "y": 74.9
+           },
+           {
+            "x": 40.0,
+            "y": 75.7
+           },
+           {
+            "x": 42.5,
+            "y": 76.4
+           },
+           {
+            "x": 45.0,
+            "y": 77.1
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "A sparser ridge with a much shallower slope (about 0.27), but its points line up consistently from x\u224834 to 45."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 33.8,
+        "x_hi": 35.0,
+        "note": "Lines C and D are only about 0.7 to 1 unit apart here and are close to meeting, so it may be hard to tell which line a point belongs to."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 38.5,
+        "x_hi": 39.5,
+        "note": "Line C may get slightly shallower here (from about 0.74 to about 0.6). This is weak evidence."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:23:36+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest shallow line (D) is sparser than the others. If it were taken as scattered background, there would be three lines, but its points follow a consistent crest across the whole x range."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line C looks a little steeper left of x\u224839 than right of it. A two-piece fit would only matter if the slope change turned out to be a real break."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.309903612759552,
+        "y": -12.688609835376543
+       },
+       {
+        "x": 1.76319384011623,
+        "y": -14.124733512362937
+       },
+       {
+        "x": 2.216484067472908,
+        "y": -15.80021113551374
+       },
+       {
+        "x": 2.7604323403009214,
+        "y": -17.635258056107467
+       },
+       {
+        "x": 3.3043806131289353,
+        "y": -19.310735679258258
+       }
+      ],
+      "width_above": 0.3989232436073324,
+      "width_below": 0.3989232436073324
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, continuous ridge runs across the whole panel at the top."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.309903612759552,
+        "y": -9.417439237796422
+       },
+       {
+        "x": 1.76319384011623,
+        "y": -10.693993617339881
+       },
+       {
+        "x": 2.216484067472908,
+        "y": -11.97054799688334
+       },
+       {
+        "x": 2.7604323403009214,
+        "y": -13.56624097131267
+       },
+       {
+        "x": 3.3043806131289353,
+        "y": -15.241718594463473
+       }
+      ],
+      "width_above": 0.3989232436073324,
+      "width_below": 0.3989232436073324
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, dense ridge runs parallel to A, about 4 units below it, across the full x range."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3461668309480868,
+        "y": -6.624976532545095
+       },
+       {
+        "x": 1.6725357946448942,
+        "y": -7.662176965924157
+       },
+       {
+        "x": 2.216484067472908,
+        "y": -9.178085291632014
+       },
+       {
+        "x": 2.7604323403009214,
+        "y": -10.534424319896946
+       },
+       {
+        "x": 3.3043806131289353,
+        "y": -12.050332645604813
+       }
+      ],
+      "width_above": 0.31913859488586593,
+      "width_below": 0.3989232436073324
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge parallel to B. It may be slightly steeper on the left."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3824300491366202,
+        "y": -6.066483991494828
+       },
+       {
+        "x": 1.8538518855875654,
+        "y": -6.624976532545095
+       },
+       {
+        "x": 2.397800158415579,
+        "y": -7.263253722316826
+       },
+       {
+        "x": 2.851090385772257,
+        "y": -7.821746263367093
+       },
+       {
+        "x": 3.3043806131289353,
+        "y": -8.380238804417349
+       }
+      ],
+      "width_above": 0.3989232436073324,
+      "width_below": 0.31913859488586593
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "A sparser ridge with a much shallower slope (about 0.27), but its points line up consistently from x\u224834 to 45."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.273640394571017,
+    "x_hi": 1.491219703702223,
+    "note": "Lines C and D are only about 0.7 to 1 unit apart here and are close to meeting, so it may be hard to tell which line a point belongs to."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 2.125826022001572,
+    "x_hi": 2.3071421129442435,
+    "note": "Line C may get slightly shallower here (from about 0.74 to about 0.6). This is weak evidence."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "e03bdcb4bff34a3a28bf527b92ee0335b178ada4ae1d3767380c14d34e402af4",
+  "66cac64932ea4bc3aca7071e461d2865d26c5ca305538a648eb6f6b5ea48fc6e",
+  "9e505f4ab99b23ef934a6d652da66f4d1ba9fed118c00d9909c1c81e4a41e30d",
+  "fd570c5f5dfeb70fd7ab4f1675f0ae8a9aba68db001bd4ee867706651dcab452"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1552,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiy3Y36Kd2aWUJpiGVF5"
+ ]
+}

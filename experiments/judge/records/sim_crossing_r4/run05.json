@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:crossing_r4",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e4537a5400bb1a8e952448754f40ee667c6ca2f21f969029f574c13bf43c6d6a",
+ "blind_map": {
+  "sx": 92.81564610778011,
+  "tx": -1.8020005277216775,
+  "sy": -4.369190046044128,
+  "ty": 139.19572139348054
+ },
+ "box_data": [
+  -0.0567087453546211,
+  2.0237857975025157,
+  -0.23921200265446457,
+  10.272087549294575
+ ],
+ "box_plot": [
+  -7.065459367772409,
+  186.03698585122336,
+  94.31501872100887,
+  140.24088409437272
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "If the shallow ridge actually bends near x~95 rather than staying straight, it could be two segments; a straight-line fit across the crossing would show whether the slopes on the two sides match."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 18,
+            "y": 102.5
+           },
+           {
+            "x": 60,
+            "y": 111
+           },
+           {
+            "x": 100,
+            "y": 119.3
+           },
+           {
+            "x": 140,
+            "y": 127.5
+           },
+           {
+            "x": 164,
+            "y": 132
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow, continuous ridge running from x\u224818 to x\u2248164 with a constant slope of about 0.2."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 18,
+            "y": 114
+           },
+           {
+            "x": 60,
+            "y": 116
+           },
+           {
+            "x": 100,
+            "y": 118
+           },
+           {
+            "x": 140,
+            "y": 119.8
+           },
+           {
+            "x": 164,
+            "y": 120.7
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow ridge with a slope of about 0.045 across the same x range, and it crosses the steep ridge near x\u224895."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 82,
+        "x_hi": 108,
+        "note": "The two ridges cross and overlap here near y\u2248117\u2013118, so points cannot be assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 16,
+        "x_hi": 166,
+        "note": "Both ridges start and stop sharply at x\u224817 and x\u2248165, which looks like the data being cut off rather than the lines fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:33+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "If the shallow ridge actually bends near x~95 rather than staying straight, it could be two segments; a straight-line fit across the crossing would show whether the slopes on the two sides match."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21334765589766022,
+        "y": 8.398746908870422
+       },
+       {
+        "x": 0.6658575694873198,
+        "y": 6.453306241281263
+       },
+       {
+        "x": 1.0968193919536622,
+        "y": 4.553640648223613
+       },
+       {
+        "x": 1.5277812144200047,
+        "y": 2.6768625924317173
+       },
+       {
+        "x": 1.78635830789981,
+        "y": 1.6469234154727506
+       }
+      ],
+      "width_above": 0.3433130589863223,
+      "width_below": 0.3433130589863223
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, narrow, continuous ridge running from x\u224818 to x\u2248164 with a constant slope of about 0.2."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21334765589766022,
+        "y": 5.766680123308618
+       },
+       {
+        "x": 0.6658575694873198,
+        "y": 5.308929377993522
+       },
+       {
+        "x": 1.0968193919536622,
+        "y": 4.851178632678425
+       },
+       {
+        "x": 1.5277812144200047,
+        "y": 4.439202961894839
+       },
+       {
+        "x": 1.78635830789981,
+        "y": 4.233215126503045
+       }
+      ],
+      "width_above": 0.3433130589863223,
+      "width_below": 0.3433130589863223
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, narrow ridge with a slope of about 0.045 across the same x range, and it crosses the steep ridge near x\u224895."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.902886571843808,
+    "x_hi": 1.1830117564469307,
+    "note": "The two ridges cross and overlap here near y\u2248117\u2013118, so points cannot be assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1917995647743431,
+    "x_hi": 1.8079063990231272,
+    "note": "Both ridges start and stop sharply at x\u224817 and x\u2248165, which looks like the data being cut off rather than the lines fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b70287460fdc250ad4ce889baba7f06e7db42096f878811258d789bc4751cdc2",
+  "08cae8e652d4d261eaea619a397bd17e4b473e4cab32ba7801d4823990c96033",
+  "dc43350b0decf7cb43df67b7034a76ae6449ee2fba70d10f8d70a26cc15ada61",
+  "e556a8810431c0f453d8b3370fd9fc47459930d30d688a0f5380fe7b76d94002"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 980,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizQmA5jw6bnHrb4epqo"
+ ]
+}

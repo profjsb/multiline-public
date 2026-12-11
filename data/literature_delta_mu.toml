@@ -1,0 +1,114 @@
+# Published determinations of the SMC - LMC distance-modulus difference,
+# Delta mu = mu_SMC - mu_LMC (mag), plotted in the tracer-comparison figure.
+#
+# Every value and uncertainty is the one the cited paper prints for the
+# difference itself ("where" says in which part of the paper). Papers that give
+# two moduli but no uncertainty on their difference are not listed, so that no
+# error bar here is our own computation. The values were read from the arXiv
+# versions of the papers (2026-12-02).
+#
+# "key" is the BibTeX key in writeup/references.bib.
+
+[[measurement]]
+tracer = "Eclipsing binaries"
+label = "Graczyk et al. (2020)"
+key = "2020ApJ...904...13G"
+value = 0.500
+err = 0.017
+where = "Sec. 6 (concluding remarks)"
+
+[[measurement]]
+tracer = "Eclipsing binaries"
+label = "Graczyk et al. (2014)"
+key = "2014ApJ...780...59G"
+value = 0.472
+err = 0.026
+where = "Table 11, row for the paper's own eclipsing binaries"
+
+[[measurement]]
+tracer = "Classical Cepheids"
+label = "Udalski et al. (1999)"
+key = "1999AcA....49..201U"
+value = 0.51
+err = 0.03
+where = "Table 5"
+
+[[measurement]]
+tracer = "Classical Cepheids"
+label = "Inno et al. (2013)"
+key = "2013ApJ...764...84I"
+value = 0.48
+err = 0.03
+where = "abstract (fundamental mode)"
+
+[[measurement]]
+tracer = "Classical Cepheids"
+label = "Scowcroft et al. (2016)"
+key = "2016ApJ...816...49S"
+value = 0.48
+err = 0.01
+where = "abstract"
+
+[[measurement]]
+tracer = "Classical Cepheids"
+label = "Ripepi et al. (2016)"
+key = "2016ApJS..224...21R"
+value = 0.55
+err = 0.04
+where = "abstract"
+
+[[measurement]]
+tracer = "Classical Cepheids"
+label = "Wielgórski et al. (2017)"
+key = "2017ApJ...842..116W"
+value = 0.481
+err = 0.004
+where = "Sec. 3.2, Eq. 2 (formal error of the fit)"
+
+[[measurement]]
+tracer = "Type II Cepheids"
+label = "Matsunaga et al. (2011)"
+key = "2011MNRAS.413..223M"
+value = 0.39
+err = 0.05
+where = "abstract"
+
+[[measurement]]
+tracer = "RR Lyrae"
+label = "Udalski et al. (1999)"
+key = "1999AcA....49..201U"
+value = 0.51
+err = 0.08
+where = "Table 5"
+
+[[measurement]]
+tracer = "Tip of the red giant branch"
+label = "Cioni et al. (2000)"
+key = "2000A&A...359..601C"
+value = 0.46
+err = 0.05
+where = "Sec. 4.4 (bolometric magnitude of the tip)"
+
+[[measurement]]
+tracer = "Red clump"
+label = "Pietrzyński et al. (2003)"
+key = "2003AJ....125.2494P"
+value = 0.47
+err = 0.03
+where = "Sec. 6 (K band, no population correction)"
+
+[[measurement]]
+tracer = "Long-period variables"
+label = "Kiss & Bedding (2004)"
+key = "2004MNRAS.347L..83K"
+value = 0.44
+err = 0.03
+where = "abstract and Sec. 3.1 (the random error the authors adopt)"
+
+[[measurement]]
+tracer = "Long-period variables"
+label = "Tabur et al. (2010)"
+key = "Tabur2010"
+value = 0.41
+err = 0.02
+where = "abstract (formal error of a Gaussian fit)"

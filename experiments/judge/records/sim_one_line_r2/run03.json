@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:one_line_r2",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "7cac8147b1f0ae0f504aade9a1144dfaff55fc74584b3218a0d0cfa98920cf9b",
+ "blind_map": {
+  "sx": 2.4347002034842813,
+  "tx": 84.42679765320509,
+  "sy": -0.7297462908328181,
+  "ty": 37.17136054786895
+ },
+ "box_data": [
+  -0.05015325013854656,
+  2.0236641846839083,
+  -0.2586246949148732,
+  10.232869057685877
+ ],
+ "box_plot": [
+  84.30468952488737,
+  89.35381325543885,
+  29.703962308444765,
+  37.36009095970085
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge might bend slightly near x\u224887.6 and could be two segments. A zoom would show whether there is a real slope change or an offset."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 84.95,
+            "y": 32.0
+           },
+           {
+            "x": 86.0,
+            "y": 32.85
+           },
+           {
+            "x": 87.0,
+            "y": 33.65
+           },
+           {
+            "x": 88.0,
+            "y": 34.5
+           },
+           {
+            "x": 88.8,
+            "y": 35.1
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is one dense, narrow, straight diagonal ridge running from about (84.95, 32.0) to (88.8, 35.1), and it shows clearly at every bin size."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 84.9,
+        "x_hi": 88.85,
+        "note": "The ridge stops sharply at both ends (x\u224884.9 and x\u224888.85). These may be cut-offs in the data, not places where the ridge naturally fades out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:39:04+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge might bend slightly near x\u224887.6 and could be two segments. A zoom would show whether there is a real slope change or an offset."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2148939512331607,
+        "y": 7.086518441864459
+       },
+       {
+        "x": 0.6461585473823498,
+        "y": 5.921730061741355
+       },
+       {
+        "x": 1.0568867341911026,
+        "y": 4.82545864515491
+       },
+       {
+        "x": 1.4676149209998552,
+        "y": 3.660670265031807
+       },
+       {
+        "x": 1.7961974704468562,
+        "y": 2.8384667025919685
+       }
+      ],
+      "width_above": 0.47961874475657124,
+      "width_below": 0.47961874475657124
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is one dense, narrow, straight diagonal ridge running from about (84.95, 32.0) to (88.8, 35.1), and it shows clearly at every bin size."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19435754189272425,
+    "x_hi": 1.8167338797872925,
+    "note": "The ridge stops sharply at both ends (x\u224884.9 and x\u224888.85). These may be cut-offs in the data, not places where the ridge naturally fades out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "518450363c265c079b476079587db6e4e89a9905ad8592d2497cb4edd18eb78b",
+  "e249a568004971f7dee9ddbcbafae90980f30db06a800e8444542276990b2e93",
+  "7c402c690c2d6e6cb256f0ee0647d6ef515766a3c3393c6a8b91ec9713e74bad",
+  "628347b9505722db3bb715c9c81ede3c70f6a50154b91c2fe29134567260b809"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 400,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizDqXhoeTiRPhtWPfwU"
+ ]
+}

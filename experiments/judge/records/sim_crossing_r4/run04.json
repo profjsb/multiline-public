@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:crossing_r4",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e4537a5400bb1a8e952448754f40ee667c6ca2f21f969029f574c13bf43c6d6a",
+ "blind_map": {
+  "sx": 2.762561672043845,
+  "tx": -57.50748617321129,
+  "sy": -13.459967262176152,
+  "ty": 146.20491222330276
+ },
+ "box_data": [
+  -0.0567087453546211,
+  2.0237857975025157,
+  -0.23921200265446457,
+  10.272087549294575
+ ],
+ "box_plot": [
+  -57.66414757959766,
+  -51.91665309660416,
+  7.942950095590504,
+  149.42469794775144
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "Each ridge could be two separate segments that meet near the crossing (x\u2248-54.8, y\u224879). The slopes on each side of the crossing are about the same, which suggests two continuous straight lines. A clear change of slope or offset at the crossing would support four segments instead."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -56.95,
+            "y": 33
+           },
+           {
+            "x": -55.8,
+            "y": 57
+           },
+           {
+            "x": -54.75,
+            "y": 79
+           },
+           {
+            "x": -53.6,
+            "y": 102
+           },
+           {
+            "x": -52.6,
+            "y": 124
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge runs from the lower left to the upper right with a slope of about 21, and all binnings show it clearly."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -56.95,
+            "y": 69
+           },
+           {
+            "x": -55.8,
+            "y": 73.5
+           },
+           {
+            "x": -54.75,
+            "y": 79
+           },
+           {
+            "x": -53.6,
+            "y": 84
+           },
+           {
+            "x": -52.6,
+            "y": 89
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second clear straight ridge has a slope of about 4.6. It crosses line A near x=-54.8, and its two parts on either side of the crossing line up."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -55.2,
+        "x_hi": -54.3,
+        "note": "The two lines cross here, so it is not clear which line the points belong to."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:32+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "Each ridge could be two separate segments that meet near the crossing (x\u2248-54.8, y\u224879). The slopes on each side of the crossing are about the same, which suggests two continuous straight lines. A clear change of slope or offset at the crossing would support four segments instead."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20180044443997483,
+        "y": 8.410489417862095
+       },
+       {
+        "x": 0.6180807438583018,
+        "y": 6.627424159788073
+       },
+       {
+        "x": 0.9981627563706844,
+        "y": 4.99294767322022
+       },
+       {
+        "x": 1.4144430557890086,
+        "y": 3.2841768008992833
+       },
+       {
+        "x": 1.7764259248484218,
+        "y": 1.6497003143314302
+       }
+      ],
+      "width_above": 0.2971775430123369,
+      "width_below": 0.2971775430123369
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge runs from the lower left to the upper right with a slope of about 21, and all binnings show it clearly."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20180044443997483,
+        "y": 5.735891530751062
+       },
+       {
+        "x": 0.6180807438583018,
+        "y": 5.401566794862184
+       },
+       {
+        "x": 0.9981627563706844,
+        "y": 4.99294767322022
+       },
+       {
+        "x": 1.4144430557890086,
+        "y": 4.621475744454799
+       },
+       {
+        "x": 1.7764259248484218,
+        "y": 4.250003815689378
+       }
+      ],
+      "width_above": 0.2971775430123369,
+      "width_below": 0.2971775430123369
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second clear straight ridge has a slope of about 4.6. It crosses line A near x=-54.8, and its two parts on either side of the crossing line up."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8352704652939476,
+    "x_hi": 1.1610550474474213,
+    "note": "The two lines cross here, so it is not clear which line the points belong to."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4c836b441133684429d6a96ce8ea968a907348277cee31efa06310bbb5cd025b",
+  "28f0c7af460cd256425f009b36f2664aa9b6559ebbf2a76d15be04528282bfe8",
+  "6a07f488c5be2628fc6a488340f3cfd507e09e872f5c203eca60e1c7bd32b7de",
+  "5de6f7fd9aa874b30ef15a18eb2a9b9ba4a533be9b9af8cda875fed849659def"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1095,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizQkj34hEeQYHMKzdyY"
+ ]
+}

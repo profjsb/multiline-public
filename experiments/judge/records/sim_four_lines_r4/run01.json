@@ -1,0 +1,390 @@
+{
+ "dataset": "sim:four_lines_r4",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b057dbdc52ca6536d49786cd4a16e0de2532f31421c9e804502e020eca746829",
+ "blind_map": {
+  "sx": 3.508815299446087,
+  "tx": 1.7572200025146385,
+  "sy": 1.44883958150355,
+  "ty": 12.981889916990085
+ },
+ "box_data": [
+  1.252153121552431,
+  3.354240967238553,
+  -19.88874393019524,
+  -4.862395037007475
+ ],
+ "box_plot": [
+  6.150794032666984,
+  13.526632026390114,
+  -15.833709515465255,
+  5.937059526467237
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top line (D) is sparse and broad. If its points are scattered background and not a ridge, there are only the three dense parallel lines. A fit that finds no significant concentration along y\u22484.0\u22120.47(x\u22126.6) would favour 3."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The cluster at x 6.4\u20137.2, y 3\u20134.3 could be a separate short feature and not the left end of D. Higher point density there than along the rest of D would favour splitting it off."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.5,
+            "y": 3.4
+           },
+           {
+            "x": 8.0,
+            "y": 1.3
+           },
+           {
+            "x": 9.6,
+            "y": -0.2
+           },
+           {
+            "x": 11.2,
+            "y": -2.3
+           },
+           {
+            "x": 13.3,
+            "y": -4.6
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 2.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, continuous narrow ridge that runs across the whole x range with a slope of about \u22121.2."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.4,
+            "y": -0.5
+           },
+           {
+            "x": 8.0,
+            "y": -2.6
+           },
+           {
+            "x": 9.6,
+            "y": -4.4
+           },
+           {
+            "x": 11.2,
+            "y": -6.5
+           },
+           {
+            "x": 13.3,
+            "y": -9.2
+           }
+          ],
+          "width_above": 2.0,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The densest ridge, continuous from edge to edge and narrow (about \u00b10.4)."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.5,
+            "y": -5.2
+           },
+           {
+            "x": 8.0,
+            "y": -7.6
+           },
+           {
+            "x": 9.6,
+            "y": -9.9
+           },
+           {
+            "x": 11.2,
+            "y": -12.3
+           },
+           {
+            "x": 13.2,
+            "y": -15.1
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear continuous ridge, slightly steeper than A and B (slope about \u22121.45)."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.6,
+            "y": 4.0
+           },
+           {
+            "x": 8.6,
+            "y": 3.1
+           },
+           {
+            "x": 10.2,
+            "y": 2.4
+           },
+           {
+            "x": 11.6,
+            "y": 1.8
+           },
+           {
+            "x": 13.2,
+            "y": 0.9
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "Sparse points form a shallow band (slope about \u22120.47) above line A. It is broader and less dense than the other lines but holds together across the full x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 6.4,
+        "x_hi": 7.3,
+        "note": "Lines D and A are close together here (gap about 1), and D's points spread out from y 3 to 4.3, so it is unclear which line they belong to."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:56+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top line (D) is sparse and broad. If its points are scattered background and not a ridge, there are only the three dense parallel lines. A fit that finds no significant concentration along y\u22484.0\u22120.47(x\u22126.6) would favour 3."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The cluster at x 6.4\u20137.2, y 3\u20134.3 could be a separate short feature and not the left end of D. Higher point density there than along the rest of D would favour splitting it off."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3516755921105543,
+        "y": -6.613492645642913
+       },
+       {
+        "x": 1.7791703081296035,
+        "y": -8.062928474708752
+       },
+       {
+        "x": 2.235164671883256,
+        "y": -9.09823978118435
+       },
+       {
+        "x": 2.691159035636908,
+        "y": -10.54767561025019
+       },
+       {
+        "x": 3.289651638063577,
+        "y": -12.135152946846107
+       }
+      ],
+      "width_above": 0.6211867838853592,
+      "width_below": 1.3804150753007982
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, continuous narrow ridge that runs across the whole x range with a slope of about \u22121.2."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3231759443759512,
+        "y": -9.30530204247947
+       },
+       {
+        "x": 1.7791703081296035,
+        "y": -10.754737871545307
+       },
+       {
+        "x": 2.235164671883256,
+        "y": -11.997111439316026
+       },
+       {
+        "x": 2.691159035636908,
+        "y": -13.446547268381865
+       },
+       {
+        "x": 3.289651638063577,
+        "y": -15.310107620037943
+       }
+      ],
+      "width_above": 1.3804150753007982,
+      "width_below": 1.7255188441259979
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The densest ridge, continuous from edge to edge and narrow (about \u00b10.4)."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3516755921105543,
+        "y": -12.549277469436346
+       },
+       {
+        "x": 1.7791703081296035,
+        "y": -14.205775559797305
+       },
+       {
+        "x": 2.235164671883256,
+        "y": -15.793252896393222
+       },
+       {
+        "x": 2.691159035636908,
+        "y": -17.449750986754182
+       },
+       {
+        "x": 3.261151990328974,
+        "y": -19.3823320921753
+       }
+      ],
+      "width_above": 1.7255188441259979,
+      "width_below": 0.41412452259023946
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear continuous ridge, slightly steeper than A and B (slope about \u22121.45)."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3801752398451574,
+        "y": -6.1993681230526745
+       },
+       {
+        "x": 1.9501681945372231,
+        "y": -6.820554906938034
+       },
+       {
+        "x": 2.4061625582908754,
+        "y": -7.303700183293312
+       },
+       {
+        "x": 2.8051576265753217,
+        "y": -7.717824705883552
+       },
+       {
+        "x": 3.261151990328974,
+        "y": -8.339011489768911
+       }
+      ],
+      "width_above": 0.4831452763552794,
+      "width_below": 0.41412452259023946
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "Sparse points form a shallow band (slope about \u22120.47) above line A. It is broader and less dense than the other lines but holds together across the full x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3231759443759512,
+    "x_hi": 1.5796727739873806,
+    "note": "Lines D and A are close together here (gap about 1), and D's points spread out from y 3 to 4.3, so it is unclear which line they belong to."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "23aa86e0b46a4ecb2e4ca5461146782f77fd624d411bd8bec43f2a987ce23836",
+  "c5828fc66c8f1549c7678023069aded07f3141c5fecb36f368afa96824fdb389",
+  "37e9a7019c4914dcf8d4384d2419c60d3d2369681a2cfda62b846d968e2e9dbe",
+  "8cb250aaf7a610ad3eeddb7a471dc72424aaac24ddae74a9fa700e93b89a24a0",
+  "99a1ddf1fd48a0b150b09adadcd0b0db87b75785d729ab2df5d518d17fdc46c2"
+ ],
+ "usage": {
+  "input_tokens": 13235,
+  "output_tokens": 2892,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyJADLt8gSFtevF8zAk",
+  "req_011ChiyJxFJBVJJ9eDy9Hqed"
+ ]
+}

@@ -1,0 +1,360 @@
+{
+ "dataset": "sim:cepheid_like_r0",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4f021b8faca8367ec05b21d1dfc7ac9ef0319ed3d27ccae8fb946270306a9601",
+ "blind_map": {
+  "sx": 2.6295423454162057,
+  "tx": 52.348004269536794,
+  "sy": -5.197970923554272,
+  "ty": 27.101148572693646
+ },
+ "box_data": [
+  -0.44448380936746223,
+  1.6559370341169888,
+  9.324036407295356,
+  18.24909411264319
+ ],
+ "box_plot": [
+  51.17921527095315,
+  56.702360822090334,
+  -67.7571120060311,
+  -21.364921562589053
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The broad band in panel 1 might be a separate, wider line and not the two panel-0 lines blurred together and shifted down. A fit that resolves two sub-ridges in panel 1 would support 2 lines; a single wide Gaussian profile would support it being its own component."
+       },
+       {
+        "n_lines": 1,
+        "reason": "If only panel 1 is trusted, the data show one broad band. Panel 0 clearly separates two parallel ridges, though, so 1 is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper/left ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 51.6,
+            "y": -58.5
+           },
+           {
+            "x": 52.5,
+            "y": -51.9
+           },
+           {
+            "x": 53.0,
+            "y": -48.5
+           },
+           {
+            "x": 53.5,
+            "y": -45.0
+           },
+           {
+            "x": 54.3,
+            "y": -40.0
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 1.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 51.7,
+            "y": -61.5
+           },
+           {
+            "x": 52.8,
+            "y": -54.0
+           },
+           {
+            "x": 53.8,
+            "y": -47.0
+           },
+           {
+            "x": 54.3,
+            "y": -43.5
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "In panel 0 this is a clear, narrow ridge with slope about 7, running from x\u224851.6 to 54.3 and sitting about 3 y-units above line B. In panel 1 it cannot be separated from B, so that trace assumes the panel is shifted down by about 3.5 and is a guess."
+       },
+       {
+        "label": "B (lower/right ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 52.4,
+            "y": -55.5
+           },
+           {
+            "x": 53.0,
+            "y": -51.5
+           },
+           {
+            "x": 53.5,
+            "y": -48.0
+           },
+           {
+            "x": 54.6,
+            "y": -40.5
+           },
+           {
+            "x": 55.6,
+            "y": -34.0
+           }
+          ],
+          "width_above": 1.5,
+          "width_below": 1.0
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 52.4,
+            "y": -59.0
+           },
+           {
+            "x": 53.4,
+            "y": -52.2
+           },
+           {
+            "x": 54.6,
+            "y": -44.0
+           },
+           {
+            "x": 55.7,
+            "y": -37.0
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "In panel 0 this is a clear, dense, narrow ridge parallel to A, starting at x\u224852.4 and extending further, to x\u224855.6. In panel 1 it is blended into one broad band about 6\u20137 y-units wide, so that trace has low reliability."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 51.6,
+        "x_hi": 55.8,
+        "note": "Panel 1 shows a single broad band, roughly 7 y-units wide, with no visible gap. The two lines seem to be smeared together and shifted down by about 3\u20134 relative to panel 0, so separate per-line traces here are uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 51.6,
+        "x_hi": 52.4,
+        "note": "Only line A is present below x\u224852.4, and only line B continues above x\u224854.3."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:24+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The broad band in panel 1 might be a separate, wider line and not the two panel-0 lines blurred together and shifted down. A fit that resolves two sub-ridges in panel 1 would support 2 lines; a single wide Gaussian profile would support it being its own component."
+   },
+   {
+    "n_lines": 1,
+    "reason": "If only panel 1 is trusted, the data show one broad band. Panel 0 clearly separates two parallel ridges, though, so 1 is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper/left ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.28446176987440686,
+        "y": 16.468185342245285
+       },
+       {
+        "x": 0.05780311190963073,
+        "y": 15.198459116942152
+       },
+       {
+        "x": 0.24795026845631857,
+        "y": 14.544357728149631
+       },
+       {
+        "x": 0.4380974250030064,
+        "y": 13.871018063216152
+       },
+       {
+        "x": 0.7423328754777059,
+        "y": 12.909104256168323
+       }
+      ],
+      "width_above": 0.2885741421143482,
+      "width_below": 0.19238276140956545
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.24643233856506874,
+        "y": 17.04533362647398
+       },
+       {
+        "x": 0.17189140583764237,
+        "y": 15.60246291590224
+       },
+       {
+        "x": 0.5521857189310181,
+        "y": 14.255783586035282
+       },
+       {
+        "x": 0.7423328754777059,
+        "y": 13.582443921101802
+       }
+      ],
+      "width_above": 0.3462889705372178,
+      "width_below": 0.48095690352391357
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "In panel 0 this is a clear, narrow ridge with slope about 7, running from x\u224851.6 to 54.3 and sitting about 3 y-units above line B. In panel 1 it cannot be separated from B, so that trace assumes the panel is shifted down by about 3.5 and is a guess."
+   },
+   {
+    "label": "B (lower/right ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.01977368060029262,
+        "y": 15.891037058016588
+       },
+       {
+        "x": 0.24795026845631857,
+        "y": 15.121506012378326
+       },
+       {
+        "x": 0.4380974250030064,
+        "y": 14.448166347444847
+       },
+       {
+        "x": 0.8564211694057202,
+        "y": 13.005295636873107
+       },
+       {
+        "x": 1.236715482499096,
+        "y": 11.754807687710931
+       }
+      ],
+      "width_above": 0.19238276140956545,
+      "width_below": 0.2885741421143482
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.01977368060029262,
+        "y": 16.56437672295007
+       },
+       {
+        "x": 0.4000679936936683,
+        "y": 15.256173945365022
+       },
+       {
+        "x": 0.8564211694057202,
+        "y": 13.678635301806585
+       },
+       {
+        "x": 1.2747449138084341,
+        "y": 12.331955971939628
+       }
+      ],
+      "width_above": 0.48095690352391357,
+      "width_below": 0.3462889705372178
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "In panel 0 this is a clear, dense, narrow ridge parallel to A, starting at x\u224852.4 and extending further, to x\u224855.6. In panel 1 it is blended into one broad band about 6\u20137 y-units wide, so that trace has low reliability."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": -0.28446176987440686,
+    "x_hi": 1.3127743451177694,
+    "note": "Panel 1 shows a single broad band, roughly 7 y-units wide, with no visible gap. The two lines seem to be smeared together and shifted down by about 3\u20134 relative to panel 0, so separate per-line traces here are uncertain."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.28446176987440686,
+    "x_hi": 0.01977368060029262,
+    "note": "Only line A is present below x\u224852.4, and only line B continues above x\u224854.3."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "82af2c2a613493c4198f64b8f47d4937638a53dead306962bbb3a331bb36da98",
+  "34a46703fd7dd3f54a87f59fb357e95df85e3f88792bcb837e2713f98f454672",
+  "d042b5692ffa19d6164a902f5063d1792378193778ee022393bc8f69c7eef38a",
+  "2f71bd24b68f0fa7e924aa696bb12f1374014ca1ae994f725144247c335daf29",
+  "cd9084bd0b0084c177ac6f1494c09d67a185c1fe614c470ff608332c6771f8e4"
+ ],
+ "usage": {
+  "input_tokens": 18843,
+  "output_tokens": 2768,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chizhr5idJan7dfnKaa4k",
+  "req_011ChiziUsJLrGUwSq8V3XLT"
+ ]
+}

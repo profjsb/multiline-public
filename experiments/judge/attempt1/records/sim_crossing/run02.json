@@ -1,0 +1,277 @@
+{
+ "dataset": "sim:crossing",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "5dee73666cb1ac4a8b065cf785acca40ec6ef0604eaa5e0dbf7b7a1165f510a7",
+ "blind_map": {
+  "sx": 6.698602331105138,
+  "tx": -38.5718404211751,
+  "sy": -0.8639400021277543,
+  "ty": 12.446053941176622
+ },
+ "box_data": [
+  -0.021691751737003814,
+  2.057186561566467,
+  -0.14438180391222816,
+  9.969984554481073
+ ],
+ "box_plot": [
+  -38.71714483992634,
+  -24.791565724347798,
+  3.8325854639645662,
+  12.570791157155762
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The steep ridge could be two segments with slightly different slopes on either side of the crossing near x\u2248-31.5. This would show up as a slope break in the fit."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Only if the X shape were one bent ridge plus a stray branch. That seems unlikely because both arms continue straight through the crossing."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (steep)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -37.2,
+            "y": 5.4
+           },
+           {
+            "x": -34.5,
+            "y": 6.8
+           },
+           {
+            "x": -31.5,
+            "y": 8.3
+           },
+           {
+            "x": -28.5,
+            "y": 9.9
+           },
+           {
+            "x": -26.8,
+            "y": 10.8
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, dense, narrow ridge with a slope of about 0.52 that runs across the whole range in every panel."
+       },
+       {
+        "label": "B (shallow)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -37.2,
+            "y": 7.4
+           },
+           {
+            "x": -34.5,
+            "y": 7.75
+           },
+           {
+            "x": -31.5,
+            "y": 8.1
+           },
+           {
+            "x": -28.5,
+            "y": 8.55
+           },
+           {
+            "x": -26.7,
+            "y": 8.7
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge with a slope of about 0.12. It is distinct from A at both ends and crosses A near x\u2248-32 to -31."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -33.0,
+        "x_hi": -30.5,
+        "note": "The two ridges cross and merge here, so points in this range cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A (steep)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B (shallow)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two crossing ridges, one steep and one shallow, intersect near (-32,8.1). A runs along the steep ridge from (-37.2,5.4) to (-26.8,10.8). B runs along the shallow ridge from (-37.2,7.4) through (-31.5,8.15) to (-26.6,8.7). The dashed limits of both lines sit at about \u00b10.3 in y, which matches the edges of the ridges. Apart from scattered background points, no other ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:41:01+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The steep ridge could be two segments with slightly different slopes on either side of the crossing near x\u2248-31.5. This would show up as a slope break in the fit."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Only if the X shape were one bent ridge plus a stray branch. That seems unlikely because both arms continue straight through the crossing."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (steep)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20479502340434752,
+        "y": 8.155721373964917
+       },
+       {
+        "x": 0.6078641811990237,
+        "y": 6.535238474050559
+       },
+       {
+        "x": 1.0557188009708858,
+        "y": 4.799006795570889
+       },
+       {
+        "x": 1.5035734207427478,
+        "y": 2.947026338525909
+       },
+       {
+        "x": 1.7573577052801361,
+        "y": 1.9052873314381067
+       }
+      ],
+      "width_above": 0.3472463356959338,
+      "width_below": 0.3472463356959338
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, dense, narrow ridge with a slope of about 0.52 that runs across the whole range in every panel."
+   },
+   {
+    "label": "B (shallow)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20479502340434752,
+        "y": 5.840745802658691
+       },
+       {
+        "x": 0.6078641811990237,
+        "y": 5.435625077680101
+       },
+       {
+        "x": 1.0557188009708858,
+        "y": 5.030504352701513
+       },
+       {
+        "x": 1.5035734207427478,
+        "y": 4.509634849157611
+       },
+       {
+        "x": 1.772286192605865,
+        "y": 4.336011681309645
+       }
+      ],
+      "width_above": 0.3472463356959338,
+      "width_below": 0.3472463356959338
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear ridge with a slope of about 0.12. It is distinct from A at both ends and crosses A near x\u2248-32 to -31."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8317914910849548,
+    "x_hi": 1.2050036742281731,
+    "note": "The two ridges cross and merge here, so points in this range cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "8f969fd11e125d5d92cf774ce38dbca832f8d257cf10dbf7654afc3ebbc4dd0b",
+  "10792b8e296264823abafe9aea41b5a19192bc040d5ce379808106eb4d51eae5",
+  "ba495d1b368da64559b77c8f98dc1349baacb46d35f1f2875479413cd71e26b4",
+  "e5232403be29ea631e9a0a9df6b153946ef0821e0ca4727582b941bff36674fb",
+  "ba7db4e8ecaa183bc1f8b80d9c698f6343723f0f2ea0ad837ce7a1d8ca671f5f",
+  "ee2923fd35412085cae2c33c94e96a69c12c3994762ef047b1c87e6f2e29e6e9",
+  "3218d4f1c56da9d0d44c7412810eeeda0f8b186e02d43fc601c6a93ed3eacafa",
+  "d82cca7b68282cc955e9089fa59595b73d4060e8df11fdcc7b95be8fc2571945"
+ ],
+ "usage": {
+  "input_tokens": 9959,
+  "output_tokens": 1722,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1z8dCB3tSDVQu1oan2",
+  "req_011Chh212mzg4Tz88d5RNBCM"
+ ]
+}

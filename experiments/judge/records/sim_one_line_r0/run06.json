@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:one_line_r0",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b21457d534634b1350a44d7def5e562fc87e848e4bbde114de81a3eb413b8a93",
+ "blind_map": {
+  "sx": 2.820164929225477,
+  "tx": 30.578366117302892,
+  "sy": 0.20158696203164464,
+  "ty": -32.876963717235995
+ },
+ "box_data": [
+  -0.0019381610064056198,
+  2.050465141076395,
+  -0.18442490399274059,
+  10.215989704614534
+ ],
+ "box_plot": [
+  30.572900183605434,
+  36.361015996765914,
+  -32.914141373354866,
+  -30.817553388536194
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "Only if this band were seen as an elongated cloud rather than a ridge. It is about 4.5 x-units long and only about 0.2 y-units wide, so a single line is much more likely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 31.15,
+            "y": -31.39
+           },
+           {
+            "x": 32.4,
+            "y": -31.65
+           },
+           {
+            "x": 33.6,
+            "y": -31.9
+           },
+           {
+            "x": 34.8,
+            "y": -32.15
+           },
+           {
+            "x": 35.65,
+            "y": -32.31
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One narrow, straight, densely populated ridge runs from x\u224831.15 to 35.65 with a slope of about -0.21, and it looks the same at every bin size and in the point plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 31.1,
+        "x_hi": 31.25,
+        "note": "The ridge starts abruptly at x\u224831.15, where the density is high, so this end may be a cutoff in the data rather than a fade-out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:38+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "Only if this band were seen as an elongated cloud rather than a ridge. It is about 4.5 x-units long and only about 0.2 y-units wide, so a single line is much more likely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.202695195863633,
+        "y": 7.376289132243455
+       },
+       {
+        "x": 0.6459316842853569,
+        "y": 6.086523180221301
+       },
+       {
+        "x": 1.0714387131702128,
+        "y": 4.84636361096922
+       },
+       {
+        "x": 1.4969457420550663,
+        "y": 3.6062040417171395
+       },
+       {
+        "x": 1.798346554181839,
+        "y": 2.8125019173957893
+       }
+      ],
+      "width_above": 0.4960638277008324,
+      "width_below": 0.4960638277008324
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One narrow, straight, densely populated ridge runs from x\u224831.15 to 35.65 with a slope of about -0.21, and it looks the same at every bin size and in the point plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18496573632676505,
+    "x_hi": 0.23815411493737143,
+    "note": "The ridge starts abruptly at x\u224831.15, where the density is high, so this end may be a cutoff in the data rather than a fade-out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "82310e6bca6887df20d5ac4766571b0235c4d13b9054377d6978893e4d27d3b7",
+  "b2457284d039e2dd707c7ae3c1c89fd9425c2e51f1e01dca2d1a3a00a536e72c",
+  "a669d98bab9ce8fbeea1cf4940857979d1a27931c7387f03c063f358c9a0321d",
+  "fba3a80ed035db21d5a2d92e1afa563bdcc2147aa0a89e609bdcf19f9cef16fc"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 662,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizBsBNCAYiAGrAdV9RX"
+ ]
+}

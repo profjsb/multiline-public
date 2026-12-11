@@ -1,0 +1,334 @@
+{
+ "dataset": "sim:cepheid_like_r2",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b5756b59c71daa6816501a9dde615c1671cb517d2ba1d1a0fee6c990d969c412",
+ "blind_map": {
+  "sx": 14.66274211793333,
+  "tx": -42.39646819516612,
+  "sy": 1.6241475892226904,
+  "ty": 62.89528285253943
+ },
+ "box_data": [
+  -0.45744825701105,
+  1.6474076088395098,
+  9.334331553008585,
+  18.226354576087022
+ ],
+ "box_plot": [
+  -49.103914020017235,
+  -18.240955263631204,
+  78.05561494136361,
+  92.49757269760912
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are broader and touch near x=-42 to -38. They could be read as one broad band, but the gap between them is clear in the finer bins and in panel 0, so this reading is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (lower-left ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -46.7,
+            "y": 89.2
+           },
+           {
+            "x": -40,
+            "y": 86.9
+           },
+           {
+            "x": -36,
+            "y": 85.5
+           },
+           {
+            "x": -32.5,
+            "y": 84.2
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -46.5,
+            "y": 90.1
+           },
+           {
+            "x": -40,
+            "y": 87.8
+           },
+           {
+            "x": -36,
+            "y": 86.4
+           },
+           {
+            "x": -32,
+            "y": 85.0
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In both panels a narrow, straight ridge runs from x\u2248-47 to x\u2248-32 and ends sharply there; it is parallel to ridge B and about 0.9 in y below it."
+       },
+       {
+        "label": "B (upper-right ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -42.2,
+            "y": 88.5
+           },
+           {
+            "x": -36,
+            "y": 86.3
+           },
+           {
+            "x": -28,
+            "y": 83.6
+           },
+           {
+            "x": -22.7,
+            "y": 82.0
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -42,
+            "y": 89.3
+           },
+           {
+            "x": -36,
+            "y": 87.3
+           },
+           {
+            "x": -28,
+            "y": 84.5
+           },
+           {
+            "x": -22.5,
+            "y": 82.4
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This dense, straight ridge starts sharply at x\u2248-42 and runs to x\u2248-22, where it fades. Panel 1 shows the same ridge about 0.9 higher and somewhat broader."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -42,
+        "x_hi": -32,
+        "note": "In panel 1 the ridges are broader and their edges almost touch. Because they are close together, setting where each one's width ends is uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -48,
+        "x_hi": -20,
+        "note": "Panel 1 sits about 0.9 higher in y than panel 0."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:47:03+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are broader and touch near x=-42 to -38. They could be read as one broad band, but the gap between them is clear in the finer bins and in panel 0, so this reading is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (lower-left ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2935011589387791,
+        "y": 16.196014033459786
+       },
+       {
+        "x": 0.16343929231593804,
+        "y": 14.779886573577418
+       },
+       {
+        "x": 0.4362395617217392,
+        "y": 13.91789594582293
+       },
+       {
+        "x": 0.6749397974518152,
+        "y": 13.117476077193768
+       }
+      ],
+      "width_above": 0.2462830365012814,
+      "width_below": 0.18471227737596102
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.27986114546848884,
+        "y": 16.750150865587663
+       },
+       {
+        "x": 0.16343929231593804,
+        "y": 15.334023405705297
+       },
+       {
+        "x": 0.4362395617217392,
+        "y": 14.472032777950817
+       },
+       {
+        "x": 0.7090398311275403,
+        "y": 13.610042150196328
+       }
+      ],
+      "width_above": 0.27706841606394156,
+      "width_below": 0.27706841606394156
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In both panels a narrow, straight ridge runs from x\u2248-47 to x\u2248-32 and ends sharply there; it is parallel to ridge B and about 0.9 in y below it."
+   },
+   {
+    "label": "B (upper-right ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.013399144142747205,
+        "y": 15.76501871958254
+       },
+       {
+        "x": 0.4362395617217392,
+        "y": 14.410462018825491
+       },
+       {
+        "x": 0.9818401005333415,
+        "y": 12.748051522441841
+       },
+       {
+        "x": 1.343300457496028,
+        "y": 11.762919376436718
+       }
+      ],
+      "width_above": 0.18471227737596102,
+      "width_below": 0.2462830365012814
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.027039157613037455,
+        "y": 16.257584792585103
+       },
+       {
+        "x": 0.4362395617217392,
+        "y": 15.026169610078695
+       },
+       {
+        "x": 0.9818401005333415,
+        "y": 13.302188354569727
+       },
+       {
+        "x": 1.3569404709663182,
+        "y": 12.009202412938004
+       }
+      ],
+      "width_above": 0.2462830365012814,
+      "width_below": 0.27706841606394156
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This dense, straight ridge starts sharply at x\u2248-42 and runs to x\u2248-22, where it fades. Panel 1 shows the same ridge about 0.9 higher and somewhat broader."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.027039157613037455,
+    "x_hi": 0.7090398311275403,
+    "note": "In panel 1 the ridges are broader and their edges almost touch. Because they are close together, setting where each one's width ends is uncertain."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.3821612464956643,
+    "x_hi": 1.5274406393449438,
+    "note": "Panel 1 sits about 0.9 higher in y than panel 0."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "03c9d36b04506e2aba3eb7b7cf18c0af854441bdef34520be055f19031d9089e",
+  "3f8b88f01033f4fb0fce8ef6a74b34a65c11ffd11647adf04d7a1cf0c4977fdb",
+  "51c02c831449b849cda7dc328e948e320defaca96981fbf2a0ad85f84b4ca873",
+  "6ffdeae5e6bfc3e81652dd1ccca1d0307028ceaae81386a37bfc86010cb9374b"
+ ],
+ "usage": {
+  "input_tokens": 8321,
+  "output_tokens": 1661,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizq7X74SQaCdchgrGEL"
+ ]
+}

@@ -1,0 +1,390 @@
+{
+ "dataset": "sim:cepheid_like_r1",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8af7a72f8b798083fe27ae071e07740ce106abaa0077708ce0e706a669a412d3",
+ "blind_map": {
+  "sx": 4.292882569998945,
+  "tx": -16.78314372193138,
+  "sy": 3.079119348727162,
+  "ty": -31.18656264143022
+ },
+ "box_data": [
+  -0.45797782525991054,
+  1.6510522765097855,
+  9.278771185301228,
+  18.25243891239729
+ ],
+ "box_plot": [
+  -18.749188745435674,
+  -9.695370181945446,
+  -2.6161187523571456,
+  25.01487517519284
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges blur into one broad band, so if panel 0's split were not there, panel 1 alone could be read as a single wide line."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The upper ridge's fainter extension below x=-13.5 could be a separate line. A clear change in slope or offset at about x=-13.8 would support counting it separately."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (lower-left ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -18.0,
+            "y": 18.6
+           },
+           {
+            "x": -17.2,
+            "y": 16.8
+           },
+           {
+            "x": -16.4,
+            "y": 14.8
+           },
+           {
+            "x": -15.2,
+            "y": 12.4
+           },
+           {
+            "x": -13.8,
+            "y": 9.1
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -18.0,
+            "y": 19.9
+           },
+           {
+            "x": -17.2,
+            "y": 18.0
+           },
+           {
+            "x": -16.0,
+            "y": 15.6
+           },
+           {
+            "x": -14.8,
+            "y": 13.0
+           },
+           {
+            "x": -13.8,
+            "y": 11.0
+           }
+          ],
+          "width_above": 1.0,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "It is a sharp, separate ridge in panel 0. In panel 1 it shows as a wider, more diffuse band below the upper ridge, about 1.4 units higher than in panel 0."
+       },
+       {
+        "label": "B (upper-right ridge)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -16.6,
+            "y": 17.3
+           },
+           {
+            "x": -15.2,
+            "y": 14.0
+           },
+           {
+            "x": -13.6,
+            "y": 10.5
+           },
+           {
+            "x": -12.0,
+            "y": 7.0
+           },
+           {
+            "x": -11.0,
+            "y": 5.0
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -16.8,
+            "y": 19.2
+           },
+           {
+            "x": -15.2,
+            "y": 15.7
+           },
+           {
+            "x": -13.6,
+            "y": 12.3
+           },
+           {
+            "x": -12.0,
+            "y": 8.7
+           },
+           {
+            "x": -11.0,
+            "y": 6.5
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "It is the densest and longest ridge in both panels, slope about -2.2, and in panel 1 it sits about 1.6 units higher than in panel 0."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -18.0,
+        "x_hi": -15.5,
+        "note": "In panel 1 the two ridges are broad and partly overlap here, so the gap between them is poorly defined."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -18.2,
+        "x_hi": -10.5,
+        "note": "Panel 1 sits about 1.5 units higher than panel 0, and its ridges are about twice as wide."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16.8,
+        "x_hi": -16.5,
+        "note": "Ridge B starts abruptly at x\u2248-16.6; there is no visible extension to the left."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:46:17+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges blur into one broad band, so if panel 0's split were not there, panel 1 alone could be read as a single wide line."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The upper ridge's fainter extension below x=-13.5 could be a separate line. A clear change in slope or offset at about x=-13.8 would support counting it separately."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (lower-left ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.28345901809024276,
+        "y": 16.16909154950777
+       },
+       {
+        "x": -0.09710404868324188,
+        "y": 15.58450881784325
+       },
+       {
+        "x": 0.08925092072375902,
+        "y": 14.934972449327118
+       },
+       {
+        "x": 0.36878337483425994,
+        "y": 14.155528807107757
+       },
+       {
+        "x": 0.694904571296511,
+        "y": 13.083793799056139
+       }
+      ],
+      "width_above": 0.2922913658322596,
+      "width_below": 0.19486091055483976
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.28345901809024276,
+        "y": 16.591290189043253
+       },
+       {
+        "x": -0.09710404868324188,
+        "y": 15.974230638952928
+       },
+       {
+        "x": 0.18242840542725905,
+        "y": 15.19478699673357
+       },
+       {
+        "x": 0.46196085953776,
+        "y": 14.350389717662598
+       },
+       {
+        "x": 0.694904571296511,
+        "y": 13.700853349146465
+       }
+      ],
+      "width_above": 0.32476818425806625,
+      "width_below": 0.32476818425806625
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "It is a sharp, separate ridge in panel 0. In panel 1 it shows as a wider, more diffuse band below the upper ridge, about 1.4 units higher than in panel 0."
+   },
+   {
+    "label": "B (upper-right ridge)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.042662178372008176,
+        "y": 15.746892909972283
+       },
+       {
+        "x": 0.36878337483425994,
+        "y": 14.675157901920663
+       },
+       {
+        "x": 0.7414933136482613,
+        "y": 13.538469257017432
+       },
+       {
+        "x": 1.1142032524622627,
+        "y": 12.4017806121142
+       },
+       {
+        "x": 1.3471469642210137,
+        "y": 11.752244243598067
+       }
+      ],
+      "width_above": 0.19486091055483976,
+      "width_below": 0.2922913658322596
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.0039265639797418424,
+        "y": 16.363952460062606
+       },
+       {
+        "x": 0.36878337483425994,
+        "y": 15.227263815159375
+       },
+       {
+        "x": 0.7414933136482613,
+        "y": 14.123051988681953
+       },
+       {
+        "x": 1.1142032524622627,
+        "y": 12.95388652535291
+       },
+       {
+        "x": 1.3471469642210137,
+        "y": 12.239396519985167
+       }
+      ],
+      "width_above": 0.2922913658322596,
+      "width_below": 0.32476818425806625
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "It is the densest and longest ridge in both panels, slope about -2.2, and in panel 1 it sits about 1.6 units higher than in panel 0."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": -0.28345901809024276,
+    "x_hi": 0.2989002613066345,
+    "note": "In panel 1 the two ridges are broad and partly overlap here, so the gap between them is poorly defined."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.3300477604419928,
+    "x_hi": 1.463618820100389,
+    "note": "Panel 1 sits about 1.5 units higher than panel 0, and its ridges are about twice as wide."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.0039265639797418424,
+    "x_hi": 0.0659565495478836,
+    "note": "Ridge B starts abruptly at x\u2248-16.6; there is no visible extension to the left."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f90b6972c1bc442b988d35a25919782337e3b659aee6ed626f11e273401ca1d1",
+  "e18bd620face1154e2e4400cd89b45c6cb823f2e22b045d31ae9e2d5ac5aa85c",
+  "9244b5bf737fc69cc812f5a96eb65b092c9f5ad08cd793757452b2d8ce28da41",
+  "baaab1f300330fcd7f66674ebc35fcf47c7dbac98b293e7ae6cb5a606d939ae6",
+  "e0883973757f9a803cd812a4a0348c5142de0b5a58cc83b2645d3c14ae90f097"
+ ],
+ "usage": {
+  "input_tokens": 18642,
+  "output_tokens": 2296,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizmkKZhgWCjYi3Pdzw5",
+  "req_011ChiznHuMPQatkCwSeTBkw"
+ ]
+}

@@ -1,0 +1,118 @@
+{
+ "dataset": "sim:bulk_only",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "ff1ab6720da91a8cc234b7e1d46adbfb21cd4b974db2f47e5d05946b9d82b031",
+ "blind_map": {
+  "sx": 57.597041191110186,
+  "tx": 8.99080096638814,
+  "sy": 17.388819551360225,
+  "ty": 38.339575312772816
+ },
+ "box_data": [
+  -0.39071714304506805,
+  2.3202301450533738,
+  2.059171364445154,
+  10.007442123726204
+ ],
+ "box_plot": [
+  -13.513350415651537,
+  142.6291922038829,
+  74.14613459443783,
+  212.3571805729289
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part forms a wide, short concentration around y\u224898 for x\u224835\u2013100, so it could be read as one broad, almost horizontal line. Against that, it is only about three times as long as it is thick, and its x extent matches the whole cloud. If it is a line, density should keep a crest at the same y when the data are sliced into separate x ranges, and that crest should be clearly narrower than the vertical spread of the cloud."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 30,
+        "x_hi": 105,
+        "note": "A broad blob that peaks near x\u224865, y\u224898\u2013105. Below the peak it drops off sharply by about y\u224885. Above it, density falls smoothly as far as y\u2248200, with no narrow ridge. This looks like a dense cloud plus a one-sided tail, not a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [],
+    "comment": "No lines were proposed, and I see no missed ridge. The data form a single broad cloud. Its densest part sits around x\u224850\u201385, y\u224890\u2013110, peaking near x\u224865, y\u2248100. Below that the cloud has a fairly sharp lower edge near y\u224885. Above it the density thins smoothly up to y\u2248200, and it fades smoothly on both sides in x, from about x\u224820 to x\u2248115. The core is somewhat wider than it is tall, but it does not stand out as a narrow band above its surroundings: there is no valley separating it from the upward tail. It reads as a dense cloud with a cut-off edge and a one-sided fall-off, not a ridge. This holds in all three binnings and in the scatter."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:38:34+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part forms a wide, short concentration around y\u224898 for x\u224835\u2013100, so it could be read as one broad, almost horizontal line. Against that, it is only about three times as long as it is thick, and its x extent matches the whole cloud. If it is a line, density should keep a crest at the same y when the data are sliced into separate x ranges, and that crest should be clearly narrower than the vertical spread of the cloud."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.36476177593745085,
+    "x_hi": 1.6669119983967233,
+    "note": "A broad blob that peaks near x\u224865, y\u224898\u2013105. Below the peak it drops off sharply by about y\u224885. Above it, density falls smoothly as far as y\u2248200, with no narrow ridge. This looks like a dense cloud plus a one-sided tail, not a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "3ac1bded29d28e4b459cf166f698bcc0272070b410f89d5b727809068ebf991c",
+  "a834a079f57558b731d4575302d65199af01376cbd6539e076e1159f814bdb40",
+  "19dfd1efec866b4ea1579ad6c8d30e327655e79dc53712eddae69b66fa8863cc",
+  "5be600aece62852cdedd6f9f5dd4e1052829e6be1a83478084c4b901656959df",
+  "05b3fdfd5aaae0e08900cfd83082fce7b828c538323e2c362d5dc4d9c1efbb99",
+  "3ac1bded29d28e4b459cf166f698bcc0272070b410f89d5b727809068ebf991c",
+  "a834a079f57558b731d4575302d65199af01376cbd6539e076e1159f814bdb40",
+  "19dfd1efec866b4ea1579ad6c8d30e327655e79dc53712eddae69b66fa8863cc",
+  "5be600aece62852cdedd6f9f5dd4e1052829e6be1a83478084c4b901656959df"
+ ],
+ "usage": {
+  "input_tokens": 16799,
+  "output_tokens": 1409,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chh1oHZAFcikwdV1Ccv6A",
+  "req_011Chh1onfsHhFCZWcSZUxPD",
+  "req_011Chh1pKy3hJnUdYoFcN2oF"
+ ]
+}

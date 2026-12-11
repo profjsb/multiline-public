@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:crossing_r2",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "364ed1a70e7141d3e34ef09b693fef1dcdc1d95490b9ea1418391f4df6f0ed2d",
+ "blind_map": {
+  "sx": 2.3437666301041746,
+  "tx": 20.15285605003616,
+  "sy": 1.4131464127185551,
+  "ty": -69.5182159626924
+ },
+ "box_data": [
+  -0.03436285322377988,
+  1.9735546725428108,
+  -0.2722884902772526,
+  10.124483614071895
+ ],
+ "box_plot": [
+  20.072317541335096,
+  24.778407634228174,
+  -69.90299946595225,
+  -55.210838262838905
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two ridges were one bent line, but both clearly continue past the crossing on both sides, so this is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Only if the shallow ridge were two segments joined at the crossing. A fit that allows a slope change near x\u224822.5 would settle this, but no such change shows."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 20.65,
+            "y": -57.6
+           },
+           {
+            "x": 21.5,
+            "y": -59.85
+           },
+           {
+            "x": 22.5,
+            "y": -62.45
+           },
+           {
+            "x": 23.3,
+            "y": -64.5
+           },
+           {
+            "x": 24.35,
+            "y": -67.3
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with slope about -2.6 that runs the full x range of the data and keeps a clear crest on both sides of the crossing."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 20.65,
+            "y": -61.2
+           },
+           {
+            "x": 21.5,
+            "y": -61.75
+           },
+           {
+            "x": 22.5,
+            "y": -62.4
+           },
+           {
+            "x": 23.5,
+            "y": -63.05
+           },
+           {
+            "x": 24.35,
+            "y": -63.6
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, straight ridge with slope about -0.65 and a steady crest from x\u224820.65 to 24.35, which crosses line A near x\u224822.5."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 22.1,
+        "x_hi": 22.9,
+        "note": "The two lines cross here (near x\u224822.5, y\u2248-62.4), so points cannot be clearly assigned to either line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 20.6,
+        "x_hi": 24.4,
+        "note": "Both lines start and stop sharply at about the same x limits (20.65 and 24.35), which suggests the data are cut off there rather than the lines fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:36+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two ridges were one bent line, but both clearly continue past the crossing on both sides, so this is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Only if the shallow ridge were two segments joined at the crossing. A fit that allows a slope change near x\u224822.5 would settle this, but no such change shows."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21211324693266997,
+        "y": 8.433815389139049
+       },
+       {
+        "x": 0.5747773403122318,
+        "y": 6.841623681507326
+       },
+       {
+        "x": 1.0014409795823038,
+        "y": 5.001757708244002
+       },
+       {
+        "x": 1.342771890998362,
+        "y": 3.5510941524017667
+       },
+       {
+        "x": 1.7907687122319378,
+        "y": 1.5697000273489579
+       }
+      ],
+      "width_above": 0.31843834152634465,
+      "width_below": 0.31843834152634465
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with slope about -2.6 that runs the full x range of the data and keeps a clear crest on both sides of the crossing."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21211324693266997,
+        "y": 5.886308656928292
+       },
+       {
+        "x": 0.5747773403122318,
+        "y": 5.497106239507206
+       },
+       {
+        "x": 1.0014409795823038,
+        "y": 5.037139746191376
+       },
+       {
+        "x": 1.428104618852376,
+        "y": 4.5771732528755456
+       },
+       {
+        "x": 1.7907687122319378,
+        "y": 4.187970835454455
+       }
+      ],
+      "width_above": 0.24767426563160136,
+      "width_below": 0.283056303578973
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, straight ridge with slope about -0.65 and a steady crest from x\u224820.65 to 24.35, which crosses line A near x\u224822.5."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8307755238742757,
+    "x_hi": 1.172106435290332,
+    "note": "The two lines cross here (near x\u224822.5, y\u2248-62.4), so points cannot be clearly assigned to either line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1907800649691676,
+    "x_hi": 1.8121018941954403,
+    "note": "Both lines start and stop sharply at about the same x limits (20.65 and 24.35), which suggests the data are cut off there rather than the lines fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a42f1b36b0ca2fed89cd9d0274a71d76533c0bb721de03018ff8b89779a57291",
+  "ec593310af67a3fe76a93a2dc3669eeec8eaea6003ee7d092d7bde8cd391b3dc",
+  "a4ab4cacd984b2a33507c0f19368c6792984a8e76de92edc7a82eabed0ecc4f0",
+  "001c9262cf0a3390e3f9d84d23b97e487b47f9e5744e18e66e6be4e63d33951d"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1134,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizLZXUpDYHymCCYCSQg"
+ ]
+}

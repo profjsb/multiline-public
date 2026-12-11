@@ -1,0 +1,374 @@
+{
+ "dataset": "sim:cepheid_like_r4",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "aecc128315bc76f4637decaf921446fe5e9cce717f424cd3f10522949cbd671a",
+ "blind_map": {
+  "sx": 13.680372492300478,
+  "tx": -63.0928905043085,
+  "sy": -7.910425109562729,
+  "ty": 104.66958783148888
+ },
+ "box_data": [
+  -0.43952250023498884,
+  1.6585643794514064,
+  9.36919341941903,
+  18.24499093897367
+ ],
+ "box_plot": [
+  -69.10572202627037,
+  -40.40311199095207,
+  -39.65604661591291,
+  30.55528495016671
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are broad and close together, so they could be read as one wide band below x\u2248-54. Panel 0 clearly shows two crests that overlap in x from about -63 to -54, which rules this out."
+       },
+       {
+        "n_lines": 3,
+        "reason": "If the faint upper ridge in panel 0 past x\u2248-54 (up to about x=-52.5, y=4) were a separate piece, a third line would be needed. It looks like the same ridge thinning out, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper, left)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.2,
+            "y": -27
+           },
+           {
+            "x": -63,
+            "y": -18.5
+           },
+           {
+            "x": -60,
+            "y": -11.7
+           },
+           {
+            "x": -57,
+            "y": -5.2
+           },
+           {
+            "x": -53.5,
+            "y": 1.5
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 2.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -67,
+            "y": -30.5
+           },
+           {
+            "x": -63,
+            "y": -22.3
+           },
+           {
+            "x": -60,
+            "y": -15.5
+           },
+           {
+            "x": -57,
+            "y": -9
+           },
+           {
+            "x": -54.5,
+            "y": -3.5
+           }
+          ],
+          "width_above": 1.8,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "There is a clear narrow ridge in panel 0 parallel to line B and about 4.5 y-units above it, ending near x=-54. Panel 1 shows the same ridge about 3.5 units lower and broader."
+       },
+       {
+        "label": "B (lower, right)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -63,
+            "y": -22
+           },
+           {
+            "x": -60,
+            "y": -16.2
+           },
+           {
+            "x": -57,
+            "y": -10
+           },
+           {
+            "x": -51,
+            "y": 3
+           },
+           {
+            "x": -45.5,
+            "y": 14.5
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -63,
+            "y": -25.5
+           },
+           {
+            "x": -60,
+            "y": -19.5
+           },
+           {
+            "x": -57,
+            "y": -13.3
+           },
+           {
+            "x": -51,
+            "y": -0.8
+           },
+           {
+            "x": -45,
+            "y": 11.5
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the dense ridge that runs on alone past x=-54 to the upper right in both panels. In panel 1 it sits about 3.5 y-units lower."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -63,
+        "x_hi": -54,
+        "note": "The two ridges are broad and close here, so the gap between them is only partly resolved and their widths overlap."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -69,
+        "x_hi": -41,
+        "note": "Panel 1 matches panel 0 shifted down by about 3.5 in y, with wider ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:48:36+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are broad and close together, so they could be read as one wide band below x\u2248-54. Panel 0 clearly shows two crests that overlap in x from about -63 to -54, which rules this out."
+   },
+   {
+    "n_lines": 3,
+    "reason": "If the faint upper ridge in panel 0 past x\u2248-54 (up to about x=-52.5, y=4) were a separate piece, a third line would be needed. It looks like the same ridge thinning out, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper, left)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.3002191276592101,
+        "y": 16.64507103067275
+       },
+       {
+        "x": 0.006790056656774495,
+        "y": 15.570539651856642
+       },
+       {
+        "x": 0.2260823311681919,
+        "y": 14.710914548803755
+       },
+       {
+        "x": 0.44537460567960935,
+        "y": 13.88921408265026
+       },
+       {
+        "x": 0.7012155926095963,
+        "y": 13.042230525230504
+       }
+      ],
+      "width_above": 0.278114003928875,
+      "width_below": 0.15169854759756815
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.28559964269178206,
+        "y": 17.087525127832322
+       },
+       {
+        "x": 0.006790056656774495,
+        "y": 16.050918385915608
+       },
+       {
+        "x": 0.2260823311681919,
+        "y": 15.191293282862722
+       },
+       {
+        "x": 0.44537460567960935,
+        "y": 14.369592816709227
+       },
+       {
+        "x": 0.6281181677724572,
+        "y": 13.67430780688704
+       }
+      ],
+      "width_above": 0.278114003928875,
+      "width_below": 0.22754782139635227
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "There is a clear narrow ridge in panel 0 parallel to line B and about 4.5 y-units above it, ending near x=-54. Panel 1 shows the same ridge about 3.5 units lower and broader."
+   },
+   {
+    "label": "B (lower, right)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.006790056656774495,
+        "y": 16.012993749016214
+       },
+       {
+        "x": 0.2260823311681919,
+        "y": 15.279784102294636
+       },
+       {
+        "x": 0.44537460567960935,
+        "y": 14.496008273040534
+       },
+       {
+        "x": 0.8839591547024441,
+        "y": 12.852607340733545
+       },
+       {
+        "x": 1.2859949913067095,
+        "y": 11.398829592923516
+       }
+      ],
+      "width_above": 0.15169854759756815,
+      "width_below": 0.278114003928875
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.006790056656774495,
+        "y": 16.45544784617579
+       },
+       {
+        "x": 0.2260823311681919,
+        "y": 15.696955108187948
+       },
+       {
+        "x": 0.44537460567960935,
+        "y": 14.913179278933846
+       },
+       {
+        "x": 0.8839591547024441,
+        "y": 13.33298607479251
+       },
+       {
+        "x": 1.322543703725279,
+        "y": 11.778075961917438
+       }
+      ],
+      "width_above": 0.22754782139635227,
+      "width_below": 0.278114003928875
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the dense ridge that runs on alone past x=-54 to the upper right in both panels. In panel 1 it sits about 3.5 y-units lower."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.006790056656774495,
+    "x_hi": 0.6646668801910267,
+    "note": "The two ridges are broad and close here, so the gap between them is only partly resolved and their widths overlap."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.4317944923660603,
+    "x_hi": 1.6149334030738356,
+    "note": "Panel 1 matches panel 0 shifted down by about 3.5 in y, with wider ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d3178033962d19b196bc5ec2e1d0b21068851bddc2693afb3f8231b2204f4702",
+  "b2a6d982cdec716d1fb21ac61a368036a6fe2d525ec25df1cdf2f08de003ebed",
+  "283d852a7011d11aee8064372c352bede683605a23c02320513b0c338adf6485",
+  "0df8445d629d83d3df69b0f246ced15ff1fb188e413494b41ebb1472ddbefc8a"
+ ],
+ "usage": {
+  "input_tokens": 8321,
+  "output_tokens": 1637,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizwyxszwYeKg86F2zG7"
+ ]
+}

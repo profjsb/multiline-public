@@ -1,0 +1,244 @@
+{
+ "dataset": "sim:crossing_r2",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "364ed1a70e7141d3e34ef09b693fef1dcdc1d95490b9ea1418391f4df6f0ed2d",
+ "blind_map": {
+  "sx": 7.079178484241897,
+  "tx": -63.31363123069026,
+  "sy": -11.771745444860377,
+  "ty": 91.94724393616542
+ },
+ "box_data": [
+  -0.03436285322377988,
+  1.9735546725428108,
+  -0.2722884902772526,
+  10.124483614071895
+ ],
+ "box_plot": [
+  -63.55689200188921,
+  -49.342485455350136,
+  -27.235599929348936,
+  95.15255473127458
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The two lines could instead be two bent lines that meet at the crossing (steep then shallow, or shallow then steep). This is unlikely because each arm keeps the same slope on both sides of the crossing. A fit that allows a slope break near x=-56.3 would tell them apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -61.6,
+            "y": -6
+           },
+           {
+            "x": -59,
+            "y": 13
+           },
+           {
+            "x": -56.3,
+            "y": 33
+           },
+           {
+            "x": -53.5,
+            "y": 54
+           },
+           {
+            "x": -50.8,
+            "y": 74
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This dense, narrow ridge runs from x=-61.6 to x=-50.8 with a constant slope of about 7.5, and it continues straight through the crossing."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -61.6,
+            "y": 22.5
+           },
+           {
+            "x": -59,
+            "y": 28
+           },
+           {
+            "x": -56.3,
+            "y": 32.5
+           },
+           {
+            "x": -53.5,
+            "y": 37.5
+           },
+           {
+            "x": -50.8,
+            "y": 42.5
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This clear ridge has a slope of about 2 that is the same on both sides of where it crosses the steep line."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -57.3,
+        "x_hi": -55.3,
+        "note": "The two lines cross near (-56.3, 33), so here their points cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:48+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The two lines could instead be two bent lines that meet at the crossing (steep then shallow, or shallow then steep). This is unlikely because each arm keeps the same slope on both sides of the crossing. A fit that allows a slope break near x=-56.3 would tell them apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.24206639718221093,
+        "y": 8.320537034627252
+       },
+       {
+        "x": 0.6093406516437345,
+        "y": 6.706502812684785
+       },
+       {
+        "x": 0.9907408389691631,
+        "y": 5.007519421166398
+       },
+       {
+        "x": 1.3862669591584955,
+        "y": 3.2235868600720927
+       },
+       {
+        "x": 1.7676671464839242,
+        "y": 1.5246034685537062
+       }
+      ],
+      "width_above": 0.33979667830367727,
+      "width_below": 0.33979667830367727
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This dense, narrow ridge runs from x=-61.6 to x=-50.8 with a constant slope of about 7.5, and it continues straight through the crossing."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.24206639718221093,
+        "y": 5.899485701713552
+       },
+       {
+        "x": 0.6093406516437345,
+        "y": 5.4322652690459945
+       },
+       {
+        "x": 0.9907408389691631,
+        "y": 5.049994005954358
+       },
+       {
+        "x": 1.3862669591584955,
+        "y": 4.625248158074761
+       },
+       {
+        "x": 1.7676671464839242,
+        "y": 4.200502310195165
+       }
+      ],
+      "width_above": 0.29732209351571764,
+      "width_below": 0.29732209351571764
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This clear ridge has a slope of about 2 that is the same on both sides of where it crosses the steep line."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8494815103301157,
+    "x_hi": 1.1320001676082105,
+    "note": "The two lines cross near (-56.3, 33), so here their points cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b4c3360fb346ce0c1f572a67e3ce193a512c796fba3a114586bb1e09306f6577",
+  "acd6b6819fff831daf3a6f7c9c5473d11e0e653192d3e83b0cc115aec5b40695",
+  "3f9c91f63f63aad6469db7dfd4ea1ee48e287617fc706f5f8adb157f66b65318",
+  "df0102f55e5d15c24bcd9fe52d5c8848918e1a381d2074f702f91404c9b55f56"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1163,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizMVpGER7c9LUZt4Xm6"
+ ]
+}

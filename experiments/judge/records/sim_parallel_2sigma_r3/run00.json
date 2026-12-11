@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 4.294494055150207,
+  "tx": 89.17408754007285,
+  "sy": 0.9690500302618124,
+  "ty": 56.76134659092131
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  89.06296154167623,
+  97.93394327097141,
+  56.498130656593034,
+  66.60125210887531
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band looks slightly wider and has a mild kink near x\u224891\u201392, so it might be two overlapping segments. A zoom showing two separate crests or a clear change of slope would support this; the views shown suggest one continuous ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 90.05,
+            "y": 64.0
+           },
+           {
+            "x": 91.5,
+            "y": 63.05
+           },
+           {
+            "x": 93.0,
+            "y": 62.1
+           },
+           {
+            "x": 95.0,
+            "y": 60.75
+           },
+           {
+            "x": 96.9,
+            "y": 59.45
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In every binning there is one dense, narrow, straight ridge running from about (90,64) down to (96.9,59.5) with a clear crest, and both of its ends are sharp."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 89.9,
+        "x_hi": 90.2,
+        "note": "The ridge starts abruptly at x\u224890, where it is thickest and most vertical. This may be a cutoff in the data rather than where the line really ends."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 96.7,
+        "x_hi": 97.0,
+        "note": "The ridge ends sharply at x\u224896.9, which looks like the edge of the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:46+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band looks slightly wider and has a mild kink near x\u224891\u201392, so it might be two overlapping segments. A zoom showing two separate crests or a clear change of slope would support this; the views shown suggest one continuous ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20396173534731174,
+        "y": 7.469844882129552
+       },
+       {
+        "x": 0.5416033716795541,
+        "y": 6.489503341101647
+       },
+       {
+        "x": 0.8908878230577351,
+        "y": 5.50916180007375
+       },
+       {
+        "x": 1.3566004248953099,
+        "y": 4.116044873349888
+       },
+       {
+        "x": 1.799027396641007,
+        "y": 2.7745248698380256
+       }
+      ],
+      "width_above": 0.4127753856959587,
+      "width_below": 0.4127753856959587
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In every binning there is one dense, narrow, straight ridge running from about (90,64) down to (96.9,59.5) with a clear crest, and both of its ends are sharp."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16903329020949562,
+    "x_hi": 0.23889018048513116,
+    "note": "The ridge starts abruptly at x\u224890, where it is thickest and most vertical. This may be a cutoff in the data rather than where the line really ends."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7524561364572488,
+    "x_hi": 1.8223130267328844,
+    "note": "The ridge ends sharply at x\u224896.9, which looks like the edge of the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "ef6085a4c8013f514900ede00a9479f87fd939350e010445fed98f3c8e726510",
+  "cb6e828eda75246ede214782ac8d6ccc3a9c05849395be2d337223e7e23f2106",
+  "7de36f19d0579a746fe5667aefea0ce4ae5f58125cdb86c35d8ea1296200889f",
+  "55b27163b89bc78055d256f3a5ab78bb38921ebe06e303cc48cab5c6d1bdc44d"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 698,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizeziJJC5vzrkzDrS7E"
+ ]
+}

@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r1",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "021e482a44efb03e139f00bdca38b0a0f13b24347e900dfa9e29979b6c2fb81f",
+ "blind_map": {
+  "sx": 1.536552870552934,
+  "tx": 47.45600218179492,
+  "sy": -3.200811058139896,
+  "ty": -5.967579301628163
+ },
+ "box_data": [
+  -0.05968824867662123,
+  2.0597477635236285,
+  -0.28084691292492375,
+  10.297368272855213
+ ],
+ "box_plot": [
+  47.36428803195258,
+  50.62091352045214,
+  -38.92750953912205,
+  -5.068641397093614
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A slight excess of points near x\u224850.4\u201350.5 could be a faint vertical feature or an edge effect. A fit that finds a real narrow crest there, rather than random clumping, would support one line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 50.35,
+        "x_hi": 50.55,
+        "note": "Possible slight concentration of points near the right edge. It looks like random clumping, not a ridge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:42+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A slight excess of points near x\u224850.4\u201350.5 could be a faint vertical feature or an edge effect. A fit that finds a real narrow crest there, rather than random clumping, would support one line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.8834352358885404,
+    "x_hi": 2.013596718667864,
+    "note": "Possible slight concentration of points near the right edge. It looks like random clumping, not a ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "dcca221ce92269a1c391f87a56ab16711610b07767eabc4e800f6435d2bdf344",
+  "b2009b6ec01c71c7b88e893203462508e21160ed712a64aef629d7d35c0c1623",
+  "dedcc2d25bd9ece3a9c3eafadfb8571ae44d8c748cb34ec717038a9bd41dfd08",
+  "d8387a5aec2492e68b1cb91af151616edb28a742f625e3b51c5f07c08c4f97c6"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 206,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyxtuw4UBnTeLmPXoT3"
+ ]
+}

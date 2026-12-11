@@ -1,0 +1,738 @@
+{
+ "dataset": "sim:lpv_like_r3",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b263018534a50f0d5e524bc73671fc2edd3a3f2cfe0755ebefce2f4d91b48e81",
+ "blind_map": {
+  "sx": 11.599961399250837,
+  "tx": -100.32638933979788,
+  "sy": 1.5831149710587504,
+  "ty": 5.958642415283544
+ },
+ "box_data": [
+  0.3188457819182863,
+  3.0054875525914846,
+  8.854186947822527,
+  14.815641057330666
+ ],
+ "box_plot": [
+  -96.62779057723182,
+  -65.4628497438078,
+  19.97583832893437,
+  29.413505578976412
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 6,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 5,
+        "reason": "The faint lower ridge L6 may just be a lump in the background below L4. A fit that finds no crest along x=-82..-75 would rule it out."
+       },
+       {
+        "n_lines": 7,
+        "reason": "The dense blob near (-87,25.1), between the lower ends of L1 and L2, might be a separate short ridge. Points scattered below L6 near (-80,23)-(-77,21.6) could also be another faint ridge."
+       }
+      ],
+      "lines": [
+       {
+        "label": "L1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -94.5,
+            "y": 28.3
+           },
+           {
+            "x": -92,
+            "y": 27.2
+           },
+           {
+            "x": -90,
+            "y": 26.3
+           },
+           {
+            "x": -88,
+            "y": 25.1
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -95.5,
+            "y": 29.1
+           },
+           {
+            "x": -92,
+            "y": 27.8
+           },
+           {
+            "x": -90,
+            "y": 26.9
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "In panel 0 this is a clear outermost band. In panel 1 it is only a diffuse edge of the cloud."
+       },
+       {
+        "label": "L2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -91,
+            "y": 28.4
+           },
+           {
+            "x": -89,
+            "y": 27.4
+           },
+           {
+            "x": -87,
+            "y": 26.4
+           },
+           {
+            "x": -84.5,
+            "y": 25.1
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.7
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -89,
+            "y": 28.1
+           },
+           {
+            "x": -86.5,
+            "y": 26.9
+           },
+           {
+            "x": -84.5,
+            "y": 25.8
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge in panel 0, and the matching dense streak shows in panel 1 about 0.6-0.7 higher."
+       },
+       {
+        "label": "L3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -88,
+            "y": 28.4
+           },
+           {
+            "x": -86,
+            "y": 27.6
+           },
+           {
+            "x": -84,
+            "y": 26.6
+           },
+           {
+            "x": -82,
+            "y": 25.6
+           },
+           {
+            "x": -81,
+            "y": 25
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -85,
+            "y": 28.2
+           },
+           {
+            "x": -83,
+            "y": 27
+           },
+           {
+            "x": -81.2,
+            "y": 25.8
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A distinct dense band in panel 0. In panel 1 it is the right-hand dense lobe."
+       },
+       {
+        "label": "L4",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -84.3,
+            "y": 28.3
+           },
+           {
+            "x": -80,
+            "y": 26.1
+           },
+           {
+            "x": -76,
+            "y": 24
+           },
+           {
+            "x": -72,
+            "y": 22
+           },
+           {
+            "x": -70.5,
+            "y": 21.2
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.9
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -80,
+            "y": 26.6
+           },
+           {
+            "x": -76,
+            "y": 24.6
+           },
+           {
+            "x": -72,
+            "y": 22.5
+           }
+          ],
+          "width_above": 0.8,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a long, continuous ridge. In panel 1 it is visible only weakly, against a lot of background."
+       },
+       {
+        "label": "L5",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -80.5,
+            "y": 28.3
+           },
+           {
+            "x": -76,
+            "y": 25.8
+           },
+           {
+            "x": -72,
+            "y": 23.6
+           },
+           {
+            "x": -68,
+            "y": 21.4
+           },
+           {
+            "x": -67.3,
+            "y": 21.1
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.8
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -76,
+            "y": 26.2
+           },
+           {
+            "x": -73,
+            "y": 24.8
+           },
+           {
+            "x": -70.5,
+            "y": 23.4
+           },
+           {
+            "x": -68,
+            "y": 22.1
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the outermost right-hand ridge. It is clear in panel 0, and in panel 1 it is the most visible ridge on the lower right."
+       },
+       {
+        "label": "L6",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -82,
+            "y": 24.4
+           },
+           {
+            "x": -78,
+            "y": 22.6
+           },
+           {
+            "x": -75.5,
+            "y": 21.2
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A faint, sparse band below L4, seen only in panel 0 and hard to separate from the background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.18
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -96,
+        "x_hi": -66,
+        "note": "The data are cut off sharply at y\u224828.4 in panel 0 and y\u224829.1 in panel 1. These are edges, not ridges."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -96,
+        "x_hi": -66,
+        "note": "Panel 1 sits about 0.6-0.7 higher than panel 0 and is much sparser with more background, so its ridges are blurred."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -89,
+        "x_hi": -83.5,
+        "note": "Near y\u224825 the lower ends of L1-L3 crowd into dense blobs, and the lower cutoff near y\u224824.8 may be a data edge."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -92,
+        "x_hi": -80,
+        "note": "The upper cloud is too blended to separate L1-L4 reliably."
+       }
+      ]
+     },
+     "zooms": 4
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:57:36+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 6,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 5,
+    "reason": "The faint lower ridge L6 may just be a lump in the background below L4. A fit that finds no crest along x=-82..-75 would rule it out."
+   },
+   {
+    "n_lines": 7,
+    "reason": "The dense blob near (-87,25.1), between the lower ends of L1 and L2, might be a separate short ridge. Points scattered below L6 near (-80,23)-(-77,21.6) could also be another faint ridge."
+   }
+  ],
+  "lines": [
+   {
+    "label": "L1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5022766144871975,
+        "y": 14.11227737286514
+       },
+       {
+        "x": 0.7177945730350128,
+        "y": 13.417444704291267
+       },
+       {
+        "x": 0.8902089398732651,
+        "y": 12.848945248185373
+       },
+       {
+        "x": 1.0626233067115174,
+        "y": 12.090945973377515
+       }
+      ],
+      "width_above": 0.4421662436379186,
+      "width_below": 0.3158330311699419
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.41606943106807137,
+        "y": 14.61761022273705
+       },
+       {
+        "x": 0.7177945730350128,
+        "y": 13.796444341695198
+       },
+       {
+        "x": 0.8902089398732651,
+        "y": 13.227944885589304
+       }
+      ],
+      "width_above": 0.4421662436379186,
+      "width_below": 0.3158330311699419
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "In panel 0 this is a clear outermost band. In panel 1 it is only a diffuse edge of the cloud."
+   },
+   {
+    "label": "L2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.804001756454139,
+        "y": 14.17544397909913
+       },
+       {
+        "x": 0.9764161232923912,
+        "y": 13.543777916759245
+       },
+       {
+        "x": 1.1488304901306434,
+        "y": 12.912111854419361
+       },
+       {
+        "x": 1.364348448678459,
+        "y": 12.090945973377515
+       }
+      ],
+      "width_above": 0.5053328498719071,
+      "width_below": 0.4421662436379186
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.9764161232923912,
+        "y": 13.985944160397166
+       },
+       {
+        "x": 1.1919340818402067,
+        "y": 13.227944885589304
+       },
+       {
+        "x": 1.364348448678459,
+        "y": 12.53311221701543
+       }
+      ],
+      "width_above": 0.5053328498719071,
+      "width_below": 0.4421662436379186
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge in panel 0, and the matching dense streak shows in panel 1 about 0.6-0.7 higher."
+   },
+   {
+    "label": "L3",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.0626233067115174,
+        "y": 14.17544397909913
+       },
+       {
+        "x": 1.2350376735497697,
+        "y": 13.670111129227225
+       },
+       {
+        "x": 1.407452040388022,
+        "y": 13.038445066887341
+       },
+       {
+        "x": 1.5798664072262742,
+        "y": 12.406779004547456
+       },
+       {
+        "x": 1.6660735906454003,
+        "y": 12.027779367143525
+       }
+      ],
+      "width_above": 0.5053328498719071,
+      "width_below": 0.5053328498719071
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3212448569688957,
+        "y": 14.04911076663115
+       },
+       {
+        "x": 1.493659223807148,
+        "y": 13.291111491823294
+       },
+       {
+        "x": 1.648832153961575,
+        "y": 12.53311221701543
+       }
+      ],
+      "width_above": 0.5053328498719071,
+      "width_below": 0.5053328498719071
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A distinct dense band in panel 0. In panel 1 it is the right-hand dense lobe."
+   },
+   {
+    "label": "L4",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3815898853622843,
+        "y": 14.11227737286514
+       },
+       {
+        "x": 1.7522807740645265,
+        "y": 12.722612035717399
+       },
+       {
+        "x": 2.097109507741031,
+        "y": 11.396113304803642
+       },
+       {
+        "x": 2.4419382414175357,
+        "y": 10.132781180123875
+       },
+       {
+        "x": 2.5712490165462247,
+        "y": 9.627448330251966
+       }
+      ],
+      "width_above": 0.5053328498719071,
+      "width_below": 0.5684994561058955
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.7522807740645265,
+        "y": 13.038445066887341
+       },
+       {
+        "x": 2.097109507741031,
+        "y": 11.775112942207572
+       },
+       {
+        "x": 2.4419382414175357,
+        "y": 10.448614211293815
+       }
+      ],
+      "width_above": 0.5053328498719071,
+      "width_below": 0.5684994561058955
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a long, continuous ridge. In panel 1 it is visible only weakly, against a lot of background."
+   },
+   {
+    "label": "L5",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.7091771823549633,
+        "y": 14.11227737286514
+       },
+       {
+        "x": 2.097109507741031,
+        "y": 12.53311221701543
+       },
+       {
+        "x": 2.4419382414175357,
+        "y": 11.143446879867689
+       },
+       {
+        "x": 2.7867669750940403,
+        "y": 9.753781542719942
+       },
+       {
+        "x": 2.8471120034874287,
+        "y": 9.56428172401798
+       }
+      ],
+      "width_above": 0.3158330311699419,
+      "width_below": 0.5053328498719071
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.097109507741031,
+        "y": 12.785778641951383
+       },
+       {
+        "x": 2.3557310579984096,
+        "y": 11.901446154675547
+       },
+       {
+        "x": 2.5712490165462247,
+        "y": 11.01711366739971
+       },
+       {
+        "x": 2.7867669750940403,
+        "y": 10.195947786357863
+       }
+      ],
+      "width_above": 0.3158330311699419,
+      "width_below": 0.5053328498719071
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the outermost right-hand ridge. It is clear in panel 0, and in panel 1 it is the most visible ridge on the lower right."
+   },
+   {
+    "label": "L6",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5798664072262742,
+        "y": 11.648779729739594
+       },
+       {
+        "x": 1.9246951409027788,
+        "y": 10.511780817527805
+       },
+       {
+        "x": 2.140213099450594,
+        "y": 9.627448330251966
+       }
+      ],
+      "width_above": 0.5684994561058955,
+      "width_below": 0.3158330311699419
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A faint, sparse band below L4, seen only in panel 0 and hard to separate from the background."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.18
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.3729658393585083,
+    "x_hi": 2.9591813419322923,
+    "note": "The data are cut off sharply at y\u224828.4 in panel 0 and y\u224829.1 in panel 1. These are edges, not ridges."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.3729658393585083,
+    "x_hi": 2.9591813419322923,
+    "note": "Panel 1 sits about 0.6-0.7 higher than panel 0 and is much sparser with more background, so its ridges are blurred."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.9764161232923912,
+    "x_hi": 1.450555632097585,
+    "note": "Near y\u224825 the lower ends of L1-L3 crowd into dense blobs, and the lower cutoff near y\u224824.8 may be a data edge."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.7177945730350128,
+    "x_hi": 1.7522807740645265,
+    "note": "The upper cloud is too blended to separate L1-L4 reliably."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "50593ea2ec4a709651f75bc9452ba5d85f1727008605c098208a01d453e390dd",
+  "b9e1153f41c61a2651b0783ab70ce96c9d6c433dc45bb65584e32b8625deda82",
+  "384372ed7e0469cd7db14f45831ef87a460ceee6016130bf9334730aaa9f8b59",
+  "f2c6f5a618b489c41466840c437df3df6a30ff93a4662dee4ed27789a2734c45",
+  "7503bb06d3fb143d6c13c26c53e8edc9c346abf9b5bb136733979b12ff2e176d",
+  "01dd13898dc2484ae33175c1f8a998c9724450daa204c025d0c52c2a4175a980",
+  "b55d072f9a673e102dbe69eee27b8190ebd0d3d452db1ed24c12c819a98dc0a7",
+  "e50826807bf978361295bcb3ee2717dde00d08cee2ac6b9e0cd510d1806cf377"
+ ],
+ "usage": {
+  "input_tokens": 37304,
+  "output_tokens": 6988,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chj1doQzFt2ru4CMzfMwh",
+  "req_011Chj1eKNYcdnynoqxHX61E",
+  "req_011Chj1gRPWLvRHBbkPTgFzh"
+ ]
+}

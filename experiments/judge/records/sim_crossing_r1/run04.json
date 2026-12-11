@@ -1,0 +1,272 @@
+{
+ "dataset": "sim:crossing_r1",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5e033948e2a53352103bc51a8b798c052cc383d4b24c05ddd97f66e06d107d5d",
+ "blind_map": {
+  "sx": 6.188543486731458,
+  "tx": 22.942425273996818,
+  "sy": 7.782111512925805,
+  "ty": -73.9959743068022
+ },
+ "box_data": [
+  -0.0447611994268036,
+  2.0446253745607676,
+  -0.2633078710911747,
+  10.268420265932427
+ ],
+ "box_plot": [
+  22.665418644825785,
+  35.59567831854072,
+  -76.04506552186481,
+  5.914017264271209
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge looks flatter left of x\u224828 (slope \u2248 -0.7) than right of it (\u2248 -1.5). If a fit wants it as two separate segments rather than one line with a break, the count becomes 3."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24.2,
+            "y": -9.5
+           },
+           {
+            "x": 27.0,
+            "y": -24.0
+           },
+           {
+            "x": 29.5,
+            "y": -36.5
+           },
+           {
+            "x": 31.5,
+            "y": -47.0
+           },
+           {
+            "x": 34.0,
+            "y": -59.5
+           }
+          ],
+          "width_above": 3.0,
+          "width_below": 3.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, dense, narrow diagonal ridge runs straight from (24.2,-9.5) to (34,-60) at a slope of about -5.1, and it shows in every panel."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24.2,
+            "y": -29.5
+           },
+           {
+            "x": 26.0,
+            "y": -30.8
+           },
+           {
+            "x": 28.0,
+            "y": -32.3
+           },
+           {
+            "x": 31.0,
+            "y": -37.0
+           },
+           {
+            "x": 34.0,
+            "y": -41.0
+           }
+          ],
+          "width_above": 3.5,
+          "width_below": 3.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second, shallower ridge runs from (24.2,-29.5) to (34,-41) and crosses line A near x\u224829\u201330; it is a bit wider than A and its slope may steepen slightly past x\u224828."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 28.5,
+        "x_hi": 30.5,
+        "note": "The two ridges cross and overlap here, so it is unclear which line each point belongs to."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 27.5,
+        "x_hi": 29.0,
+        "note": "Line B may steepen here, from a slope of about -0.7 to about -1.5; this is uncertain because it is close to the crossing."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 23.9,
+        "x_hi": 34.2,
+        "note": "Both ridges start sharply near x\u224824.1 and stop sharply near x\u224834.1, which looks like a cut-off in the data rather than the real ends of the lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge looks flatter left of x\u224828 (slope \u2248 -0.7) than right of it (\u2248 -1.5). If a fit wants it as two separate segments rather than one line with a break, the count becomes 3."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2032101299279036,
+        "y": 8.287721680635997
+       },
+       {
+        "x": 0.655659079507613,
+        "y": 6.424474157657686
+       },
+       {
+        "x": 1.059631355918068,
+        "y": 4.818226293021212
+       },
+       {
+        "x": 1.3828091770464317,
+        "y": 3.468978086726573
+       },
+       {
+        "x": 1.7867814534568864,
+        "y": 1.8627302220900983
+       }
+      ],
+      "width_above": 0.3854994875127539,
+      "width_below": 0.3854994875127539
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, dense, narrow diagonal ridge runs straight from (24.2,-9.5) to (34,-60) at a slope of about -5.1, and it shows in every panel."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2032101299279036,
+        "y": 5.717725097217637
+       },
+       {
+        "x": 0.49407016894343114,
+        "y": 5.550675319295444
+       },
+       {
+        "x": 0.8172479900717949,
+        "y": 5.357925575539068
+       },
+       {
+        "x": 1.3020147217643407,
+        "y": 4.753976378435753
+       },
+       {
+        "x": 1.7867814534568864,
+        "y": 4.2399770617520804
+       }
+      ],
+      "width_above": 0.4497494020982129,
+      "width_below": 0.4497494020982129
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second, shallower ridge runs from (24.2,-29.5) to (34,-41) and crosses line A near x\u224829\u201330; it is a bit wider than A and its slope may steepen slightly past x\u224828."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8980424453538859,
+    "x_hi": 1.2212202664822498,
+    "note": "The two ridges cross and overlap here, so it is unclear which line each point belongs to."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 0.736453534789704,
+    "x_hi": 0.9788369006359768,
+    "note": "Line B may steepen here, from a slope of about -0.7 to about -1.5; this is uncertain because it is close to the crossing."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1547334567586489,
+    "x_hi": 1.8190992355697233,
+    "note": "Both ridges start sharply near x\u224824.1 and stop sharply near x\u224834.1, which looks like a cut-off in the data rather than the real ends of the lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0be0b97cc229b0fa715504ede52a3b051fe946d5ee202cb4d1d55d3df4e683a0",
+  "6de6650955a9c52a5de7ea6146a64c62d8b8e54378c9f19719629933c3403b35",
+  "7ac5e222c70ab514788228004cc745f0345b17007e2585957b99ccd1136b738b",
+  "fa28dfdff6cb29fa592d890c813d31337dea30f7d2899e9002c5ada83f6d7846"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1290,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizKUe1nC53uUh9HX7gj"
+ ]
+}

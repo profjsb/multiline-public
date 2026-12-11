@@ -1,0 +1,673 @@
+{
+ "dataset": "sim:lpv_like_r3",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b263018534a50f0d5e524bc73671fc2edd3a3f2cfe0755ebefce2f4d91b48e81",
+ "blind_map": {
+  "sx": 24.46032813712788,
+  "tx": -61.83055009628185,
+  "sy": -0.36625398661805286,
+  "ty": 23.22221217271305
+ },
+ "box_data": [
+  0.3188457819182863,
+  3.0054875525914846,
+  8.854186947822527,
+  14.815641057330666
+ ],
+ "box_plot": [
+  -54.03147764542145,
+  11.684661652159257,
+  17.79592457116359,
+  19.97933090481152
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 5,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "In panel 0 the leftmost ridge (L5) shows up mainly inside the dense band and has no clear continuation to the upper right. If the fit finds it only over y<18.9, it may be part of a broad cloud rather than a line."
+       },
+       {
+        "n_lines": 6,
+        "reason": "At y~18.2\u201318.3 there are faint streaks near x\u2248-26 and x\u2248-20. If these are separate from the lower ends of L2 and L3, there would be one more parallel ridge. Fitting free intercepts would settle this."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Panel 1 by itself shows only about three ridge-like features clearly (L1 at the upper right and the blobs on L3/L4). If panel 0's sharpness came from the extra dense component, fewer real lines might be supported."
+       }
+      ],
+      "lines": [
+       {
+        "label": "L1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -14,
+            "y": 18.4
+           },
+           {
+            "x": -8,
+            "y": 18.78
+           },
+           {
+            "x": 0,
+            "y": 19.28
+           },
+           {
+            "x": 7.5,
+            "y": 19.75
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.15
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -8,
+            "y": 18.63
+           },
+           {
+            "x": 0,
+            "y": 19.13
+           },
+           {
+            "x": 7,
+            "y": 19.57
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the clearest narrow ridge in panel 0, running from (-8,18.78) to (7.5,19.75), and it reappears about 0.15 lower in panel 1."
+       },
+       {
+        "label": "L2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -24,
+            "y": 18.26
+           },
+           {
+            "x": -16,
+            "y": 18.74
+           },
+           {
+            "x": -8,
+            "y": 19.22
+           },
+           {
+            "x": 0,
+            "y": 19.7
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -20,
+            "y": 18.35
+           },
+           {
+            "x": -16,
+            "y": 18.59
+           },
+           {
+            "x": -8,
+            "y": 19.07
+           },
+           {
+            "x": 0,
+            "y": 19.55
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 a clear parallel ridge runs through the blob at (-16,18.75) up to (0,19.7). In panel 1 it is fainter and more diffuse."
+       },
+       {
+        "label": "L3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -33,
+            "y": 18.14
+           },
+           {
+            "x": -28,
+            "y": 18.45
+           },
+           {
+            "x": -22,
+            "y": 18.83
+           },
+           {
+            "x": -12,
+            "y": 19.45
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -32,
+            "y": 18.05
+           },
+           {
+            "x": -22,
+            "y": 18.67
+           },
+           {
+            "x": -14,
+            "y": 19.17
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 a dense, narrow ridge runs from (-33,18.14) to (-22,18.83), with a faint continuation up to about (-12,19.45). Panel 1 has a matching elongated blob near (-22,18.6)."
+       },
+       {
+        "label": "L4",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -40,
+            "y": 18.1
+           },
+           {
+            "x": -34,
+            "y": 18.46
+           },
+           {
+            "x": -28,
+            "y": 18.82
+           },
+           {
+            "x": -16,
+            "y": 19.54
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -40,
+            "y": 17.95
+           },
+           {
+            "x": -34,
+            "y": 18.31
+           },
+           {
+            "x": -28,
+            "y": 18.67
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge in panel 0, crossing the darkest blob at (-28,18.8), with a faint upper continuation near (-15,19.5). In panel 1 the densest blob at (-29,18.6) lies on it."
+       },
+       {
+        "label": "L5",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -47,
+            "y": 18.08
+           },
+           {
+            "x": -41,
+            "y": 18.44
+           },
+           {
+            "x": -35,
+            "y": 18.8
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.2
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -48,
+            "y": 17.9
+           },
+           {
+            "x": -42,
+            "y": 18.25
+           },
+           {
+            "x": -36,
+            "y": 18.6
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "In panel 0 the leftmost parallel ridge is clear from (-47,18.08) to (-35,18.8), but no continuation above y\u224818.9 is visible. In panel 1 it is blurred into the broad cloud."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -48,
+        "x_hi": -20,
+        "note": "Density stops sharply near y\u224818.9. All ridges are much denser below this level, which looks like a selection edge or an extra dense component, not a change in the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -50,
+        "x_hi": -20,
+        "note": "The data are cut off sharply at the bottom, at y\u224818.03 in panel 0 and y\u224817.87 in panel 1."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -50,
+        "x_hi": 10,
+        "note": "Panel 1 appears shifted down by about 0.15 relative to panel 0. Its ridges are broader and blurrier and it has a higher background fraction (~20%)."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -48,
+        "x_hi": -30,
+        "note": "Here L4 and L5 blend into one broad cloud in panel 1."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 2,
+        "x_hi": 9,
+        "note": "Below L1 there is a diffuse patch of points (y 18.2\u201318.9) with no crest; this is background, not a line."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:57:20+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 5,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "In panel 0 the leftmost ridge (L5) shows up mainly inside the dense band and has no clear continuation to the upper right. If the fit finds it only over y<18.9, it may be part of a broad cloud rather than a line."
+   },
+   {
+    "n_lines": 6,
+    "reason": "At y~18.2\u201318.3 there are faint streaks near x\u2248-26 and x\u2248-20. If these are separate from the lower ends of L2 and L3, there would be one more parallel ridge. Fitting free intercepts would settle this."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Panel 1 by itself shows only about three ridge-like features clearly (L1 at the upper right and the blobs on L3/L4). If panel 0's sharpness came from the extra dense component, fewer real lines might be supported."
+   }
+  ],
+  "lines": [
+   {
+    "label": "L1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.955433705882332,
+        "y": 13.166306303559459
+       },
+       {
+        "x": 2.200728861628534,
+        "y": 12.128774934934974
+       },
+       {
+        "x": 2.5277890692901375,
+        "y": 10.763602081481713
+       },
+       {
+        "x": 2.8344080139728907,
+        "y": 9.480339599235649
+       }
+      ],
+      "width_above": 0.40955185603597855,
+      "width_below": 0.5460691413813048
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.200728861628534,
+        "y": 12.538326790970958
+       },
+       {
+        "x": 2.5277890692901375,
+        "y": 11.173153937517696
+       },
+       {
+        "x": 2.8139667509940405,
+        "y": 9.971801826478822
+       }
+      ],
+      "width_above": 0.40955185603597855,
+      "width_below": 0.5460691413813048
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the clearest narrow ridge in panel 0, running from (-8,18.78) to (7.5,19.75), and it reappears about 0.15 lower in panel 1."
+   },
+   {
+    "label": "L2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5466084463053278,
+        "y": 13.548554702526365
+       },
+       {
+        "x": 1.873668653966931,
+        "y": 12.237988763211241
+       },
+       {
+        "x": 2.200728861628534,
+        "y": 10.927422823896109
+       },
+       {
+        "x": 2.5277890692901375,
+        "y": 9.616856884580978
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.5460691413813048
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.7101385501361295,
+        "y": 13.302823588904777
+       },
+       {
+        "x": 1.873668653966931,
+        "y": 12.647540619247216
+       },
+       {
+        "x": 2.200728861628534,
+        "y": 11.336974679932084
+       },
+       {
+        "x": 2.5277890692901375,
+        "y": 10.02640874061695
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.5460691413813048
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 a clear parallel ridge runs through the blob at (-16,18.75) up to (0,19.7). In panel 1 it is fainter and more diffuse."
+   },
+   {
+    "label": "L3",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1786657126860243,
+        "y": 13.87619618735515
+       },
+       {
+        "x": 1.3830783424745263,
+        "y": 13.029789018214132
+       },
+       {
+        "x": 1.6283734982207287,
+        "y": 11.992257649589655
+       },
+       {
+        "x": 2.0371987577977326,
+        "y": 10.299443311307607
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.5460691413813048
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.2195482386437246,
+        "y": 14.121927300976736
+       },
+       {
+        "x": 1.6283734982207287,
+        "y": 12.42911296269469
+       },
+       {
+        "x": 1.955433705882332,
+        "y": 11.063940109241427
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.5460691413813048
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 a dense, narrow ridge runs from (-33,18.14) to (-22,18.83), with a faint continuation up to about (-12,19.45). Panel 1 has a matching elongated blob near (-22,18.6)."
+   },
+   {
+    "label": "L4",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8924880309821215,
+        "y": 13.985410015631409
+       },
+       {
+        "x": 1.137783186728324,
+        "y": 13.002485561145061
+       },
+       {
+        "x": 1.3830783424745263,
+        "y": 12.019561106658715
+       },
+       {
+        "x": 1.873668653966931,
+        "y": 10.053712197686021
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.5460691413813048
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8924880309821215,
+        "y": 14.394961871667393
+       },
+       {
+        "x": 1.137783186728324,
+        "y": 13.412037417181047
+       },
+       {
+        "x": 1.3830783424745263,
+        "y": 12.42911296269469
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.5460691413813048
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge in panel 0, crossing the darkest blob at (-28,18.8), with a faint upper continuation near (-15,19.5). In panel 1 the densest blob at (-29,18.6) lies on it."
+   },
+   {
+    "label": "L5",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.6063103492782187,
+        "y": 14.040016929769548
+       },
+       {
+        "x": 0.8516055050244211,
+        "y": 13.057092475283191
+       },
+       {
+        "x": 1.0969006607706235,
+        "y": 12.074168020796844
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.40955185603597855
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.5654278233205183,
+        "y": 14.531479157012722
+       },
+       {
+        "x": 0.8107229790667208,
+        "y": 13.575858159595434
+       },
+       {
+        "x": 1.0560181348129232,
+        "y": 12.620237162178148
+       }
+      ],
+      "width_above": 0.5460691413813048,
+      "width_below": 0.40955185603597855
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "In panel 0 the leftmost parallel ridge is clear from (-47,18.08) to (-35,18.8), but no continuation above y\u224818.9 is visible. In panel 1 it is blurred into the broad cloud."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.15
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5654278233205183,
+    "x_hi": 1.7101385501361295,
+    "note": "Density stops sharply near y\u224818.9. All ridges are much denser below this level, which looks like a selection edge or an extra dense component, not a change in the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.48366277140511754,
+    "x_hi": 1.7101385501361295,
+    "note": "The data are cut off sharply at the bottom, at y\u224818.03 in panel 0 and y\u224817.87 in panel 1."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.48366277140511754,
+    "x_hi": 2.9366143288671416,
+    "note": "Panel 1 appears shifted down by about 0.15 relative to panel 0. Its ridges are broader and blurrier and it has a higher background fraction (~20%)."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.5654278233205183,
+    "x_hi": 1.3013132905591256,
+    "note": "Here L4 and L5 blend into one broad cloud in panel 1."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.609554121205538,
+    "x_hi": 2.895731802909441,
+    "note": "Below L1 there is a diffuse patch of points (y 18.2\u201318.9) with no crest; this is background, not a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "653dd53e3893612460ce1ad818b25cb505c35eb49380df6654e3156721562d38",
+  "37505f7efbc62c04d36e5b6547cf2b36a7ad86b69a4017450b22cc735b4886a4",
+  "6b1d8b84b585f53745b88ba568a8ca9228b637790168ae18818960bc4d8ba704",
+  "620c24ccc815a006714df862a56de4367db7862e9bb9a5192cfc2b83dff1c460",
+  "cdd57b43638bd2fad2bc825996193c7cb59d1df8000a8247f242cc89dc5301ef",
+  "6f7bb142f1fc257f92821db4bbcd1ae6e37eb1411289f2b4017da8f0618b1510"
+ ],
+ "usage": {
+  "input_tokens": 22028,
+  "output_tokens": 7553,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chj1ccrxjwWpStAbhmUrB",
+  "req_011Chj1ecH3d38cxk4c9ZDbJ"
+ ]
+}

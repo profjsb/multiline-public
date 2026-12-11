@@ -1,0 +1,116 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 4.4379489927378275,
+  "tx": -2.816411633586026,
+  "sy": 5.818513900826353,
+  "ty": -56.23065591948293
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  -4.484025940196701,
+  7.263365736222011,
+  -44.206374843125175,
+  -3.982644932066087
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part of the cloud is a broad, roughly horizontal concentration near y\u2248-36 that runs from about x=-1 to x=4. If a fit found a narrow crest there, standing clearly above the smooth falloff, one horizontal line could be argued. In the zooms its vertical width (about 4 or more) is large compared with any line-like feature, so I count it as cloud."
+       },
+       {
+        "n_lines": 2,
+        "reason": "In the 40-cell binning there are faint vertical streaks near x\u22481.0 and x\u22482.3. These look like binning or noise structure, but a fit testing for vertical ridges there would settle it."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -1.0,
+        "x_hi": 4.0,
+        "note": "I see no lines here, with medium confidence. The density peaks broadly near y\u2248-36, x\u22481.5 and falls off smoothly upward to y\u2248-5 and sideways, with no narrow crest. I treated this as a dense cloud, not a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:27+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part of the cloud is a broad, roughly horizontal concentration near y\u2248-36 that runs from about x=-1 to x=4. If a fit found a narrow crest there, standing clearly above the smooth falloff, one horizontal line could be argued. In the zooms its vertical width (about 4 or more) is large compared with any line-like feature, so I count it as cloud."
+   },
+   {
+    "n_lines": 2,
+    "reason": "In the 40-cell binning there are faint vertical streaks near x\u22481.0 and x\u22482.3. These look like binning or noise structure, but a fit testing for vertical ridges there would settle it."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.40929078647780004,
+    "x_hi": 1.5359373541111598,
+    "note": "I see no lines here, with medium confidence. The density peaks broadly near y\u2248-36, x\u22481.5 and falls off smoothly upward to y\u2248-5 and sideways, with no narrow crest. I treated this as a dense cloud, not a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0d1c6c299e863ff16ac40f4666aa7d637261a586158501283c97f65ef05185de",
+  "f21f9066788818022e3fb431abdfeb48b7443ec5d444f2a1b1e4adaa450b4d52",
+  "6f46978a50a69d8e5d53134b52f2e2e32b6f26233d60721610753d4984d3f9b5",
+  "b62067e44bcd698d3bd4078e8c3ec1d50944168a046b3e2b99e90edfa0772fe2",
+  "89c67f040bc346b0b8776d79aff10c5bc66ce0ddc226ad9bc71681bef7249003"
+ ],
+ "usage": {
+  "input_tokens": 12502,
+  "output_tokens": 684,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz6gXGygjoavAyKccTF",
+  "req_011Chiz6zfvpepiCPZiHhWLr"
+ ]
+}

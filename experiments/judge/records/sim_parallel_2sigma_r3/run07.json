@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r3",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0f27e57a3ddbce7c0df2c574af1d1b7e7ac5ed315174c7411267c5e800e0399d",
+ "blind_map": {
+  "sx": 1.125614606773495,
+  "tx": 51.26690414079516,
+  "sy": -0.6914847456545703,
+  "ty": 5.385122965202453
+ },
+ "box_data": [
+  -0.02587638892254368,
+  2.0397876020792793,
+  -0.27162264703419753,
+  10.154176988463135
+ ],
+ "box_plot": [
+  51.2377772994534,
+  53.56291886041108,
+  -1.6363355269964686,
+  5.572945882200917
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "Only if the slight density changes along the ridge, for example the gap near x\u224852.1 or the end segment at x>53.1, were separate segments. The crest stays collinear, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 51.51,
+            "y": 0.15
+           },
+           {
+            "x": 52.0,
+            "y": 1.1
+           },
+           {
+            "x": 52.5,
+            "y": 2.0
+           },
+           {
+            "x": 53.0,
+            "y": 2.95
+           },
+           {
+            "x": 53.28,
+            "y": 3.5
+           }
+          ],
+          "width_above": 0.28,
+          "width_below": 0.28
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, narrow and straight ridge, about 0.5 tall in y, runs from x\u224851.5 to 53.3 and is clear at every bin size and in the scatter plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 51.48,
+        "x_hi": 51.53,
+        "note": "The ridge stops abruptly at a vertical edge near x\u224851.5. This looks like a cut in the data rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 53.25,
+        "x_hi": 53.3,
+        "note": "The ridge also ends fairly sharply near x\u224853.3."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:00+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "Only if the slight density changes along the ridge, for example the gap near x\u224852.1 or the end segment at x>53.1, were separate segments. The crest stays collinear, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21596722158897255,
+        "y": 7.570843750496337
+       },
+       {
+        "x": 0.6512849556085735,
+        "y": 6.19698842545845
+       },
+       {
+        "x": 1.0954867250163278,
+        "y": 4.8954412754225585
+       },
+       {
+        "x": 1.539688494424082,
+        "y": 3.521585950384672
+       },
+       {
+        "x": 1.7884414852924255,
+        "y": 2.7261960253627375
+       }
+      ],
+      "width_above": 0.4049257800111666,
+      "width_below": 0.4049257800111666
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, narrow and straight ridge, about 0.5 tall in y, runs from x\u224851.5 to 53.3 and is clear at every bin size and in the scatter plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18931511542450627,
+    "x_hi": 0.23373529236528548,
+    "note": "The ridge stops abruptly at a vertical edge near x\u224851.5. This looks like a cut in the data rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7617893791279593,
+    "x_hi": 1.8062095560687321,
+    "note": "The ridge also ends fairly sharply near x\u224853.3."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "02bf69849c0b78fb71d3b5e7d484edafdba8844824e0a492f2aaecc69856a33b",
+  "5ec87eb31417dc7a32c9f762bd947a433f6acac8f9787bc9017e3fcd5a0484b2",
+  "115ec3982bbc00babffa53fd894883fe4bbb62bcfec30d719833cedb0bb411ac",
+  "56e5249e74755f69f56cd740c215faf1204a257973d72a32580e38c817903ad7"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 727,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizg5CTQ8pdo9zoCxQzF"
+ ]
+}

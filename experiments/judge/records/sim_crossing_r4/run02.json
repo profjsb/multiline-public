@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:crossing_r4",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e4537a5400bb1a8e952448754f40ee667c6ca2f21f969029f574c13bf43c6d6a",
+ "blind_map": {
+  "sx": 3.2478741551706722,
+  "tx": 28.709399249763397,
+  "sy": -15.24630597885492,
+  "ty": 217.10855082616865
+ },
+ "box_data": [
+  -0.0567087453546211,
+  2.0237857975025157,
+  -0.23921200265446457,
+  10.272087549294575
+ ],
+ "box_plot": [
+  28.525216381353967,
+  35.28240083707328,
+  60.49716100803758,
+  220.75565021245328
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge could be two segments with slightly different slopes on either side of the crossing (about 4 per unit of x at the left, about 5.5 at the right). Fitting one straight line against a broken line would tell them apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 29.4,
+            "y": 89
+           },
+           {
+            "x": 30.4,
+            "y": 110
+           },
+           {
+            "x": 32.0,
+            "y": 141
+           },
+           {
+            "x": 33.6,
+            "y": 174
+           },
+           {
+            "x": 34.45,
+            "y": 192
+           }
+          ],
+          "width_above": 4.5,
+          "width_below": 4.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, narrow, straight dense ridge with a slope of about 20 runs across the whole populated x range in every rendering."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 29.4,
+            "y": 129
+           },
+           {
+            "x": 30.4,
+            "y": 132
+           },
+           {
+            "x": 32.0,
+            "y": 140
+           },
+           {
+            "x": 33.6,
+            "y": 149
+           },
+           {
+            "x": 34.5,
+            "y": 152
+           }
+          ],
+          "width_above": 5,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second distinct straight ridge with a slope of about 4.5 crosses line A near x=32 and stays well separated from it on both sides."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 31.6,
+        "x_hi": 32.4,
+        "note": "The two lines cross near (32, 141), so their points cannot be told apart in this range."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 29.3,
+        "x_hi": 34.6,
+        "note": "Both ridges start and stop sharply at about x=29.35 and x=34.5, which looks like a cut on the data rather than the ridges fading out."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:21+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge could be two segments with slightly different slopes on either side of the crossing (about 4 per unit of x at the left, about 5.5 at the right). Fitting one straight line against a broken line would tell them apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21263162217574014,
+        "y": 8.402596078279041
+       },
+       {
+        "x": 0.5205253250176383,
+        "y": 7.025213253277046
+       },
+       {
+        "x": 1.0131552495646758,
+        "y": 4.9919338449407675
+       },
+       {
+        "x": 1.5057851741117132,
+        "y": 2.827475119937632
+       },
+       {
+        "x": 1.7674948215273272,
+        "y": 1.646861269935922
+       }
+      ],
+      "width_above": 0.29515346250042757,
+      "width_below": 0.29515346250042757
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, narrow, straight dense ridge with a slope of about 20 runs across the whole populated x range in every rendering."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21263162217574014,
+        "y": 5.779009744941908
+       },
+       {
+        "x": 0.5205253250176383,
+        "y": 5.582240769941622
+       },
+       {
+        "x": 1.0131552495646758,
+        "y": 5.057523503274195
+       },
+       {
+        "x": 1.5057851741117132,
+        "y": 4.467216578273341
+       },
+       {
+        "x": 1.7828895066694213,
+        "y": 4.270447603273055
+       }
+      ],
+      "width_above": 0.32794829166714173,
+      "width_below": 0.32794829166714173
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second distinct straight ridge with a slope of about 4.5 crosses line A near x=32 and stays well separated from it on both sides."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.889997768427917,
+    "x_hi": 1.1363127307014347,
+    "note": "The two lines cross near (32, 141), so their points cannot be told apart in this range."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18184225189155098,
+    "x_hi": 1.8136788769536114,
+    "note": "Both ridges start and stop sharply at about x=29.35 and x=34.5, which looks like a cut on the data rather than the ridges fading out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "793c714d7203431f1cab890b6e846e8442ec11e65f2dc22a1ceda63837cdee43",
+  "6e263a6db7c908a6cfabbb5f141f8e459294bad9355b6858434f07fa3e6c03ab",
+  "4541b91c5eddbbb382c80a52ead2b9aa2490ea7a2293e8c008028b5d0a544ffa",
+  "c80320555b38cc7971374d7235110cfc8586918becb14f3fbd36c0e731571ccd"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1024,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizPvQfeeunEKyZ7hPjD"
+ ]
+}

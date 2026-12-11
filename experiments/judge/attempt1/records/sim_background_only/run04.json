@@ -1,0 +1,116 @@
+{
+ "dataset": "sim:background_only",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "72a05a95072b9ee849dcbd75b1ce5847af8d7da4b45943fa5c10f0a0605db189",
+ "blind_map": {
+  "sx": 2.9646287046057815,
+  "tx": 12.71213084153211,
+  "sy": 0.8560834631937903,
+  "ty": -67.50463103918193
+ },
+ "box_data": [
+  -0.0589037919756401,
+  2.059749108100918,
+  -0.2977255114536527,
+  10.299026716857385
+ ],
+ "box_plot": [
+  12.537502969031,
+  18.818522171694248,
+  -67.75950892610831,
+  -58.68780457988929
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint line too weak to stand out at any bin size could be hidden in the uniform scatter. A fit that finds a significantly narrow excess would show it."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 12.7,
+        "x_hi": 18.6,
+        "note": "The points look uniformly scattered over the whole box. At 40, 80 and 160 cells per side and in the point plot, the only dense spots are small isolated clumps, and none of them line up into a ridge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [],
+    "comment": "No lines proposed. The points fill the whole box roughly uniformly. At every binning the only structure is small random clumps and gaps. No elongated concentration or crest persists across scales, so no ridge has been missed."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:30:28+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint line too weak to stand out at any bin size could be hidden in the uniform scatter. A fit that finds a significantly narrow excess would show it."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.004091858624071348,
+    "x_hi": 1.9860393139014771,
+    "note": "The points look uniformly scattered over the whole box. At 40, 80 and 160 cells per side and in the point plot, the only dense spots are small isolated clumps, and none of them line up into a ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "49da86e8e9ee9cbe9bcfa9818ed1a945b04310cd01065f220f8ac21d62ab384f",
+  "ed5e908ed5f8aa61a5d41166e538b8718204502a1091cf746ec164a999cc1f19",
+  "d089b788fe2766cf049d28c6acd0522deba6bfa4e840ec822ed73618346d821b",
+  "a4e02f3dd964d816256bcae9ef4f9991699ebf06aa6851caae4f1f84da3ea0bd",
+  "49da86e8e9ee9cbe9bcfa9818ed1a945b04310cd01065f220f8ac21d62ab384f",
+  "ed5e908ed5f8aa61a5d41166e538b8718204502a1091cf746ec164a999cc1f19",
+  "d089b788fe2766cf049d28c6acd0522deba6bfa4e840ec822ed73618346d821b",
+  "a4e02f3dd964d816256bcae9ef4f9991699ebf06aa6851caae4f1f84da3ea0bd"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 318,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1BU7AMjFaLYSk12HsU",
+  "req_011Chh1BoKYmFPWrQFrddmsb"
+ ]
+}

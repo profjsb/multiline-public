@@ -1,0 +1,966 @@
+{
+ "dataset": "sim:v8_pair",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1db59bf85b294dceeb611e8e5b174647b05789db8d6a41c5b38d75276d92732e",
+ "blind_map": {
+  "sx": 0.9981036333767752,
+  "tx": 90.98074803451965,
+  "sy": -7.491262372943497,
+  "ty": 258.9796292293861
+ },
+ "box_data": [
+  1.246445479308358,
+  3.360104349598846,
+  5.079395224451375,
+  21.52901270639741
+ ],
+ "box_plot": [
+  92.22482979622337,
+  94.33448039437937,
+  97.70014641532873,
+  220.9285469071446
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest ridge (D) is sparse and shallow. It could be background below line C. More points along y\u2248119\u2192131 in panel 0 would confirm it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Sparse points near (93.4\u201394.0, 112\u2013117) in panel 1 might form a separate shallow line rather than part of D."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.32,
+            "y": 168
+           },
+           {
+            "x": 92.75,
+            "y": 178.5
+           },
+           {
+            "x": 93.25,
+            "y": 191
+           },
+           {
+            "x": 93.75,
+            "y": 204
+           },
+           {
+            "x": 94.27,
+            "y": 217
+           }
+          ],
+          "width_above": 4,
+          "width_below": 13
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 150
+           },
+           {
+            "x": 92.6,
+            "y": 159
+           },
+           {
+            "x": 93.0,
+            "y": 169
+           },
+           {
+            "x": 93.6,
+            "y": 185
+           },
+           {
+            "x": 94.12,
+            "y": 198.5
+           }
+          ],
+          "width_above": 4,
+          "width_below": 13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous ridge with a slope of about 26 per x-unit in both panels, and panel 1 sits about 16 lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 142
+           },
+           {
+            "x": 92.6,
+            "y": 149
+           },
+           {
+            "x": 93.0,
+            "y": 157.5
+           },
+           {
+            "x": 93.5,
+            "y": 168
+           },
+           {
+            "x": 94.22,
+            "y": 185
+           }
+          ],
+          "width_above": 13,
+          "width_below": 10
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 129
+           },
+           {
+            "x": 92.7,
+            "y": 136
+           },
+           {
+            "x": 93.0,
+            "y": 142
+           },
+           {
+            "x": 93.5,
+            "y": 153.5
+           },
+           {
+            "x": 94.27,
+            "y": 172
+           }
+          ],
+          "width_above": 13,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This dense ridge is well populated across the full x range in both panels."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 121
+           },
+           {
+            "x": 92.9,
+            "y": 134
+           },
+           {
+            "x": 93.45,
+            "y": 146
+           },
+           {
+            "x": 94.0,
+            "y": 157
+           },
+           {
+            "x": 94.22,
+            "y": 161
+           }
+          ],
+          "width_above": 10,
+          "width_below": 6
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.35,
+            "y": 107
+           },
+           {
+            "x": 92.85,
+            "y": 118
+           },
+           {
+            "x": 93.35,
+            "y": 127.5
+           },
+           {
+            "x": 93.75,
+            "y": 136
+           },
+           {
+            "x": 94.25,
+            "y": 146.5
+           }
+          ],
+          "width_above": 10,
+          "width_below": 6
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This ridge is clear in parts (x 93.4\u201394.25 in panel 0, and most of panel 1) but sparser at small x, where it mixes with background."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.4,
+            "y": 119
+           },
+           {
+            "x": 93.0,
+            "y": 124
+           },
+           {
+            "x": 93.5,
+            "y": 129
+           },
+           {
+            "x": 94.0,
+            "y": 132
+           }
+          ],
+          "width_above": 6,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 101.5
+           },
+           {
+            "x": 92.75,
+            "y": 107
+           },
+           {
+            "x": 93.25,
+            "y": 110
+           },
+           {
+            "x": 93.75,
+            "y": 116
+           }
+          ],
+          "width_above": 6,
+          "width_below": 4
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse, shallower ridge (slope about 10) seen as scattered points below C in both panels, and it may be background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.25
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 92.3,
+        "x_hi": 92.9,
+        "note": "Lines C and D come within about 5 in y at small x, so the assignment between them is ambiguous."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": 92.3,
+        "x_hi": 92.8,
+        "note": "The lower ends of C and D are crowded near y 101\u2013117, so it is hard to tell which points belong to which line."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The lower dashed curve reaches past D where C and D converge at the left. Panel 0: at x=92.3-92.5 the lower dashed is at y~115-117, below D's crest (~119); pull it up to the C-D midpoint, y~120-121 at x=92.4, joining the current curve near x~93.0 (y~129). Panel 1: at x=92.35 the lower dashed is at y~101, on D's crest (~102); pull it up to y~105 at x=92.4, joining the current curve near x~92.75 (y~110)."
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The upper dashed curve overlaps C at the left end. Panel 0: at x=92.4 it is at y~125, above C's crest (~123); lower it to the C-D midpoint, y~121, at x=92.4, keeping ~130 at x=93.0. Panel 1: at x=92.3-92.4 it is at y~108, above C's crest (~107); lower it to y~104-105 at x=92.4, joining the current curve near x~92.75 (y~111). The lower dashed curve is fine."
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four crests follow real sloped ridges in both panels. Panel 0: A runs 168\u2192217, B 142\u2192185, C 121\u2192161 and D 119\u2192132, D being sparse but consistent. Panel 1 matches the same pattern. The only width problem is where C and D converge at the left end (x<92.6), and there their half-widths overlap. In panel 1, A's lower dashed (137 at x=92.3) and B's upper dashed (142) also overlap slightly against the A-B midpoint of ~139.5; a minor fix to ~139.5 for both is advisable. No unlabelled ridges are present: the remaining points (e.g. near 92.5,195-200 and 94.1-94.2,133-145 in panel 0, and 93.9-94.2,110-117 in panel 1) are scattered outliers."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest ridge (D) is sparse and shallow. It could be background below C. A clear crest along y\u2248119\u2192132 in panel 0 (or y\u2248102\u2192116 in panel 1) in a fit would confirm it."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Sparse points near (93.4\u201394.0, 112\u2013117) in panel 1 might form a separate shallow line instead of continuing D."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.32,
+            "y": 168
+           },
+           {
+            "x": 92.75,
+            "y": 178.5
+           },
+           {
+            "x": 93.25,
+            "y": 191
+           },
+           {
+            "x": 93.75,
+            "y": 204
+           },
+           {
+            "x": 94.27,
+            "y": 217
+           }
+          ],
+          "width_above": 4,
+          "width_below": 13
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 150
+           },
+           {
+            "x": 92.6,
+            "y": 159
+           },
+           {
+            "x": 93.0,
+            "y": 169
+           },
+           {
+            "x": 93.6,
+            "y": 185
+           },
+           {
+            "x": 94.12,
+            "y": 198.5
+           }
+          ],
+          "width_above": 4,
+          "width_below": 13
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous ridge with a slope of about 26 per x-unit in both panels, and panel 1 sits about 16 lower."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 142
+           },
+           {
+            "x": 92.6,
+            "y": 149
+           },
+           {
+            "x": 93.0,
+            "y": 157.5
+           },
+           {
+            "x": 93.5,
+            "y": 168
+           },
+           {
+            "x": 94.22,
+            "y": 185
+           }
+          ],
+          "width_above": 13,
+          "width_below": 10
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 129
+           },
+           {
+            "x": 92.7,
+            "y": 136
+           },
+           {
+            "x": 93.0,
+            "y": 142
+           },
+           {
+            "x": 93.5,
+            "y": 153.5
+           },
+           {
+            "x": 94.27,
+            "y": 172
+           }
+          ],
+          "width_above": 13,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This dense ridge is well populated across the full x range in both panels."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 121
+           },
+           {
+            "x": 92.9,
+            "y": 134
+           },
+           {
+            "x": 93.45,
+            "y": 146
+           },
+           {
+            "x": 94.0,
+            "y": 157
+           },
+           {
+            "x": 94.22,
+            "y": 161
+           }
+          ],
+          "width_above": 10,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.35,
+            "y": 107
+           },
+           {
+            "x": 92.85,
+            "y": 118
+           },
+           {
+            "x": 93.35,
+            "y": 127.5
+           },
+           {
+            "x": 93.75,
+            "y": 136
+           },
+           {
+            "x": 94.25,
+            "y": 146.5
+           }
+          ],
+          "width_above": 10,
+          "width_below": 4
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This ridge is clear at mid and large x but approaches D at small x. The lower width is reduced to 4 as a compromise, because the gap to D shrinks from about 6 at x\u224893 to about 2 at x\u224892.4."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 92.4,
+            "y": 119
+           },
+           {
+            "x": 93.0,
+            "y": 124
+           },
+           {
+            "x": 93.5,
+            "y": 129
+           },
+           {
+            "x": 94.0,
+            "y": 132
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": 92.3,
+            "y": 101.5
+           },
+           {
+            "x": 92.75,
+            "y": 107
+           },
+           {
+            "x": 93.25,
+            "y": 110
+           },
+           {
+            "x": 93.75,
+            "y": 116
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse, shallower ridge (slope about 8\u201310) below C in both panels. Its upper width is reduced because it converges with C at the left end, and it may be background."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.25
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 92.3,
+        "x_hi": 92.8,
+        "note": "C and D converge here (crests about 2\u20134 apart), so the C\u2013D boundary lies at the midpoint, about y 120\u2013121 near x=92.4. The constant widths overstate the separation in this range."
+       },
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": 92.3,
+        "x_hi": 92.75,
+        "note": "C and D converge here (crests about 102 and 107 at x\u224892.35), so the boundary is about y 104\u2013105 near x=92.4. The point assignment is ambiguous."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "A, B and C follow clear, tight ridges in both panels, with dashed widths near the mid-gaps. In panel 1 near x\u224892.3\u201392.7, the lower dashed curve of A and the upper dashed curve of B overlap slightly, which is tolerable. D is a sparse, diffuse band with a shallower slope (about 8\u201310 per unit of x). It is present in both panels (panel 0 roughly 119\u2192132 over x 92.4\u201394.0; panel 1 roughly 102\u2192116 over x 92.3\u201393.75), so it is acceptable as a weak ridge. Points above A and the isolated points near (92.5,195\u2013200) are scattered outliers, not ridges."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:21:59+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest ridge (D) is sparse and shallow. It could be background below C. A clear crest along y\u2248119\u2192132 in panel 0 (or y\u2248102\u2192116 in panel 1) in a fit would confirm it."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Sparse points near (93.4\u201394.0, 112\u2013117) in panel 1 might form a separate shallow line instead of continuing D."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3417965035849018,
+        "y": 12.144766088821155
+       },
+       {
+        "x": 1.772613490539688,
+        "y": 10.743133162717369
+       },
+       {
+        "x": 2.2735634753708265,
+        "y": 9.074522536403336
+       },
+       {
+        "x": 2.774513460201965,
+        "y": 7.33916748503674
+       },
+       {
+        "x": 3.2955014444263457,
+        "y": 5.603812433670146
+       }
+      ],
+      "width_above": 1.7353550513665945,
+      "width_below": 0.5339554004204906
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3217585041916602,
+        "y": 14.547565390713364
+       },
+       {
+        "x": 1.6223284950903405,
+        "y": 13.34616573976726
+       },
+       {
+        "x": 2.023088482955257,
+        "y": 12.011277238716033
+       },
+       {
+        "x": 2.624228464752618,
+        "y": 9.87545563703407
+       },
+       {
+        "x": 3.1452164489770125,
+        "y": 8.073356160614916
+       }
+      ],
+      "width_above": 1.7353550513665945,
+      "width_below": 0.5339554004204906
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous ridge with a slope of about 26 per x-unit in both panels, and panel 1 sits about 16 lower."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3217585041916602,
+        "y": 15.615476191554345
+       },
+       {
+        "x": 1.6223284950903405,
+        "y": 14.681054240818487
+       },
+       {
+        "x": 2.023088482955257,
+        "y": 13.546399014924944
+       },
+       {
+        "x": 2.524038467786396,
+        "y": 12.144766088821155
+       },
+       {
+        "x": 3.245406445943235,
+        "y": 9.87545563703407
+       }
+      ],
+      "width_above": 1.3348885010512266,
+      "width_below": 1.7353550513665945
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3217585041916602,
+        "y": 17.35083124292094
+       },
+       {
+        "x": 1.7225184920565768,
+        "y": 16.416409292185083
+       },
+       {
+        "x": 2.023088482955257,
+        "y": 15.615476191554345
+       },
+       {
+        "x": 2.524038467786396,
+        "y": 14.080354415345434
+       },
+       {
+        "x": 3.2955014444263457,
+        "y": 11.610810688400665
+       }
+      ],
+      "width_above": 1.3348885010512266,
+      "width_below": 1.7353550513665945
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This dense ridge is well populated across the full x range in both panels."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3217585041916602,
+        "y": 18.41874204376192
+       },
+       {
+        "x": 1.9228984859890352,
+        "y": 16.683386992395327
+       },
+       {
+        "x": 2.473943469303285,
+        "y": 15.081520791133855
+       },
+       {
+        "x": 3.0249884526175346,
+        "y": 13.613143439977506
+       },
+       {
+        "x": 3.245406445943235,
+        "y": 13.079188039557016
+       }
+      ],
+      "width_above": 0.5339554004204906,
+      "width_below": 1.3348885010512266
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3718535026747711,
+        "y": 20.287585945233637
+       },
+       {
+        "x": 1.8728034875059099,
+        "y": 18.81920859407729
+       },
+       {
+        "x": 2.373753472337049,
+        "y": 17.551064518078626
+       },
+       {
+        "x": 2.774513460201965,
+        "y": 16.416409292185083
+       },
+       {
+        "x": 3.275463445033104,
+        "y": 15.014776366081293
+       }
+      ],
+      "width_above": 0.5339554004204906,
+      "width_below": 1.3348885010512266
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This ridge is clear at mid and large x but approaches D at small x. The lower width is reduced to 4 as a compromise, because the gap to D shrinks from about 6 at x\u224893 to about 2 at x\u224892.4."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4219485011578965,
+        "y": 18.685719743972168
+       },
+       {
+        "x": 2.023088482955257,
+        "y": 18.018275493446552
+       },
+       {
+        "x": 2.524038467786396,
+        "y": 17.35083124292094
+       },
+       {
+        "x": 3.0249884526175346,
+        "y": 16.95036469260557
+       }
+      ],
+      "width_above": 0.5339554004204906,
+      "width_below": 0.5339554004204906
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.3217585041916602,
+        "y": 21.02177462081181
+       },
+       {
+        "x": 1.772613490539688,
+        "y": 20.287585945233637
+       },
+       {
+        "x": 2.2735634753708265,
+        "y": 19.88711939491827
+       },
+       {
+        "x": 2.774513460201965,
+        "y": 19.086186294287536
+       }
+      ],
+      "width_above": 0.5339554004204906,
+      "width_below": 0.5339554004204906
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a sparse, shallower ridge (slope about 8\u201310) below C in both panels. Its upper width is reduced because it converges with C at the left end, and it may be background."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.25
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3217585041916602,
+    "x_hi": 1.822708489022799,
+    "note": "C and D converge here (crests about 2\u20134 apart), so the C\u2013D boundary lies at the midpoint, about y 120\u2013121 near x=92.4. The constant widths overstate the separation in this range."
+   },
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 1.3217585041916602,
+    "x_hi": 1.772613490539688,
+    "note": "C and D converge here (crests about 102 and 107 at x\u224892.35), so the boundary is about y 104\u2013105 near x=92.4. The point assignment is ambiguous."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "05bfcb4543460a80b6ef838b12b892abe7174d9c6acaf6fe7378b4af3f883060",
+  "ff3ad6816f482ddd9ba7c4399bb59f69e43667b7f0a062eb173cc0d5a522ab56",
+  "9741ba2848755debbcaf15fc2e9dc2af733499234c235003191f2a841a7534eb",
+  "d392d2505e8b38e00e9422318e8e8d073a2582c636ae2acc9d4af18f35ccdef8",
+  "98c3f92ba60f02fbf6ac224557684de018d194ec8e4177c4193d6fa4571d18f7",
+  "0b856e7c734839a984cf14bfe9e7337006f4308d84442ac2f8f556becd2a505f",
+  "f1b47af2397288e53b3e8625020631c532875ee64eb1fb2210d3bb87fd7ada93",
+  "07d6a9269a9856e7262867ac0f2a81e57f22fbf4c8088796aaaa04678d1efbdc",
+  "98c3f92ba60f02fbf6ac224557684de018d194ec8e4177c4193d6fa4571d18f7",
+  "0b856e7c734839a984cf14bfe9e7337006f4308d84442ac2f8f556becd2a505f",
+  "f1b47af2397288e53b3e8625020631c532875ee64eb1fb2210d3bb87fd7ada93",
+  "07d6a9269a9856e7262867ac0f2a81e57f22fbf4c8088796aaaa04678d1efbdc",
+  "445bfa186932fa7d9d33d814709f90bf0f6743038e55e324cfdcbf6873145003",
+  "103b81433080607fdb0aab97b5abed4ffb33e9218af5f4e341fee7e99452d71f",
+  "be327a9f34613c8b8c528656feee0de8cb6671e6dfbce7178d27336515cebf31",
+  "49ddff8020957019c346b0200e40b3e39d354e66ddc7d24ed3407e6d89a9e900"
+ ],
+ "usage": {
+  "input_tokens": 40269,
+  "output_tokens": 11613,
+  "requests": 4
+ },
+ "request_ids": [
+  "req_011ChgzXyFY4eUawg7k38iNA",
+  "req_011ChgzdBMCtLXXor49b3VPt",
+  "req_011ChgzaqcFhF9M1aaihoSH3",
+  "req_011ChgzeNpYEcvwMAtbenZM1"
+ ]
+}

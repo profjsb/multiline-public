@@ -1,0 +1,272 @@
+{
+ "dataset": "sim:crossing_r4",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e4537a5400bb1a8e952448754f40ee667c6ca2f21f969029f574c13bf43c6d6a",
+ "blind_map": {
+  "sx": 7.798664853429803,
+  "tx": -30.66062024128768,
+  "sy": 6.754083708794138,
+  "ty": 4.361779022792201
+ },
+ "box_data": [
+  -0.0567087453546211,
+  2.0237857975025157,
+  -0.23921200265446457,
+  10.272087549294575
+ ],
+ "box_plot": [
+  -31.102872740566866,
+  -14.877793071434407,
+  2.746121132715662,
+  73.7403181947898
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge looks somewhat doubled near its right end (y\u224834 and y\u224831 around x\u2248-17). If this is a real split and not just scatter, there could be a third parallel line, so a close zoom of x -19 to -16.5 would tell them apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -29,
+            "y": 61.5
+           },
+           {
+            "x": -26,
+            "y": 50
+           },
+           {
+            "x": -22.5,
+            "y": 37
+           },
+           {
+            "x": -20,
+            "y": 27.5
+           },
+           {
+            "x": -16.8,
+            "y": 15
+           }
+          ],
+          "width_above": 2.5,
+          "width_below": 2.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense ridge falls steadily from upper left to lower right across the full x range of the data and shows up at every bin size."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -29,
+            "y": 43.5
+           },
+           {
+            "x": -26,
+            "y": 41
+           },
+           {
+            "x": -22.5,
+            "y": 38
+           },
+           {
+            "x": -19,
+            "y": 35
+           },
+           {
+            "x": -16.8,
+            "y": 33
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A wider but clear ridge falls gently and crosses line A near x\u2248-22.5; it is visible all the way across from x\u2248-29 to x\u2248-16.8."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -24,
+        "x_hi": -21.5,
+        "note": "The two lines cross near (-22.5, 37.5), so points here cannot be assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -18.5,
+        "x_hi": -16.7,
+        "note": "The shallow ridge widens near its right end and may show two sub-crests at y\u224834 and y\u224831."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16.8,
+        "x_hi": -16.5,
+        "note": "Both lines stop sharply at x\u2248-16.7, which looks like a cutoff in the data and not a natural end."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:37+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge looks somewhat doubled near its right end (y\u224834 and y\u224831 around x\u2248-17). If this is a real split and not just scatter, there could be a third parallel line, so a close zoom of x -19 to -16.5 would tell them apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21293647983312824,
+        "y": 8.459803496780937
+       },
+       {
+        "x": 0.5976177113493947,
+        "y": 6.757129900209065
+       },
+       {
+        "x": 1.0464124814517055,
+        "y": 4.832368443214775
+       },
+       {
+        "x": 1.3669801743819274,
+        "y": 3.425811993872794
+       },
+       {
+        "x": 1.7773068213326115,
+        "y": 1.5750798236859767
+       }
+      ],
+      "width_above": 0.3701464340373634,
+      "width_below": 0.3701464340373634
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense ridge falls steadily from upper left to lower right across the full x range of the data and shows up at every bin size."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21293647983312824,
+        "y": 5.79474917171192
+       },
+       {
+        "x": 0.5976177113493947,
+        "y": 5.424602737674556
+       },
+       {
+        "x": 1.0464124814517055,
+        "y": 4.98042701682972
+       },
+       {
+        "x": 1.4952072515540162,
+        "y": 4.536251295984884
+       },
+       {
+        "x": 1.7773068213326115,
+        "y": 4.2401341487549935
+       }
+      ],
+      "width_above": 0.4441757208448361,
+      "width_below": 0.4441757208448361
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A wider but clear ridge falls gently and crosses line A near x\u2248-22.5; it is visible all the way across from x\u2248-29 to x\u2248-16.8."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8540718656935723,
+    "x_hi": 1.1746395586237943,
+    "note": "The two lines cross near (-22.5, 37.5), so points here cannot be assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.5593207901400608,
+    "x_hi": 1.7901295290498207,
+    "note": "The shallow ridge widens near its right end and may show two sub-crests at y\u224834 and y\u224831."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7773068213326115,
+    "x_hi": 1.8157749444842384,
+    "note": "Both lines stop sharply at x\u2248-16.7, which looks like a cutoff in the data and not a natural end."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9bd303190c7463f2da5ad273b6cb341543fe930bff8584377a1663412fd35a32",
+  "44cf337d33f19e956c5d7f1d6dd73346d84f66ca5164905d5c29845486bdb15d",
+  "0cb7d386b0cc142ee0f8fc49c11b75b14f4f520664b205509d679795d8f485f2",
+  "9994a19b30304815a0dc5c7519d4907a0a019d7b5442b785fc4481b654118d2d"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1067,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizR49nFHNMfB6AWEWpi"
+ ]
+}

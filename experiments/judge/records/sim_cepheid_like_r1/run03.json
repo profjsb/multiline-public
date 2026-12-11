@@ -1,0 +1,376 @@
+{
+ "dataset": "sim:cepheid_like_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8af7a72f8b798083fe27ae071e07740ce106abaa0077708ce0e706a669a412d3",
+ "blind_map": {
+  "sx": 54.07900281509403,
+  "tx": -2.919084969469914,
+  "sy": -1.7797627589320542,
+  "ty": 32.81260788791815
+ },
+ "box_data": [
+  -0.45797782525991054,
+  1.6510522765097855,
+  9.278771185301228,
+  18.25243891239729
+ ],
+ "box_plot": [
+  -27.68606907095126,
+  86.36817573977018,
+  0.3275968519511636,
+  16.29859648366719
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Panel 1 by itself looks like one broad band. Panel 0, though, clearly shows two parallel ridges with a clean gap between them, and panel 1 matches that layout shifted down about 0.8: there is a second, lower start near x=-2 and a single tail on the right past x=36."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Only if the upper-left segment (x<-2) and the upper ridge further along were really different lines. They are collinear and continuous in panel 0, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper, shorter)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -18,
+            "y": 4.1
+           },
+           {
+            "x": 0,
+            "y": 5.9
+           },
+           {
+            "x": 15,
+            "y": 7.45
+           },
+           {
+            "x": 30,
+            "y": 9.0
+           },
+           {
+            "x": 35,
+            "y": 9.5
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -18,
+            "y": 3.3
+           },
+           {
+            "x": 0,
+            "y": 5.1
+           },
+           {
+            "x": 15,
+            "y": 6.65
+           },
+           {
+            "x": 30,
+            "y": 8.2
+           },
+           {
+            "x": 36,
+            "y": 8.8
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a sharp ridge from x\u2248-18 to x\u224835, about 1 unit in y above line B. In panel 1 it is broader and runs into B, but its lower-left end near x=-18, y\u22483.3 shows clearly."
+       },
+       {
+        "label": "B (lower, longer)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -2,
+            "y": 4.8
+           },
+           {
+            "x": 15,
+            "y": 6.4
+           },
+           {
+            "x": 30,
+            "y": 7.95
+           },
+           {
+            "x": 45,
+            "y": 9.55
+           },
+           {
+            "x": 66,
+            "y": 11.6
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.25
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -2,
+            "y": 4.0
+           },
+           {
+            "x": 15,
+            "y": 5.6
+           },
+           {
+            "x": 30,
+            "y": 7.15
+           },
+           {
+            "x": 45,
+            "y": 8.75
+           },
+           {
+            "x": 68,
+            "y": 11.0
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a sharp ridge from x\u2248-2 to x\u224866. In panel 1 the same line appears about 0.8 lower and broader: it begins near x=-2, y\u22484 and makes up the single tail beyond x\u224836."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 1,
+        "x_lo": -2,
+        "x_hi": 36,
+        "note": "Lines A and B overlap in panel 1 because they are broader there, so the split between them is uncertain in this range."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -20,
+        "x_hi": 70,
+        "note": "Panel 1 is offset about 0.8 lower in y than panel 0, and its ridges are roughly 2-3 times wider."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:46:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Panel 1 by itself looks like one broad band. Panel 0, though, clearly shows two parallel ridges with a clean gap between them, and panel 1 matches that layout shifted down about 0.8: there is a second, lower start near x=-2 and a single tail on the right past x=36."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Only if the upper-left segment (x<-2) and the upper ridge further along were really different lines. They are collinear and continuous in panel 0, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper, shorter)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.2788682158599426,
+        "y": 16.13282879632066
+       },
+       {
+        "x": 0.05397815820404081,
+        "y": 15.121458044254757
+       },
+       {
+        "x": 0.3313501365906937,
+        "y": 14.250555452198006
+       },
+       {
+        "x": 0.6087221149773465,
+        "y": 13.379652860141254
+       },
+       {
+        "x": 0.7011794411062308,
+        "y": 13.098716540122947
+       }
+      ],
+      "width_above": 0.2809363200183067,
+      "width_below": 0.14046816000915335
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.2788682158599426,
+        "y": 16.582326908349952
+       },
+       {
+        "x": 0.05397815820404081,
+        "y": 15.570956156284046
+       },
+       {
+        "x": 0.3313501365906937,
+        "y": 14.700053564227296
+       },
+       {
+        "x": 0.6087221149773465,
+        "y": 13.829150972170545
+       },
+       {
+        "x": 0.7196709063320077,
+        "y": 13.492027388148577
+       }
+      ],
+      "width_above": 0.2809363200183067,
+      "width_below": 0.337123584021968
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a sharp ridge from x\u2248-18 to x\u224835, about 1 unit in y above line B. In panel 1 it is broader and runs into B, but its lower-left end near x=-18, y\u22483.3 shows clearly."
+   },
+   {
+    "label": "B (lower, longer)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.0169952277524871,
+        "y": 15.73951794829503
+       },
+       {
+        "x": 0.3313501365906937,
+        "y": 14.84052172423645
+       },
+       {
+        "x": 0.6087221149773465,
+        "y": 13.969619132179698
+       },
+       {
+        "x": 0.8860940933639994,
+        "y": 13.070622908121116
+       },
+       {
+        "x": 1.2744148631053132,
+        "y": 11.91878399604606
+       }
+      ],
+      "width_above": 0.14046816000915335,
+      "width_below": 0.2809363200183067
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.0169952277524871,
+        "y": 16.18901606032432
+       },
+       {
+        "x": 0.3313501365906937,
+        "y": 15.290019836265738
+       },
+       {
+        "x": 0.6087221149773465,
+        "y": 14.419117244208989
+       },
+       {
+        "x": 0.8860940933639994,
+        "y": 13.520121020150407
+       },
+       {
+        "x": 1.311397793556867,
+        "y": 12.255907580068028
+       }
+      ],
+      "width_above": 0.337123584021968,
+      "width_below": 0.2809363200183067
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a sharp ridge from x\u2248-2 to x\u224866. In panel 1 the same line appears about 0.8 lower and broader: it begins near x=-2, y\u22484 and makes up the single tail beyond x\u224836."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 1,
+    "x_lo": 0.0169952277524871,
+    "x_hi": 0.7196709063320077,
+    "note": "Lines A and B overlap in panel 1 because they are broader there, so the split between them is uncertain in this range."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.31585114631149636,
+    "x_hi": 1.3483807240084207,
+    "note": "Panel 1 is offset about 0.8 lower in y than panel 0, and its ridges are roughly 2-3 times wider."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "715b459b6d57508bd844efe957d8c76326aea5a534284c4e8ff8e93fc2eace0d",
+  "c9e7f40a64db12614142ad3cc683f8a9a12af6613912a142597f8d8cb8867346",
+  "a1d5c9aaf064b62ca099299b128ace95f13be7969677e44c36bb88b6bac66d5e",
+  "bd3c2c592fb450e62bf7ba8b6e6703aa63f1d6bff15a77b2a88159ecfcb46c86",
+  "0605648c24008e849e5bbd44d4f76a848140a5882b44f361598807d6bb0f737d"
+ ],
+ "usage": {
+  "input_tokens": 18812,
+  "output_tokens": 2242,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chizn8cVyo5AJe7BXEc52",
+  "req_011ChiznmLcCUgJvnsyGoMyY"
+ ]
+}

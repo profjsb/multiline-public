@@ -1,0 +1,914 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 77.7762191342263,
+  "tx": -45.51713313091173,
+  "sy": 1.045362603590337,
+  "ty": -70.38327189952766
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  51.6917866032081,
+  215.6398780470262,
+  -93.85526044565542,
+  -73.2465231451666
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The sparse, shallow top line could be a diffuse upper fringe of line A instead of a separate line. The two are hard to separate at x<80, where they sit only about 0.6 apart, but they pull clearly apart to the right."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line A might be two segments with a break near x\u224880, flatter on the left and steeper on the right. More points at x<80 would be needed to tell this apart from scatter."
+       }
+      ],
+      "lines": [
+       {
+        "label": "top_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58,
+            "y": -76.8
+           },
+           {
+            "x": 95,
+            "y": -77.4
+           },
+           {
+            "x": 140,
+            "y": -78.1
+           },
+           {
+            "x": 180,
+            "y": -78.7
+           },
+           {
+            "x": 210,
+            "y": -79.0
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse but consistent row of points with a shallow slope that runs across the whole x range and separates from line A beyond x\u224890."
+       },
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -77.6
+           },
+           {
+            "x": 80,
+            "y": -78.1
+           },
+           {
+            "x": 100,
+            "y": -79.0
+           },
+           {
+            "x": 135,
+            "y": -80.2
+           },
+           {
+            "x": 208,
+            "y": -83.0
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge that becomes dense from x\u224890 onward and sits between the shallow top line and line B."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -80.2
+           },
+           {
+            "x": 100,
+            "y": -82.0
+           },
+           {
+            "x": 140,
+            "y": -83.5
+           },
+           {
+            "x": 180,
+            "y": -85.0
+           },
+           {
+            "x": 210,
+            "y": -86.4
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest, well-defined ridge and it spans the full x range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -83.6
+           },
+           {
+            "x": 100,
+            "y": -85.6
+           },
+           {
+            "x": 140,
+            "y": -87.4
+           },
+           {
+            "x": 180,
+            "y": -89.3
+           },
+           {
+            "x": 210,
+            "y": -90.7
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow ridge with the steepest slope, isolated at the bottom of the plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 56,
+        "x_hi": 85,
+        "note": "The shallow top line and line A are only about 0.5\u20130.7 apart here and their points mix."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 75,
+        "x_hi": 90,
+        "note": "Line A may steepen near x\u224880, but this is uncertain."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "top_shallow",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The upper dashed curve hugs the crest: it is only about 0.3 above it, at roughly y=-80.2 at x=140, which is inside A's dense core. Move it to the gap midway between A and top_shallow: about y=-77.3 at x=60, -79.3 at x=140 and -80.8 at x=200. The lower dashed curve is fine."
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four lines follow real ridges. top_shallow and A converge at the left end (x\u224860), with top_shallow sparser. The only problem is A's upper width, which is too narrow and sits inside its core. No unmarked ridges were found; the remaining points are scattered background."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The sparse, shallow top line could be a diffuse upper fringe of line A instead of a separate line. The two are hard to separate at x<80, where they sit only about 0.6 apart, but they pull clearly apart to the right."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line A might be two segments with a break near x\u224880, flatter on the left and steeper on the right. More points at x<80 would be needed to tell this apart from scatter."
+       }
+      ],
+      "lines": [
+       {
+        "label": "top_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58,
+            "y": -76.8
+           },
+           {
+            "x": 95,
+            "y": -77.4
+           },
+           {
+            "x": 140,
+            "y": -78.1
+           },
+           {
+            "x": 180,
+            "y": -78.7
+           },
+           {
+            "x": 210,
+            "y": -79.0
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 1.0
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse but consistent row of points with a shallow slope that runs across the whole x range and separates from line A beyond x\u224890; its gap to A widens from about 0.6 at the left to nearly 4 at the right."
+       },
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -77.6
+           },
+           {
+            "x": 80,
+            "y": -78.1
+           },
+           {
+            "x": 100,
+            "y": -79.0
+           },
+           {
+            "x": 135,
+            "y": -80.2
+           },
+           {
+            "x": 208,
+            "y": -83.0
+           }
+          ],
+          "width_above": 1.1,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge that becomes dense from x\u224890 onward and sits between the shallow top line and line B. The gap to the top line is narrow on the left and widens to the right, so width_above is a middle value: about 0.3 at x=60, 1.1 at x=140 and 1.9 at x=200."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -80.2
+           },
+           {
+            "x": 100,
+            "y": -82.0
+           },
+           {
+            "x": 140,
+            "y": -83.5
+           },
+           {
+            "x": 180,
+            "y": -85.0
+           },
+           {
+            "x": 210,
+            "y": -86.4
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest, well-defined ridge and it spans the full x range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -83.6
+           },
+           {
+            "x": 100,
+            "y": -85.6
+           },
+           {
+            "x": 140,
+            "y": -87.4
+           },
+           {
+            "x": 180,
+            "y": -89.3
+           },
+           {
+            "x": 210,
+            "y": -90.7
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow ridge with the steepest slope, isolated at the bottom of the plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 56,
+        "x_hi": 85,
+        "note": "The shallow top line and line A are only about 0.5\u20130.7 apart here and their points mix."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 75,
+        "x_hi": 90,
+        "note": "Line A may steepen near x\u224880, but this is uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 56,
+        "x_hi": 210,
+        "note": "The gap between top_shallow and A widens steadily with x (gap midpoint about -77.3 at x=60, -79.3 at x=140 and -80.8 at x=200), so a single constant width for these two lines is only approximate."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "top_shallow",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "Crest is fine, but the ridge is faint. At x<100 it nearly merges with A: the lower dashed curve (-77.8 at x=58, about -78.7 at x=100) lies on or past A's crest (-77.5 at x=58, -79.0 at x=100). Move the lower edge to the midpoint between the two crests, about -77.15 at x=58 and -78.25 at x=100. From x\u2248140 rightwards keep it as drawn."
+     },
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "Crest is fine. The upper dashed curve at the left end (-76.5 at x=58, about -78 at x=100) reaches past top_shallow's crest (-76.8 at x=58, -77.5 at x=100). Pull it in to the midpoint, about -77.15 at x=58 and -78.25 at x=100. The lower edge is fine."
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "There are four ridges and all are covered. top_shallow is sparse but consistently populated from x\u2248110 to 210 (y -77.5 to -79), and it converges with A at x<90, so the widths of these two lines overlap there. B and C are clean, and their widths sit at the midpoints of the gaps."
+   },
+   "passed": false
+  },
+  {
+   "round": 2,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The sparse, shallow top line could be a diffuse upper fringe of line A instead of a separate line. The two are hard to separate at x<80, where they sit only about 0.6 apart, but they pull clearly apart to the right."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line A might be two segments with a break near x\u224880, flatter on the left and steeper on the right. More points at x<80 would be needed to tell this apart from scatter."
+       }
+      ],
+      "lines": [
+       {
+        "label": "top_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 58,
+            "y": -76.8
+           },
+           {
+            "x": 95,
+            "y": -77.4
+           },
+           {
+            "x": 140,
+            "y": -78.1
+           },
+           {
+            "x": 180,
+            "y": -78.7
+           },
+           {
+            "x": 210,
+            "y": -79.0
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse but consistent row of points with a shallow slope that runs across the whole x range and separates from A beyond x\u224890. width_below is kept small so it does not reach A's crest at the left end, where the gap is only about 0.7."
+       },
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -77.6
+           },
+           {
+            "x": 80,
+            "y": -78.1
+           },
+           {
+            "x": 100,
+            "y": -79.0
+           },
+           {
+            "x": 135,
+            "y": -80.2
+           },
+           {
+            "x": 208,
+            "y": -83.0
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear ridge that becomes dense from x\u224890 onward and sits between the shallow top line and B. width_above is kept small so it stays below top_shallow's crest at x<100, even though the gap is much wider on the right."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -80.2
+           },
+           {
+            "x": 100,
+            "y": -82.0
+           },
+           {
+            "x": 140,
+            "y": -83.5
+           },
+           {
+            "x": 180,
+            "y": -85.0
+           },
+           {
+            "x": 210,
+            "y": -86.4
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest, well-defined ridge and it spans the full x range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 57,
+            "y": -83.6
+           },
+           {
+            "x": 100,
+            "y": -85.6
+           },
+           {
+            "x": 140,
+            "y": -87.4
+           },
+           {
+            "x": 180,
+            "y": -89.3
+           },
+           {
+            "x": 210,
+            "y": -90.7
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow ridge with the steepest slope, isolated at the bottom of the plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 56,
+        "x_hi": 90,
+        "note": "The shallow top line and A are only about 0.5\u20130.7 apart here and their points mix. The gap midpoint is about -77.15 at x=58 and -78.25 at x=100."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 56,
+        "x_hi": 210,
+        "note": "The gap between top_shallow and A widens with x, with its midpoint at about -77.15 at x=58, -78.25 at x=100, -79.3 at x=140 and -80.8 at x=200. The constant widths of 0.4 between these two lines suit the left end. To the right of x\u2248140 the true boundary is the gap midpoint, so both widths there could be about 1\u20132."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 75,
+        "x_hi": 90,
+        "note": "Line A may steepen near x\u224880, but this is uncertain."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "top_shallow",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four proposed lines follow real ridges over their whole length (x\u224857\u2013210). top_shallow is sparse but consistent, running from about (60,-77) to (205,-79). It merges with A at the left end, x<75. The dashed widths reach roughly to the midpoints between neighbouring ridges, or to the background on the outer sides. I see no unlabelled ridge; the remaining points are scattered background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:11:07+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The sparse, shallow top line could be a diffuse upper fringe of line A instead of a separate line. The two are hard to separate at x<80, where they sit only about 0.6 apart, but they pull clearly apart to the right."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line A might be two segments with a break near x\u224880, flatter on the left and steeper on the right. More points at x<80 would be needed to tell this apart from scatter."
+   }
+  ],
+  "lines": [
+   {
+    "label": "top_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3309612408937201,
+        "y": -6.138279749470517
+       },
+       {
+        "x": 1.8066850599719573,
+        "y": -6.712243269821528
+       },
+       {
+        "x": 2.3852680831752187,
+        "y": -7.381867376897688
+       },
+       {
+        "x": 2.89956410380034,
+        "y": -7.955830897248699
+       },
+       {
+        "x": 3.285286119269181,
+        "y": -8.242812657424198
+       }
+      ],
+      "width_above": 0.478302933625836,
+      "width_below": 0.3826423469006688
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparse but consistent row of points with a shallow slope that runs across the whole x range and separates from A beyond x\u224890. width_below is kept small so it does not reach A's crest at the left end, where the gap is only about 0.7."
+   },
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.318103840378092,
+        "y": -6.9035644432718515
+       },
+       {
+        "x": 1.6138240522375369,
+        "y": -7.381867376897688
+       },
+       {
+        "x": 1.8709720625500974,
+        "y": -8.242812657424198
+       },
+       {
+        "x": 2.3209810805970785,
+        "y": -9.390739698126207
+       },
+       {
+        "x": 3.259571318237925,
+        "y": -12.069236126430885
+       }
+      ],
+      "width_above": 0.3826423469006688,
+      "width_below": 1.2435876274271735
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear ridge that becomes dense from x\u224890 onward and sits between the shallow top line and B. width_above is kept small so it stays below top_shallow's crest at x<100, even though the gap is much wider on the right."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.318103840378092,
+        "y": -9.390739698126207
+       },
+       {
+        "x": 1.8709720625500974,
+        "y": -11.112630259179214
+       },
+       {
+        "x": 2.3852680831752187,
+        "y": -12.547539060056721
+       },
+       {
+        "x": 2.89956410380034,
+        "y": -13.98244786093423
+       },
+       {
+        "x": 3.285286119269181,
+        "y": -15.321696075086576
+       }
+      ],
+      "width_above": 1.2435876274271735,
+      "width_below": 1.626229974327842
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest, well-defined ridge and it spans the full x range."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.318103840378092,
+        "y": -12.643199646781882
+       },
+       {
+        "x": 1.8709720625500974,
+        "y": -14.556411381285226
+       },
+       {
+        "x": 2.3852680831752187,
+        "y": -16.278301942338246
+       },
+       {
+        "x": 2.89956410380034,
+        "y": -18.095853090116417
+       },
+       {
+        "x": 3.285286119269181,
+        "y": -19.435101304268763
+       }
+      ],
+      "width_above": 1.626229974327842,
+      "width_below": 0.5739635203510032
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, narrow ridge with the steepest slope, isolated at the bottom of the plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3052464398624641,
+    "x_hi": 1.7423980573938171,
+    "note": "The shallow top line and A are only about 0.5\u20130.7 apart here and their points mix. The gap midpoint is about -77.15 at x=58 and -78.25 at x=100."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.3052464398624641,
+    "x_hi": 3.285286119269181,
+    "note": "The gap between top_shallow and A widens with x, with its midpoint at about -77.15 at x=58, -78.25 at x=100, -79.3 at x=140 and -80.8 at x=200. The constant widths of 0.4 between these two lines suit the left end. To the right of x\u2248140 the true boundary is the gap midpoint, so both widths there could be about 1\u20132."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 1.5495370496593968,
+    "x_hi": 1.7423980573938171,
+    "note": "Line A may steepen near x\u224880, but this is uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "22470637ad2bccbdd71c6a26707473e3151ccf139beb5464e616baf09482784b",
+  "a50fe4c25a8ac670d237ab56253a39b116910cd3b37f60b9c1643ea30f272eeb",
+  "629aa7db839cf4f6dac72c843d9c828b602a8f8f0c94c0f1ea112bc84c3227dd",
+  "7497907a4aaddf779917d343eb0a919c2cd9043907571eb72a86f902186999e6",
+  "509625520aecf3bc7447be1cd758854f453dba9b7815239327d9241514684717",
+  "7d834ac1ed91f6a43e6a635951dd1c799b70076e184e78e7493b20881cbbb810",
+  "3991a420289a30c7fdb2d081382e54feb57bb5865f1a4a9561ebe48800c195e8",
+  "a2dd6dfd95dab5fb75ae41ec46fb93ea1bcd2c65c595989fdee4ec72c3e7dba4",
+  "8c3c53d45080375b23cba0c06d73feddb3f90a47b767e567dee9ebe30ffb4c07",
+  "7d834ac1ed91f6a43e6a635951dd1c799b70076e184e78e7493b20881cbbb810",
+  "3991a420289a30c7fdb2d081382e54feb57bb5865f1a4a9561ebe48800c195e8",
+  "a2dd6dfd95dab5fb75ae41ec46fb93ea1bcd2c65c595989fdee4ec72c3e7dba4",
+  "8c3c53d45080375b23cba0c06d73feddb3f90a47b767e567dee9ebe30ffb4c07",
+  "4ffbca00d583d02c42a1fd88a73abfe34d2589241f3e8a933385b89450c68a8b",
+  "ce2049d8df1ec8f333e72537d531613af5741d0c9ac87a1f8a3f6271be9657d2",
+  "a526de381fe55935c8e1934f9135e50f267aa0ad67becea0f6124f451684bdd9",
+  "03702dcd620e63ec3410473c7e46203b98632e905f6e1fcc70834e8873ec8dbc",
+  "4ffbca00d583d02c42a1fd88a73abfe34d2589241f3e8a933385b89450c68a8b",
+  "ce2049d8df1ec8f333e72537d531613af5741d0c9ac87a1f8a3f6271be9657d2",
+  "a526de381fe55935c8e1934f9135e50f267aa0ad67becea0f6124f451684bdd9",
+  "03702dcd620e63ec3410473c7e46203b98632e905f6e1fcc70834e8873ec8dbc",
+  "7d834ac1ed91f6a43e6a635951dd1c799b70076e184e78e7493b20881cbbb810",
+  "3991a420289a30c7fdb2d081382e54feb57bb5865f1a4a9561ebe48800c195e8",
+  "a2dd6dfd95dab5fb75ae41ec46fb93ea1bcd2c65c595989fdee4ec72c3e7dba4",
+  "8c3c53d45080375b23cba0c06d73feddb3f90a47b767e567dee9ebe30ffb4c07"
+ ],
+ "usage": {
+  "input_tokens": 54707,
+  "output_tokens": 10804,
+  "requests": 7
+ },
+ "request_ids": [
+  "req_011Chgyhtd9KV39jVwhCSwGR",
+  "req_011Chgyif9ooSP5CD4zySu2H",
+  "req_011ChgymLPmacPAXGfWCSBjq",
+  "req_011Chgyoy8BRfvzHAQV6wqP4",
+  "req_011Chgyjq67vujFXomaQ5KTR",
+  "req_011ChgynJh7aztQA5evFFHxh",
+  "req_011ChgyqCabHgH5M9Cz8cE7x"
+ ]
+}

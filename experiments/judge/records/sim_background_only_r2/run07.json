@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r2",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "2bea5e05ec58695dcde65c67fa9d1b19206684562c8289ac9e9ea3343690e5b3",
+ "blind_map": {
+  "sx": 5.734545006572004,
+  "tx": -12.040150756438148,
+  "sy": 0.6414309795320019,
+  "ty": -59.91687137989112
+ },
+ "box_data": [
+  -0.059190355661010954,
+  2.05721710505527,
+  -0.2923425445145596,
+  10.287932374988447
+ ],
+ "box_plot": [
+  -12.37958051493122,
+  -0.2429466792089361,
+  -60.10438894457797,
+  -53.317872839243286
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint, low-contrast ridge could be lost in the uniform background. It would show up as a consistent linear excess at the same position in the 40-cell and 80-cell maps, and none is seen there."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -12.0,
+        "x_hi": -0.8,
+        "note": "The points look roughly uniform over the whole box (x about -12 to -0.8, y about -60 to -53.6). The dark cells are scattered single hot spots, consistent with Poisson noise, and line up in no direction at any bin size. The edges of the box are where the data are cut off, not ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:02+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint, low-contrast ridge could be lost in the uniform background. It would show up as a consistent linear excess at the same position in the 40-cell and 80-cell maps, and none is seen there."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.007001559215619369,
+    "x_hi": 1.9600771715204104,
+    "note": "The points look roughly uniform over the whole box (x about -12 to -0.8, y about -60 to -53.6). The dark cells are scattered single hot spots, consistent with Poisson noise, and line up in no direction at any bin size. The edges of the box are where the data are cut off, not ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9a438157d80cfe2e43b71175cc2348581dc2532c067d4c074383d516e47c4f7b",
+  "815d3e8effb3ef0a419f3cc82dee52f255c24d256fb59ef2b11b34f87c26e0ff",
+  "0db11e6747c6b0720134a3e230861c096785a49d403b30e0f1e8a86c0728a96e",
+  "ca920d053e72de08d972c36a10aec2b7da8b8c10d9b37783a72d31093578f539"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 383,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyzRuXfzBBGFjRxvtZB"
+ ]
+}

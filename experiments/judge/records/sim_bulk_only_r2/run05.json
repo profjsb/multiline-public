@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 4.06521367948697,
+  "tx": 41.48544159897247,
+  "sy": 1.7695738454858967,
+  "ty": -50.6592467176748
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  39.957887203364216,
+  50.71863668908727,
+  -47.00232440621108,
+  -34.769156000720116
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Density is highest in a roughly horizontal band near y\u2248-44.5 that reaches across x\u224842.5\u201349.5, which is wider than the upper part of the cloud. If a fit finds a narrow horizontal component, about 1 unit thick, standing above a smooth cloud there, it would count as one low-confidence line. In the zoom the band looks about as thick as the cloud's core and has no sharp crest, so it reads as a cloud."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 42.5,
+        "x_hi": 49.5,
+        "note": "This is one broad cloud centred near (45.7, -44.5). Density falls off fairly sharply below y\u2248-45.5 and slowly upward to about y\u2248-36. The band of highest density near y\u2248-44.5 is too thick and diffuse to count as a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:22+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Density is highest in a roughly horizontal band near y\u2248-44.5 that reaches across x\u224842.5\u201349.5, which is wider than the upper part of the cloud. If a fit finds a narrow horizontal component, about 1 unit thick, standing above a smooth cloud there, it would count as one low-confidence line. In the zoom the band looks about as thick as the cloud's core and has no sharp crest, so it reads as a cloud."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.24957074363568654,
+    "x_hi": 1.971497449560626,
+    "note": "This is one broad cloud centred near (45.7, -44.5). Density falls off fairly sharply below y\u2248-45.5 and slowly upward to about y\u2248-36. The band of highest density near y\u2248-44.5 is too thick and diffuse to count as a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2e802be5401b76c6a94fd265e940cb22b70fa0a9c5cc276065cce293f16ccc4c",
+  "8485aa5c336832726cd75d833da45ea37ce3f210faf20ca8f7078bfd5f1c5cde",
+  "ee978cdcb500d6c78f81aaca5c50b5c01774b68b104aa71b04c0c3db36dcd976",
+  "2d68079a3398fb1265cd45d433319869904774b493fe577e9e64b08e08b6e994",
+  "1fc6cdc97dfeb958c9d1bc59264c0f44bb7da7255f617f48f680c1ee92f989ef"
+ ],
+ "usage": {
+  "input_tokens": 12470,
+  "output_tokens": 755,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz6HhLM12GJNQmeiShw",
+  "req_011Chiz6b5rPpbKhCPZDttHW"
+ ]
+}

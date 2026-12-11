@@ -1,0 +1,291 @@
+{
+ "dataset": "sim:parallel_5sigma",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "9ead1979370797ac09edaeaead865f8999806dfa4ecd5e8fb316d43427a57dca",
+ "blind_map": {
+  "sx": 6.777998674962394,
+  "tx": 55.010276201573255,
+  "sy": -1.200934617988513,
+  "ty": 71.60363390452372
+ },
+ "box_data": [
+  -0.04943400022287153,
+  1.9526980207045845,
+  -0.26421881340706005,
+  10.16768183416142
+ ],
+ "box_plot": [
+  54.67521261356454,
+  68.24566079851061,
+  59.39291280518633,
+  71.9209434242681
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "This would hold only if the two ridges were the edges of one wide band. The scatter plot shows a clear empty gap between them along their whole length, so this is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Possible only if either ridge split along its length into two parallel lines. I saw no sign of this. A zoom on the dense left end near x 56.5\u201358 could rule it out."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 56.6,
+            "y": 62.9
+           },
+           {
+            "x": 59.0,
+            "y": 64.2
+           },
+           {
+            "x": 61.5,
+            "y": 65.5
+           },
+           {
+            "x": 64.5,
+            "y": 67.2
+           },
+           {
+            "x": 67.0,
+            "y": 68.6
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.65
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, straight, dense ridge runs the full x range from 56.5 to 67, with a clear gap below it separating it from the parallel lower ridge."
+       },
+       {
+        "label": "B (lower)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 56.6,
+            "y": 61.6
+           },
+           {
+            "x": 59.0,
+            "y": 62.9
+           },
+           {
+            "x": 61.5,
+            "y": 64.2
+           },
+           {
+            "x": 64.5,
+            "y": 65.8
+           },
+           {
+            "x": 67.0,
+            "y": 67.2
+           }
+          ],
+          "width_above": 0.65,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow, straight ridge runs parallel to A, about 1.3 lower in y, over the same x range, and is clearly separated from A in the scatter plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 56.3,
+        "x_hi": 56.8,
+        "note": "Both ridges stop abruptly at x\u224856.5. This looks like a cutoff, and the points there spread vertically from 61.3 to 63.5, linking the two ridge ends."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 66.8,
+        "x_hi": 67.2,
+        "note": "Both ridges are cut off sharply at x\u224867.1, which looks like a data edge rather than the true end of the lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A (upper)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B (lower)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Two parallel diagonal ridges run from about x=56.6 to x=67.1, about 1.3\u20131.4 apart vertically. A follows the upper crest, from (56.6, 62.9) through (61.5, 65.5) to (67.1, 68.6). B follows the lower crest, from (56.6, 61.6) through (61.5, 64.2) to (67.1, 67.2). Each line's dashed curves sit about \u00b10.5 from its crest, near the midpoint of the gap between the two ridges and at the outer fall-off on the far sides. The remaining points are sparse, uniform background with no further ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:07:44+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "This would hold only if the two ridges were the edges of one wide band. The scatter plot shows a clear empty gap between them along their whole length, so this is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Possible only if either ridge split along its length into two parallel lines. I saw no sign of this. A zoom on the dense left end near x 56.5\u201358 could rule it out."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23454176884086902,
+        "y": 7.247383641169191
+       },
+       {
+        "x": 0.5886285893156922,
+        "y": 6.164893403542917
+       },
+       {
+        "x": 0.9574690273102999,
+        "y": 5.082403165916648
+       },
+       {
+        "x": 1.4000775529038292,
+        "y": 3.666839009020753
+       },
+       {
+        "x": 1.768917990898437,
+        "y": 2.5010802915770842
+       }
+      ],
+      "width_above": 0.5412451188131353,
+      "width_below": 0.4163423990870272
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, straight, dense ridge runs the full x range from 56.5 to 67, with a clear gap below it separating it from the parallel lower ridge."
+   },
+   {
+    "label": "B (lower)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.23454176884086902,
+        "y": 8.329873878795459
+       },
+       {
+        "x": 0.5886285893156922,
+        "y": 7.247383641169191
+       },
+       {
+        "x": 0.9574690273102999,
+        "y": 6.164893403542917
+       },
+       {
+        "x": 1.4000775529038292,
+        "y": 4.832597726464434
+       },
+       {
+        "x": 1.768917990898437,
+        "y": 3.666839009020753
+       }
+      ],
+      "width_above": 0.4163423990870272,
+      "width_below": 0.5412451188131353
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow, straight ridge runs parallel to A, about 1.3 lower in y, over the same x range, and is clearly separated from A in the scatter plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19028091628151547,
+    "x_hi": 0.264049003880437,
+    "note": "Both ridges stop abruptly at x\u224856.5. This looks like a cutoff, and the points there spread vertically from 61.3 to 63.5, linking the two ridge ends."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7394107558588678,
+    "x_hi": 1.798425225938006,
+    "note": "Both ridges are cut off sharply at x\u224867.1, which looks like a data edge rather than the true end of the lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "10f4b10af499545944242d77609c6ce9c46568a83e4dda5b4e78be3468741401",
+  "bc431fce16479d3420108b08cbed107d68dfcc4a5fbcce21d176eb15ea544260",
+  "7d7c04722606557a5af6734f66a8a9e4275c64da19e27e61440db49933a40cfd",
+  "49aa2102fc25ada0022ef298f9123c61f4f37bfb677c18db074b45e54be0d41b",
+  "8da338a9d48ff9e53d154258fba8da2a8a39f43ebfdd1a2e0bb0b6dffa53b62a",
+  "8e3905041a167972d9d51f1a2d07a18b85cc505b564317c8ad0616406dee8946",
+  "dc5a723c20baefcaeb84b2a24b3e0e831f267627872671119efbc21dde74a998",
+  "975439bd54cba54e1fa2182cafbb54f05dd0514abd270c83038ef21520e89727"
+ ],
+ "usage": {
+  "input_tokens": 9958,
+  "output_tokens": 2111,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmCfGGYffHN2xKiGHpb",
+  "req_011ChhmDfJXkN1EpvP5viM9v"
+ ]
+}

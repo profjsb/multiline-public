@@ -1,0 +1,208 @@
+{
+ "dataset": "sim:parallel_2sigma",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1cfed3ea246d1adfe0ecb82a0372445d79668086a99b7c8984ac09cce028816c",
+ "blind_map": {
+  "sx": 1.9751020520163474,
+  "tx": 43.481053845480226,
+  "sy": -0.29597582751676227,
+  "ty": 25.19039384337897
+ },
+ "box_data": [
+  -0.0192184283288514,
+  2.053131702984489,
+  -0.23294934572112508,
+  10.207261116977369
+ ],
+ "box_plot": [
+  43.44309548825138,
+  47.536198485104705,
+  22.169291287601922,
+  25.25934121874827
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band has a slight wavy, stepped look (for example near x\u224845.5 and x\u224846.5). If two parallel, slightly offset ridges were packed together, a zoom would show two crests across the band, but none is visible at these binnings."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 43.9,
+            "y": 22.95
+           },
+           {
+            "x": 44.5,
+            "y": 23.22
+           },
+           {
+            "x": 45.0,
+            "y": 23.45
+           },
+           {
+            "x": 46.0,
+            "y": 23.88
+           },
+           {
+            "x": 47.05,
+            "y": 24.33
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, narrow band rises steadily from x\u224843.9 to x\u224847.05 and stands out clearly from a sparse background in every panel."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.06
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 43.85,
+        "x_hi": 47.1,
+        "note": "The ridge starts and stops sharply at both ends, which looks like the data were cut off there rather than fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 45.3,
+        "x_hi": 45.7,
+        "note": "The lower edge flattens slightly here, giving the band a small stepped or wavy look; it is probably not a real change of slope."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Single straight band from about (43.9, 22.95) to (47.05, 24.35). Line A follows its crest over the whole length. The dashed bounds, about \u00b10.15 in y, match the band edges. The remaining points are sparse uniform background with no other ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:08:47+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band has a slight wavy, stepped look (for example near x\u224845.5 and x\u224846.5). If two parallel, slightly offset ridges were packed together, a zoom would show two crests across the band, but none is visible at these binnings."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21211367488180075,
+        "y": 7.569516274946774
+       },
+       {
+        "x": 0.5158954462527898,
+        "y": 6.657279616077365
+       },
+       {
+        "x": 0.7690469223952802,
+        "y": 5.880189128892311
+       },
+       {
+        "x": 1.2753498746802607,
+        "y": 4.427367783285474
+       },
+       {
+        "x": 1.8069679745794889,
+        "y": 2.9069733518364593
+       }
+      ],
+      "width_above": 0.5067981438163389,
+      "width_below": 0.5067981438163389
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, narrow band rises steadily from x\u224843.9 to x\u224847.05 and stands out clearly from a sparse background in every panel."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.06
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18679852726755317,
+    "x_hi": 1.8322831221937401,
+    "note": "The ridge starts and stops sharply at both ends, which looks like the data were cut off there rather than fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.9209378080807729,
+    "x_hi": 1.123458988994768,
+    "note": "The lower edge flattens slightly here, giving the band a small stepped or wavy look; it is probably not a real change of slope."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "42fdb7b5aba6c5e471d9041832a05f0720f377b06bc7c0c83c07415953e377cc",
+  "829b76605511584fe1915304bb60c39ae06b9c779caa8806c384ee4a1cde1dcd",
+  "03815eaf9fba011db98a961ba8515f1b4e1b15ec9e588f55406dced019abac53",
+  "89d81bec12bbfecdd6b81f88811d77652f6b4e7bc8d2bd7f678b08e2ddbd827a",
+  "1e26302c86976c3e78dd78a4248abf6c3b276a7fdcdd8dc50a17d385dd0af5eb",
+  "aa22caa11393180383734139f387c0566c4923a77b8d32ce08f56e9e2caab8f6",
+  "cdf62b526eafe017584959e09203f585e5ea99ed8ae5b4ead242225f6446cd69",
+  "2e7c4f0b2f25af082d763e40beedca10724ac834e5dde3cd617abfd8bb5c3b21"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 898,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmHK9SR9AzkU7d1Cszp",
+  "req_011ChhmHwxFojhSQ9SHuTTW5"
+ ]
+}

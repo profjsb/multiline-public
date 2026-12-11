@@ -1,0 +1,182 @@
+{
+ "dataset": "sim:parallel_2sigma_r1",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "3c248071f4bd480c0e8f8e5e535a8a84120125b1e0b05c719d7bcd3df24452b2",
+ "blind_map": {
+  "sx": 94.46353163297144,
+  "tx": 84.48801847431834,
+  "sy": 0.39963596380716143,
+  "ty": 86.0719796441844
+ },
+ "box_data": [
+  -0.05352013058446344,
+  2.0364742425515576,
+  -0.10896160797615045,
+  10.2820584264317
+ ],
+ "box_plot": [
+  79.43231792585212,
+  276.86056750531895,
+  86.02843466696287,
+  90.18105997335297
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly thick (about 0.5 in y). If a fit found it splits into two close parallel ridges, it would be two lines. No gap or double crest is visible at any bin size."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 104,
+            "y": 89.07
+           },
+           {
+            "x": 150,
+            "y": 88.55
+           },
+           {
+            "x": 200,
+            "y": 87.9
+           },
+           {
+            "x": 253,
+            "y": 87.3
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense straight band runs from about x=103 to x=253 and shows clearly at every bin size, with the same thickness along its whole length."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 100,
+        "x_hi": 106,
+        "note": "The band starts abruptly near x=103. This looks like the data being cut off, not the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 250,
+        "x_hi": 255,
+        "note": "The band ends abruptly near x=253. This also looks like a cut-off edge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:13+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly thick (about 0.5 in y). If a fit found it splits into two close parallel ridges, it would be two lines. No gap or double crest is visible at any bin size."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20655570661378092,
+        "y": 7.501878277557245
+       },
+       {
+        "x": 0.6935161156182672,
+        "y": 6.200694082205612
+       },
+       {
+        "x": 1.2228209080144479,
+        "y": 4.574213838016078
+       },
+       {
+        "x": 1.7838839879543997,
+        "y": 3.07284745876416
+       }
+      ],
+      "width_above": 0.6255693246882903,
+      "width_below": 0.6255693246882903
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense straight band runs from about x=103 to x=253 and shows clearly at every bin size, with the same thickness along its whole length."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16421132322208645,
+    "x_hi": 0.22772789830962817,
+    "note": "The band starts abruptly near x=103. This looks like the data being cut off, not the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7521257004106288,
+    "x_hi": 1.805056179650247,
+    "note": "The band ends abruptly near x=253. This also looks like a cut-off edge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0ff116c1a31e293c546df3714c17070865457598e21d824748b547e195545ab1",
+  "a705bc7dae2749671ef60226cd122909cd8a8a5f7b90577b2f1dd7bfbb8ecf45",
+  "cedfb1d721e032bcbb3e6f135928b6e33d809fbafc7421cdf26db805c75fae69",
+  "32cd18529fa96ef5ac467899a1e00e1f31398e6f7980dac7cc91b9659ff04c9c"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 731,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizcaXChAR83Do8dP9vv"
+ ]
+}

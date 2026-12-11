@@ -1,0 +1,254 @@
+{
+ "dataset": "sim:parallel_5sigma_r0",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "4b0ffe168b01578342c681d6daf1f74679e45a291b6533c6bdc50d260e815893",
+ "blind_map": {
+  "sx": 17.056037856180694,
+  "tx": -30.33059434909553,
+  "sy": 9.151828020342654,
+  "ty": 40.67702974187589
+ },
+ "box_data": [
+  -0.059663072824449555,
+  2.04871135807521,
+  -0.24559961045517337,
+  10.276419757858216
+ ],
+ "box_plot": [
+  -31.348209977805407,
+  4.612304130622608,
+  38.42934434512699,
+  134.7250560306456
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The two could be one wide band with a gap down the middle. The clear empty strip about 7\u20138 units wide along the whole length argues for two separate lines."
+       },
+       {
+        "n_lines": 3,
+        "reason": "At the left end (x<-24) the upper ridge looks a bit wider and lumpy, around y\u2248108\u2013113. Seeing a separate crest there would suggest a third line, but none shows up when zoomed in."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -26.8,
+            "y": 113.5
+           },
+           {
+            "x": -20,
+            "y": 103
+           },
+           {
+            "x": -12,
+            "y": 92
+           },
+           {
+            "x": -4,
+            "y": 80.5
+           },
+           {
+            "x": 0.2,
+            "y": 74.5
+           }
+          ],
+          "width_above": 3,
+          "width_below": 3.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, continuous ridge runs straight across the whole x range and is clearly split from the lower ridge by an empty strip."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -26.8,
+            "y": 105
+           },
+           {
+            "x": -20,
+            "y": 96
+           },
+           {
+            "x": -12,
+            "y": 85
+           },
+           {
+            "x": -4,
+            "y": 72.5
+           },
+           {
+            "x": 0.2,
+            "y": 67
+           }
+          ],
+          "width_above": 3.7,
+          "width_below": 3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge runs parallel to the upper one, about 7.5 units lower, and is clearly visible across the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -27,
+        "x_hi": 0.3,
+        "note": "Both ridges start sharply at x\u2248-27 and end at x\u22480.3, which looks like the data are cut off there. Points along each ridge come in short clumpy stretches, but the crests stay straight."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:51+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The two could be one wide band with a gap down the middle. The clear empty strip about 7\u20138 units wide along the whole length argues for two separate lines."
+   },
+   {
+    "n_lines": 3,
+    "reason": "At the left end (x<-24) the upper ridge looks a bit wider and lumpy, around y\u2248108\u2013113. Seeing a separate crest there would suggest a third line, but none shows up when zoomed in."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20699967828789312,
+        "y": 7.957204844349506
+       },
+       {
+        "x": 0.605685472570171,
+        "y": 6.809893074869065
+       },
+       {
+        "x": 1.074727583490498,
+        "y": 5.607947411603843
+       },
+       {
+        "x": 1.5437696944108248,
+        "y": 4.351367854553837
+       },
+       {
+        "x": 1.7900168026439964,
+        "y": 3.6957611291364434
+       }
+      ],
+      "width_above": 0.3278033627086971,
+      "width_below": 0.4042908140073931
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, continuous ridge runs straight across the whole x range and is clearly split from the lower ridge by an empty strip."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20699967828789312,
+        "y": 7.028428650008197
+       },
+       {
+        "x": 0.605685472570171,
+        "y": 6.045018561882106
+       },
+       {
+        "x": 1.074727583490498,
+        "y": 4.843072898616883
+       },
+       {
+        "x": 1.5437696944108248,
+        "y": 3.4772255539973123
+       },
+       {
+        "x": 1.7900168026439964,
+        "y": 2.876252722364701
+       }
+      ],
+      "width_above": 0.4042908140073931,
+      "width_below": 0.3278033627086971
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge runs parallel to the upper one, about 7.5 units lower, and is clearly visible across the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.195273625514885,
+    "x_hi": 1.7958798290305007,
+    "note": "Both ridges start sharply at x\u2248-27 and end at x\u22480.3, which looks like the data are cut off there. Points along each ridge come in short clumpy stretches, but the crests stay straight."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d2199b5a2331b40244bb4b1122927749bcca4f4d6405052b0c019566bc754731",
+  "0977791484337e28a4be59e0365fde871b75c39cdc920c66e5ed75e39f91ae80",
+  "505407a095747f83fe9554e263e4dbf07a77dde4205ee37c95aaca761927b07d",
+  "fa1e8882749569c97b666f116ec6f0b99c4aaf41809ad3f54c8a94baa7d0d58d",
+  "edd6f8227f5f660874ad6ebd67ab0c71efc9c89cb434d28f84c036ea9c48f232"
+ ],
+ "usage": {
+  "input_tokens": 12749,
+  "output_tokens": 1458,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizS74BSHjfDMXGfzfC8",
+  "req_011ChizSbbREcbMi3pAjgz6r"
+ ]
+}

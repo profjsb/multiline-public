@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r1",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "fe231174553b0fa509b59221f1fb02e2e55774cc1f1b2dbebe8790459cff09c3",
+ "blind_map": {
+  "sx": 11.019992407454957,
+  "tx": 62.621247700691235,
+  "sy": -11.932889679935156,
+  "ty": 28.974661836154354
+ },
+ "box_data": [
+  -0.05207209076932382,
+  2.027762539907226,
+  -0.2871350465747807,
+  10.271275797041929
+ ],
+ "box_plot": [
+  62.04741365577298,
+  84.96717549459045,
+  -93.59133912213503,
+  32.401012670174254
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The slope looks slightly shallower below x\u224870 than above it. If the change is real it may be a break in one line rather than a second line, but no separate parallel ridge is visible."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 65.0,
+            "y": -60.5
+           },
+           {
+            "x": 70.0,
+            "y": -45.0
+           },
+           {
+            "x": 75.0,
+            "y": -27.5
+           },
+           {
+            "x": 80.0,
+            "y": -10.0
+           },
+           {
+            "x": 82.4,
+            "y": -1.5
+           }
+          ],
+          "width_above": 7.0,
+          "width_below": 7.0
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, straight ridge runs from (65,-60) to (82.5,-1) and shows clearly at every bin size and in the scatter plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 64.8,
+        "x_hi": 65.3,
+        "note": "The ridge starts abruptly near x=65, probably because the data are cut off there rather than because the line fades."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 82.2,
+        "x_hi": 82.6,
+        "note": "The ridge ends abruptly near x=82.5, which also looks like a cut-off."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:54+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The slope looks slightly shallower below x\u224870 than above it. If the change is real it may be a break in one line rather than a second line, but no separate parallel ridge is visible."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21585788913062712,
+        "y": 7.4981554540476205
+       },
+       {
+        "x": 0.669578709901568,
+        "y": 6.1992244812705195
+       },
+       {
+        "x": 1.1232995306725089,
+        "y": 4.732689512006051
+       },
+       {
+        "x": 1.5770203514434498,
+        "y": 3.266154542741582
+       },
+       {
+        "x": 1.794806345413502,
+        "y": 2.5538375576702688
+       }
+      ],
+      "width_above": 0.5866139877057874,
+      "width_below": 0.5866139877057874
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, straight ridge runs from (65,-60) to (82.5,-1) and shows clearly at every bin size and in the scatter plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19770905629978924,
+    "x_hi": 0.24308113837688333,
+    "note": "The ridge starts abruptly near x=65, probably because the data are cut off there rather than because the line fades."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.776657512582664,
+    "x_hi": 1.8129551782443385,
+    "note": "The ridge ends abruptly near x=82.5, which also looks like a cut-off."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "5a7bc1c6c2e2f31af7c9c3ed3ac71a133d813d4295aaec010bfe632a0c3ee05f",
+  "e42379c647ec5698ad596572db7722567738630e1905c9592d39d2808ad7feb5",
+  "aed2cc8d2f59f7d187a5f5107b2a212ac5e7e4b41b37ab7096125949086aaf46",
+  "d4f95cdc5ef1b4081f5331efdfd564e5291df28f9415e11cfacf1dfe6667a292"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 736,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizD3JM7mNy6kcX2GKa1"
+ ]
+}

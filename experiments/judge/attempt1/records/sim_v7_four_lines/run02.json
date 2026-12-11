@@ -1,0 +1,443 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 21.96054142212016,
+  "tx": -100.16894353540992,
+  "sy": 0.1687001945719629,
+  "ty": 87.77125342123992
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  -72.72147267369935,
+  -26.42983117572483,
+  83.98335339389745,
+  87.30918309216108
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top ridge A is sparse and runs close to B at x<-65. If it is diffuse scatter above B rather than its own crest, the count drops to 3. A separate crest that persists across the full x range, as it appears to, favours 4."
+       },
+       {
+        "n_lines": 5,
+        "reason": "B shows a small gap near x=-52 to -50. If the part left of the gap and the part right of it were separate segments with slightly different offsets, the count would rise to 5. Their slopes and positions match, so they look like one continuous line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -71,
+            "y": 86.73
+           },
+           {
+            "x": -60,
+            "y": 86.65
+           },
+           {
+            "x": -50,
+            "y": 86.58
+           },
+           {
+            "x": -40,
+            "y": 86.47
+           },
+           {
+            "x": -28,
+            "y": 86.4
+           }
+          ],
+          "width_above": 0.1,
+          "width_below": 0.07
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "A sparse but continuous shallow ridge runs along the top across the whole x range, clearly separated from B for x>-65."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -71,
+            "y": 86.62
+           },
+           {
+            "x": -60,
+            "y": 86.4
+           },
+           {
+            "x": -50,
+            "y": 86.2
+           },
+           {
+            "x": -40,
+            "y": 85.98
+           },
+           {
+            "x": -28,
+            "y": 85.75
+           }
+          ],
+          "width_above": 0.07,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear narrow ridge with constant slope from x=-71 to -28. It has a slight gap near x=-51, but the parts on either side line up."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -71,
+            "y": 86.2
+           },
+           {
+            "x": -60,
+            "y": 85.93
+           },
+           {
+            "x": -50,
+            "y": 85.72
+           },
+           {
+            "x": -40,
+            "y": 85.48
+           },
+           {
+            "x": -28,
+            "y": 85.2
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.27
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge and is continuous across the full range."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -71,
+            "y": 85.65
+           },
+           {
+            "x": -60,
+            "y": 85.36
+           },
+           {
+            "x": -50,
+            "y": 85.08
+           },
+           {
+            "x": -40,
+            "y": 84.82
+           },
+           {
+            "x": -28,
+            "y": 84.5
+           }
+          ],
+          "width_above": 0.27,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, continuous lowest ridge with slightly steeper slope than C."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -72,
+        "x_hi": -66,
+        "note": "Ridges A and B are only about 0.13 apart here and partly blend."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -52,
+        "x_hi": -50,
+        "note": "Ridge B has a small gap in its points here."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Four thin, nearly straight ridges are visible, and A, B, C and D each follow one crest over the full x range from -71 to -28. A runs from about (-71, 86.72) to (-28, 86.40). B runs from about (-71, 86.62) to (-28, 85.75). C runs from about (-71, 86.20) to (-28, 85.20). D runs from about (-71, 85.65) to (-28, 84.50). The dashed curves for C and D sit near the midpoints of the gaps. The facing dashes of A (below) and B (above) stay about 0.07 from their crests along the whole length. That is right at the edge of these thin ridges, so they do not cut into the dense core. On the right, though, the A\u2013B gap is wide (about 0.65 at x=-30), so these dashes could be widened if desired: A lower to about 86.20 and B upper to about 85.95 at x=-30. Apart from that there are only scattered isolated background points and no unmodelled ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:08:09+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top ridge A is sparse and runs close to B at x<-65. If it is diffuse scatter above B rather than its own crest, the count drops to 3. A separate crest that persists across the full x range, as it appears to, favours 4."
+   },
+   {
+    "n_lines": 5,
+    "reason": "B shows a small gap near x=-52 to -50. If the part left of the gap and the part right of it were separate segments with slightly different offsets, the count would rise to 5. Their slopes and positions match, so they look like one continuous line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3282433695386475,
+        "y": -6.172212331360086
+       },
+       {
+        "x": 1.8291417667393672,
+        "y": -6.646426366518607
+       },
+       {
+        "x": 2.2845039460127485,
+        "y": -7.061363647282367
+       },
+       {
+        "x": 2.73986612528613,
+        "y": -7.713407945625345
+       },
+       {
+        "x": 3.286300740414188,
+        "y": -8.12834522638902
+       }
+      ],
+      "width_above": 0.592767543948165,
+      "width_below": 0.41493728076371555
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "A sparse but continuous shallow ridge runs along the top across the whole x range, clearly separated from B for x>-65."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3282433695386475,
+        "y": -6.824256629703064
+       },
+       {
+        "x": 1.8291417667393672,
+        "y": -8.12834522638902
+       },
+       {
+        "x": 2.2845039460127485,
+        "y": -9.313880314285367
+       },
+       {
+        "x": 2.73986612528613,
+        "y": -10.617968910971323
+       },
+       {
+        "x": 3.286300740414188,
+        "y": -11.981334262052126
+       }
+      ],
+      "width_above": 0.41493728076371555,
+      "width_below": 1.18553508789633
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear narrow ridge with constant slope from x=-71 to -28. It has a slight gap near x=-51, but the parts on either side line up."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3282433695386475,
+        "y": -9.313880314285367
+       },
+       {
+        "x": 1.8291417667393672,
+        "y": -10.914352682945388
+       },
+       {
+        "x": 2.2845039460127485,
+        "y": -12.159164525236582
+       },
+       {
+        "x": 2.73986612528613,
+        "y": -13.581806630712148
+       },
+       {
+        "x": 3.286300740414188,
+        "y": -15.241555753767017
+       }
+      ],
+      "width_above": 1.18553508789633,
+      "width_below": 1.6004723686600455
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge and is continuous across the full range."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3282433695386475,
+        "y": -12.574101806000257
+       },
+       {
+        "x": 1.8291417667393672,
+        "y": -14.293127683449972
+       },
+       {
+        "x": 2.2845039460127485,
+        "y": -15.952876806504841
+       },
+       {
+        "x": 2.73986612528613,
+        "y": -17.494072420770102
+       },
+       {
+        "x": 3.286300740414188,
+        "y": -19.390928561404188
+       }
+      ],
+      "width_above": 1.6004723686600455,
+      "width_below": 0.592767543948165
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, continuous lowest ridge with slightly steeper slope than C."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2827071516113095,
+    "x_hi": 1.5559244591753383,
+    "note": "Ridges A and B are only about 0.13 apart here and partly blend."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.1934315101580726,
+    "x_hi": 2.2845039460127485,
+    "note": "Ridge B has a small gap in its points here."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f53a87122e66cde256f2b5e7ebc207873dccdff509b494c52aa67142102a5405",
+  "3ad4aea2643ad19ef142246a9e83b935dfd1f51b4bed6ccd633d19197b2c06c5",
+  "ea75d20efee6b8fd46b7cf872e16a03c6498f8c4d33143212b0a70cc762b32a1",
+  "a4f395f8666b74b762ca47fab27757aaeb362d07fae664460d6dd8df10d815f6",
+  "263ab21bb5afd3dd646545f32bd1c3d53923d4e4fed0fa1009d3e86f295c61d1",
+  "a5ac0a15456d280f3b170c6b5dbe1c784eec0b3207dffc0396ef7ae3caeea609",
+  "e0ecd3dc9d4df2df88cdc6b1260ac5c0dca8b8e4fcbc1036ee29226a4b2302b8",
+  "f3337c32be14a1fa71536699f9955270f352d72decb30cbf4f35c9957ff236e4",
+  "e7149a93a79de34826382b83e617eaa8c0250a00339c7bae728d3013053c4850"
+ ],
+ "usage": {
+  "input_tokens": 17340,
+  "output_tokens": 5195,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChgyUmbs24495JbqUwSVa",
+  "req_011ChgyVY5JNbKrHgkcbigYv",
+  "req_011ChgyWfu7iNxpQtiJw7uWd"
+ ]
+}

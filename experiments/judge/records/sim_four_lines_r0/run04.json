@@ -1,0 +1,584 @@
+{
+ "dataset": "sim:four_lines_r0",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a68f59a56d0a021ef48ba4bb0690f7a84f51c0d2bc6573482ae797c4abee46db",
+ "blind_map": {
+  "sx": 2.331186616529232,
+  "tx": 3.4558979843206274,
+  "sy": 0.3236311361011933,
+  "ty": -42.57469734687635
+ },
+ "box_data": [
+  1.2509593141257829,
+  3.3588026150327424,
+  -20.015429482277465,
+  -4.664397969344259
+ ],
+ "box_plot": [
+  6.37211759523324,
+  11.285893688048342,
+  -49.05231352977913,
+  -44.084241760923334
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The faint, shallow top ridge (A) could be sparse background or a spread-out edge of line B rather than a separate line. Seeing A continue as a separate, coherent sequence at x 9\u201311, where it lies about 1 unit above B, would support 4 lines."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The lower ridge D has a small gap near x\u22487.1\u20137.3, so it might be two segments. They line up and have similar slopes, so they are most likely one line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.6,
+            "y": -44.52
+           },
+           {
+            "x": 8.0,
+            "y": -44.72
+           },
+           {
+            "x": 9.5,
+            "y": -44.98
+           },
+           {
+            "x": 11.0,
+            "y": -45.25
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.6,
+            "y": -44.52
+           },
+           {
+            "x": 11.0,
+            "y": -45.25
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse, shallow chain of points above the main ridges. It is fairly coherent from x 6.6 to 11 but has much lower density than the others."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.6,
+            "y": -44.78
+           },
+           {
+            "x": 7.5,
+            "y": -45.1
+           },
+           {
+            "x": 8.5,
+            "y": -45.5
+           },
+           {
+            "x": 9.5,
+            "y": -45.87
+           },
+           {
+            "x": 11.0,
+            "y": -46.45
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, dense ridge that runs across the whole x range with a steady slope of about -0.39."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.5,
+            "y": -45.55
+           },
+           {
+            "x": 7.5,
+            "y": -46.05
+           },
+           {
+            "x": 8.5,
+            "y": -46.45
+           },
+           {
+            "x": 9.5,
+            "y": -46.82
+           },
+           {
+            "x": 11.0,
+            "y": -47.45
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It is continuous across the full x range."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.5,
+            "y": -46.7
+           },
+           {
+            "x": 7.5,
+            "y": -47.15
+           },
+           {
+            "x": 8.5,
+            "y": -47.6
+           },
+           {
+            "x": 9.5,
+            "y": -48.07
+           },
+           {
+            "x": 11.0,
+            "y": -48.8
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, continuous lower ridge, slightly steeper than the others (slope about -0.47), with a small gap near x\u22487.2."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 6.5,
+        "x_hi": 7.0,
+        "note": "Lines A and B are close together here (about 0.25 apart), so it is hard to assign points to one or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 7.05,
+        "x_hi": 7.3,
+        "note": "Small gap in line D."
+       }
+      ]
+     },
+     "zooms": 0,
+     "problems": [
+      "line 0 (A): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The faint, shallow top ridge (A) could be sparse background or a spread-out edge of line B rather than a separate line. Seeing A continue as a separate, coherent sequence at x 9\u201311, where it lies about 1 unit above B, would support 4 lines."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The lower ridge D has a small gap near x\u22487.1\u20137.3, so it might be two segments. They line up and have similar slopes, so they are most likely one line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.6,
+            "y": -44.52
+           },
+           {
+            "x": 8.0,
+            "y": -44.72
+           },
+           {
+            "x": 9.5,
+            "y": -44.98
+           },
+           {
+            "x": 11.0,
+            "y": -45.25
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a sparse, shallow chain of points above the main ridges. It is fairly coherent from x 6.6 to 11 but has much lower density than the others."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.6,
+            "y": -44.78
+           },
+           {
+            "x": 7.5,
+            "y": -45.1
+           },
+           {
+            "x": 8.5,
+            "y": -45.5
+           },
+           {
+            "x": 9.5,
+            "y": -45.87
+           },
+           {
+            "x": 11.0,
+            "y": -46.45
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, dense ridge that runs across the whole x range with a steady slope of about -0.39."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.5,
+            "y": -45.55
+           },
+           {
+            "x": 7.5,
+            "y": -46.05
+           },
+           {
+            "x": 8.5,
+            "y": -46.45
+           },
+           {
+            "x": 9.5,
+            "y": -46.82
+           },
+           {
+            "x": 11.0,
+            "y": -47.45
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It is continuous across the full x range."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 6.5,
+            "y": -46.7
+           },
+           {
+            "x": 7.5,
+            "y": -47.15
+           },
+           {
+            "x": 8.5,
+            "y": -47.6
+           },
+           {
+            "x": 9.5,
+            "y": -48.07
+           },
+           {
+            "x": 11.0,
+            "y": -48.8
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, continuous lower ridge, slightly steeper than the others (slope about -0.47), with a small gap near x\u22487.2."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 6.5,
+        "x_hi": 7.0,
+        "note": "Lines A and B are close together here (about 0.25 apart), so it is hard to assign points to one or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 7.05,
+        "x_hi": 7.3,
+        "note": "Small gap in line D."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:23:53+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The faint, shallow top ridge (A) could be sparse background or a spread-out edge of line B rather than a separate line. Seeing A continue as a separate, coherent sequence at x 9\u201311, where it lies about 1 unit above B, would support 4 lines."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The lower ridge D has a small gap near x\u22487.1\u20137.3, so it might be two segments. They line up and have similar slopes, so they are most likely one line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3487131375009533,
+        "y": -6.0108637152742785
+       },
+       {
+        "x": 1.9492656587248351,
+        "y": -6.628851225405132
+       },
+       {
+        "x": 2.5927147886075654,
+        "y": -7.432234988575252
+       },
+       {
+        "x": 3.2361639184902957,
+        "y": -8.266518127251931
+       }
+      ],
+      "width_above": 0.46349063259814977,
+      "width_below": 0.46349063259814977
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a sparse, shallow chain of points above the main ridges. It is fairly coherent from x 6.6 to 11 but has much lower density than the others."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3487131375009533,
+        "y": -6.814247478444399
+       },
+       {
+        "x": 1.7347826154305919,
+        "y": -7.803027494653786
+       },
+       {
+        "x": 2.1637487020190784,
+        "y": -9.039002514915515
+       },
+       {
+        "x": 2.5927147886075654,
+        "y": -10.182279408657608
+       },
+       {
+        "x": 3.2361639184902957,
+        "y": -11.974443188037139
+       }
+      ],
+      "width_above": 0.6179875101308664,
+      "width_below": 1.2359750202617328
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, dense ridge that runs across the whole x range with a steady slope of about -0.39."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3058165288421049,
+        "y": -9.193499392448222
+       },
+       {
+        "x": 1.7347826154305919,
+        "y": -10.738468167775387
+       },
+       {
+        "x": 2.1637487020190784,
+        "y": -11.974443188037139
+       },
+       {
+        "x": 2.5927147886075654,
+        "y": -13.117720081779233
+       },
+       {
+        "x": 3.2361639184902957,
+        "y": -15.06438073869147
+       }
+      ],
+      "width_above": 1.2359750202617328,
+      "width_below": 1.544968775327166
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge. It is continuous across the full x range."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3058165288421049,
+        "y": -12.746927575700722
+       },
+       {
+        "x": 1.7347826154305919,
+        "y": -14.137399473495158
+       },
+       {
+        "x": 2.1637487020190784,
+        "y": -15.527871371289615
+       },
+       {
+        "x": 2.5927147886075654,
+        "y": -16.980142020097148
+       },
+       {
+        "x": 3.2361639184902957,
+        "y": -19.2357964320748
+       }
+      ],
+      "width_above": 1.544968775327166,
+      "width_below": 0.6179875101308664
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, continuous lower ridge, slightly steeper than the others (slope about -0.47), with a small gap near x\u22487.2."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.3058165288421049,
+    "x_hi": 1.5202995721363481,
+    "note": "Lines A and B are close together here (about 0.25 apart), so it is hard to assign points to one or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.5417478764657726,
+    "x_hi": 1.6489893981128942,
+    "note": "Small gap in line D."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1290c3a46187b1fa784ad6f71e94c0d9c6349bce20552cd7c6bae4120167720f",
+  "c0ecc83f7d52ec6e4184a6dda8c8048e87ad79bd53d79c0a53f239eeb47b766e",
+  "3ddb8f9e0ad63551c5ce513a9e88260db7cc183c4dd825d221a62d27836f6b0e",
+  "462daddc27faab1c6d18cedcbbb38a1b99c6c0d05631a19bf2fb1eff1efe7ee5"
+ ],
+ "usage": {
+  "input_tokens": 13644,
+  "output_tokens": 3195,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiy4g2LV74dgZVbNnUDZ",
+  "req_011Chiy6BTBB5QZR4fYcfumo"
+ ]
+}

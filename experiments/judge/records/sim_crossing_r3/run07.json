@@ -1,0 +1,274 @@
+{
+ "dataset": "sim:crossing_r3",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "8c52fe5865e76e283e18ca28c21a6bec27d92529620b92bfae3fe13e89f7244f",
+ "blind_map": {
+  "sx": 3.4438883292344697,
+  "tx": 34.49378173474497,
+  "sy": -11.900124726789072,
+  "ty": 95.37815720993463
+ },
+ "box_data": [
+  -0.05886982448363655,
+  2.0482994566993993,
+  -0.23789371071929438,
+  10.202695515565377
+ ],
+ "box_plot": [
+  34.291040633261694,
+  41.54789632844934,
+  -26.03519197474489,
+  98.20912203921291
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The steep ridge could be two separate segments, (35.2\u201337.6) and (38.4\u201340.6), and the shallow ridge could likewise be two pieces that only meet at the crossing. But each pair has matching slopes and lines up end to end through the crossing near x\u224837.8, so treating each as one line fits better. A clear offset or a change in slope at the crossing would argue for separate segments."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The shallow ridge might have a kink at the crossing. Its slope is about 3.1 on the left and about 3.3 on the right, which is too small a difference to split it."
+       }
+      ],
+      "lines": [
+       {
+        "label": "steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 35.2,
+            "y": 0
+           },
+           {
+            "x": 36.8,
+            "y": 21
+           },
+           {
+            "x": 38.4,
+            "y": 43
+           },
+           {
+            "x": 39.2,
+            "y": 52
+           },
+           {
+            "x": 40.6,
+            "y": 71
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, dense ridge with slope about 13 runs from (35.2,0) to (40.6,72), and its parts on either side of the crossing line up."
+       },
+       {
+        "label": "shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 35.2,
+            "y": 27
+           },
+           {
+            "x": 36.4,
+            "y": 31
+           },
+           {
+            "x": 37.6,
+            "y": 34
+           },
+           {
+            "x": 38.8,
+            "y": 38.5
+           },
+           {
+            "x": 40.0,
+            "y": 42
+           },
+           {
+            "x": 40.8,
+            "y": 45
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear ridge with slope about 3.2 runs from x=35.2 to 40.8 and crosses the steep line near (37.8,35)."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 37.4,
+        "x_hi": 38.3,
+        "note": "The two lines cross here, so points cannot be reliably assigned to either one."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 35.1,
+        "x_hi": 35.3,
+        "note": "Both ridges start abruptly at x\u224835.2, which looks like a data cutoff rather than a natural end of the ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:12+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The steep ridge could be two separate segments, (35.2\u201337.6) and (38.4\u201340.6), and the shallow ridge could likewise be two pieces that only meet at the crossing. But each pair has matching slopes and lines up end to end through the crossing near x\u224837.8, so treating each as one line fits better. A clear offset or a change in slope at the crossing would argue for separate segments."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The shallow ridge might have a kink at the crossing. Its slope is about 3.1 on the left and about 3.3 on the right, which is too small a difference to split it."
+   }
+  ],
+  "lines": [
+   {
+    "label": "steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20506421746027254,
+        "y": 8.014887188133688
+       },
+       {
+        "x": 0.6696553560340522,
+        "y": 6.25019980189767
+       },
+       {
+        "x": 1.134246494607834,
+        "y": 4.401479682983749
+       },
+       {
+        "x": 1.366542063894726,
+        "y": 3.6451850888825983
+       },
+       {
+        "x": 1.7730593101467844,
+        "y": 2.0485631680023926
+       }
+      ],
+      "width_above": 0.33613093071162226,
+      "width_below": 0.33613093071162226
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, dense ridge with slope about 13 runs from (35.2,0) to (40.6,72), and its parts on either side of the crossing line up."
+   },
+   {
+    "label": "shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20506421746027254,
+        "y": 5.746003405830237
+       },
+       {
+        "x": 0.5535075713906074,
+        "y": 5.409872475118615
+       },
+       {
+        "x": 0.9019509253209442,
+        "y": 5.157774277084898
+       },
+       {
+        "x": 1.250394279251279,
+        "y": 4.779626980034323
+       },
+       {
+        "x": 1.5988376331816159,
+        "y": 4.485512415661654
+       },
+       {
+        "x": 1.8311332024685056,
+        "y": 4.233414217627938
+       }
+      ],
+      "width_above": 0.33613093071162226,
+      "width_below": 0.33613093071162226
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear ridge with slope about 3.2 runs from x=35.2 to 40.8 and crosses the steep line near (37.8,35)."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8438770329992207,
+    "x_hi": 1.1052095484469724,
+    "note": "The two lines cross here, so points cannot be reliably assigned to either one."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1760272712994108,
+    "x_hi": 0.23410116362113223,
+    "note": "Both ridges start abruptly at x\u224835.2, which looks like a data cutoff rather than a natural end of the ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "558352fb05f29185f05c307271fdade7bb701da36979e19fbf75082f0e5af8e2",
+  "1eacc5ab6f63f8c715b330eb862f3aa88ca2725b861ef13ed5e53fd3d4b39c56",
+  "d8a6180860417353781369a152aa79c0c3949780019370574cc02b49cf525fbc",
+  "08196b250e68c837ced6fac8813b42ed65f3ac3e3ac49d562e4c44caf2a565cd"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1345,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizPDiwJuoA7mGqH9y9A"
+ ]
+}

@@ -1,0 +1,176 @@
+{
+ "dataset": "sim:bulk_only_r4",
+ "run": 5,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ce68eff42857286e1ee9a844640860e050bceb61d9dca441e1c8cec847ef0fa8",
+ "blind_map": {
+  "sx": 2.746466936691756,
+  "tx": -95.618731406957,
+  "sy": -1.3721293956663223,
+  "ty": 42.15925329045951
+ },
+ "box_data": [
+  -0.23758941013983226,
+  2.339712431156288,
+  1.8400968666380217,
+  11.173593250148253
+ ],
+ "box_plot": [
+  -96.27126286641415,
+  -89.19278857341956,
+  26.827637536712288,
+  39.63440228887199
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The dense strip near y\u224837.4 could just be the top of a broad cloud with a sharp upper edge and a smooth fall-off below it, not a true ridge. Fitting this as a cloud plus an edge, versus a narrow band, would tell the two apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -94.6,
+            "y": 37.4
+           },
+           {
+            "x": -93.0,
+            "y": 37.4
+           },
+           {
+            "x": -91.4,
+            "y": 37.3
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "There is a horizontal band of high density at y\u224837.4 between x\u2248-94.6 and -91.4, about 1.5 thick, which is fairly wide compared with its length. Below it the density fades smoothly into a broad cloud, so this could also be the top edge of the cloud rather than a crest."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.6
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -94.5,
+        "x_hi": -91.5,
+        "note": "A broad cloud with no crest runs from y\u224827 up to y\u224837 under the band, densest near x\u2248-92.8. It is not a line."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -94.5,
+        "x_hi": -91.3,
+        "note": "The density drops sharply above y\u224838.3, which may be a cut-off edge in the data rather than the upper side of a line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:15+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "The dense strip near y\u224837.4 could just be the top of a broad cloud with a sharp upper edge and a smooth fall-off below it, not a true ridge. Fitting this as a cloud plus an edge, versus a narrow band, would tell the two apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.3709243294893294,
+        "y": 3.4685163844539324
+       },
+       {
+        "x": 0.9534909639623688,
+        "y": 3.4685163844539324
+       },
+       {
+        "x": 1.5360575984354081,
+        "y": 3.5413958084469157
+       }
+      ],
+      "width_above": 0.6559148159368376,
+      "width_below": 0.5101559679508737
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "There is a horizontal band of high density at y\u224837.4 between x\u2248-94.6 and -91.4, about 1.5 thick, which is fairly wide compared with its length. Below it the density fades smoothly into a broad cloud, so this could also be the top edge of the cloud rather than a crest."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.6
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4073347441438924,
+    "x_hi": 1.4996471837808452,
+    "note": "A broad cloud with no crest runs from y\u224827 up to y\u224837 under the band, densest near x\u2248-92.8. It is not a line."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4073347441438924,
+    "x_hi": 1.5724680130899764,
+    "note": "The density drops sharply above y\u224838.3, which may be a cut-off edge in the data rather than the upper side of a line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "5b355ed2f48211186c033c81c48d4e49ee857f6e14a6f7ba554d10bb75750416",
+  "ab5d75b88cb61a2918ce260a193cebb1d5c925b3ba5795703d9bb6ad1f045f2b",
+  "8d2105e41fdf4f1bfaa9ea9303e946203b9b4eed5673809cbc77bbcda9c2ab75",
+  "ec804660407b227d76307987412f487bcc7f7c19f4775163691bae5b19be9da4",
+  "c48541220c640150f3b29d98ba68f1ff233ec1b0771f3d0096132412233c4b97"
+ ],
+ "usage": {
+  "input_tokens": 12548,
+  "output_tokens": 969,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizAAMgB5tfuVd4PBD9y",
+  "req_011ChizAXMEGx9yNK4uPD4RA"
+ ]
+}

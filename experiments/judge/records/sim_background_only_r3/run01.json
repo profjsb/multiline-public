@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r3",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a16e141fd752f7f717b9dbac25ef384b645fb98d21c8546b9c135db69982dd11",
+ "blind_map": {
+  "sx": 7.596019936408836,
+  "tx": 4.703092693862679,
+  "sy": -6.563079461310329,
+  "ty": 163.42654756620811
+ },
+ "box_data": [
+  -0.0577215738980746,
+  2.058888082820036,
+  -0.29808667568373687,
+  10.299104097073386
+ ],
+ "box_plot": [
+  4.264638467772008,
+  20.342447617798243,
+  95.83270899680872,
+  165.38291410507833
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge hidden in the background could be missed at these bin sizes. Small dark clumps, for example near x=12-13, y=122-128, look like random fluctuations. A fit that finds a significant linear overdensity would support one line."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 4.7,
+        "x_hi": 20,
+        "note": "The points look uniformly scattered over the whole box (x about 4.7-20, y about 97-163). The data stop sharply at the box edges, which are cutoffs and not ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:04+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge hidden in the background could be missed at these bin sizes. Small dark clumps, for example near x=12-13, y=122-128, look like random fluctuations. A fit that finds a significant linear overdensity would support one line."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.00040714662264842527,
+    "x_hi": 2.0138055763673033,
+    "note": "The points look uniformly scattered over the whole box (x about 4.7-20, y about 97-163). The data stop sharply at the box edges, which are cutoffs and not ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1ce606c5c48026649fc209e91d787d9e526b0c169088f857fba46547302c2aae",
+  "12a612c66e5edd78996af2ff0ec6bcdca23f7e9227c637a5f63133e5af06d1fe",
+  "782661803651d7ae1889a480825682840c0b87507d34b9076aaf0b9ee4a829fc",
+  "70788ca53f874cade20ddd10ef81b8cd0b71a41f060581bf6ee18430c585057c"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 341,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyza1wVk92t5QggdH2z"
+ ]
+}

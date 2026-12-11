@@ -1,0 +1,116 @@
+{
+ "dataset": "sim:background_only",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "72a05a95072b9ee849dcbd75b1ce5847af8d7da4b45943fa5c10f0a0605db189",
+ "blind_map": {
+  "sx": 10.24082758475752,
+  "tx": 87.48819473587228,
+  "sy": 2.4825894753652715,
+  "ty": 86.92981655114214
+ },
+ "box_data": [
+  -0.0589037919756401,
+  2.059749108100918,
+  -0.2977255114536527,
+  10.299026716857385
+ ],
+ "box_plot": [
+  86.88497115816133,
+  108.58173021979187,
+  86.19068632985956,
+  112.49807188491803
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge hidden in the uniform scatter might show up as a straight crest that holds steady across bin sizes; none is visible in any panel at 160, 80 or 40 cells."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 87.5,
+        "x_hi": 107.8,
+        "note": "The points look roughly uniform over the whole box. The dark cells are scattered single hot spots that do not line up into a ridge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [],
+    "comment": "No lines proposed. The points look uniformly scattered over the whole square (x 87.5\u2013108, y 87\u2013112). At every binning the dark cells are isolated noise and do not line up into any coherent elongated structure, so no ridge has been missed."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:30:20+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge hidden in the uniform scatter might show up as a straight crest that holds steady across bin sizes; none is visible in any panel at 160, 80 or 40 cells."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.0011527646598881304,
+    "x_hi": 1.9834144356028285,
+    "note": "The points look roughly uniform over the whole box. The dark cells are scattered single hot spots that do not line up into a ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "1bb2ddd770557adaa1d6f690bc62299676cf65fec838c1be4b0387d6eea123de",
+  "6b15406d1f7116c1d9e2b0de44388cf81d356462989e232eeef8212e19c4a2b9",
+  "76bbc8de7670dcee8a4a199a41d8fcae604aebabfa2cc023d24a139facf98164",
+  "b531295510e8cf65efbd6cac6d010fc7a681ce466d60b3d23477187ecb19eba8",
+  "1bb2ddd770557adaa1d6f690bc62299676cf65fec838c1be4b0387d6eea123de",
+  "6b15406d1f7116c1d9e2b0de44388cf81d356462989e232eeef8212e19c4a2b9",
+  "76bbc8de7670dcee8a4a199a41d8fcae604aebabfa2cc023d24a139facf98164",
+  "b531295510e8cf65efbd6cac6d010fc7a681ce466d60b3d23477187ecb19eba8"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 314,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh1AtqQe3SzWiSFrz94d",
+  "req_011Chh1BFQRqb1zdfE8aXq7S"
+ ]
+}

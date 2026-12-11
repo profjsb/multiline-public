@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:one_line_r0",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "b21457d534634b1350a44d7def5e562fc87e848e4bbde114de81a3eb413b8a93",
+ "blind_map": {
+  "sx": 0.9918168279366726,
+  "tx": 49.26257026855628,
+  "sy": 14.71863640266197,
+  "ty": -27.9502298278905
+ },
+ "box_data": [
+  -0.0019381610064056198,
+  2.050465141076395,
+  -0.18442490399274059,
+  10.215989704614534
+ ],
+ "box_plot": [
+  49.26064796785488,
+  51.296256100573395,
+  -30.66471293335549,
+  122.41520812766888
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "Near x\u224849.5\u201349.8 the band looks wide and slightly lumpy, so it could be two close parallel strands. A zoom showing two separate crests about 6 units apart there would support this; nothing like that shows elsewhere."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 49.48,
+            "y": 81
+           },
+           {
+            "x": 49.75,
+            "y": 67
+           },
+           {
+            "x": 50.0,
+            "y": 57
+           },
+           {
+            "x": 50.5,
+            "y": 36
+           },
+           {
+            "x": 51.04,
+            "y": 14
+           }
+          ],
+          "width_above": 8,
+          "width_below": 8
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, falling ridge runs from x\u224849.48 to 51.05 and shows clearly at every bin size, with no sign of splitting."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 49.45,
+        "x_hi": 49.5,
+        "note": "The ridge starts sharply at x\u224849.47 and ends near x\u224851.06. These look like the ends of the data rather than gradual fading."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 49.5,
+        "x_hi": 49.8,
+        "note": "The ridge is somewhat wider here (about \u00b19), and the crest may sit slightly below a straight line, so there could be mild curvature."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:31+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "Near x\u224849.5\u201349.8 the band looks wide and slightly lumpy, so it could be two close parallel strands. A zoom showing two separate crests about 6 units apart there would support this; nothing like that shows elsewhere."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2192236765089434,
+        "y": 7.4021958860391495
+       },
+       {
+        "x": 0.49145136250384425,
+        "y": 6.45102081675977
+       },
+       {
+        "x": 0.7435140347213421,
+        "y": 5.771610052988784
+       },
+       {
+        "x": 1.2476393791563378,
+        "y": 4.344847449069714
+       },
+       {
+        "x": 1.7920947511461325,
+        "y": 2.8501437687735462
+       }
+      ],
+      "width_above": 0.5435286110167884,
+      "width_below": 0.5435286110167884
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, falling ridge runs from x\u224849.48 to 51.05 and shows clearly at every bin size, with no sign of splitting."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18897615584284966,
+    "x_hi": 0.23938869028634635,
+    "note": "The ridge starts sharply at x\u224849.47 and ends near x\u224851.06. These look like the ends of the data rather than gradual fading."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.23938869028634635,
+    "x_hi": 0.5418638969473409,
+    "note": "The ridge is somewhat wider here (about \u00b19), and the crest may sit slightly below a straight line, so there could be mild curvature."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "0764ea4f5174243ed850a35e722813a14f3f0a6c2ec4e98dde599e34ae60eeb9",
+  "8ba711128733d7852c09865f787ba8633a6f5642455586327181133fd387933c",
+  "57090ec505f873a20835eff329b9e5f427a5d27ff2ff0e0bcf17a607be40150f",
+  "0f5a01ef6cb4f09c5e1780061dc208679fdc33c670f9db09295a68b67f876461"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 803,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizBPSVxyzibRUPKjAqF"
+ ]
+}

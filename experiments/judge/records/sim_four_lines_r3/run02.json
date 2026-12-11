@@ -1,0 +1,380 @@
+{
+ "dataset": "sim:four_lines_r3",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6a69b7561b79734b600a2dca4b979a3eac6689b014c248fdd8289c00e785c8bf",
+ "blind_map": {
+  "sx": 1.7421736140876622,
+  "tx": -4.281924643780241,
+  "sy": -0.21600360845843042,
+  "ty": -87.89481798378031
+ },
+ "box_data": [
+  1.25180743530731,
+  3.359211139534297,
+  -21.24979456570088,
+  -4.645143320536172
+ ],
+ "box_plot": [
+  -2.1010587600690966,
+  1.57040436766576,
+  -86.89145026473793,
+  -83.30478567858857
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow bottom ridge could be read as a branch of the third ridge, since the two meet at the far left (x<-1.6). The difference in slope (about 0.16 against about 0.40) and the clear gap between them for x>-1.4 argue against this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -2.0,
+            "y": -85.2
+           },
+           {
+            "x": -1.2,
+            "y": -84.85
+           },
+           {
+            "x": -0.4,
+            "y": -84.47
+           },
+           {
+            "x": 0.4,
+            "y": -84.1
+           },
+           {
+            "x": 1.42,
+            "y": -83.68
+           }
+          ],
+          "width_above": 0.08,
+          "width_below": 0.08
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the top ridge: a continuous, narrow line of slope about 0.46 running across the whole x range."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -2.0,
+            "y": -85.95
+           },
+           {
+            "x": -1.2,
+            "y": -85.6
+           },
+           {
+            "x": -0.4,
+            "y": -85.3
+           },
+           {
+            "x": 0.4,
+            "y": -85.0
+           },
+           {
+            "x": 1.42,
+            "y": -84.56
+           }
+          ],
+          "width_above": 0.08,
+          "width_below": 0.08
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The second ridge from the top is dense and continuous, with slope about 0.41 across the full x range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -2.0,
+            "y": -86.55
+           },
+           {
+            "x": -1.2,
+            "y": -86.25
+           },
+           {
+            "x": -0.4,
+            "y": -86.0
+           },
+           {
+            "x": 0.4,
+            "y": -85.67
+           },
+           {
+            "x": 1.42,
+            "y": -85.24
+           }
+          ],
+          "width_above": 0.08,
+          "width_below": 0.07
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The third ridge is clear and continuous, with slope about 0.40, and it meets the shallow ridge D at the far left."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -1.6,
+            "y": -86.58
+           },
+           {
+            "x": -0.8,
+            "y": -86.45
+           },
+           {
+            "x": 0.0,
+            "y": -86.33
+           },
+           {
+            "x": 0.6,
+            "y": -86.2
+           },
+           {
+            "x": 1.45,
+            "y": -86.07
+           }
+          ],
+          "width_above": 0.07,
+          "width_below": 0.08
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This shallower, sparser ridge (slope about 0.16) is visible from x\u2248-1.6 to the right edge, but it gets harder to separate from C at the left end."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -2.0,
+        "x_hi": -1.6,
+        "note": "Lines C and D converge and overlap here, so points cannot be assigned to one line or the other."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:19+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow bottom ridge could be read as a branch of the third ridge, since the two meet at the far left (x<-1.6). The difference in slope (about 0.16 against about 0.40) and the clear gap between them for x>-1.4 argue against this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.309814719571008,
+        "y": -12.475800765610472
+       },
+       {
+        "x": 1.7690112046577955,
+        "y": -14.096144066807524
+       },
+       {
+        "x": 2.228207689744583,
+        "y": -15.855373936678545
+       },
+       {
+        "x": 2.687404174831371,
+        "y": -17.568308283658265
+       },
+       {
+        "x": 3.2728796933170248,
+        "y": -19.51272024509462
+       }
+      ],
+      "width_above": 0.37036418313074565,
+      "width_below": 0.37036418313074565
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the top ridge: a continuous, narrow line of slope about 0.46 running across the whole x range."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.309814719571008,
+        "y": -9.003636548759733
+       },
+       {
+        "x": 1.7690112046577955,
+        "y": -10.623979849956784
+       },
+       {
+        "x": 2.228207689744583,
+        "y": -12.012845536697068
+       },
+       {
+        "x": 2.687404174831371,
+        "y": -13.40171122343735
+       },
+       {
+        "x": 3.2728796933170248,
+        "y": -15.43871423065644
+       }
+      ],
+      "width_above": 0.37036418313074565,
+      "width_below": 0.37036418313074565
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The second ridge from the top is dense and continuous, with slope about 0.41 across the full x range."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.309814719571008,
+        "y": -6.225905175279166
+       },
+       {
+        "x": 1.7690112046577955,
+        "y": -7.61477086201945
+       },
+       {
+        "x": 2.228207689744583,
+        "y": -8.772158934303029
+       },
+       {
+        "x": 2.687404174831371,
+        "y": -10.299911189717347
+       },
+       {
+        "x": 3.2728796933170248,
+        "y": -12.290618674045136
+       }
+      ],
+      "width_above": 0.32406866023940245,
+      "width_below": 0.37036418313074565
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The third ridge is clear and continuous, with slope about 0.40, and it meets the shallow ridge D at the far left."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5394129621144017,
+        "y": -6.087018606605132
+       },
+       {
+        "x": 1.9986094472011895,
+        "y": -6.688860404192572
+       },
+       {
+        "x": 2.457805932287977,
+        "y": -7.244406678888712
+       },
+       {
+        "x": 2.8022032961030674,
+        "y": -7.846248476476152
+       },
+       {
+        "x": 3.2900995615077795,
+        "y": -8.44809027406366
+       }
+      ],
+      "width_above": 0.37036418313074565,
+      "width_below": 0.32406866023940245
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This shallower, sparser ridge (slope about 0.16) is visible from x\u2248-1.6 to the right edge, but it gets harder to separate from C at the left end."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.309814719571008,
+    "x_hi": 1.5394129621144017,
+    "note": "Lines C and D converge and overlap here, so points cannot be assigned to one line or the other."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "cb0e7be9b388c0ac59555f33fcd35edb922935d253cc352b63d7740e7ba5b282",
+  "8d7b81dbb1135b5c28d527f41e6c21d6eacde7d34ea41579c28f5d741906ca4e",
+  "5c41eef40545e63e337591878d8b132dc405227591e126e360e6e7b40fa25e99",
+  "0af5fc1e3de5b06699a715dbfbd341d64821744635dc939f137ac129ceedfa43"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1783,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyFPVUgsqVonBTuDxor"
+ ]
+}

@@ -1,0 +1,482 @@
+{
+ "dataset": "sim:four_lines_r1",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "595740082ea28682f700d0871ce2e177300518022b1202ec6e89b1de5be51675",
+ "blind_map": {
+  "sx": 31.227797784656318,
+  "tx": 44.99990045968696,
+  "sy": 0.47165628469361587,
+  "ty": 108.30239369318478
+ },
+ "box_data": [
+  1.2549985408946576,
+  3.3594974943620906,
+  -20.81342709909626,
+  -4.873963147975431
+ ],
+ "box_plot": [
+  84.19074111478406,
+  149.9096088716859,
+  98.48560999588362,
+  106.00355834307709
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top shallow ridge, line A, could be scattered points left over from line B. That looks unlikely: from x\u2248100 to 146 it forms a separate, consistent crest about 0.6\u20131.5 above B. If it is real, its points should keep following a straight line with a shallow slope."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line A could be two pieces, x 86\u2013122 and x 126\u2013146, if there is a real gap near x\u2248124 rather than just sparse points."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87,
+            "y": 105.38
+           },
+           {
+            "x": 100,
+            "y": 105.22
+           },
+           {
+            "x": 112,
+            "y": 105.02
+           },
+           {
+            "x": 120,
+            "y": 104.82
+           },
+           {
+            "x": 146,
+            "y": 104.35
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse but steady shallow ridge (slope \u2248 -0.018), visible from x\u224887 to 146. It runs very close to line B at the far left (x<92), where the two cannot be told apart."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 88,
+            "y": 105.05
+           },
+           {
+            "x": 96,
+            "y": 104.78
+           },
+           {
+            "x": 104,
+            "y": 104.47
+           },
+           {
+            "x": 112,
+            "y": 104.08
+           },
+           {
+            "x": 120,
+            "y": 103.72
+           },
+           {
+            "x": 136,
+            "y": 103.1
+           },
+           {
+            "x": 146,
+            "y": 102.7
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, continuous narrow ridge across the full x range, with a slope of about -0.04."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87,
+            "y": 103.9
+           },
+           {
+            "x": 96,
+            "y": 103.5
+           },
+           {
+            "x": 104,
+            "y": 103.12
+           },
+           {
+            "x": 112,
+            "y": 102.7
+           },
+           {
+            "x": 120,
+            "y": 102.32
+           },
+           {
+            "x": 128,
+            "y": 101.98
+           },
+           {
+            "x": 136,
+            "y": 101.62
+           },
+           {
+            "x": 146,
+            "y": 101.2
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge, narrow and continuous from x\u224887 to 147."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 87,
+            "y": 102.35
+           },
+           {
+            "x": 96,
+            "y": 101.88
+           },
+           {
+            "x": 104,
+            "y": 101.42
+           },
+           {
+            "x": 112,
+            "y": 100.98
+           },
+           {
+            "x": 120,
+            "y": 100.6
+           },
+           {
+            "x": 128,
+            "y": 100.2
+           },
+           {
+            "x": 136,
+            "y": 99.78
+           },
+           {
+            "x": 146,
+            "y": 99.05
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear continuous ridge, slightly steeper than C (slope \u2248 -0.055), that may steepen a little beyond x\u2248136."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 85,
+        "x_hi": 92,
+        "note": "Lines A and B come together at the far left, so the points there cannot be assigned to one or the other."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": 134,
+        "x_hi": 140,
+        "note": "Line D seems to steepen slightly beyond x\u2248136. This is weak evidence."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 122,
+        "x_hi": 128,
+        "note": "Line A is sparse here and could have a gap."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:25:01+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top shallow ridge, line A, could be scattered points left over from line B. That looks unlikely: from x\u2248100 to 146 it forms a separate, consistent crest about 0.6\u20131.5 above B. If it is real, its points should keep following a straight line with a shallow slope."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line A could be two pieces, x 86\u2013122 and x 126\u2013146, if there is a real gap near x\u2248124 rather than just sparse points."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3449587393239,
+        "y": -6.196024070967592
+       },
+       {
+        "x": 1.7612545053477056,
+        "y": -6.535254152686807
+       },
+       {
+        "x": 2.145527520138911,
+        "y": -6.95929175483584
+       },
+       {
+        "x": 2.401709529999714,
+        "y": -7.383329356984874
+       },
+       {
+        "x": 3.2343010620473254,
+        "y": -8.379817722035087
+       }
+      ],
+      "width_above": 0.3180282016117707,
+      "width_below": 0.3180282016117707
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparse but steady shallow ridge (slope \u2248 -0.018), visible from x\u224887 to 146. It runs very close to line B at the far left (x<92), where the two cannot be told apart."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3769814905565003,
+        "y": -6.8956861145134845
+       },
+       {
+        "x": 1.6331635004173037,
+        "y": -7.468136877414663
+       },
+       {
+        "x": 1.8893455102781072,
+        "y": -8.125395160745661
+       },
+       {
+        "x": 2.145527520138911,
+        "y": -8.952268484936265
+       },
+       {
+        "x": 2.401709529999714,
+        "y": -9.715536168804514
+       },
+       {
+        "x": 2.914073549721321,
+        "y": -11.03005273546651
+       },
+       {
+        "x": 3.2343010620473254,
+        "y": -11.878127939764546
+       }
+      ],
+      "width_above": 0.3180282016117707,
+      "width_below": 1.2721128064470828
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, continuous narrow ridge across the full x range, with a slope of about -0.04."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3449587393239,
+        "y": -9.333902326870374
+       },
+       {
+        "x": 1.6331635004173037,
+        "y": -10.181977531168442
+       },
+       {
+        "x": 1.8893455102781072,
+        "y": -10.987648975251584
+       },
+       {
+        "x": 2.145527520138911,
+        "y": -11.878127939764546
+       },
+       {
+        "x": 2.401709529999714,
+        "y": -12.68379938384772
+       },
+       {
+        "x": 2.657891539860518,
+        "y": -13.404663307501044
+       },
+       {
+        "x": 2.914073549721321,
+        "y": -14.167930991369293
+       },
+       {
+        "x": 3.2343010620473254,
+        "y": -15.058409955882254
+       }
+      ],
+      "width_above": 1.2721128064470828,
+      "width_below": 1.4841316075215967
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge, narrow and continuous from x\u224887 to 147."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3449587393239,
+        "y": -12.620193743525363
+       },
+       {
+        "x": 1.6331635004173037,
+        "y": -13.616682108575576
+       },
+       {
+        "x": 1.8893455102781072,
+        "y": -14.591968593518326
+       },
+       {
+        "x": 2.145527520138911,
+        "y": -15.524851318246181
+       },
+       {
+        "x": 2.401709529999714,
+        "y": -16.330522762329355
+       },
+       {
+        "x": 2.657891539860518,
+        "y": -17.178597966627393
+       },
+       {
+        "x": 2.914073549721321,
+        "y": -18.069076931140355
+       },
+       {
+        "x": 3.2343010620473254,
+        "y": -19.616814178984313
+       }
+      ],
+      "width_above": 1.4841316075215967,
+      "width_below": 0.42403760214902764
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear continuous ridge, slightly steeper than C (slope \u2248 -0.055), that may steepen a little beyond x\u2248136."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.280913236858699,
+    "x_hi": 1.5050724954869021,
+    "note": "Lines A and B come together at the far left, so the points there cannot be assigned to one or the other."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 2.8500280472561204,
+    "x_hi": 3.042164554651723,
+    "note": "Line D seems to steepen slightly beyond x\u2248136. This is weak evidence."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.4657550324649153,
+    "x_hi": 2.657891539860518,
+    "note": "Line A is sparse here and could have a gap."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "76432e26c00dadb4eb2bc7f600607557ff9e623665957540a7fe2bf97bb2ec70",
+  "a25a97c8231358c84d2887107a1ea49f9701d489341aa066a9f7f4ee0d27b649",
+  "0a79771d33606c38eb386d32784936a87bd207bf2e5bc6d3cc5de9f6565dd89b",
+  "5e89d572a980769e40abf240fba812d27f016b6fb7309654fd51917a31f83240",
+  "eeb791ab8726e676f4b0b57acddc93bee22adcc3bba4fc07428011e2aba30fad"
+ ],
+ "usage": {
+  "input_tokens": 13586,
+  "output_tokens": 2920,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiy9hp8W27A38raxiZZc",
+  "req_011ChiyAi3oDU3XhDdN8owW2"
+ ]
+}

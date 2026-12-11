@@ -1,0 +1,428 @@
+{
+ "dataset": "sim:four_lines_r2",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "edec989f0afcc9b8878719a059ab54685ddbd30381974d54e15407611065d0fb",
+ "blind_map": {
+  "sx": 36.49426540072068,
+  "tx": -62.766615993182015,
+  "sy": 0.4288596513487009,
+  "ty": -47.12611839258215
+ },
+ "box_data": [
+  1.2516445526021607,
+  3.3587033713564383,
+  -20.48240314844463,
+  -5.06826472961073
+ ],
+ "box_plot": [
+  -17.088767503152468,
+  59.80679624339514,
+  -55.91019466560765,
+  -49.299692637465924
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The top shallow ridge (E) is sparse. It could be read as scatter above line A rather than a separate line, and fitting would show whether it has a coherent crest."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line A looks kinked, flattening near x=14-24. It could be two overlapping segments, which a narrower residual distribution would show."
+       }
+      ],
+      "lines": [
+       {
+        "label": "E",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -6,
+            "y": -49.85
+           },
+           {
+            "x": 8,
+            "y": -50.0
+           },
+           {
+            "x": 24,
+            "y": -50.3
+           },
+           {
+            "x": 40,
+            "y": -50.6
+           },
+           {
+            "x": 57,
+            "y": -50.9
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparse but continuous shallow ridge along the top that runs across the full x range, less steep than the other lines."
+       },
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -14,
+            "y": -50.0
+           },
+           {
+            "x": 0,
+            "y": -50.55
+           },
+           {
+            "x": 14,
+            "y": -51.0
+           },
+           {
+            "x": 24,
+            "y": -51.17
+           },
+           {
+            "x": 40,
+            "y": -51.65
+           },
+           {
+            "x": 57,
+            "y": -52.2
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.55
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous ridge from the upper left to the right edge, with a slight flattening around x=14-24."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -15,
+            "y": -51.2
+           },
+           {
+            "x": 0,
+            "y": -51.8
+           },
+           {
+            "x": 12,
+            "y": -52.1
+           },
+           {
+            "x": 24,
+            "y": -52.55
+           },
+           {
+            "x": 40,
+            "y": -53.1
+           },
+           {
+            "x": 57,
+            "y": -53.65
+           }
+          ],
+          "width_above": 0.55,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge and is continuous across the whole panel."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -14,
+            "y": -52.85
+           },
+           {
+            "x": 0,
+            "y": -53.3
+           },
+           {
+            "x": 12,
+            "y": -53.7
+           },
+           {
+            "x": 24,
+            "y": -54.2
+           },
+           {
+            "x": 40,
+            "y": -54.75
+           },
+           {
+            "x": 57,
+            "y": -55.45
+           }
+          ],
+          "width_above": 0.7,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous lowest ridge, roughly parallel to B."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 14,
+        "x_hi": 24,
+        "note": "Line A flattens locally here and might be kinked."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -16,
+        "x_hi": -4,
+        "note": "At the left end, the starts of lines E and A are close together and scattered, so assigning points to one or the other is uncertain."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:25:10+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The top shallow ridge (E) is sparse. It could be read as scatter above line A rather than a separate line, and fitting would show whether it has a coherent crest."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line A looks kinked, flattening near x=14-24. It could be two overlapping segments, which a narrower residual distribution would show."
+   }
+  ],
+  "lines": [
+   {
+    "label": "E",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.5554941405139506,
+        "y": -6.3514522731426055
+       },
+       {
+        "x": 1.9391160560745124,
+        "y": -6.701217049400457
+       },
+       {
+        "x": 2.37754110242944,
+        "y": -7.400746601916159
+       },
+       {
+        "x": 2.815966148784368,
+        "y": -8.10027615443188
+       },
+       {
+        "x": 3.2817927605364785,
+        "y": -8.799805706947582
+       }
+      ],
+      "width_above": 0.4663530350104731,
+      "width_below": 0.6995295525157096
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparse but continuous shallow ridge along the top that runs across the full x range, less steep than the other lines."
+   },
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3362816173364866,
+        "y": -6.701217049400457
+       },
+       {
+        "x": 1.7199035328970484,
+        "y": -7.983687895679251
+       },
+       {
+        "x": 2.1035254484576105,
+        "y": -9.032982224452823
+       },
+       {
+        "x": 2.37754110242944,
+        "y": -9.429382304211728
+       },
+       {
+        "x": 2.815966148784368,
+        "y": -10.548629588236857
+       },
+       {
+        "x": 3.2817927605364785,
+        "y": -11.831100434515667
+       }
+      ],
+      "width_above": 0.6995295525157096,
+      "width_below": 1.282470846278801
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous ridge from the upper left to the right edge, with a slight flattening around x=14-24."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3088800519393036,
+        "y": -9.499335259463303
+       },
+       {
+        "x": 1.7199035328970484,
+        "y": -10.898394364494708
+       },
+       {
+        "x": 2.0487223176632443,
+        "y": -11.597923917010428
+       },
+       {
+        "x": 2.37754110242944,
+        "y": -12.647218245783982
+       },
+       {
+        "x": 2.815966148784368,
+        "y": -13.929689092062793
+       },
+       {
+        "x": 3.2817927605364785,
+        "y": -15.212159938341587
+       }
+      ],
+      "width_above": 1.282470846278801,
+      "width_below": 1.6322356225366557
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge and is continuous across the whole panel."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3362816173364866,
+        "y": -13.346747798299702
+       },
+       {
+        "x": 1.7199035328970484,
+        "y": -14.396042127073256
+       },
+       {
+        "x": 2.0487223176632443,
+        "y": -15.328748197094216
+       },
+       {
+        "x": 2.37754110242944,
+        "y": -16.494630784620398
+       },
+       {
+        "x": 2.815966148784368,
+        "y": -17.777101630899192
+       },
+       {
+        "x": 3.2817927605364785,
+        "y": -19.409337253435854
+       }
+      ],
+      "width_above": 1.6322356225366557,
+      "width_below": 0.4663530350104731
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous lowest ridge, roughly parallel to B."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.1035254484576105,
+    "x_hi": 2.37754110242944,
+    "note": "Line A flattens locally here and might be kinked."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.2814784865421207,
+    "x_hi": 1.6102972713083166,
+    "note": "At the left end, the starts of lines E and A are close together and scattered, so assigning points to one or the other is uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "b3083ef37c49fda7ff2f350952c16866ad0bbd4a4337adc44795d19efb083e88",
+  "c0cabff885a438b948612833313db824b417e2c513b3f6c947edf90a3baaee00",
+  "2b9184fa9c6e604bfba23c6526a828673a068899ed30384f8b347de94e05324c",
+  "15a89219a9cf2426961a81c039f78a112fb0a85c0b6e40f05fef05bbd1ae6f64",
+  "a10651a03b0dd574b9f41e079e3cbf063464326d2b4a521c51bca666b989b570"
+ ],
+ "usage": {
+  "input_tokens": 13266,
+  "output_tokens": 2681,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyALKb2jctvH3QGEt8W",
+  "req_011ChiyBA4E52FWTTR782wf9"
+ ]
+}

@@ -1,0 +1,881 @@
+{
+ "dataset": "sim:lpv_like",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "389392240fb95923ad88332727439d5b26f40d6b4cf323e6f0dc4f4f3f639411",
+ "blind_map": {
+  "sx": 10.87797026587565,
+  "tx": -24.363515365083032,
+  "sy": 0.7410018153750845,
+  "ty": 84.19821299725045
+ },
+ "box_data": [
+  0.42193410257664177,
+  2.9720779595784146,
+  8.728817202995657,
+  14.82176024923523
+ ],
+ "box_plot": [
+  -19.773728743095397,
+  7.966660307075337,
+  90.6662823907475,
+  95.18116424898803
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 7,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 5,
+        "reason": "The two faint lower ridges in panel 0 (F1, F2) may be noise or part of the diffuse lower cloud, not real lines. A fit that finds no extra density along them would favour 5."
+       },
+       {
+        "n_lines": 6,
+        "reason": "Only one of the faint lower ridges may be real. F2, which runs from about (-3,92.2) to (0.4,91.15), is a little clearer than F1."
+       }
+      ],
+      "lines": [
+       {
+        "label": "R1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -18.5,
+            "y": 94.68
+           },
+           {
+            "x": -16,
+            "y": 94.25
+           },
+           {
+            "x": -14,
+            "y": 93.8
+           },
+           {
+            "x": -11.6,
+            "y": 93.05
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -18.5,
+            "y": 95.0
+           },
+           {
+            "x": -15,
+            "y": 94.3
+           },
+           {
+            "x": -11.6,
+            "y": 93.35
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense diagonal band in both panels that stops at a sharp vertical edge at x\u2248-11.5."
+       },
+       {
+        "label": "R2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -15,
+            "y": 94.68
+           },
+           {
+            "x": -13.5,
+            "y": 94.3
+           },
+           {
+            "x": -12,
+            "y": 93.85
+           },
+           {
+            "x": -10.5,
+            "y": 93.45
+           },
+           {
+            "x": -9.1,
+            "y": 93.05
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -15,
+            "y": 95.0
+           },
+           {
+            "x": -12,
+            "y": 94.2
+           },
+           {
+            "x": -9.1,
+            "y": 93.4
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The densest band. It is clearly separate from R1 and R3 and stops at a sharp edge at x\u2248-9."
+       },
+       {
+        "label": "R3",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -12,
+            "y": 94.65
+           },
+           {
+            "x": -10.5,
+            "y": 94.2
+           },
+           {
+            "x": -9,
+            "y": 93.85
+           },
+           {
+            "x": -7.5,
+            "y": 93.5
+           },
+           {
+            "x": -6.5,
+            "y": 93.1
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.35
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -12,
+            "y": 94.95
+           },
+           {
+            "x": -9,
+            "y": 94.15
+           },
+           {
+            "x": -6.5,
+            "y": 93.45
+           }
+          ],
+          "width_above": 0.35,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear band in both panels that stops at a sharp edge at x\u2248-6.5."
+       },
+       {
+        "label": "R4",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -8.5,
+            "y": 94.55
+           },
+           {
+            "x": -6,
+            "y": 93.85
+           },
+           {
+            "x": -4,
+            "y": 93.2
+           },
+           {
+            "x": -1,
+            "y": 92.4
+           },
+           {
+            "x": 1,
+            "y": 91.8
+           },
+           {
+            "x": 3,
+            "y": 91.2
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -4,
+            "y": 93.55
+           },
+           {
+            "x": 0,
+            "y": 92.4
+           },
+           {
+            "x": 3,
+            "y": 91.45
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.35
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A long, moderately dense ridge with slope about -0.3 that ends at x\u22483. It is thinner and noisier in panel 1."
+       },
+       {
+        "label": "R5",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -4.5,
+            "y": 94.4
+           },
+           {
+            "x": -2,
+            "y": 93.6
+           },
+           {
+            "x": 0,
+            "y": 93.0
+           },
+           {
+            "x": 3,
+            "y": 92.0
+           },
+           {
+            "x": 5.8,
+            "y": 91.2
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.4
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -2,
+            "y": 93.9
+           },
+           {
+            "x": 0,
+            "y": 93.3
+           },
+           {
+            "x": 3,
+            "y": 92.35
+           },
+           {
+            "x": 5.8,
+            "y": 91.55
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "The right-most ridge, clear in both panels, ends at x\u22486."
+       },
+       {
+        "label": "F1",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -6.5,
+            "y": 92.6
+           },
+           {
+            "x": -4,
+            "y": 91.85
+           },
+           {
+            "x": -2,
+            "y": 91.3
+           },
+           {
+            "x": -1.8,
+            "y": 91.05
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A faint streak of points below R3 and R4 in panel 0 only. It may be noise in the lower diffuse cloud."
+       },
+       {
+        "label": "F2",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -5.5,
+            "y": 92.85
+           },
+           {
+            "x": -3,
+            "y": 92.2
+           },
+           {
+            "x": -1,
+            "y": 91.75
+           },
+           {
+            "x": 0.4,
+            "y": 91.15
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A faint ridge just below R4 in panel 0, ending near x\u22480.5. It is not visible in panel 1."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.15
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -11.7,
+        "x_hi": -11.4,
+        "note": "The data are cut off sharply at the right ends of R1, R2, R3, R4 and R5 (x\u2248-11.5, -9, -6.5, 3 and 6). These are cut-off edges, not ends of the physical ridges."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -19,
+        "x_hi": 7,
+        "note": "Hard upper cut in y: about 94.72 in panel 0 and about 95.05 in panel 1. Panel 1 is shifted up by about +0.33 relative to panel 0."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -9,
+        "x_hi": -6.5,
+        "note": "Near their truncation edges the ridges are very dense and broad, and they come close to each other. Their widths there are hard to judge."
+       },
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -19,
+        "x_hi": 7,
+        "note": "Panel 1 is much sparser and has a larger share of background, so R4 and R5 are noisy there."
+       }
+      ]
+     },
+     "zooms": 3
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "R1",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "R2",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "R3",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "R4",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "R5",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "F1",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "F2",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "In both panels R1\u2013R3 follow the dense bands, which cut off sharply at x\u2248-11.5, -9 and -6.5. R4 and R5 track the long diagonal bands in both panels. In panel 1 there is a modest cloud near (-5.5, 94.0), above R4's upper end; R4 could optionally be extended up-left to about (-6, 94.2). F1 and F2 are faint but follow visible weak bands between R3's end and R4 in panel 0. Their steep final kinks, near (-2, 91.3)\u2192(-1.8, 91.05) and (-1, 91.75)\u2192(0.4, 91.15), are not well supported and could be straightened. F2 is the weakest of all the lines. No clear unlabelled ridges remain."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:19:28+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 7,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 5,
+    "reason": "The two faint lower ridges in panel 0 (F1, F2) may be noise or part of the diffuse lower cloud, not real lines. A fit that finds no extra density along them would favour 5."
+   },
+   {
+    "n_lines": 6,
+    "reason": "Only one of the faint lower ridges may be real. F2, which runs from about (-3,92.2) to (0.4,91.15), is a little clearer than F1."
+   }
+  ],
+  "lines": [
+   {
+    "label": "R1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.5390266034718779,
+        "y": 14.145426887306376
+       },
+       {
+        "x": 0.7688488900654105,
+        "y": 13.565131412885242
+       },
+       {
+        "x": 0.9527067193402367,
+        "y": 12.957845451281734
+       },
+       {
+        "x": 1.173336114470028,
+        "y": 11.945702181942563
+       }
+      ],
+      "width_above": 0.404857307735669,
+      "width_below": 0.404857307735669
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.5390266034718779,
+        "y": 14.577274682224415
+       },
+       {
+        "x": 0.8607778047028236,
+        "y": 13.632607630841184
+       },
+       {
+        "x": 1.173336114470028,
+        "y": 12.350559489678227
+       }
+      ],
+      "width_above": 0.404857307735669,
+      "width_below": 0.47233352569161385
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense diagonal band in both panels that stops at a sharp vertical edge at x\u2248-11.5."
+   },
+   {
+    "label": "R2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.8607778047028236,
+        "y": 14.145426887306376
+       },
+       {
+        "x": 0.9986711766589431,
+        "y": 13.632607630841184
+       },
+       {
+        "x": 1.1365645486150626,
+        "y": 13.025321669237675
+       },
+       {
+        "x": 1.2744579205711823,
+        "y": 12.485511925590128
+       },
+       {
+        "x": 1.4031584010635607,
+        "y": 11.945702181942563
+       }
+      ],
+      "width_above": 0.47233352569161385,
+      "width_below": 0.404857307735669
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.8607778047028236,
+        "y": 14.577274682224415
+       },
+       {
+        "x": 1.1365645486150626,
+        "y": 13.497655194929301
+       },
+       {
+        "x": 1.4031584010635607,
+        "y": 12.418035707634187
+       }
+      ],
+      "width_above": 0.47233352569161385,
+      "width_below": 0.404857307735669
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The densest band. It is clearly separate from R1 and R3 and stops at a sharp edge at x\u2248-9."
+   },
+   {
+    "label": "R3",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.1365645486150626,
+        "y": 14.104941156532808
+       },
+       {
+        "x": 1.2744579205711823,
+        "y": 13.497655194929301
+       },
+       {
+        "x": 1.4123512925273018,
+        "y": 13.025321669237675
+       },
+       {
+        "x": 1.5502446644834216,
+        "y": 12.55298814354607
+       },
+       {
+        "x": 1.6421735791208345,
+        "y": 12.013178399898504
+       }
+      ],
+      "width_above": 0.47233352569161385,
+      "width_below": 0.47233352569161385
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.1365645486150626,
+        "y": 14.509798464268474
+       },
+       {
+        "x": 1.4123512925273018,
+        "y": 13.43017897697336
+       },
+       {
+        "x": 1.6421735791208345,
+        "y": 12.485511925590128
+       }
+      ],
+      "width_above": 0.47233352569161385,
+      "width_below": 0.47233352569161385
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear band in both panels that stops at a sharp edge at x\u2248-6.5."
+   },
+   {
+    "label": "R4",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.4583157498460084,
+        "y": 13.969988720620908
+       },
+       {
+        "x": 1.688138036439541,
+        "y": 13.025321669237675
+       },
+       {
+        "x": 1.8719958657143672,
+        "y": 12.148130835810404
+       },
+       {
+        "x": 2.1477826096266064,
+        "y": 11.06851134851529
+       },
+       {
+        "x": 2.3316404389014322,
+        "y": 10.25879673304394
+       },
+       {
+        "x": 2.5154982681762585,
+        "y": 9.44908211757261
+       }
+      ],
+      "width_above": 0.5398097436475587,
+      "width_below": 0.404857307735669
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 1.8719958657143672,
+        "y": 12.62046436150201
+       },
+       {
+        "x": 2.2397115242640195,
+        "y": 11.06851134851529
+       },
+       {
+        "x": 2.5154982681762585,
+        "y": 9.786463207352336
+       }
+      ],
+      "width_above": 0.5398097436475587,
+      "width_below": 0.47233352569161385
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A long, moderately dense ridge with slope about -0.3 that ends at x\u22483. It is thinner and noisier in panel 1."
+   },
+   {
+    "label": "R5",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.8260314083956606,
+        "y": 13.767560066753084
+       },
+       {
+        "x": 2.0558536949891932,
+        "y": 12.687940579457951
+       },
+       {
+        "x": 2.2397115242640195,
+        "y": 11.87822596398662
+       },
+       {
+        "x": 2.5154982681762585,
+        "y": 10.528701604867724
+       },
+       {
+        "x": 2.7728992291610153,
+        "y": 9.44908211757261
+       }
+      ],
+      "width_above": 0.404857307735669,
+      "width_below": 0.5398097436475587
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 2.0558536949891932,
+        "y": 13.092797887193637
+       },
+       {
+        "x": 2.2397115242640195,
+        "y": 12.283083271722287
+       },
+       {
+        "x": 2.5154982681762585,
+        "y": 11.00103513055933
+       },
+       {
+        "x": 2.7728992291610153,
+        "y": 9.921415643264217
+       }
+      ],
+      "width_above": 0.404857307735669,
+      "width_below": 0.5398097436475587
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "The right-most ridge, clear in both panels, ends at x\u22486."
+   },
+   {
+    "label": "F1",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.6421735791208345,
+        "y": 11.338416220339054
+       },
+       {
+        "x": 1.8719958657143672,
+        "y": 10.326272950999883
+       },
+       {
+        "x": 2.0558536949891932,
+        "y": 9.584034553484493
+       },
+       {
+        "x": 2.074239477916676,
+        "y": 9.246653463704769
+       }
+      ],
+      "width_above": 0.26990487182377937,
+      "width_below": 0.26990487182377937
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A faint streak of points below R3 and R4 in panel 0 only. It may be noise in the lower diffuse cloud."
+   },
+   {
+    "label": "F2",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.7341024937582477,
+        "y": 11.67579731011878
+       },
+       {
+        "x": 1.9639247803517803,
+        "y": 10.798606476691507
+       },
+       {
+        "x": 2.1477826096266064,
+        "y": 10.191320515088
+       },
+       {
+        "x": 2.2764830901189845,
+        "y": 9.38160589961667
+       }
+      ],
+      "width_above": 0.3373810897797242,
+      "width_below": 0.26990487182377937
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A faint ridge just below R4 in panel 0, ending near x\u22480.5. It is not visible in panel 1."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.15
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.1641432230062867,
+    "x_hi": 1.1917218973975106,
+    "note": "The data are cut off sharply at the right ends of R1, R2, R3, R4 and R5 (x\u2248-11.5, -9, -6.5, 3 and 6). These are cut-off edges, not ends of the physical ridges."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.49306214615317134,
+    "x_hi": 2.8832139267259107,
+    "note": "Hard upper cut in y: about 94.72 in panel 0 and about 95.05 in panel 1. Panel 1 is shifted up by about +0.33 relative to panel 0."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.4123512925273018,
+    "x_hi": 1.6421735791208345,
+    "note": "Near their truncation edges the ridges are very dense and broad, and they come close to each other. Their widths there are hard to judge."
+   },
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": 0.49306214615317134,
+    "x_hi": 2.8832139267259107,
+    "note": "Panel 1 is much sparser and has a larger share of background, so R4 and R5 are noisy there."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7e7654922d5e5d4eb05668e1e4cf528813c67918e2b3fc7bc04ba96f8f1dd55a",
+  "f3cdd47e76f036fb177441b011e7b4819e24efcd24d64a42c9489a4e475b2484",
+  "c3376d955fe0ec1bcbb7dc2c733dd805a03b0ff480f681fc56876f1ea6a09b9b",
+  "d952eced7fff12c27caa89e01ad668407abefa45f1b7758e0ed48e549aec9315",
+  "2ef7e6222c6f3957ca5c78a9e24f5bcdedbf003f04cca374d295b30684b21378",
+  "ecad66eb1b39967bbe36e0832d34437bafd11e3124628a5ac231087625773d0c",
+  "d9c853f6d469d76644b625bf210a9f53400374e71ade84bebaead5eab18a87e1",
+  "1ab58eeb674897573763510d9cfa811c4fd6259fbda64b30bd30de60628d9263",
+  "8890f7c622e4122e25f56887eafacc19a27fc5e2214b88c69e99d546dd185284",
+  "0242eab8627e606abb4f840fd4841a5be907d4ed2ccf75b915fe9128a048e22c",
+  "78bb7827b5fb343982b0a2e3416f63898b502cb60915beb3c169a427a70304ac"
+ ],
+ "usage": {
+  "input_tokens": 43241,
+  "output_tokens": 8365,
+  "requests": 4
+ },
+ "request_ids": [
+  "req_011Chhn6exN72UUsDGEpArCY",
+  "req_011Chhn7VyQ1ieAM4Y7tRbbW",
+  "req_011Chhn9EMMFEmdTJcW6m63n",
+  "req_011ChhnB5cYeQGThphaiAiHN"
+ ]
+}

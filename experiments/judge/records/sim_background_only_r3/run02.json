@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r3",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a16e141fd752f7f717b9dbac25ef384b645fb98d21c8546b9c135db69982dd11",
+ "blind_map": {
+  "sx": 6.22193029956584,
+  "tx": -84.59190016805478,
+  "sy": 8.371267157110422,
+  "ty": -31.714206910010212
+ },
+ "box_data": [
+  -0.0577215738980746,
+  2.058888082820036,
+  -0.29808667568373687,
+  10.299104097073386
+ ],
+ "box_plot": [
+  -84.95103977762983,
+  -71.78164202214177,
+  -34.209570108133704,
+  54.502344965481605
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The coarse binning might hide a faint, low-contrast ridge. A consistent narrow band of higher density running across the full x range at matched positions in all three binnings would point to a line, but none is visible."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -84.5,
+        "x_hi": -72.2,
+        "note": "The points look uniformly scattered over the whole box (x about -84.5 to -72.2, y about -31 to 51), with only random clumping. No ridge is visible at any of the three bin sizes."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:07+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The coarse binning might hide a faint, low-contrast ridge. A consistent narrow band of higher density running across the full x range at matched positions in all three binnings would point to a line, but none is visible."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.014770362834374834,
+    "x_hi": 1.991648824629146,
+    "note": "The points look uniformly scattered over the whole box (x about -84.5 to -72.2, y about -31 to 51), with only random clumping. No ridge is visible at any of the three bin sizes."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "9bafee264f8ae6e3ba7f52afe93502a8d1d153ee6f4a4fc81fa23442e46e0c15",
+  "15e3cc4211fb4badc5ef66a9d5ed8042fa1b36e32f4af625cd03935fe6b73f6e",
+  "07dbcd3f19fb7ef5198fdc845efb1ab2c83a075ab6f6403061a74cd93b3d81d0",
+  "c12458767ece02b2006c37bb1e1cc18b74222742e93a3c20c955568065b08c2a"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 239,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyzmAf65YpA5PF6FiX3"
+ ]
+}

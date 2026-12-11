@@ -1,0 +1,401 @@
+{
+ "dataset": "sim:cepheid_like",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "d20baf0fec4e9d0071d8884ad50aef9ea7adc7f1ff3ab96504cec3c178657831",
+ "blind_map": {
+  "sx": 1.9158602642772407,
+  "tx": -92.94255254730109,
+  "sy": -17.305302210921674,
+  "ty": 290.81112625325534
+ },
+ "box_data": [
+  -0.4587560887948855,
+  1.6551291556613696,
+  9.513505392683244,
+  18.160158655180343
+ ],
+ "box_plot": [
+  -93.82146510881846,
+  -89.77155636572273,
+  -23.455907472925446,
+  126.17704034763872
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "In panel 1 the two ridges are wide enough to nearly touch, so on its own panel 1 could be read as one broad band. The clean split in panel 0 and the matching offset argue against that."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Only if the far part of the lower ridge (x>-91.7, where the upper ridge has ended) were a separate line; it lines up with the lower ridge, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_upper_left",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -93.5,
+            "y": 7
+           },
+           {
+            "x": -93.0,
+            "y": 22.5
+           },
+           {
+            "x": -92.5,
+            "y": 38
+           },
+           {
+            "x": -92.0,
+            "y": 53
+           },
+           {
+            "x": -91.75,
+            "y": 61
+           }
+          ],
+          "width_above": 3,
+          "width_below": 5
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -93.5,
+            "y": -3
+           },
+           {
+            "x": -93.0,
+            "y": 13
+           },
+           {
+            "x": -92.5,
+            "y": 29
+           },
+           {
+            "x": -92.1,
+            "y": 41
+           },
+           {
+            "x": -91.8,
+            "y": 50
+           }
+          ],
+          "width_above": 5,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "In panel 0 this is a narrow, clearly separate ridge that ends near x=-91.75. The same ridge appears broader and shifted down about 9 in panel 1."
+       },
+       {
+        "label": "B_lower_long",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -92.9,
+            "y": 16
+           },
+           {
+            "x": -92.5,
+            "y": 28
+           },
+           {
+            "x": -92.0,
+            "y": 43
+           },
+           {
+            "x": -91.5,
+            "y": 58
+           },
+           {
+            "x": -90.5,
+            "y": 89
+           }
+          ],
+          "width_above": 5,
+          "width_below": 3
+         },
+         {
+          "panel": 1,
+          "anchors": [
+           {
+            "x": -92.85,
+            "y": 7
+           },
+           {
+            "x": -92.5,
+            "y": 19
+           },
+           {
+            "x": -92.0,
+            "y": 34
+           },
+           {
+            "x": -91.5,
+            "y": 49
+           },
+           {
+            "x": -90.5,
+            "y": 80
+           }
+          ],
+          "width_above": 5,
+          "width_below": 5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A long, narrow ridge parallel to A and about 10 below it, starting abruptly near x=-92.9. It is clear in both panels, and in panel 1 it is shifted down by the same amount as A."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 1,
+        "x_lo": -93.0,
+        "x_hi": -91.8,
+        "note": "In panel 1 the ridges are wider, so the gap between A and B is only partly empty and the two may blend."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -91.8,
+        "x_hi": -91.5,
+        "note": "The upper ridge A fades out here; a few sparse points may extend it to about y=67."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A_upper_left",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B_lower_long",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Each panel has two parallel diagonal ridges. In panel 0 they are narrow and clearly separated. In panel 1 they are broader and partly overlapping. A follows the upper, shorter ridge: (-93.5,7)-(-91.75,61) in panel 0 and (-93.5,-3)-(-91.8,50) in panel 1. B follows the lower, longer ridge: (-92.9,16)-(-90.5,89) in panel 0 and (-92.85,7)-(-90.5,80) in panel 1. In both panels the end points match where each ridge starts and stops. The dashed widths sit roughly at the mid-gap between the two ridges, or at the ridge fade-out on the outer sides. No additional ridges are visible; the rest is sparse background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:11:06+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "In panel 1 the two ridges are wide enough to nearly touch, so on its own panel 1 could be read as one broad band. The clean split in panel 0 and the matching offset argue against that."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Only if the far part of the lower ridge (x>-91.7, where the upper ridge has ended) were a separate line; it lines up with the lower ridge, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_upper_left",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": -0.29096456724583025,
+        "y": 16.40024096627086
+       },
+       {
+        "x": -0.029985199740327283,
+        "y": 15.504561722355797
+       },
+       {
+        "x": 0.23099416776517567,
+        "y": 14.608882478440734
+       },
+       {
+        "x": 0.4919735352706786,
+        "y": 13.74209611336164
+       },
+       {
+        "x": 0.62246321902343,
+        "y": 13.279810051986123
+       }
+      ],
+      "width_above": 0.2889287883596979,
+      "width_below": 0.1733572730158187
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": -0.29096456724583025,
+        "y": 16.978098542990256
+       },
+       {
+        "x": -0.029985199740327283,
+        "y": 16.053526420239223
+       },
+       {
+        "x": 0.23099416776517567,
+        "y": 15.12895429748819
+       },
+       {
+        "x": 0.439777661769581,
+        "y": 14.435525205424915
+       },
+       {
+        "x": 0.5963652822728813,
+        "y": 13.91545338637746
+       }
+      ],
+      "width_above": 0.2889287883596979,
+      "width_below": 0.2889287883596979
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "In panel 0 this is a narrow, clearly separate ridge that ends near x=-91.75. The same ridge appears broader and shifted down about 9 in panel 1."
+   },
+   {
+    "label": "B_lower_long",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.022210673760770343,
+        "y": 15.880169147223404
+       },
+       {
+        "x": 0.23099416776517567,
+        "y": 15.18674005516013
+       },
+       {
+        "x": 0.4919735352706786,
+        "y": 14.319953690081036
+       },
+       {
+        "x": 0.7529529027761815,
+        "y": 13.453167325001942
+       },
+       {
+        "x": 1.2749116377871874,
+        "y": 11.661808837171815
+       }
+      ],
+      "width_above": 0.1733572730158187,
+      "width_below": 0.2889287883596979
+     },
+     {
+      "panel": 1,
+      "anchors": [
+       {
+        "x": 0.04830861051132657,
+        "y": 16.40024096627086
+       },
+       {
+        "x": 0.23099416776517567,
+        "y": 15.706811874207586
+       },
+       {
+        "x": 0.4919735352706786,
+        "y": 14.840025509128493
+       },
+       {
+        "x": 0.7529529027761815,
+        "y": 13.973239144049398
+       },
+       {
+        "x": 1.2749116377871874,
+        "y": 12.181880656219272
+       }
+      ],
+      "width_above": 0.2889287883596979,
+      "width_below": 0.2889287883596979
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A long, narrow ridge parallel to A and about 10 below it, starting abruptly near x=-92.9. It is clear in both panels, and in panel 1 it is shifted down by the same amount as A."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 1,
+    "x_lo": -0.029985199740327283,
+    "x_hi": 0.5963652822728813,
+    "note": "In panel 1 the ridges are wider, so the gap between A and B is only partly empty and the two may blend."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.5963652822728813,
+    "x_hi": 0.7529529027761815,
+    "note": "The upper ridge A fades out here; a few sparse points may extend it to about y=67."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d6be76daa7b50349840457fb7fa4aebe5346e0146c0e7bc75b0809f22c7fb420",
+  "eae4a67508ce019d08513a92d3088bce8de4aec050c77f17b1284e47e520ec9a",
+  "bfba81cf9ccd0674eff3a9d5ddc89e4b1a736fbfa50a78cf6c59b015b4e6f19d",
+  "a5cf4e81b67530b6ebe842b2b25f4a925f9dc6a5fa938a220ff4a80cdd5aca95",
+  "a5e36576378b0ff2cf07ac89dba648748ca38c8fa1d545634c5c197b245b5b36",
+  "7ed44c3bf3690f01ea69656119c09fe67ed7b8da88560d1a21a2f9b8bd26d67e",
+  "d396c0fb55c8acc4fd92cb7efd61ca3c6fda3f272cfa4b52fdf1e7bd34257824",
+  "e4b58caa2e3dac4be4b3ceea593004c34db9ccaf2f1afc9b7b7aad7ee8a52286",
+  "a9b69262dd0bc73a051bf6135cf7af3dfedb2f8d80c79d9a82bb5c8a69be14ad"
+ ],
+ "usage": {
+  "input_tokens": 25581,
+  "output_tokens": 3228,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChhmTY9Jw42xHUbNwqJwT",
+  "req_011ChhmU7UGm6xRxPNQJxWaZ",
+  "req_011ChhmVLGjkLzbgpyughB9q"
+ ]
+}

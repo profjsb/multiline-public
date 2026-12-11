@@ -1,0 +1,208 @@
+{
+ "dataset": "sim:parallel_2sigma",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1cfed3ea246d1adfe0ecb82a0372445d79668086a99b7c8984ac09cce028816c",
+ "blind_map": {
+  "sx": 17.539101154054556,
+  "tx": 20.68403458858964,
+  "sy": -0.3388550650860684,
+  "ty": -18.318559885972967
+ },
+ "box_data": [
+  -0.0192184283288514,
+  2.053131702984489,
+  -0.23294934572112508,
+  10.207261116977369
+ ],
+ "box_plot": [
+  20.34696063010797,
+  56.69411920983089,
+  -21.777342016116826,
+  -18.23962382026688
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band looks slightly stepped near x\u224837\u201340. If a closer look showed two parallel, slightly offset ridges there rather than one band of even width, it would be two lines. Nothing seen so far suggests a split."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 24.5,
+            "y": -20.87
+           },
+           {
+            "x": 32,
+            "y": -20.42
+           },
+           {
+            "x": 40,
+            "y": -20.0
+           },
+           {
+            "x": 46,
+            "y": -19.66
+           },
+           {
+            "x": 52,
+            "y": -19.27
+           }
+          ],
+          "width_above": 0.15,
+          "width_below": 0.15
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One narrow, dense, straight ridge runs from x\u224824 to x\u224852 in all binnings and is much longer than it is wide."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 24,
+        "x_hi": 24.5,
+        "note": "The ridge stops sharply at x\u224824, which may be where the data are cut off rather than where the line ends."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 52,
+        "x_hi": 52.5,
+        "note": "The ridge stops sharply at x\u224852.3, which may be where the data are cut off."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "A single linear band runs from about (24.3,-20.87) to (52,-19.27), and line A follows its crest over the whole length. The dashed curves sit about \u00b10.15 in y from the crest, which matches the band's edges. The remaining points are sparse uniform background with no other ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-05T02:10:17+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band looks slightly stepped near x\u224837\u201340. If a closer look showed two parallel, slightly offset ridges there rather than one band of even width, it would be two lines. Nothing seen so far suggests a split."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2175690406191776,
+        "y": 7.5295911937423
+       },
+       {
+        "x": 0.6451850247066065,
+        "y": 6.201589796195829
+       },
+       {
+        "x": 1.1013087410665308,
+        "y": 4.962121825152448
+       },
+       {
+        "x": 1.4434015283364738,
+        "y": 3.958742991450669
+       },
+       {
+        "x": 1.7854943156064171,
+        "y": 2.8078084469103906
+       }
+      ],
+      "width_above": 0.4426671325154911,
+      "width_below": 0.4426671325154911
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One narrow, dense, straight ridge runs from x\u224824 to x\u224852 in all binnings and is much longer than it is wide."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18906130834668233,
+    "x_hi": 0.2175690406191776,
+    "note": "The ridge stops sharply at x\u224824, which may be where the data are cut off rather than where the line ends."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7854943156064171,
+    "x_hi": 1.8140020478789123,
+    "note": "The ridge stops sharply at x\u224852.3, which may be where the data are cut off."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "fe5ab2d62864911bc7b80a11df80c6b081c2472b7f58d5386e62e97e976736fb",
+  "42140406a60e708ec12aa3b06bcb1a20a671cd0e79254054db79d1097bb2b822",
+  "eb2169f23055287c5f0f2d05e132501e215a4f978ce6b8bd43d9faf4e5c2752a",
+  "baef66d844602cfd217bd912438e481a72ec438484789628cc871d14d6a6b237",
+  "fc483cc878db82bebece6d460b2a62dfbb6eec7c0b8873575bfbc17b06372e78",
+  "f11ea2870dacd45efc8c40feea2fe4bad72d2e9e61a488528785ac028279c173",
+  "b2e580389493cc555c171a014c2059b51c123aed83959d26798b1414e1f64d1b",
+  "fd23066f815b62e7f9269a2194b27a0f14e927a597d9a37f47da54ada81c5736"
+ ],
+ "usage": {
+  "input_tokens": 9950,
+  "output_tokens": 909,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChhmPvapf5KV79vQDsbN6",
+  "req_011ChhmQajW8mUp48UUXXETN"
+ ]
+}

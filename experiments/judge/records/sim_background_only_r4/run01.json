@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r4",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "103ec251a73e718d178ab33efd3774502160cbc77ec817645f6c18d5738d48e7",
+ "blind_map": {
+  "sx": 2.160272923176792,
+  "tx": 89.88230408352129,
+  "sy": 0.9420669519609385,
+  "ty": 18.370610965731274
+ },
+ "box_data": [
+  -0.05614222507250617,
+  2.0598665326193784,
+  -0.2909488727804687,
+  10.297290990678572
+ ],
+ "box_plot": [
+  89.76102155485026,
+  94.332177979297,
+  18.09651764797451,
+  28.07134850277467
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint, very low-contrast ridge could be hidden in the uniform scatter. It would show up as a consistent row of darker cells at the coarse 40-cell binning, and no such row is visible."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 89.9,
+        "x_hi": 94.2,
+        "note": "The points look evenly spread over the whole box (x 89.9\u201394.2, y 18.4\u201327.8). The isolated dark cells seem to be random clumps, and none of them line up into a ridge at any binning."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:15+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint, very low-contrast ridge could be hidden in the uniform scatter. It would show up as a consistent row of darker cells at the coarse 40-cell binning, and no such row is visible."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.008191518899700961,
+    "x_hi": 1.9986807547119183,
+    "note": "The points look evenly spread over the whole box (x 89.9\u201394.2, y 18.4\u201327.8). The isolated dark cells seem to be random clumps, and none of them line up into a ridge at any binning."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4f0f863b5f5f3648c0ce838d823efac58f03ad7736607a0a0ae040fc83a5a9a2",
+  "872dfbe6554d0d5d491870b158bc98c90e7c254fa77bcd0bda792994ad2b4107",
+  "045488757c73a75a60b5b805cc529c35e8cc763d67161640a76d6e076bb238f1",
+  "60bd92b528730181360b4883d0965fd6d0d0fc0a2a08ec69813d4dba92d36591"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 279,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1L745GyVXbHHC4Mxz"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "dataset": "sim:background_only_r2",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "2bea5e05ec58695dcde65c67fa9d1b19206684562c8289ac9e9ea3343690e5b3",
+ "blind_map": {
+  "sx": 15.453029870600478,
+  "tx": -53.030258057004005,
+  "sy": 2.785178921106493,
+  "ty": -64.07169511000137
+ },
+ "box_data": [
+  -0.059190355661010954,
+  2.05721710505527,
+  -0.2923425445145596,
+  10.287932374988447
+ ],
+ "box_plot": [
+  -53.94492839108507,
+  -21.24002068227468,
+  -64.88592140272596,
+  -35.41796271741449
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Points look slightly denser near the top edge around y\u2248-37 for x between -29 and -23. A real horizontal ridge would stay above background along x and have a crest. A cluster or an edge effect would not."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -29,
+        "x_hi": -23,
+        "note": "Small local overdensity near y\u2248-37. It looks like a clump, not a ridge."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -53,
+        "x_hi": -22,
+        "note": "The data fill a rectangle roughly evenly, with sharp cut-off edges. These edges are not lines."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:54+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Points look slightly denser near the top edge around y\u2248-37 for x between -29 and -23. A real horizontal ridge would stay above background along x and have a crest. A cluster or an edge effect would not."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.5550515502931743,
+    "x_hi": 1.9433249212917674,
+    "note": "Small local overdensity near y\u2248-37. It looks like a clump, not a ridge."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.0019580662988021,
+    "x_hi": 2.008037149791533,
+    "note": "The data fill a rectangle roughly evenly, with sharp cut-off edges. These edges are not lines."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "98606e4c60dabb074246ede61af3a592841bf1ff3548b64e199f8b6c679499c9",
+  "765b494c361359bb1e9b45b6c1026187f4089de0220c1eaff340d1727ece613a",
+  "a79c48dd956f5b961bd0d26b26732f1e97fc152f1e8454532db939870533422f",
+  "3b209c9055563bc2ba9c90a4c56a30380d61d3e71bb5933bd043fe15627dd9ed"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 273,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyyqFhFzpfafRQVSBsY"
+ ]
+}

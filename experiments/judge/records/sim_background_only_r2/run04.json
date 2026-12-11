@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r2",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "2bea5e05ec58695dcde65c67fa9d1b19206684562c8289ac9e9ea3343690e5b3",
+ "blind_map": {
+  "sx": 40.76426141322433,
+  "tx": -87.95752343213587,
+  "sy": 3.880506431048172,
+  "ty": -38.96478186041979
+ },
+ "box_data": [
+  -0.059190355661010954,
+  2.05721710505527,
+  -0.2923425445145596,
+  10.287932374988447
+ ],
+ "box_plot": [
+  -90.37037456344305,
+  -4.096587577906263,
+  -40.099218984477524,
+  0.9576058829115723
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge too weak to see by eye could be hidden in the uniform scatter. A clear overdensity running along a straight band at some slope would show it."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -88,
+        "x_hi": -7,
+        "note": "The points look uniformly scattered over the rectangle x -88 to -7, y -39 to 0. The binned maps at all three cell sizes show only isolated hot cells and no straight band of high density. The edges of the rectangle look like where the data are cut off, not like ridges."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:59+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge too weak to see by eye could be hidden in the uniform scatter. A clear overdensity running along a straight band at some slope would show it."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.00104200508954513,
+    "x_hi": 1.9859926471247789,
+    "note": "The points look uniformly scattered over the rectangle x -88 to -7, y -39 to 0. The binned maps at all three cell sizes show only isolated hot cells and no straight band of high density. The edges of the rectangle look like where the data are cut off, not like ridges."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "a90484111568aa8c26703028305491c74e4248f988ed8f4695639fafe0546221",
+  "ef948fe391c8386f4a8fa9591810ee94b318756e3fbd91640f2ae16a57649039",
+  "61b77a3e8c2d70dc86dd66cfea3169f0e9c8ee841fb005ee221591a63da3ef78",
+  "852e41a2d0d277dae346114efebdc668057764dc3c5cf782adf86482852bbff9"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 246,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyzA2o6Xasy2DPsn2a9"
+ ]
+}

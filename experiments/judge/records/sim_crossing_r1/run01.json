@@ -1,0 +1,258 @@
+{
+ "dataset": "sim:crossing_r1",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "5e033948e2a53352103bc51a8b798c052cc383d4b24c05ddd97f66e06d107d5d",
+ "blind_map": {
+  "sx": 2.712167612258724,
+  "tx": 89.87127711746452,
+  "sy": -0.2501473555476203,
+  "ty": -2.4491130164632535
+ },
+ "box_data": [
+  -0.0447611994268036,
+  2.0446253745607676,
+  -0.2633078710911747,
+  10.268420265932427
+ ],
+ "box_plot": [
+  89.74987724209329,
+  95.4166438375506,
+  -5.017731191637842,
+  -2.3832472488149223
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 4,
+        "reason": "The picture could also be four segments that bend where they meet, near x\u224892.6, rather than two straight lines crossing. Two straight lines are more likely because each pair of arms lines up and keeps the same slope through the crossing. A fit that allows a slope change at x\u224892.6 would settle it."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 90.45,
+            "y": -4.5
+           },
+           {
+            "x": 91.5,
+            "y": -4.1
+           },
+           {
+            "x": 92.6,
+            "y": -3.68
+           },
+           {
+            "x": 93.6,
+            "y": -3.3
+           },
+           {
+            "x": 94.7,
+            "y": -2.88
+           }
+          ],
+          "width_above": 0.08,
+          "width_below": 0.08
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow ridge runs straight from the lower left to the upper right with a constant slope of about 0.39, and both of its arms line up through the crossing."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 90.5,
+            "y": -3.92
+           },
+           {
+            "x": 91.5,
+            "y": -3.82
+           },
+           {
+            "x": 92.6,
+            "y": -3.71
+           },
+           {
+            "x": 93.6,
+            "y": -3.62
+           },
+           {
+            "x": 94.7,
+            "y": -3.5
+           }
+          ],
+          "width_above": 0.09,
+          "width_below": 0.1
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, shallower ridge with a slope of about 0.1 runs from x\u224890.5 to x\u224894.7 and crosses line A near x\u224892.6; it is a bit wider at its left end."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 92.2,
+        "x_hi": 93.0,
+        "note": "The two lines cross here (around y\u2248-3.7), so points in this range cannot be cleanly assigned to one line or the other."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 90.4,
+        "x_hi": 94.75,
+        "note": "Both lines start and stop sharply at about the same x limits, which suggests the data were cut off there."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:40:09+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 4,
+    "reason": "The picture could also be four segments that bend where they meet, near x\u224892.6, rather than two straight lines crossing. Two straight lines are more likely because each pair of arms lines up and keeps the same slope through the crossing. A fit that allows a slope change at x\u224892.6 would settle it."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.21338020552996734,
+        "y": 8.198715429339492
+       },
+       {
+        "x": 0.6005244200888696,
+        "y": 6.59965794930208
+       },
+       {
+        "x": 1.00610407343629,
+        "y": 4.920647595262801
+       },
+       {
+        "x": 1.3748128492066742,
+        "y": 3.401542989227259
+       },
+       {
+        "x": 1.7803925025540999,
+        "y": 1.7225326351879777
+       }
+      ],
+      "width_above": 0.3198114960074822,
+      "width_below": 0.3198114960074822
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow ridge runs straight from the lower left to the upper right with a constant slope of about 0.39, and both of its arms line up through the crossing."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2318156443184855,
+        "y": 5.880082083285246
+       },
+       {
+        "x": 0.6005244200888696,
+        "y": 5.480317713275893
+       },
+       {
+        "x": 1.00610407343629,
+        "y": 5.040576906265605
+       },
+       {
+        "x": 1.3748128492066742,
+        "y": 4.680788973257189
+       },
+       {
+        "x": 1.7803925025540999,
+        "y": 4.201071729245965
+       }
+      ],
+      "width_above": 0.3997643700093528,
+      "width_below": 0.35978793300841744
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, shallower ridge with a slope of about 0.1 runs from x\u224890.5 to x\u224894.7 and crosses line A near x\u224892.6; it is a bit wider at its left end."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.8586205631281395,
+    "x_hi": 1.1535875837444458,
+    "note": "The two lines cross here (around y\u2248-3.7), so points in this range cannot be cleanly assigned to one line or the other."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.19494476674144917,
+    "x_hi": 1.798827941342618,
+    "note": "Both lines start and stop sharply at about the same x limits, which suggests the data were cut off there."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "24f8466c596b8ab7dd113b0480f0bb8c79f9b81d655458541825b129c3d3d04e",
+  "250755a740bbae4db90199b6deaff2527fc8a74d3db6c4cd52a02d96fd892fe8",
+  "5d4436aae262d3773c5394edab47dd80fbd4a065822e5641a1d96ce149a798e0",
+  "4e541122c8b54219cc3513f944ff48939c8d0786be0bd3f6bd9ca2509f8f4c20"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1151,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizJbs4i89fCX9rYzcM2"
+ ]
+}

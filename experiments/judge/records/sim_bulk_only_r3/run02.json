@@ -1,0 +1,110 @@
+{
+ "dataset": "sim:bulk_only_r3",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a62d8a98a85db070d4f53a37bd6a4f47f9e816ebae67f1961d5f8bd4991b5318",
+ "blind_map": {
+  "sx": 17.57981761047493,
+  "tx": 40.317130402202366,
+  "sy": 1.5956027587726824,
+  "ty": -82.30395383396305
+ },
+ "box_data": [
+  -0.38717830258487074,
+  2.436558457719499,
+  1.9033771239257664,
+  10.536547890098188
+ ],
+ "box_plot": [
+  33.51060646002706,
+  83.15138368617124,
+  -79.26692004404228,
+  -65.49180895258189
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Points are somewhat concentrated in a horizontal band near y\u2248-77.0, roughly x 45\u201370. If a fit finds a narrow crest there, rather than a smooth density that rises toward the bottom and then drops off, it would count as one horizontal line. In the zooms the band does not look clearly narrower than the cloud's own gradient."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 45,
+        "x_hi": 70,
+        "note": "The dense part of the cloud lies at y about -76 to -77.5. Density rises gradually from the top and falls off fairly sharply below about -77.5. This looks like a broad cloud with an edge, not a clear ridge, though a weak horizontal ridge near y\u2248-77.0 cannot be ruled out."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:34+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Points are somewhat concentrated in a horizontal band near y\u2248-77.0, roughly x 45\u201370. If a fit finds a narrow crest there, rather than a smooth density that rises toward the bottom and then drops off, it would count as one horizontal line. In the zooms the band does not look clearly narrower than the cloud's own gradient."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.26637759853704895,
+    "x_hi": 1.6884628871297904,
+    "note": "The dense part of the cloud lies at y about -76 to -77.5. Density rises gradually from the top and falls off fairly sharply below about -77.5. This looks like a broad cloud with an edge, not a clear ridge, though a weak horizontal ridge near y\u2248-77.0 cannot be ruled out."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "86d9a994d30bf76334cb9a7b70ce7742dc3375a6fc0f8dbeeb4a2513ae7830bd",
+  "faa8ba8f9314422788f3f476d89bfa5363d475e3a2bfdafdfe63c246bd60eb51",
+  "d29491076e763be5001fe02fa20135361bbdc6a16ae645c778ba67fdb2ee4976",
+  "44a1a1cea592d5e0449f661666cf2d9401087719f4574d11d26b734d7943e274",
+  "b694d9033d8e306fe76c39d37416f87ca439e28b76d4608567a62932fdcdce0d",
+  "fe68927c1bea507e59431c56e11f25dec38d375fa54c33df14a1b1373eab556b"
+ ],
+ "usage": {
+  "input_tokens": 20148,
+  "output_tokens": 972,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011Chiz7AewuoabrrX9ANGKD",
+  "req_011Chiz7a9Kj9unrna1M8dc4",
+  "req_011Chiz7oymQMe5daX1AJXgP"
+ ]
+}

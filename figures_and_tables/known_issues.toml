@@ -1,0 +1,5 @@
+# Invariant failures that are known and tracked, with the phase that fixes them.
+#
+# scripts/check_paper_consistency.py fails CI on any invariant failure NOT
+# listed here, and also on any entry here that no longer fails (stale entry).
+# Remove an entry in the same PR that fixes it.

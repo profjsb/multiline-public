@@ -1,0 +1,124 @@
+{
+ "dataset": "sim:bulk_only_r4",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ce68eff42857286e1ee9a844640860e050bceb61d9dca441e1c8cec847ef0fa8",
+ "blind_map": {
+  "sx": 4.047944548970243,
+  "tx": -18.789392858222673,
+  "sy": 0.5125394102815661,
+  "ty": 59.3357879425122
+ },
+ "box_data": [
+  -0.23758941013983226,
+  2.339712431156288,
+  1.8400968666380217,
+  11.173593250148253
+ ],
+ "box_plot": [
+  -19.751141615891264,
+  -9.318366676365661,
+  60.27891010539981,
+  65.06269483766927
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest band, near y\u224861.1 between x\u2248-17 and x\u2248-12.5, could be a broad horizontal ridge about 0.3 wide sitting on top of the cloud. A fit would favour this only if the density above y\u224861.3 drops off more steeply than a smooth tail and then levels out into a separate, flatter cloud."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -18.5,
+        "x_hi": -11.0,
+        "note": "One broad cloud centred near x\u2248-14.8. It has a fairly sharp lower edge at y\u224860.7 and its density falls off smoothly upward to y\u224865. The peak density at y\u224861.0\u201361.3 is as wide in x as the cloud itself and shows no distinct narrow crest when zoomed in, so it looks like an edge plus a one-sided fall-off rather than a line."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -17.0,
+        "x_hi": -12.5,
+        "note": "If a line is fitted, the only candidate is horizontal at y\u224861.1, extending about 0.2 below and about 0.3 above the crest. It is very weak and could not be told apart from the cut-off edge of the cloud."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:19+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest band, near y\u224861.1 between x\u2248-17 and x\u2248-12.5, could be a broad horizontal ridge about 0.3 wide sitting on top of the cloud. A fit would favour this only if the density above y\u224861.3 drops off more steeply than a smooth tail and then levels out into a separate, flatter cloud."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.07149130990351424,
+    "x_hi": 1.9242834885680975,
+    "note": "One broad cloud centred near x\u2248-14.8. It has a fairly sharp lower edge at y\u224860.7 and its density falls off smoothly upward to y\u224865. The peak density at y\u224861.0\u201361.3 is as wide in x as the cloud itself and shows no distinct narrow crest when zoomed in, so it looks like an edge plus a one-sided fall-off rather than a line."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.4420497456364309,
+    "x_hi": 1.553725052835181,
+    "note": "If a line is fitted, the only candidate is horizontal at y\u224861.1, extending about 0.2 below and about 0.3 above the crest. It is very weak and could not be told apart from the cut-off edge of the cloud."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "c0e39b5d735f3ae445551af007e923010b6d42774b91289f068a358407672be4",
+  "57e9345d5c346c5a55ecaa01c22f2b5b779eef9dd5dce115518b18de2f25784b",
+  "91da2949268a08b11789f5c7b06c7243481a260b30455c6c8ce1323cf6eb5f8e",
+  "3748e47c356389a4f6ddb77903eee7094ba804ceb83f6c1a5d0e3e9164d4693e",
+  "242350e5adc276882d6f92a90811eff132d8f6a68e1091335272117e8150c878",
+  "d29d9957035d857bb35f6456c908c58c98f2db685380d0666f0f7438ca9653c1"
+ ],
+ "usage": {
+  "input_tokens": 20369,
+  "output_tokens": 1066,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChizAU7GHPXpUJwmHXRvU",
+  "req_011ChizAnx61kFVdKAVyX31X",
+  "req_011ChizBDxzJ4RsLzupj5pyq"
+ ]
+}

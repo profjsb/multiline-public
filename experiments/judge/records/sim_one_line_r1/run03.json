@@ -1,0 +1,212 @@
+{
+ "dataset": "sim:one_line_r1",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "fe231174553b0fa509b59221f1fb02e2e55774cc1f1b2dbebe8790459cff09c3",
+ "blind_map": {
+  "sx": 1.1198703654555133,
+  "tx": -17.757387642536433,
+  "sy": -6.439868165202637,
+  "ty": 43.45793496112074
+ },
+ "box_data": [
+  -0.05207209076932382,
+  2.027762539907226,
+  -0.2871350465747807,
+  10.271275797041929
+ ],
+ "box_plot": [
+  -17.815701633856307,
+  -15.486556465913527,
+  -22.687727060265914,
+  45.30704680667165
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The low end (x < -17.2) looks a little flatter than the rest. That could be a slope change or a second short segment, but no separate crest is visible. A zoom showing two parallel crests would support this."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -17.5,
+            "y": -4.5
+           },
+           {
+            "x": -17.25,
+            "y": 0
+           },
+           {
+            "x": -17.0,
+            "y": 4.5
+           },
+           {
+            "x": -16.5,
+            "y": 13.5
+           },
+           {
+            "x": -16.0,
+            "y": 22
+           },
+           {
+            "x": -15.76,
+            "y": 27
+           }
+          ],
+          "width_above": 4,
+          "width_below": 4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense, narrow, nearly straight ridge runs diagonally across the whole populated range at every bin size and in the scatter plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.12
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -17.55,
+        "x_hi": -17.45,
+        "note": "The ridge stops abruptly at about x = -17.52, which looks like a cutoff in the data rather than the ridge fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -15.8,
+        "x_hi": -15.72,
+        "note": "The ridge stops abruptly at about x = -15.75, which looks like a cutoff in the data."
+       },
+       {
+        "kind": "break",
+        "panel": 0,
+        "x_lo": -17.45,
+        "x_hi": -17.15,
+        "note": "There may be a slight flattening of the slope at the low-x end. It is weak and uncertain."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:49+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The low end (x < -17.2) looks a little flatter than the rest. That could be a slope change or a second short segment, but no separate crest is visible. A zoom showing two parallel crests would support this."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22983699763475635,
+        "y": 7.4470367608234564
+       },
+       {
+        "x": 0.45307712230607144,
+        "y": 6.748264692116301
+       },
+       {
+        "x": 0.6763172469773866,
+        "y": 6.0494926234091455
+       },
+       {
+        "x": 1.1227974963200167,
+        "y": 4.651948485994835
+       },
+       {
+        "x": 1.569277745662647,
+        "y": 3.3320456895479857
+       },
+       {
+        "x": 1.7835882653471096,
+        "y": 2.5556322798733686
+       }
+      ],
+      "width_above": 0.6211307277396937,
+      "width_below": 0.6211307277396937
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense, narrow, nearly straight ridge runs diagonally across the whole populated range at every bin size and in the scatter plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.12
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1851889727004927,
+    "x_hi": 0.27448502256902,
+    "note": "The ridge stops abruptly at about x = -17.52, which looks like a cutoff in the data rather than the ridge fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7478698453996984,
+    "x_hi": 1.8193066852945192,
+    "note": "The ridge stops abruptly at about x = -15.75, which looks like a cutoff in the data."
+   },
+   {
+    "kind": "break",
+    "panel": 0,
+    "x_lo": 0.27448502256902,
+    "x_hi": 0.5423731721745988,
+    "note": "There may be a slight flattening of the slope at the low-x end. It is weak and uncertain."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "2fc1ded606b37d89fbe1891405fc75e38340ee9414af3f79de89893d9c18cf4e",
+  "36e1d47911fddbfcca05e6d2f677ac99cef8cdbd74b003605e61793867a9e94a",
+  "fb6bbfb456006db78ecf1410e6122cc6c2e20760789858ec74a01413a30f2f1d",
+  "758f6731ba1e393c06814feffdfaf857b5937d379d06d5be0397fa7b8268661e"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 926,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizCfxTiS6KQHcL3yGQ9"
+ ]
+}

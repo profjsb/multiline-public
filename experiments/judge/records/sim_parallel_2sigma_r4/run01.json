@@ -1,0 +1,190 @@
+{
+ "dataset": "sim:parallel_2sigma_r4",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "03a7b218d019fc244497f4fc1e2e96a504da27ff35c45c25057b5733be6c6b26",
+ "blind_map": {
+  "sx": 6.581970691631125,
+  "tx": -72.27969580866382,
+  "sy": -0.9567262907685768,
+  "ty": -47.89449406767698
+ },
+ "box_data": [
+  -0.03862571220323764,
+  2.05299687085023,
+  -0.1379751644484279,
+  10.274094490372768
+ ],
+ "box_plot": [
+  -72.5339291143289,
+  -58.76693057471719,
+  -57.72399038045719,
+  -47.76248960037605
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The ridge could be two segments with a slight change in slope near x\u2248-66 (about 0.42 below, 0.47 above). If a fit showed a clear kink there, it would count as two segments, but no separate ridge or gap is visible."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -70.9,
+            "y": -55.2
+           },
+           {
+            "x": -68.5,
+            "y": -54.2
+           },
+           {
+            "x": -66.0,
+            "y": -53.1
+           },
+           {
+            "x": -63.5,
+            "y": -52.1
+           },
+           {
+            "x": -60.6,
+            "y": -50.6
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A single dense, narrow, straight diagonal band runs continuously from x\u2248-71 to x\u2248-60.5 at every bin size, and there is no sign of a second parallel crest."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -71.2,
+        "x_hi": -70.4,
+        "note": "The left end of the ridge ends abruptly in a dense blob that spreads vertically (y from about -54.7 to -55.8), so it may be an end clump or a cutoff rather than ridge width."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -60.8,
+        "x_hi": -60.4,
+        "note": "The right end stops sharply near x\u2248-60.5, which may be a data cutoff."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:45:05+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The ridge could be two segments with a slight change in slope near x\u2248-66 (about 0.42 below, 0.47 above). If a fit showed a clear kink there, it would count as two segments, but no separate ridge or gap is visible."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20961743424626206,
+        "y": 7.635941441991957
+       },
+       {
+        "x": 0.5742498691873001,
+        "y": 6.590710418606303
+       },
+       {
+        "x": 0.9540753222508807,
+        "y": 5.440956292882082
+       },
+       {
+        "x": 1.3339007753144612,
+        "y": 4.395725269496428
+       },
+       {
+        "x": 1.7744983008682143,
+        "y": 2.8278787344179483
+       }
+      ],
+      "width_above": 0.5226155116928268,
+      "width_below": 0.5226155116928268
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A single dense, narrow, straight diagonal band runs continuously from x\u2248-71 to x\u2248-60.5 at every bin size, and there is no sign of a second parallel crest."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16403837987863285,
+    "x_hi": 0.28558252485897817,
+    "note": "The left end of the ridge ends abruptly in a dense blob that spreads vertically (y from about -54.7 to -55.8), so it may be an end clump or a cutoff rather than ridge width."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7441122646231284,
+    "x_hi": 1.804884337113301,
+    "note": "The right end stops sharply near x\u2248-60.5, which may be a data cutoff."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "57b1c863072def5678465682271434a04f21b90b77a897b35184190c76078707",
+  "7c4f21e404dd2c220a61b510e2cabe779823ca228e12476f46f7cc7686ac8a1e",
+  "48479cf0153eb0c21152e99c92377cd464d56e305affbef7a3958b192b90e9af",
+  "676d6cec96484d2254db50f34195b7a4ef47a679395a5ae7ac9b702418f36855"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 801,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizgRyN1upEqESkvXYej"
+ ]
+}

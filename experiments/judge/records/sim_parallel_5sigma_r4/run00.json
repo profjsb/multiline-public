@@ -1,0 +1,250 @@
+{
+ "dataset": "sim:parallel_5sigma_r4",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a5c9570109e8b524293cc9c27c667905fcafe59cc717e85688edb65488b9011b",
+ "blind_map": {
+  "sx": 1.6444406675477992,
+  "tx": -68.07631924529592,
+  "sy": 0.5159505727908279,
+  "ty": -39.3343258859609
+ },
+ "box_data": [
+  -0.05231328457602683,
+  2.056946969241094,
+  -0.2502158516487779,
+  10.189209175854284
+ ],
+ "box_plot": [
+  -68.16234533790573,
+  -64.69379199808667,
+  -39.463424897940435,
+  -34.07719757539332
+ ],
+ "bins": [
+  160,
+  40,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "If the two ridges were one broad band, there would be no empty gap between them. The scatter and 80-cell panels show a clear empty gap about 0.6 wide in y along the whole length, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.7,
+            "y": -34.95
+           },
+           {
+            "x": -66.8,
+            "y": -35.85
+           },
+           {
+            "x": -66.0,
+            "y": -36.55
+           },
+           {
+            "x": -65.15,
+            "y": -37.15
+           }
+          ],
+          "width_above": 0.25,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A narrow, continuous, dense ridge runs straight across the whole populated x range, with a clear empty gap separating it from the lower ridge."
+       },
+       {
+        "label": "B (lower)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.7,
+            "y": -35.55
+           },
+           {
+            "x": -67.2,
+            "y": -36.05
+           },
+           {
+            "x": -66.4,
+            "y": -36.75
+           },
+           {
+            "x": -65.6,
+            "y": -37.45
+           },
+           {
+            "x": -65.15,
+            "y": -37.8
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.25
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second dense ridge runs parallel to A, about 0.6 lower in y, and is equally continuous from x\u2248-67.7 to x\u2248-65.15."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -65.2,
+        "x_hi": -65.1,
+        "note": "Both ridges stop abruptly at x\u2248-65.15. This looks like a sharp cutoff in the data, not a natural fade."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -67.8,
+        "x_hi": -67.7,
+        "note": "Both ridges start abruptly at x\u2248-67.75, which also looks like a cutoff edge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:30+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "If the two ridges were one broad band, there would be no empty gap between them. The scatter and 80-cell panels show a clear empty gap about 0.6 wide in y along the whole length, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22884330990006904,
+        "y": 8.497569568041458
+       },
+       {
+        "x": 0.7761418642116038,
+        "y": 6.7532164313992995
+       },
+       {
+        "x": 1.2626294680440744,
+        "y": 5.3964973251220725
+       },
+       {
+        "x": 1.7795225471160727,
+        "y": 4.2335952340272955
+       }
+      ],
+      "width_above": 0.4845425379561557,
+      "width_below": 0.5814510455473868
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A narrow, continuous, dense ridge runs straight across the whole populated x range, with a clear empty gap separating it from the lower ridge."
+   },
+   {
+    "label": "B (lower)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22884330990006904,
+        "y": 7.334667476946695
+       },
+       {
+        "x": 0.5328980622953642,
+        "y": 6.365582401034383
+       },
+       {
+        "x": 1.0193856661278349,
+        "y": 5.008863294757142
+       },
+       {
+        "x": 1.5058732699603141,
+        "y": 3.6521441884799004
+       },
+       {
+        "x": 1.7795225471160727,
+        "y": 2.9737846353412936
+       }
+      ],
+      "width_above": 0.5814510455473868,
+      "width_below": 0.4845425379561557
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second dense ridge runs parallel to A, about 0.6 lower in y, and is equally continuous from x\u2248-67.7 to x\u2248-65.15."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.749117071876545,
+    "x_hi": 1.8099280223556091,
+    "note": "Both ridges stop abruptly at x\u2248-65.15. This looks like a sharp cutoff in the data, not a natural fade."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.16803235942101347,
+    "x_hi": 0.22884330990006904,
+    "note": "Both ridges start abruptly at x\u2248-67.75, which also looks like a cutoff edge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "56f4c89155ceed08769d64b1f2038b7cbe234ac826575103f09bb8dfbfbfa56b",
+  "5891a83973137de99512a1f652cac30eb7bb27008156693886dd8df29218405b",
+  "86fe9df2d37ca1326bda55cb1b599a64a83d509179c45ef41c1aa9443b747713",
+  "b712ae69c4ca679bab68329688564827b457ee108c68904605b649f43fd6e4ff"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 1074,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizZSipB6pgUKCbpF5cv"
+ ]
+}

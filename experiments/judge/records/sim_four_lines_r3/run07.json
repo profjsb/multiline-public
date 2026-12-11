@@ -1,0 +1,404 @@
+{
+ "dataset": "sim:four_lines_r3",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "6a69b7561b79734b600a2dca4b979a3eac6689b014c248fdd8289c00e785c8bf",
+ "blind_map": {
+  "sx": 2.563112037394116,
+  "tx": -56.799938162123595,
+  "sy": -1.119459603506155,
+  "ty": -99.1824135433344
+ },
+ "box_data": [
+  1.25180743530731,
+  3.359211139534297,
+  -21.24979456570088,
+  -4.645143320536172
+ ],
+ "box_plot": [
+  -53.591415456187974,
+  -48.18990365423483,
+  -93.98236324349772,
+  -75.39412694422765
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The faint lowest ridge (D) could be scattered background or a spread-out tail of line C. A fit that finds a coherent shallow slope of about 0.6 in D would confirm it as a line."
+       },
+       {
+        "n_lines": 5,
+        "reason": "The gentle bend in line A near x\u2248-51 could mean two pieces. A clear change in slope there would point to this, but it most likely belongs to one line."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -53.4,
+            "y": -85.3
+           },
+           {
+            "x": -52.4,
+            "y": -83.8
+           },
+           {
+            "x": -51.1,
+            "y": -81.3
+           },
+           {
+            "x": -49.8,
+            "y": -79.5
+           },
+           {
+            "x": -48.5,
+            "y": -77.3
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, continuous narrow ridge across the whole x range at the top of the data."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -53.4,
+            "y": -89.1
+           },
+           {
+            "x": -52.8,
+            "y": -88.1
+           },
+           {
+            "x": -51.6,
+            "y": -86.6
+           },
+           {
+            "x": -50.4,
+            "y": -84.9
+           },
+           {
+            "x": -48.5,
+            "y": -82.0
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, continuous narrow ridge spanning the full x range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -53.3,
+            "y": -92.0
+           },
+           {
+            "x": -52.4,
+            "y": -90.7
+           },
+           {
+            "x": -51.6,
+            "y": -89.8
+           },
+           {
+            "x": -50.0,
+            "y": -87.7
+           },
+           {
+            "x": -48.5,
+            "y": -85.5
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear continuous ridge, although at the far left it comes close to line D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -53.3,
+            "y": -92.5
+           },
+           {
+            "x": -52.1,
+            "y": -91.9
+           },
+           {
+            "x": -51.0,
+            "y": -91.2
+           },
+           {
+            "x": -49.6,
+            "y": -90.5
+           },
+           {
+            "x": -48.4,
+            "y": -89.8
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparser, shallower line of points below C that stays coherent across the range, but it is less dense and blends with C on the left."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -53.5,
+        "x_hi": -52.6,
+        "note": "Lines C and D come together and overlap here, so it is hard to say which points belong to which."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -51.5,
+        "x_hi": -50.8,
+        "note": "Line A may steepen slightly to the left of this point (slope about 1.74 versus about 1.54)."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:26:42+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The faint lowest ridge (D) could be scattered background or a spread-out tail of line C. A fit that finds a coherent shallow slope of about 0.6 in D would confirm it as a line."
+   },
+   {
+    "n_lines": 5,
+    "reason": "The gentle bend in line A near x\u2248-51 could mean two pieces. A clear change in slope there would point to this, but it most likely belongs to one line."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3264883128481078,
+        "y": -12.400995533786656
+       },
+       {
+        "x": 1.7166390301833856,
+        "y": -13.740927761177433
+       },
+       {
+        "x": 2.2238349627192457,
+        "y": -15.974148140162065
+       },
+       {
+        "x": 2.731030895255109,
+        "y": -17.582066813030995
+       },
+       {
+        "x": 3.2382268277909687,
+        "y": -19.547300746537474
+       }
+      ],
+      "width_above": 0.35731526063754093,
+      "width_below": 0.35731526063754093
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, continuous narrow ridge across the whole x range at the top of the data."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3264883128481078,
+        "y": -9.00650055773002
+       },
+       {
+        "x": 1.560578743249275,
+        "y": -9.899788709323872
+       },
+       {
+        "x": 2.028759604051607,
+        "y": -11.23972093671465
+       },
+       {
+        "x": 2.4969404648539415,
+        "y": -12.758310794424188
+       },
+       {
+        "x": 3.2382268277909687,
+        "y": -15.348846434046365
+       }
+      ],
+      "width_above": 0.4019796682172335,
+      "width_below": 0.4019796682172335
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, continuous narrow ridge spanning the full x range."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.365503384581636,
+        "y": -6.415964918107842
+       },
+       {
+        "x": 1.7166390301833856,
+        "y": -7.577239515179848
+       },
+       {
+        "x": 2.028759604051607,
+        "y": -8.38119885161432
+       },
+       {
+        "x": 2.653000751788052,
+        "y": -10.257103969961404
+       },
+       {
+        "x": 3.2382268277909687,
+        "y": -12.222337903467881
+       }
+      ],
+      "width_above": 0.4019796682172335,
+      "width_below": 0.4019796682172335
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear continuous ridge, although at the far left it comes close to line D."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.365503384581636,
+        "y": -5.969320842310916
+       },
+       {
+        "x": 1.833684245383968,
+        "y": -6.505293733267222
+       },
+       {
+        "x": 2.262850034452774,
+        "y": -7.130595439382922
+       },
+       {
+        "x": 2.8090610387221626,
+        "y": -7.75589714549862
+       },
+       {
+        "x": 3.277241899524497,
+        "y": -8.38119885161432
+       }
+      ],
+      "width_above": 0.35731526063754093,
+      "width_below": 0.35731526063754093
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparser, shallower line of points below C that stays coherent across the range, but it is less dense and blends with C on the left."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2874732411145793,
+    "x_hi": 1.6386088867163289,
+    "note": "Lines C and D come together and overlap here, so it is hard to say which points belong to which."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.067774675785135,
+    "x_hi": 2.3408801779198307,
+    "note": "Line A may steepen slightly to the left of this point (slope about 1.74 versus about 1.54)."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "839371791f6346f16f3e8dad4a174512327ff7dbdfdf38e5ed1e3ff6dc77f866",
+  "739250a8288ca6f8c22d016d215f79235e220edc96ac169aa659596e07df0b4f",
+  "ba55b3adb027d38c3fad1efb486c8b227236e04b85b8d542a851141655535a92",
+  "8553430a8dc4ac4b7fa00920e48b8742ae8cebb3a0ea3922ae9575d682b1b8b9",
+  "fcf952d4844cfe52160361cd4e5757509a133f342f2d409889ab3a06bf4de373"
+ ],
+ "usage": {
+  "input_tokens": 12848,
+  "output_tokens": 2313,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChiyH6TMDYGmFmxa3ZF26",
+  "req_011ChiyHd7Kx1QBKHJjaFqWU"
+ ]
+}

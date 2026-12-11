@@ -1,0 +1,346 @@
+{
+ "dataset": "sim:bulk_only",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "ff1ab6720da91a8cc234b7e1d46adbfb21cd4b974db2f47e5d05946b9d82b031",
+ "blind_map": {
+  "sx": 1.9080470827399771,
+  "tx": 79.06702055364005,
+  "sy": 10.34490460696383,
+  "ty": -77.54108234350778
+ },
+ "box_data": [
+  -0.39071714304506805,
+  2.3202301450533738,
+  2.059171364445154,
+  10.007442123726204
+ ],
+ "box_plot": [
+  78.3215138486764,
+  83.49412891319449,
+  -56.23915100893111,
+  25.984951786151314
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The dense region could be read as a broad horizontal band with its crest near y\u2248-42 and widths of about +8/-6. That reading would hold up if the band kept a constant crest height and stayed equally dense across x. In the plots it is densest at x\u224881 and fades toward both sides, so it looks more like a blob."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 79.6,
+        "x_hi": 82.4,
+        "note": "A dense cloud is centred near x\u224881, y\u2248-41 and is densest at the centre in both directions. Above it the density thins smoothly up to y\u224820, and below it there is a fairly sharp cutoff near y\u2248-50. This looks like a cloud with an edge rather than a narrow ridge."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 79.6,
+        "x_hi": 82.4,
+        "note": "If a horizontal line at y\u2248-42 is fitted here, it cannot be told apart from the peak of the cloud and the lower cutoff."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [],
+    "missing_ridges": [
+     {
+      "panel": 0,
+      "x": 81.0,
+      "y": -42.0,
+      "note": "Horizontal dense band at y \u2248 -42 running from about x=79.7 to x=82.3. Its density peaks between y=-44 and y=-40. Below that it falls off quickly to about y=-50, and above it thins gradually up to about y=-25. The faint scatter reaching y=+20 is diffuse background, not a separate ridge. The band is clearly longer in x than it is thick in y, and its density maximum lies inside the cloud rather than on the y=-50 edge, so it reads as a ridge rather than a cut-off edge."
+     }
+    ],
+    "comment": "No lines were proposed. One horizontal ridge is visible at y \u2248 -42, spanning x \u2248 79.7\u201382.3, sitting above a fairly sharp lower boundary near y \u2248 -50 and with a long sparse tail upward. No other concentrations are seen."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The dense region is also peaked in x near x\u224881 and fades toward both sides, so it may be a single compact cloud with a sharp lower edge rather than a ridge. It would be a line if the crest stayed at a constant y and the density stayed roughly even along x; it would be a cloud if the density falls off in x about as quickly as it does in y."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 79.7,
+            "y": -42
+           },
+           {
+            "x": 81.0,
+            "y": -42
+           },
+           {
+            "x": 82.3,
+            "y": -42
+           }
+          ],
+          "width_above": null,
+          "width_below": null
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "I am keeping this at low confidence: the density crest sits inside the cloud at y\u2248-42 rather than on the y\u2248-50 cutoff, but it is also peaked in x, so it is only weakly a ridge."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.4
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 79.6,
+        "x_hi": 82.4,
+        "note": "The lower side falls off sharply near y\u2248-50, which may be a data cutoff. The upper side thins gradually into diffuse scatter that reaches y\u2248+20."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 80.4,
+        "x_hi": 81.6,
+        "note": "The density is highest at x\u224881, so along x the band looks more like a blob than a uniform ridge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The crest position is fine: y \u2248 -42 from x \u2248 79.7 to 82.3 follows the densest horizontal band. No dashed width curves are visible in any rendering, so either they collapse onto the line or they are missing. Set them where the band ends. Below, that is near y \u2248 -49 to -50, where counts drop sharply. Above, that is near y \u2248 -33 to -34, where the band merges into the broad, slowly fading background that extends up to y \u2248 +20. The ends could also be trimmed slightly to x \u2248 79.8 and 82.2, where the band density fades."
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "There is a single dense horizontal band at y \u2248 -42 on top of a broad diffuse background extending upward to y \u2248 20. That background is a smooth one-sided fall-off, not a separate ridge. No other ridges are visible."
+   },
+   "passed": false
+  },
+  {
+   "round": 2,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The dense region is also peaked in x near x\u224881 and fades toward both sides, so it may be a single compact cloud with a sharp lower edge rather than a ridge. It would be a line if the crest stayed at a constant y and the density stayed roughly even along x; it would be a cloud if the density falls off in x about as quickly as it does in y."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 79.8,
+            "y": -42
+           },
+           {
+            "x": 81.0,
+            "y": -42
+           },
+           {
+            "x": 82.2,
+            "y": -42
+           }
+          ],
+          "width_above": 8.5,
+          "width_below": 7.5
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "The densest horizontal band sits at y\u2248-42, inside the cloud rather than on the y\u2248-50 cutoff, but it is also peaked in x, so it is only weakly a ridge."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.45
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 79.6,
+        "x_hi": 82.4,
+        "note": "The lower side falls off sharply near y\u2248-50, which may be a data cutoff. Above y\u2248-34 the band merges into diffuse scatter that fades slowly up to y\u2248+20."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 80.4,
+        "x_hi": 81.6,
+        "note": "The density is highest at x\u224881, so along x the band looks more like a blob than a uniform ridge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Line A runs along the crest of the one dense horizontal band, at y\u2248-42 between x\u224879.8 and 82.2. The lower dashed curve (y\u2248-49.5) sits at the sharp lower cut-off. The upper dashed curve (y\u2248-33.5) is roughly where the dense core gives way to the smooth upward tail; it could reasonably go slightly higher, to about y\u2248-30. The diffuse cloud above, up to y\u224820, is a one-sided fall-off and not a separate ridge."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:31:08+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "The dense region is also peaked in x near x\u224881 and fades toward both sides, so it may be a single compact cloud with a sharp lower edge rather than a ridge. It would be a line if the crest stayed at a constant y and the density stayed roughly even along x; it would be a cloud if the density falls off in x about as quickly as it does in y."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.3841516558948753,
+        "y": 3.4356123805706975
+       },
+       {
+        "x": 1.013066954083843,
+        "y": 3.4356123805706975
+       },
+       {
+        "x": 1.641982252272811,
+        "y": 3.4356123805706975
+       }
+      ],
+      "width_above": 0.8216605491246478,
+      "width_below": 0.724994602168807
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "The densest horizontal band sits at y\u2248-42, inside the cloud rather than on the y\u2248-50 cutoff, but it is also peaked in x, so it is only weakly a ridge."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.45
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2793324395300461,
+    "x_hi": 1.74680146863764,
+    "note": "The lower side falls off sharply near y\u2248-50, which may be a data cutoff. Above y\u2248-34 the band merges into diffuse scatter that fades slowly up to y\u2248+20."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.6986093049893629,
+    "x_hi": 1.3275246031783232,
+    "note": "The density is highest at x\u224881, so along x the band looks more like a blob than a uniform ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "4b0838a49af30ae410830b3923b513b559358612aaf82001f6f87b25214c2c7b",
+  "cf302345dc3e424b123465c5cfa91ac9473180d7b83aa450dbf2cd959a1a7394",
+  "962101bae044b7902bbafa3ec8818888c0c88eec22060702af23cf6115dd19d1",
+  "a68e239ee03d74c092d846fbad18da97446c2a3a86e19d42263b690dda6c9f51",
+  "c0335a3b7535044b43e5dbf12f7b754c3748f183aa69ac7bf07f974dbb32be73",
+  "4b0838a49af30ae410830b3923b513b559358612aaf82001f6f87b25214c2c7b",
+  "cf302345dc3e424b123465c5cfa91ac9473180d7b83aa450dbf2cd959a1a7394",
+  "962101bae044b7902bbafa3ec8818888c0c88eec22060702af23cf6115dd19d1",
+  "a68e239ee03d74c092d846fbad18da97446c2a3a86e19d42263b690dda6c9f51",
+  "4b0838a49af30ae410830b3923b513b559358612aaf82001f6f87b25214c2c7b",
+  "cf302345dc3e424b123465c5cfa91ac9473180d7b83aa450dbf2cd959a1a7394",
+  "962101bae044b7902bbafa3ec8818888c0c88eec22060702af23cf6115dd19d1",
+  "a68e239ee03d74c092d846fbad18da97446c2a3a86e19d42263b690dda6c9f51",
+  "a3f3319f78b0ad5330dcdbf8f12aeaeff41b79e4aef8ce6c8b06f18b71570954",
+  "058a8907b7e5a1144789689c2464926394be868fc1dbf59f92e59d906b72434f",
+  "59897d6887c01b34fb2c2f10d0630229e9d2895609373c149447f08a18818500",
+  "6a4bbde5541683aa955265b377130959e7ec6c261806c9840af94b2f49629b5f",
+  "a3f3319f78b0ad5330dcdbf8f12aeaeff41b79e4aef8ce6c8b06f18b71570954",
+  "058a8907b7e5a1144789689c2464926394be868fc1dbf59f92e59d906b72434f",
+  "59897d6887c01b34fb2c2f10d0630229e9d2895609373c149447f08a18818500",
+  "6a4bbde5541683aa955265b377130959e7ec6c261806c9840af94b2f49629b5f",
+  "16a92012c8502fc739fde7716bb2c16bdb5d78aef3053017ff3eddf04131023b",
+  "1af0eab3e8802bfb673a350522c091a472ab5296832b9b3e9238f7a2aab5cfff",
+  "e800d836e0bf134318977a6da7cef837af73fcfe21a15980f7ca61bf0e04a23f",
+  "1bff15fe391c69ef9c41925f0861ef81cb1891cc43bb33010880f842756b3fb7"
+ ],
+ "usage": {
+  "input_tokens": 50849,
+  "output_tokens": 4781,
+  "requests": 7
+ },
+ "request_ids": [
+  "req_011Chh1EQC6HBXVQ3LdkcWes",
+  "req_011Chh1EsJ1AK1PisGq9htMR",
+  "req_011Chh1GEj8HzywgmQEhgPLf",
+  "req_011Chh1Ho3MsPNh1NEUX62c5",
+  "req_011Chh1FLGV1sJzHW5vSPeZA",
+  "req_011Chh1GuCRANLaQEq7sVMuq",
+  "req_011Chh1JASj1GBzoaqTt5ccD"
+ ]
+}

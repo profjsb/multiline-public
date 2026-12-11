@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r3",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "a16e141fd752f7f717b9dbac25ef384b645fb98d21c8546b9c135db69982dd11",
+ "blind_map": {
+  "sx": 5.134399279223254,
+  "tx": 56.55192356122736,
+  "sy": 0.3518732192044245,
+  "ty": -10.376091512076542
+ },
+ "box_data": [
+  -0.0577215738980746,
+  2.058888082820036,
+  -0.29808667568373687,
+  10.299104097073386
+ ],
+ "box_plot": [
+  56.25555795380946,
+  67.1230770496599,
+  -10.480980230251323,
+  -6.7521125985178525
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint ridge could be hidden in the noise. The pictures show no consistent dark band at any bin size. A fit that finds a significant narrow overdensity would suggest otherwise."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 56.6,
+        "x_hi": 66.8,
+        "note": "The points look uniform over the whole frame (x 56.6 to 66.8, y -10.4 to -6.9), with only random clumps and no ridge, cloud or edge structure."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:04+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint ridge could be hidden in the noise. The pictures show no consistent dark band at any bin size. A fit that finds a significant narrow overdensity would suggest otherwise."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.009363595653182762,
+    "x_hi": 1.9959640615100338,
+    "note": "The points look uniform over the whole frame (x 56.6 to 66.8, y -10.4 to -6.9), with only random clumps and no ridge, cloud or edge structure."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "11b2edcd57e34ab8ef3647d9d93cb180474f205181538926e5c15405e1457c60",
+  "2b0bdb302c774dc8efe440cb76bf70488f2fa59e5879622888ebcc88d6451658",
+  "2e26a073ae04a3a078aa5a04bc53c0b10b6088ab5872fe6903c73970f4da7c3b",
+  "a94713e40a22803b42f7c6511e21433da28dece766337388b4d1e3ae8fa2d414"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 227,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChiyzWBkhw9nC7ekwB95T"
+ ]
+}

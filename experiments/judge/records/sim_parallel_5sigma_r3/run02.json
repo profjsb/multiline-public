@@ -1,0 +1,266 @@
+{
+ "dataset": "sim:parallel_5sigma_r3",
+ "run": 2,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "0b21f8c0f8432693e778e47856123c8628a409339db0ebfa01aee83fb568e0a5",
+ "blind_map": {
+  "sx": 70.26871104856754,
+  "tx": 52.40390324386362,
+  "sy": -0.9644664007556693,
+  "ty": 6.2134579146664395
+ },
+ "box_data": [
+  -0.05853533127817176,
+  2.037200908258982,
+  -0.2110161704107134,
+  10.236138546220742
+ ],
+ "box_plot": [
+  48.290700964145586,
+  195.5553852141934,
+  -3.6589537866434485,
+  6.416975921043705
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "Only if the two bands were really one broad band with a gap in the middle. The clear empty gap of about 1.3 in y along the whole x range argues against this."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The lower band near x 140\u2013178 looks a little patchy and could hide a sub-split, but no separate crest is visible."
+       }
+      ],
+      "lines": [
+       {
+        "label": "upper",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67,
+            "y": -0.7
+           },
+           {
+            "x": 90,
+            "y": 0.15
+           },
+           {
+            "x": 120,
+            "y": 1.35
+           },
+           {
+            "x": 150,
+            "y": 2.5
+           },
+           {
+            "x": 178,
+            "y": 3.6
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.65
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow straight ridge is clearly visible in every panel from x\u224867 to x\u2248178, and it is well separated from the lower band."
+       },
+       {
+        "label": "lower",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67,
+            "y": -2.0
+           },
+           {
+            "x": 90,
+            "y": -1.1
+           },
+           {
+            "x": 120,
+            "y": 0.05
+           },
+           {
+            "x": 150,
+            "y": 1.25
+           },
+           {
+            "x": 178,
+            "y": 2.35
+           }
+          ],
+          "width_above": 0.65,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second parallel ridge with the same slope sits about 1.3 lower in y and is clearly visible over the same x range."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 64,
+        "x_hi": 68,
+        "note": "Both lines start abruptly near x\u224867, which looks like a cut-off edge in the data rather than the lines fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 176,
+        "x_hi": 180,
+        "note": "Both lines end abruptly near x\u2248178, which also looks like a cut-off edge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:43:11+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "Only if the two bands were really one broad band with a gap in the middle. The clear empty gap of about 1.3 in y along the whole x range argues against this."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The lower band near x 140\u2013178 looks a little patchy and could hide a sub-split, but no separate crest is visible."
+   }
+  ],
+  "lines": [
+   {
+    "label": "upper",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2077182936520355,
+        "y": 7.168168750357374
+       },
+       {
+        "x": 0.5350332487264656,
+        "y": 6.286852408664167
+       },
+       {
+        "x": 0.9619657988235484,
+        "y": 5.042641102744347
+       },
+       {
+        "x": 1.3888983489206312,
+        "y": 3.850271934571186
+       },
+       {
+        "x": 1.7873687290112419,
+        "y": 2.709744904144684
+       }
+      ],
+      "width_above": 0.6739477907065694,
+      "width_below": 0.46657923971993265
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow straight ridge is clearly visible in every panel from x\u224867 to x\u2248178, and it is well separated from the lower band."
+   },
+   {
+    "label": "lower",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2077182936520355,
+        "y": 8.516064331770512
+       },
+       {
+        "x": 0.5350332487264656,
+        "y": 7.582905852330647
+       },
+       {
+        "x": 0.9619657988235484,
+        "y": 6.390536684157486
+       },
+       {
+        "x": 1.3888983489206312,
+        "y": 5.146325378237665
+       },
+       {
+        "x": 1.7873687290112419,
+        "y": 4.005798347811163
+       }
+      ],
+      "width_above": 0.46657923971993265,
+      "width_below": 0.6739477907065694
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second parallel ridge with the same slope sits about 1.3 lower in y and is clearly visible over the same x range."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1650250386423272,
+    "x_hi": 0.2219493786552716,
+    "note": "Both lines start abruptly near x\u224867, which looks like a cut-off edge in the data rather than the lines fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7589065590047697,
+    "x_hi": 1.815830899017714,
+    "note": "Both lines end abruptly near x\u2248178, which also looks like a cut-off edge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d33f8a8939ca7301b2f5adbc305775fa5b2d9c92532fc0277a6f51306e5ad340",
+  "48af858a630e9f4cf418b0e9fe3964b0a9e997cb70d90f15df8e3695f3d143ea",
+  "b6d3a07c8995ad9c6e38e65054632649114f6d4017fe5d248c9c2f9ea439594a",
+  "868be15e4178d7fd833d6c48bc7d3457b2f0ed4e34faa07845f31b2602a6bdc1"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 936,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011ChizXzc9xNyj8RSj4Ttfc"
+ ]
+}

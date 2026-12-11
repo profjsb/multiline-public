@@ -1,0 +1,108 @@
+{
+ "dataset": "sim:bulk_only_r4",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ce68eff42857286e1ee9a844640860e050bceb61d9dca441e1c8cec847ef0fa8",
+ "blind_map": {
+  "sx": 17.975795980841898,
+  "tx": -48.26464030057405,
+  "sy": 8.398756810747166,
+  "ty": 0.35213070074514974
+ },
+ "box_data": [
+  -0.23758941013983226,
+  2.339712431156288,
+  1.8400968666380217,
+  11.173593250148253
+ ],
+ "box_plot": [
+  -52.535499064456246,
+  -6.2064469842690215,
+  15.806656791855755,
+  94.19642311094636
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The densest part of the cloud is a horizontal band near y\u224828\u201331, from x\u2248-38 to -24, so a broad horizontal ridge is possible. It would count as a line only if its vertical width (about \u00b14) were clearly narrower than the cloud and a crest stood out against the material above it. In the zoomed view it looks more like the dense bottom of a blob than a separate ridge."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -40,
+        "x_hi": -20,
+        "note": "There is one broad cloud centred near x\u2248-30, y\u224832, and it is densest at its bottom near y\u224828\u201331. Density falls off fairly quickly below y\u224824, close to an edge, and slowly upward toward y\u224890. This looks like a blob with a lopsided density profile, not a narrow ridge."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:10+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The densest part of the cloud is a horizontal band near y\u224828\u201331, from x\u2248-38 to -24, so a broad horizontal ridge is possible. It would count as a line only if its vertical width (about \u00b14) were clearly narrower than the cloud and a crest stood out against the material above it. In the zoomed view it looks more like the dense bottom of a blob than a separate ridge."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.4597649144094801,
+    "x_hi": 1.5723721125171712,
+    "note": "There is one broad cloud centred near x\u2248-30, y\u224832, and it is densest at its bottom near y\u224828\u201331. Density falls off fairly quickly below y\u224824, close to an edge, and slowly upward toward y\u224890. This looks like a blob with a lopsided density profile, not a narrow ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "86f4853f8067af31eeaef0c0c8e7909cffd7bfffce05d03db8bd2a6bc8b24fde",
+  "c19450053180c3864c5f976890774766bd7bcb59e68925b34a500f309d78599b",
+  "5dd643c7b0bf4071fca91add5f6067c36f9676ea0053019e4ba30f48c65cb9db",
+  "4116854eb78894fd4cc4448f46ecf118d8c16bf62162e6191cb59ad83c78b4b1",
+  "43506b27f75f8ef7fc306ce776d0754fa457cde83b56c8776dabc4316e72c48a"
+ ],
+ "usage": {
+  "input_tokens": 12478,
+  "output_tokens": 638,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz9q1qSQh25UK8HQjaT",
+  "req_011ChizA7BgJ4m9y3WktBz3q"
+ ]
+}

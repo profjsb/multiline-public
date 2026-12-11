@@ -1,0 +1,275 @@
+{
+ "dataset": "sim:parallel_5sigma",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "9ead1979370797ac09edaeaead865f8999806dfa4ecd5e8fb316d43427a57dca",
+ "blind_map": {
+  "sx": 61.04034453219798,
+  "tx": 47.462033429355365,
+  "sy": 2.2782709598634057,
+  "ty": -9.171299433285009
+ },
+ "box_data": [
+  -0.04943400022287153,
+  1.9526980207045845,
+  -0.26421881340706005,
+  10.16768183416142
+ ],
+ "box_plot": [
+  44.444565024146534,
+  166.65539338050428,
+  -9.773261482919882,
+  13.993434818615645
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "At the 40-cell binning the two ridges blend into one broad band. The 80- and 160-cell binnings and the scatter plot show a clear empty gap of about 1.3 y-units between two crests, so a single wide band is unlikely."
+       },
+       {
+        "n_lines": 3,
+        "reason": "Only plausible if either ridge split into two narrower ones. Nothing drawn suggests a split, and each ridge looks like one crest about 1.2 y-units wide."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A (upper)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 60,
+            "y": 10.1
+           },
+           {
+            "x": 90,
+            "y": 6.7
+           },
+           {
+            "x": 120,
+            "y": 3.1
+           },
+           {
+            "x": 156,
+            "y": -0.8
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 1.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge running from x\u224860 to x\u2248156, with an empty gap below it that is clear at every binning."
+       },
+       {
+        "label": "B (lower)",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 61,
+            "y": 7.4
+           },
+           {
+            "x": 90,
+            "y": 4.2
+           },
+           {
+            "x": 120,
+            "y": 0.8
+           },
+           {
+            "x": 157,
+            "y": -3.6
+           }
+          ],
+          "width_above": 1.3,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A second narrow ridge parallel to A and about 2.7 y-units below it, running from x\u224861 to x\u2248157 and clearly separated from A in the scatter plot."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 60,
+        "x_hi": 62,
+        "note": "Both ridges start sharply at x\u224860. This looks like a cutoff edge in the data, not the natural end of the lines."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 155,
+        "x_hi": 158,
+        "note": "Both ridges end sharply at x\u2248156\u2013157. This is probably a cutoff in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A (upper)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B (lower)",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "The data show two parallel, straight, descending bands spanning x\u224860\u2013157 over a sparse uniform background. Line A follows the upper band from (60,10.1) to (157,-0.8), and line B follows the lower band from (61,7.4) to (157,-3.6). Both crests sit on the dense cores along their full length. The inner dashed curves meet near the gap midway between the two bands, about 1.3 units from each crest. The outer dashed curves lie about 0.9\u20131 units outside each crest, which is where the band density falls to background. No other ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:43:06+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "At the 40-cell binning the two ridges blend into one broad band. The 80- and 160-cell binnings and the scatter plot show a clear empty gap of about 1.3 y-units between two crests, so a single wide band is unlikely."
+   },
+   {
+    "n_lines": 3,
+    "reason": "Only plausible if either ridge split into two narrower ones. Nothing drawn suggests a split, and each ridge looks like one crest about 1.2 y-units wide."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A (upper)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.20540458391467667,
+        "y": 8.458739005495827
+       },
+       {
+        "x": 0.696882805899079,
+        "y": 6.96637920286557
+       },
+       {
+        "x": 1.1883610278834815,
+        "y": 5.386233529492356
+       },
+       {
+        "x": 1.7781348942647643,
+        "y": 3.674409050004707
+       }
+      ],
+      "width_above": 0.39503641834330355,
+      "width_below": 0.5706081598292162
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge running from x\u224860 to x\u2248156, with an empty gap below it that is clear at every binning."
+   },
+   {
+    "label": "B (lower)",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.22178719131415675,
+        "y": 7.2736297504659175
+       },
+       {
+        "x": 0.696882805899079,
+        "y": 5.869055818578616
+       },
+       {
+        "x": 1.1883610278834815,
+        "y": 4.376696015948358
+       },
+       {
+        "x": 1.7945175016642445,
+        "y": 2.445406859603319
+       }
+      ],
+      "width_above": 0.5706081598292162,
+      "width_below": 0.39503641834330355
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A second narrow ridge parallel to A and about 2.7 y-units below it, running from x\u224861 to x\u2248157 and clearly separated from A in the scatter plot."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.20540458391467667,
+    "x_hi": 0.23816979871363683,
+    "note": "Both ridges start sharply at x\u224860. This looks like a cutoff edge in the data, not the natural end of the lines."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7617522868652844,
+    "x_hi": 1.8109001090637247,
+    "note": "Both ridges end sharply at x\u2248156\u2013157. This is probably a cutoff in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "decc51b2a63dbea7d6f4667fe96dee31ecbc69ebe984aa5cf4987fc5d6ebfdca",
+  "0a6a1007e06e9c44066423d570684f5e75953f6ef0d095d984ec1ec31deb0229",
+  "6788637df3c8d2e7ab2ce90bc88add59227f704c1d27ad492713da4c333155d7",
+  "cd5885e729c8cad63de6752a36552004e2e39efa8bda86d9b01f88a64dbd53d8",
+  "738e33cb28afbd1ef8c181d136883879f4c4f9a1529685cc76d9271a693aa2b2",
+  "1477f5fe34fbfcc5599ea20d248cca4de0fbe4f55ac44fc7daae7d037ab7076c",
+  "44b1ddc14837aeb1720e418a92ce1917f5ddfb3b2e0c3be270f4c74d6f44ba79",
+  "1dcfcb66f06059645ce1abc1560611d31421ca53a3e520ce6e9b6a5b358f4fbd"
+ ],
+ "usage": {
+  "input_tokens": 9958,
+  "output_tokens": 2054,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chh29NLhD2Jm52xrsgLrV",
+  "req_011Chh2AQGZKBr36NVTyY75S"
+ ]
+}

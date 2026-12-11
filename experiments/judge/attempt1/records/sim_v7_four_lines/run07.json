@@ -1,0 +1,1094 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 7,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 6.7717130001005215,
+  "tx": 59.193992080106014,
+  "sy": -1.2994241455145414,
+  "ty": 1.104009150124655
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  67.65764475976665,
+  81.93205195685309,
+  4.663135706287447,
+  30.280553781935225
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest band (D) is looser and more scattered than the others. If it is a diffuse floor of points rather than a crest, only three lines remain. A clear narrow crest in the D residuals between x 73 and 81 would support 4."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At x < 70 the region around y 8.5\u201310.5 is messy. The scatter there might hide a separate short segment. Fitting C and D jointly in that region would show whether there is one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 17.4
+           },
+           {
+            "x": 71.0,
+            "y": 19.5
+           },
+           {
+            "x": 75.0,
+            "y": 22.1
+           },
+           {
+            "x": 78.0,
+            "y": 24.1
+           },
+           {
+            "x": 81.5,
+            "y": 26.4
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight ridge across the full x range in every panel."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 13.2
+           },
+           {
+            "x": 71.0,
+            "y": 15.0
+           },
+           {
+            "x": 75.0,
+            "y": 17.3
+           },
+           {
+            "x": 78.0,
+            "y": 18.9
+           },
+           {
+            "x": 81.5,
+            "y": 21.0
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge that runs parallel to A, with a slightly lower slope."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 68.0,
+            "y": 9.9
+           },
+           {
+            "x": 70.5,
+            "y": 10.8
+           },
+           {
+            "x": 72.5,
+            "y": 12.1
+           },
+           {
+            "x": 75.0,
+            "y": 13.3
+           },
+           {
+            "x": 78.0,
+            "y": 15.0
+           },
+           {
+            "x": 81.5,
+            "y": 17.0
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a well-defined ridge from x 70 to 81.5. At x < 70 it meets the scattered points of D, but its crest can still be followed at y \u2248 10."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 68.2,
+            "y": 9.0
+           },
+           {
+            "x": 72.0,
+            "y": 9.8
+           },
+           {
+            "x": 75.0,
+            "y": 10.5
+           },
+           {
+            "x": 78.0,
+            "y": 11.1
+           },
+           {
+            "x": 81.5,
+            "y": 11.8
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a shallow band with wider vertical scatter than the other lines. It reads as a line between x 73 and 81, but it is diffuse at x < 71."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 67.8,
+        "x_hi": 70.5,
+        "note": "Lines C and D come within about 1 unit of each other, and the points between them are scattered, so it is unclear which line some points belong to."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The lower dashed curve on the left reaches and passes D's crest: it sits at about y=9.1 at x=67.8 and about 9.9 at x=70.5. It should stop at the gap midpoint, about y=9.45 at x=67.8 and about 10.15 at x=70.5, and then join the current curve near x=72 (y\u224810.9)."
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The upper dashed curve at the left end (about y=10.0 at x=68.2) reaches C's crest (y\u22489.9). Lower it to about y=9.5 at x=68.2 and keep it near y=10.15 at x=70.5. The rest is fine."
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four crests follow real ridges. The only issue is at x<71, where C and D converge (C\u22489.9, D\u22489.0 at x\u224868): there the C-lower and D-upper boundaries overlap each other's crests. No unlabelled ridges are visible; the remaining points are scattered background."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest band (D) is looser and more scattered than the others. If it is a diffuse floor of points rather than a crest, only three lines remain. A clear narrow crest in the D residuals between x 73 and 81 would support 4."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At x < 70 the region around y 8.5\u201310.5 is messy, and the scatter there might hide a separate short segment. Fitting C and D jointly in that region would show whether there is one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 17.4
+           },
+           {
+            "x": 71.0,
+            "y": 19.5
+           },
+           {
+            "x": 75.0,
+            "y": 22.1
+           },
+           {
+            "x": 78.0,
+            "y": 24.1
+           },
+           {
+            "x": 81.5,
+            "y": 26.4
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight ridge across the full x range in every panel."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 13.2
+           },
+           {
+            "x": 71.0,
+            "y": 15.0
+           },
+           {
+            "x": 75.0,
+            "y": 17.3
+           },
+           {
+            "x": 78.0,
+            "y": 18.9
+           },
+           {
+            "x": 81.5,
+            "y": 21.0
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge that runs parallel to A, with a slightly lower slope."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 68.0,
+            "y": 9.9
+           },
+           {
+            "x": 70.5,
+            "y": 10.8
+           },
+           {
+            "x": 72.0,
+            "y": 11.8
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.45
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.0,
+            "y": 11.8
+           },
+           {
+            "x": 75.0,
+            "y": 13.3
+           },
+           {
+            "x": 78.0,
+            "y": 15.0
+           },
+           {
+            "x": 81.5,
+            "y": 17.0
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a well-defined ridge from x 70 to 81.5. At x < 72 it lies close to D, so the trace is split there and the narrower lower width stops at the gap midpoint."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 68.2,
+            "y": 9.0
+           },
+           {
+            "x": 70.5,
+            "y": 9.5
+           },
+           {
+            "x": 72.0,
+            "y": 9.8
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.7
+         },
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 72.0,
+            "y": 9.8
+           },
+           {
+            "x": 75.0,
+            "y": 10.5
+           },
+           {
+            "x": 78.0,
+            "y": 11.1
+           },
+           {
+            "x": 81.5,
+            "y": 11.8
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a shallow band with wider vertical scatter than the other lines. It reads as a line between x 73 and 81 but is diffuse at x < 71, where it lies close to C."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 67.8,
+        "x_hi": 70.5,
+        "note": "Lines C and D come within about 1 unit of each other, and the points between them are scattered, so it is unclear which line some points belong to. C and D are each split into two traces at x=72 so that the widths can follow the narrower gap here."
+       }
+      ]
+     },
+     "zooms": 0,
+     "problems": [
+      "line 2 (C): two traces in panel 0",
+      "line 3 (D): two traces in panel 0"
+     ]
+    },
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest band (D) is looser and more scattered than the others. If it is a diffuse floor of points rather than a crest, only three lines remain. A clear narrow crest in the D residuals between x 73 and 81 would support 4."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At x < 70 the region around y 8.5\u201310.5 is messy, and the scatter there might hide a separate short segment. Fitting C and D jointly in that region would show whether there is one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 17.4
+           },
+           {
+            "x": 71.0,
+            "y": 19.5
+           },
+           {
+            "x": 75.0,
+            "y": 22.1
+           },
+           {
+            "x": 78.0,
+            "y": 24.1
+           },
+           {
+            "x": 81.5,
+            "y": 26.4
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight ridge across the full x range in every panel."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 13.2
+           },
+           {
+            "x": 71.0,
+            "y": 15.0
+           },
+           {
+            "x": 75.0,
+            "y": 17.3
+           },
+           {
+            "x": 78.0,
+            "y": 18.9
+           },
+           {
+            "x": 81.5,
+            "y": 21.0
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge that runs parallel to A, with a slightly lower slope."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 68.0,
+            "y": 9.9
+           },
+           {
+            "x": 70.5,
+            "y": 10.8
+           },
+           {
+            "x": 72.0,
+            "y": 11.8
+           },
+           {
+            "x": 75.0,
+            "y": 13.3
+           },
+           {
+            "x": 78.0,
+            "y": 15.0
+           },
+           {
+            "x": 81.5,
+            "y": 17.0
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.45
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a well-defined ridge from x 70 to 81.5, followed at y\u224810 for x < 70. The lower width is set by the narrow gap to D at the left end, so it is conservative further right."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 68.2,
+            "y": 9.0
+           },
+           {
+            "x": 70.5,
+            "y": 9.5
+           },
+           {
+            "x": 72.0,
+            "y": 9.8
+           },
+           {
+            "x": 75.0,
+            "y": 10.5
+           },
+           {
+            "x": 78.0,
+            "y": 11.1
+           },
+           {
+            "x": 81.5,
+            "y": 11.8
+           }
+          ],
+          "width_above": 0.45,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a shallow band with wider vertical scatter than the other lines, reading as a line between x 73 and 81 but diffuse at x < 71. The upper width is limited by the narrow gap to C at the left end."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 67.8,
+        "x_hi": 70.5,
+        "note": "Lines C and D come within about 1 unit of each other, and the points between them are scattered, so it is unclear which line some points belong to. The gap between C and D widens from about 0.9 at the left to about 5 at x=81.5, but the widths are set by the narrowest part."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "The lower dashed curve sits inside C's dense core, only about 0.3 below the crest near x=70.5-73. Move it down to about midway to D: about y=10.2 at x=70.5, 10.8 at x=72, 11.9 at x=75, 13.0 at x=78 and 14.4 at x=81.5. The upper dashed curve is fine."
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "There are four parallel rising ridges, and all of them are covered. D is a faint, real ridge running from about (68,9) to (81.5,11.8). The only problem is C's lower width, which is too tight towards D. Scattered isolated points above A and elsewhere are background."
+   },
+   "passed": false
+  },
+  {
+   "round": 2,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The lowest band (D) is looser and more scattered than the others. If it is a diffuse floor of points rather than a crest, only three lines remain. A clear narrow crest in the D residuals between x 73 and 81 would support 4."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At x < 70 the region around y 8.5\u201310.5 is messy, and the scatter there might hide a separate short segment. Fitting C and D jointly in that region would show whether there is one."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 17.4
+           },
+           {
+            "x": 71.0,
+            "y": 19.5
+           },
+           {
+            "x": 75.0,
+            "y": 22.1
+           },
+           {
+            "x": 78.0,
+            "y": 24.1
+           },
+           {
+            "x": 81.5,
+            "y": 26.4
+           }
+          ],
+          "width_above": 0.6,
+          "width_below": 2.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow, straight ridge across the full x range in every panel."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 67.8,
+            "y": 13.2
+           },
+           {
+            "x": 71.0,
+            "y": 15.0
+           },
+           {
+            "x": 75.0,
+            "y": 17.3
+           },
+           {
+            "x": 78.0,
+            "y": 18.9
+           },
+           {
+            "x": 81.5,
+            "y": 21.0
+           }
+          ],
+          "width_above": 2.2,
+          "width_below": 1.7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge that runs parallel to A, with a slightly lower slope."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 70.5,
+            "y": 10.8
+           },
+           {
+            "x": 72.0,
+            "y": 11.8
+           },
+           {
+            "x": 75.0,
+            "y": 13.3
+           },
+           {
+            "x": 78.0,
+            "y": 15.0
+           },
+           {
+            "x": 81.5,
+            "y": 17.0
+           }
+          ],
+          "width_above": 1.7,
+          "width_below": 0.65
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a well-defined ridge from x 70.5 to 81.5. It continues to about (68, 9.9), but that stretch is left out because it lies too close to D for a single width. The lower width is the gap midpoint at x=70.5 and is conservative further right."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 70.5,
+            "y": 9.5
+           },
+           {
+            "x": 72.0,
+            "y": 9.8
+           },
+           {
+            "x": 75.0,
+            "y": 10.5
+           },
+           {
+            "x": 78.0,
+            "y": 11.1
+           },
+           {
+            "x": 81.5,
+            "y": 11.8
+           }
+          ],
+          "width_above": 0.65,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "This is a shallow band with wider vertical scatter than the other lines, reading as a line between x 73 and 81. It may extend to about (68.2, 9.0), but that stretch is left out because it lies too close to C."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 67.8,
+        "x_hi": 70.5,
+        "note": "C (crest about 9.9 at x=68) and D (about 9.0 at x=68) both continue here but come within about 1 unit of each other, with scattered points between them. The traces start at x=70.5 so that the constant widths stay inside the gap."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 70.5,
+        "x_hi": 81.5,
+        "note": "The gap between C and D widens from about 1.3 at x=70.5 to about 5 at x=81.5, so C's width_below and D's width_above are conservative at the right end."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": "The ridge continues left of x=70.5. Extend the start to about (67.8, 9.9), passing near (69.0, 10.3), where the upper of the two lower-left branches lies."
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": "The ridge continues left of x=70.5 as the lower branch of the lower-left cloud. Extend the start to about (68.0, 9.0), passing near (69.0, 9.1), with C and D closely spaced there."
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four lines follow real ridges. Lines C and D both start at x=70.5, but the points at x 67.8\u201370.5, y 8.7\u201310.6 are their left continuations: C sits at about y 10\u201310.5 and D at about y 9 near x=69. Both lines should be extended there, with narrower widths where they nearly touch. The scattered isolated points elsewhere are background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:14:20+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The lowest band (D) is looser and more scattered than the others. If it is a diffuse floor of points rather than a crest, only three lines remain. A clear narrow crest in the D residuals between x 73 and 81 would support 4."
+   },
+   {
+    "n_lines": 5,
+    "reason": "At x < 70 the region around y 8.5\u201310.5 is messy, and the scatter there might hide a separate short segment. Fitting C and D jointly in that region would show whether there is one."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.2708760574711646,
+        "y": -12.540932770971802
+       },
+       {
+        "x": 1.7434300478651021,
+        "y": -14.15703326229248
+       },
+       {
+        "x": 2.3341225358575235,
+        "y": -16.157919584879984
+       },
+       {
+        "x": 2.7771419018518393,
+        "y": -17.697062909947295
+       },
+       {
+        "x": 3.2939978288452076,
+        "y": -19.4670777337747
+       }
+      ],
+      "width_above": 1.6930576575740417,
+      "width_below": 0.4617429975201931
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow, straight ridge across the full x range in every panel."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.2708760574711646,
+        "y": -9.30873178833045
+       },
+       {
+        "x": 1.7434300478651021,
+        "y": -10.693960780891029
+       },
+       {
+        "x": 2.3341225358575235,
+        "y": -12.463975604718438
+       },
+       {
+        "x": 2.7771419018518393,
+        "y": -13.695290264772286
+       },
+       {
+        "x": 3.2939978288452076,
+        "y": -15.311390756092962
+       }
+      ],
+      "width_above": 1.308271826307214,
+      "width_below": 1.6930576575740417
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear narrow ridge that runs parallel to A, with a slightly lower slope."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.6695934868660494,
+        "y": -7.461759798249679
+       },
+       {
+        "x": 1.8911031698632075,
+        "y": -8.231331460783334
+       },
+       {
+        "x": 2.3341225358575235,
+        "y": -9.385688954583816
+       },
+       {
+        "x": 2.7771419018518393,
+        "y": -10.693960780891029
+       },
+       {
+        "x": 3.2939978288452076,
+        "y": -12.23310410595834
+       }
+      ],
+      "width_above": 0.5002215806468759,
+      "width_below": 1.308271826307214
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a well-defined ridge from x 70.5 to 81.5. It continues to about (68, 9.9), but that stretch is left out because it lies too close to D for a single width. The lower width is the gap midpoint at x=70.5 and is conservative further right."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.6695934868660494,
+        "y": -6.461316636955926
+       },
+       {
+        "x": 1.8911031698632075,
+        "y": -6.692188135716023
+       },
+       {
+        "x": 2.3341225358575235,
+        "y": -7.230888299489581
+       },
+       {
+        "x": 2.7771419018518393,
+        "y": -7.692631297009774
+       },
+       {
+        "x": 3.2939978288452076,
+        "y": -8.231331460783334
+       }
+      ],
+      "width_above": 0.5387001637735587,
+      "width_below": 0.5002215806468759
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "This is a shallow band with wider vertical scatter than the other lines, reading as a line between x 73 and 81. It may extend to about (68.2, 9.0), but that stretch is left out because it lies too close to C."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2708760574711646,
+    "x_hi": 1.6695934868660494,
+    "note": "C (crest about 9.9 at x=68) and D (about 9.0 at x=68) both continue here but come within about 1 unit of each other, with scattered points between them. The traces start at x=70.5 so that the constant widths stay inside the gap."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.6695934868660494,
+    "x_hi": 3.2939978288452076,
+    "note": "The gap between C and D widens from about 1.3 at x=70.5 to about 5 at x=81.5, so C's width_below and D's width_above are conservative at the right end."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "79a753d59ffff2e139dfd6b824096c7fe69d9e595cbbed15b1d3df8285c1b247",
+  "6ef1710f8651f60f0327da7e9ec91e46cc29a9e46b6d84dbf757e75e238ebf47",
+  "737cd67d004ff63a1a79f8b6e50893861ad29c71c5dea00ce1c0fe2e6d8ef802",
+  "67f764671f1a1dd71dc56560d4f502ce4c9b6379a607f570e65bd0ef481d232e",
+  "5d1a6444fa63788750214d1e42b0ada578cfe834d43520ba3a4b15a138712d99",
+  "d5fffffc6d69d996ed89cd06c7dd888028b17fbcfc51b594743e4995207d53bc",
+  "27e18c75d365176f3f2a4c1deabf3daa3f7f3a3e15a9fcb7889c1c9a2d899329",
+  "a3bf58add3ad568f080089016a414cfeff5876de9095e6c936bd9ce51fb6337a",
+  "4a4ea79aefc1408d99cedb3194f1d32d3a823d2361f79a1d32f32b475fa4f88c",
+  "d5fffffc6d69d996ed89cd06c7dd888028b17fbcfc51b594743e4995207d53bc",
+  "27e18c75d365176f3f2a4c1deabf3daa3f7f3a3e15a9fcb7889c1c9a2d899329",
+  "a3bf58add3ad568f080089016a414cfeff5876de9095e6c936bd9ce51fb6337a",
+  "4a4ea79aefc1408d99cedb3194f1d32d3a823d2361f79a1d32f32b475fa4f88c",
+  "738d6b8284e1fdc5745182338e2e8d6462ce6fe78bc902b701bc23bd5223a580",
+  "d68c898072d01a2c8a3a913e68aba0225764b8d2e66820a4132a4c5495e42ed7",
+  "9064b5e1abd5e026eb84aa7d19adccc63049da2e37dc73cc5522c5d7dd70d3d0",
+  "50fcd2b3800e192d91c64ccabb175e27e7cc7cfa1765f95b08783cd7a50257b4",
+  "738d6b8284e1fdc5745182338e2e8d6462ce6fe78bc902b701bc23bd5223a580",
+  "d68c898072d01a2c8a3a913e68aba0225764b8d2e66820a4132a4c5495e42ed7",
+  "9064b5e1abd5e026eb84aa7d19adccc63049da2e37dc73cc5522c5d7dd70d3d0",
+  "50fcd2b3800e192d91c64ccabb175e27e7cc7cfa1765f95b08783cd7a50257b4",
+  "f347add5024c50d9252d3c5e3c7333d22c0fe7093ce25f862ad03882ee9bbcb3",
+  "bfd4d51002d333c73e571fb932412518e18d5c6854b2824be49777dfbb235b2f",
+  "376e300b8a19692664b682ff0b21a7f2a9fb285d4f992120278fa0739a8bddc5",
+  "51e7a4b09e26f6a349b6af120e5b4f9b61d741e7a48a5c89710f90250539a126"
+ ],
+ "usage": {
+  "input_tokens": 69736,
+  "output_tokens": 12468,
+  "requests": 8
+ },
+ "request_ids": [
+  "req_011Chgyx7kZvHu25Zsn9FuuG",
+  "req_011ChgyxojPEJQgMbnUX9puR",
+  "req_011Chgz1VoTfVWL3qkX3q18X",
+  "req_011Chgz2Y8tJJH7J8pVbJgne",
+  "req_011Chgz4jvc8TgHdkLQKD84S",
+  "req_011Chgyz5p3kdLL6wm7y4mAM",
+  "req_011Chgz3JRQ1k2D3ugHetUui",
+  "req_011Chgz5rfgsXyi6ApTSA9Yy"
+ ]
+}

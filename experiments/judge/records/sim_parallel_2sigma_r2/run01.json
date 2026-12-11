@@ -1,0 +1,198 @@
+{
+ "dataset": "sim:parallel_2sigma_r2",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "674bbf3d0c938e5ea19441a9b7e2a9f716105cdac7500675debf33f37df720a5",
+ "blind_map": {
+  "sx": 17.994528294168063,
+  "tx": 16.58903427160049,
+  "sy": -16.10503023346496,
+  "ty": 261.3105836562916
+ },
+ "box_data": [
+  -0.04796244507768313,
+  2.0577076921752417,
+  -0.2734600931216591,
+  10.168800732877415
+ ],
+ "box_plot": [
+  15.725972696592638,
+  53.61651355957515,
+  97.5417404152202,
+  265.71466672366205
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 2,
+        "reason": "The band is fairly wide, about \u00b110 in y, so it could be two parallel ridges very close together. In the finest binning it looks like one smooth band with a single crest, but a narrow gap could be hidden. A fit comparing one wide component with two narrow parallel ones would settle it."
+       },
+       {
+        "n_lines": 0,
+        "reason": "Possible only if the band is read as a broad elongated cloud rather than a ridge. It is much longer than it is wide, and its crest is clear, so this is unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 20.3,
+            "y": 141
+           },
+           {
+            "x": 28,
+            "y": 160
+           },
+           {
+            "x": 36,
+            "y": 180
+           },
+           {
+            "x": 44,
+            "y": 200
+           },
+           {
+            "x": 48.8,
+            "y": 213
+           }
+          ],
+          "width_above": 10,
+          "width_below": 10
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "One dense straight band runs from x\u224820 to x\u224849 with slope \u22482.5, has a clear crest, and stands out sharply from a sparse background in every binning."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.07
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 19.8,
+        "x_hi": 20.5,
+        "note": "The ridge stops abruptly at x\u224820 with a vertical edge, which looks like the data being cut off rather than the line fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 48.5,
+        "x_hi": 49.3,
+        "note": "The ridge also stops abruptly at x\u224849, again likely a cut-off edge in the data."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:44:29+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 2,
+    "reason": "The band is fairly wide, about \u00b110 in y, so it could be two parallel ridges very close together. In the finest binning it looks like one smooth band with a single crest, but a narrow gap could be hidden. A fit comparing one wide component with two narrow parallel ones would settle it."
+   },
+   {
+    "n_lines": 0,
+    "reason": "Possible only if the band is read as a broad elongated cloud rather than a ridge. It is much longer than it is wide, and its crest is clear, so this is unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2062274524641036,
+        "y": 7.47037303949271
+       },
+       {
+        "x": 0.6341353072365752,
+        "y": 6.290617415034488
+       },
+       {
+        "x": 1.0787148966105717,
+        "y": 5.04876938928899
+       },
+       {
+        "x": 1.5232944859845683,
+        "y": 3.806921363543494
+       },
+       {
+        "x": 1.7900422396089661,
+        "y": 2.9997201468089205
+       }
+      ],
+      "width_above": 0.6209240128727486,
+      "width_below": 0.6209240128727486
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "One dense straight band runs from x\u224820 to x\u224849 with slope \u22482.5, has a clear crest, and stands out sharply from a sparse background in every binning."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.07
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.1784412281282288,
+    "x_hi": 0.21734194219845346,
+    "note": "The ridge stops abruptly at x\u224820 with a vertical edge, which looks like the data being cut off rather than the line fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.7733705050074413,
+    "x_hi": 1.8178284639448408,
+    "note": "The ridge also stops abruptly at x\u224849, again likely a cut-off edge in the data."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "aa561241e10db6665d9055f30e36562440ad63f36ffc6b9290bb7fca06712766",
+  "c51b81320341c1af763bdba6d9210a8667c53a1126b13ade4d17636c891a027c",
+  "30cf2fed10f725d5fed4100dd99a97dfe281649f70ee34c537c7db0568b4b12b",
+  "714a44e34f532448ebe0d398c779b4fd63bff1d813e21d301971af9fa78bbc75"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 913,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chizdm4yq4nk1YUkTfWLA"
+ ]
+}

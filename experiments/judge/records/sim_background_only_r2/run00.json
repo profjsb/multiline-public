@@ -1,0 +1,106 @@
+{
+ "dataset": "sim:background_only_r2",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "2bea5e05ec58695dcde65c67fa9d1b19206684562c8289ac9e9ea3343690e5b3",
+ "blind_map": {
+  "sx": 18.318112431059227,
+  "tx": 74.53910349082861,
+  "sy": 1.7142208221385538,
+  "ty": 5.972156045939702
+ },
+ "box_data": [
+  -0.059190355661010954,
+  2.05721710505527,
+  -0.2923425445145596,
+  10.287932374988447
+ ],
+ "box_plot": [
+  73.45484790099583,
+  112.22343771632922,
+  5.471016368935877,
+  23.60794393989824
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A faint, low-contrast ridge could be hidden in the uniform scatter. It would show up as a straight band of higher counts that stays continuous across the 40-cell map. No such band is visible: the dark cells there are isolated and scattered at random."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 74.5,
+        "x_hi": 111.5,
+        "note": "The points look roughly uniform over the whole box (x about 74.5 to 111, y about 6 to 23). At every bin size the dark cells are isolated and do not line up, so I see no ridge."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:35:54+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A faint, low-contrast ridge could be hidden in the uniform scatter. It would show up as a straight band of higher counts that stays continuous across the 40-cell map. No such band is visible: the dark cells there are isolated and scattered at random."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.0021346899674175453,
+    "x_hi": 2.017724077645819,
+    "note": "The points look roughly uniform over the whole box (x about 74.5 to 111, y about 6 to 23). At every bin size the dark cells are isolated and do not line up, so I see no ridge."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "3edfa068c915dd80f2836b822753fc80cb0aaa4c98226b4feccd4267cba6d3b7",
+  "2bc0efc2de64e558e8635e5de7f428db505f54498b3ee462daf0702de6d51330",
+  "8c6cb5f05b88a113a13674924403542a366673bc4ef978b9d21503a16f726d7b",
+  "2581ec3c3567e77ef03a18e8b5544ddcc965ffb7f01be95da5d6f2051dd543e1"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 354,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiyyq5H5TbjM81kM6uaE"
+ ]
+}

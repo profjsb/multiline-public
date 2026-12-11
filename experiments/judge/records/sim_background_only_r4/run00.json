@@ -1,0 +1,90 @@
+{
+ "dataset": "sim:background_only_r4",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "103ec251a73e718d178ab33efd3774502160cbc77ec817645f6c18d5738d48e7",
+ "blind_map": {
+  "sx": 3.719690476521778,
+  "tx": -26.8399221026571,
+  "sy": -0.2944552338463656,
+  "ty": -19.855196068705634
+ },
+ "box_data": [
+  -0.05614222507250617,
+  2.0598665326193784,
+  -0.2909488727804687,
+  10.297290990678572
+ ],
+ "box_plot": [
+  -27.048753802590042,
+  -19.17785617836686,
+  -22.887287295349967,
+  -19.769524650333725
+ ],
+ "bins": [
+  160,
+  80,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "A very faint line hidden in the uniform scatter could only be confirmed if a narrow strip with a consistently higher count showed up across many x; no such strip is visible at any bin size."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": []
+     },
+     "zooms": 0
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:36:14+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "A very faint line hidden in the uniform scatter could only be confirmed if a narrow strip with a consistently higher count showed up across many x; no such strip is visible at any bin size."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": []
+ },
+ "picture_sha256": [
+  "2a4b396c69692f087637fe15796aba3152bd0f853f955eebfa6d3443567fb8f6",
+  "85773dfa454b10cbe124eb2df9903e04f8f18178a622fa9a68b5fb0d94049e6b",
+  "a0fda174fec26139eba031c082e72a11984aa4a8635d2596af2d99816e3b79c6",
+  "a05954a0712ce00f5a53fc4180bc8ee0ccc51f267ee20e6077b148ec6066c6a4"
+ ],
+ "usage": {
+  "input_tokens": 5721,
+  "output_tokens": 130,
+  "requests": 1
+ },
+ "request_ids": [
+  "req_011Chiz1Eporbb4GmEwPR9xq"
+ ]
+}

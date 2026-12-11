@@ -1,0 +1,282 @@
+{
+ "dataset": "sim:crossing_r4",
+ "run": 6,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e4537a5400bb1a8e952448754f40ee667c6ca2f21f969029f574c13bf43c6d6a",
+ "blind_map": {
+  "sx": 1.4277799879910866,
+  "tx": 45.292936113652694,
+  "sy": 17.339426665701758,
+  "ty": -13.301050115327595
+ },
+ "box_data": [
+  -0.0567087453546211,
+  2.0237857975025157,
+  -0.23921200265446457,
+  10.272087549294575
+ ],
+ "box_plot": [
+  45.211968501891285,
+  48.18245697530737,
+  -17.448849092910336,
+  164.81105864933377
+ ],
+ "bins": [
+  80,
+  40,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 2,
+      "confidence": "high",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "Near x 47.6\u201347.85 the shallow ridge shows faint upper and lower streaks (y\u224863 and y\u224857), and near x 45.6 it is broad (y 81\u201391). If both streaks continued as two separate parallel crests along the whole length, it would be two lines. In the zoom it looks like a single band about 10 units wide."
+       },
+       {
+        "n_lines": 1,
+        "reason": "Only if the two crossing ridges were really one bent structure. They clearly carry on past each other, so this is very unlikely."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A_steep",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 45.6,
+            "y": 133
+           },
+           {
+            "x": 46.2,
+            "y": 101
+           },
+           {
+            "x": 46.8,
+            "y": 71
+           },
+           {
+            "x": 47.3,
+            "y": 45
+           },
+           {
+            "x": 47.85,
+            "y": 14
+           }
+          ],
+          "width_above": 7,
+          "width_below": 7
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, narrow, straight ridge with slope about -53 per x unit that is continuous from x 45.6 to 47.85 in every view."
+       },
+       {
+        "label": "B_shallow",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 45.6,
+            "y": 86
+           },
+           {
+            "x": 46.2,
+            "y": 80.5
+           },
+           {
+            "x": 46.8,
+            "y": 72
+           },
+           {
+            "x": 47.4,
+            "y": 64.5
+           },
+           {
+            "x": 47.85,
+            "y": 60
+           }
+          ],
+          "width_above": 6,
+          "width_below": 6
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A clear, slightly broader ridge with slope about -12 per x unit. It crosses line A near x 46.8, y 72 and extends from x 45.6 to 47.85."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 46.6,
+        "x_hi": 47.0,
+        "note": "The two lines cross near (46.8, 72), so it is unclear which line the points here belong to."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 45.55,
+        "x_hi": 47.9,
+        "note": "Both ridges start and stop sharply at about x 45.6 and 47.87, which looks like a data cutoff rather than the lines fading out."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 47.55,
+        "x_hi": 47.9,
+        "note": "Line B appears to split into two faint streaks here (y\u224863 and y\u224857). This could be internal structure or a widening of the line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:41:35+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 2,
+  "confidence": "high",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "Near x 47.6\u201347.85 the shallow ridge shows faint upper and lower streaks (y\u224863 and y\u224857), and near x 45.6 it is broad (y 81\u201391). If both streaks continued as two separate parallel crests along the whole length, it would be two lines. In the zoom it looks like a single band about 10 units wide."
+   },
+   {
+    "n_lines": 1,
+    "reason": "Only if the two crossing ridges were really one bent structure. They clearly carry on past each other, so this is very unlikely."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A_steep",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2150638676336629,
+        "y": 8.437479101008472
+       },
+       {
+        "x": 0.6352966801443725,
+        "y": 6.59197402076856
+       },
+       {
+        "x": 1.055529492655077,
+        "y": 4.861813008043642
+       },
+       {
+        "x": 1.4057235030806674,
+        "y": 3.362340130348713
+       },
+       {
+        "x": 1.7909369145488199,
+        "y": 1.5745070838662976
+       }
+      ],
+      "width_above": 0.4037042363024808,
+      "width_below": 0.4037042363024808
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, narrow, straight ridge with slope about -53 per x unit that is continuous from x 45.6 to 47.85 in every view."
+   },
+   {
+    "label": "B_shallow",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.2150638676336629,
+        "y": 5.7268935144061
+       },
+       {
+        "x": 0.6352966801443725,
+        "y": 5.409697328739866
+       },
+       {
+        "x": 1.055529492655077,
+        "y": 4.919485041801139
+       },
+       {
+        "x": 1.4757623051657864,
+        "y": 4.486944788619909
+       },
+       {
+        "x": 1.7909369145488199,
+        "y": 4.227420636711172
+       }
+      ],
+      "width_above": 0.34603220254498357,
+      "width_below": 0.34603220254498357
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A clear, slightly broader ridge with slope about -12 per x unit. It crosses line A near x 46.8, y 72 and extends from x 45.6 to 47.85."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 0.9154518884848438,
+    "x_hi": 1.1956070968253152,
+    "note": "The two lines cross near (46.8, 72), so it is unclear which line the points here belong to."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.18004446659110088,
+    "x_hi": 1.825956315591377,
+    "note": "Both ridges start and stop sharply at about x 45.6 and 47.87, which looks like a data cutoff rather than the lines fading out."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 1.5808205082934628,
+    "x_hi": 1.825956315591377,
+    "note": "Line B appears to split into two faint streaks here (y\u224863 and y\u224857). This could be internal structure or a widening of the line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "74c1bd9ac28a7f13d9eeebcf6c0e98a6dd0307e11e45388dabcd2abf010fc2eb",
+  "53fd0b20b723cccb13b98d6ad273a1a7bceb613596a0d31b762df706f99e8aa7",
+  "6968ce738224c2fd56199e05bb5a2c692a549846aaeace4e5b65193b8cf954c2",
+  "5236460dc0ca401c2e4c20454618e96d161424a0c1a642362375de2fd742b47b",
+  "780916212ea5e1dc6bd222ddd8a24b4931ed044ecd33e03746a14831a3e5f587"
+ ],
+ "usage": {
+  "input_tokens": 12666,
+  "output_tokens": 1328,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011ChizQy7fXo25avTF4pqhN",
+  "req_011ChizRPgHP2t2LH41p9H18"
+ ]
+}

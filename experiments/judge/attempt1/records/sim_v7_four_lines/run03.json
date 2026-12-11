@@ -1,0 +1,467 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 11.102052115171782,
+  "tx": -18.345475289600728,
+  "sy": -1.343854882988889,
+  "ty": 11.253048034104797
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  -4.469530881899031,
+  18.932998524306512,
+  14.933870510880354,
+  41.427215651004076
+ ],
+ "bins": [
+  80,
+  160,
+  40
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The shallow bottom line is sparse and wide on the left, where it merges with the scatter under line C. If it is read as diffuse background instead of a ridge, there would be 3 lines."
+       },
+       {
+        "n_lines": 5,
+        "reason": "Line C has a small gap near x=5.5-7 with a slight step (23.2 to 23.8). If the two parts do not lie on one straight line, they could be two separate segments, giving 5. A fit of slope and intercept on each side would tell them apart."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -3.8,
+            "y": 28.1
+           },
+           {
+            "x": 0,
+            "y": 29.8
+           },
+           {
+            "x": 5,
+            "y": 31.8
+           },
+           {
+            "x": 10,
+            "y": 34.0
+           },
+           {
+            "x": 15,
+            "y": 36.2
+           },
+           {
+            "x": 18.2,
+            "y": 37.4
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a narrow, continuous ridge across the full x range with a slope of about 0.42."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -3.7,
+            "y": 23.7
+           },
+           {
+            "x": 0,
+            "y": 25.2
+           },
+           {
+            "x": 5,
+            "y": 27.0
+           },
+           {
+            "x": 10,
+            "y": 28.8
+           },
+           {
+            "x": 15,
+            "y": 30.5
+           },
+           {
+            "x": 18.2,
+            "y": 31.8
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a dense, narrow ridge across the full range with a slope of about 0.36, and it is clearly separate from A and C."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -3.7,
+            "y": 20.4
+           },
+           {
+            "x": 0,
+            "y": 21.4
+           },
+           {
+            "x": 3.5,
+            "y": 22.7
+           },
+           {
+            "x": 7.5,
+            "y": 24.0
+           },
+           {
+            "x": 12.5,
+            "y": 25.6
+           },
+           {
+            "x": 18,
+            "y": 27.6
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear narrow ridge with a slope of about 0.34 and a small sparse gap near x=6; it is close to the shallow line D at the left end."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -3.5,
+            "y": 19.5
+           },
+           {
+            "x": 2,
+            "y": 20.2
+           },
+           {
+            "x": 7.5,
+            "y": 20.9
+           },
+           {
+            "x": 12.5,
+            "y": 21.6
+           },
+           {
+            "x": 18,
+            "y": 22.3
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.7
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a sparser, wider shallow ridge with a slope of about 0.13 that is distinct for x>4; on the left it gets mixed with the scatter below line C."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.04
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -4,
+        "x_hi": 2,
+        "note": "Lines C and D are only about 1 to 1.3 apart here, and D is diffuse, so which line each point belongs to is uncertain."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 5.5,
+        "x_hi": 7,
+        "note": "Line C is sparse or has a gap here, with a possible small step."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four lines follow real ridges from x\u2248-3.7 to x\u224818. D is a broader, sparser ridge, and its wider band fits that. Near x\u2248-3.5 the bands of C and D touch, but the split there is reasonable. No unmarked ridges are visible; the remaining points are scattered background."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:09:02+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The shallow bottom line is sparse and wide on the left, where it merges with the scatter under line C. If it is read as diffuse background instead of a ridge, there would be 3 lines."
+   },
+   {
+    "n_lines": 5,
+    "reason": "Line C has a small gap near x=5.5-7 with a slight step (23.2 to 23.8). If the two parts do not lie on one straight line, they could be two separate segments, giving 5. A fit of slope and intercept on each side would tell them apart."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3101609629199318,
+        "y": -12.536288091185583
+       },
+       {
+        "x": 1.6524400263380379,
+        "y": -13.801305632528292
+       },
+       {
+        "x": 2.102807215046072,
+        "y": -15.289561563519717
+       },
+       {
+        "x": 2.553174403754106,
+        "y": -16.926643087610284
+       },
+       {
+        "x": 3.0035415924621405,
+        "y": -18.563724611700852
+       },
+       {
+        "x": 3.2917765932352827,
+        "y": -19.456678170295703
+       }
+      ],
+      "width_above": 0.37206398274785596,
+      "width_below": 0.37206398274785596
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a narrow, continuous ridge across the full x range with a slope of about 0.42."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3191683066940927,
+        "y": -9.262125043004449
+       },
+       {
+        "x": 1.6524400263380379,
+        "y": -10.378316991248017
+       },
+       {
+        "x": 2.102807215046072,
+        "y": -11.717747329140298
+       },
+       {
+        "x": 2.553174403754106,
+        "y": -13.057177667032581
+       },
+       {
+        "x": 3.0035415924621405,
+        "y": -14.322195208375291
+       },
+       {
+        "x": 3.2917765932352827,
+        "y": -15.289561563519717
+       }
+      ],
+      "width_above": 0.37206398274785596,
+      "width_below": 0.37206398274785596
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a dense, narrow ridge across the full range with a slope of about 0.36, and it is clearly separate from A and C."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3191683066940927,
+        "y": -6.806502756868599
+       },
+       {
+        "x": 1.6524400263380379,
+        "y": -7.550630722364311
+       },
+       {
+        "x": 1.9676970584336617,
+        "y": -8.517997077508737
+       },
+       {
+        "x": 2.327990809400089,
+        "y": -9.485363432653163
+       },
+       {
+        "x": 2.7783579981081235,
+        "y": -10.675968177446304
+       },
+       {
+        "x": 3.273761905686961,
+        "y": -12.164224108437727
+       }
+      ],
+      "width_above": 0.37206398274785596,
+      "width_below": 0.37206398274785596
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear narrow ridge with a slope of about 0.34 and a small sparse gap near x=6; it is close to the shallow line D at the left end."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3371829942424138,
+        "y": -6.136787587922459
+       },
+       {
+        "x": 1.8325869018212515,
+        "y": -6.657677163769457
+       },
+       {
+        "x": 2.327990809400089,
+        "y": -7.178566739616455
+       },
+       {
+        "x": 2.7783579981081235,
+        "y": -7.699456315463456
+       },
+       {
+        "x": 3.273761905686961,
+        "y": -8.220345891310453
+       }
+      ],
+      "width_above": 0.5208895758469984,
+      "width_below": 0.37206398274785596
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a sparser, wider shallow ridge with a slope of about 0.13 that is distinct for x>4; on the left it gets mixed with the scatter below line C."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.04
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2921462753716104,
+    "x_hi": 1.8325869018212515,
+    "note": "Lines C and D are only about 1 to 1.3 apart here, and D is diffuse, so which line each point belongs to is uncertain."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.1478439339168753,
+    "x_hi": 2.2829540905292856,
+    "note": "Line C is sparse or has a gap here, with a possible small step."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "7a86b7dcd34c71a72249e393b67d6c6b0a4676b47a00078cde22829324edc0ba",
+  "c1981f0cc7034398b18e2b3165b23c2aedf2606e49f1c10037db7f023b28d764",
+  "3ea9395c43b8e3ea587f19d4897c5c6ba7eee4a0d319698d4b649ae8b9a54f85",
+  "d0fac3a51ff7db107932afd95e277e623f421fa75577ad714a24e0d05a7efb1a",
+  "de1f7fabc0fd8962bd106c1f52ad49be8244e6a140db2563feadcf2f5f651445",
+  "ac5662d7521ce460cf5012acb20972d38a901e45c88adcc3a026d5f102a72437",
+  "5798d92991da27fe6d14bd95f307d71fff1c86a02c072a64dd8f429343f09375",
+  "35bae859f3a2281caaf6e7eb1b24d259907485ec101f896b31d3a5cf2a4b8181",
+  "9572b1559e735b6fc1fbf566c8e49ce6d23aca65163e58c25d27d5f1468346f1"
+ ],
+ "usage": {
+  "input_tokens": 17331,
+  "output_tokens": 3838,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChgyYgpjpAQxPeNSenJik",
+  "req_011ChgyZUZKay9Ecoxqvu1WE",
+  "req_011Chgyaxc5DBucgVVnVbtNg"
+ ]
+}

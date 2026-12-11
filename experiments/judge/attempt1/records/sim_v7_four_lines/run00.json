@@ -1,0 +1,443 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 0,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 21.805536175032408,
+  "tx": -25.57425987249153,
+  "sy": -2.347764111923087,
+  "ty": -41.603290861597664
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  1.6794770588448138,
+  47.64437582354304,
+  -35.172758054280436,
+  11.11209435957106
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 5,
+        "reason": "Line C has a small gap and a slight change in slope near x\u224822\u201324, so its two halves (x<22 and x>24) could be separate lines. That would be the case if they do not line up when fitted."
+       },
+       {
+        "n_lines": 3,
+        "reason": "The lowest, flat ridge D is sparse, and on the left (x<8) it is close to C. If it is not a real ridge, there would be only three lines."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 3,
+            "y": -12
+           },
+           {
+            "x": 15,
+            "y": -7.8
+           },
+           {
+            "x": 30,
+            "y": -1.9
+           },
+           {
+            "x": 46,
+            "y": 4
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, continuous, straight ridge runs the full width of the panel."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 3,
+            "y": -19.7
+           },
+           {
+            "x": 10,
+            "y": -17.2
+           },
+           {
+            "x": 20,
+            "y": -14.2
+           },
+           {
+            "x": 30,
+            "y": -11
+           },
+           {
+            "x": 46,
+            "y": -5.7
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 1.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "A dense, continuous ridge runs parallel to A, about 7 units below it."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 3,
+            "y": -25.6
+           },
+           {
+            "x": 10,
+            "y": -24
+           },
+           {
+            "x": 20,
+            "y": -21
+           },
+           {
+            "x": 24,
+            "y": -19.8
+           },
+           {
+            "x": 35,
+            "y": -16.6
+           },
+           {
+            "x": 45,
+            "y": -13.5
+           }
+          ],
+          "width_above": 1.2,
+          "width_below": 0.9
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "The ridge is clear on both sides, but there is a slight offset or gap near x\u224822\u201324, so it is unclear whether it is one line."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 4,
+            "y": -27.5
+           },
+           {
+            "x": 13,
+            "y": -26
+           },
+           {
+            "x": 25,
+            "y": -24.6
+           },
+           {
+            "x": 35,
+            "y": -23.5
+           },
+           {
+            "x": 46,
+            "y": -22.5
+           }
+          ],
+          "width_above": 0.9,
+          "width_below": 1
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A sparse but consistent band of points has a shallow slope (about 0.12) and sits below C, separating from it as x increases."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.03
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 21,
+        "x_hi": 25,
+        "note": "Line C has a gap and a possible offset here, so it may be two segments."
+       },
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": 3,
+        "x_hi": 8,
+        "note": "Lines C and D are only about 1.5\u20132 units apart here and their points mix."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "All four lines follow the crests of their ridges over the full x range (about 3 to 46). The dashed widths sit at the ridge edges. Near x\u22483\u20136, where C and D come close, the bounds of C and D meet at about the midpoint of the gap (y\u2248-26.5), which is appropriate. The remaining points are scattered isolated background; no further ridge is visible."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:06:56+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 5,
+    "reason": "Line C has a small gap and a slight change in slope near x\u224822\u201324, so its two halves (x<22 and x>24) could be separate lines. That would be the case if they do not line up when fitted."
+   },
+   {
+    "n_lines": 3,
+    "reason": "The lowest, flat ridge D is sparse, and on the left (x<8) it is close to C. If it is not a real ridge, there would be only three lines."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3104130823992024,
+        "y": -12.60914191134355
+       },
+       {
+        "x": 1.8607320428538479,
+        "y": -14.398078022373769
+       },
+       {
+        "x": 2.5486307434221547,
+        "y": -16.911107321201932
+       },
+       {
+        "x": 3.2823893573616814,
+        "y": -19.424136620030094
+       }
+      ],
+      "width_above": 0.5111246031514908,
+      "width_below": 0.5111246031514908
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, continuous, straight ridge runs the full width of the panel."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3104130823992024,
+        "y": -9.32942570778815
+       },
+       {
+        "x": 1.6314324759977454,
+        "y": -10.394268631020424
+       },
+       {
+        "x": 2.09003160970995,
+        "y": -11.67208013889915
+       },
+       {
+        "x": 2.5486307434221547,
+        "y": -13.035079080636459
+       },
+       {
+        "x": 3.2823893573616814,
+        "y": -15.292546077888876
+       }
+      ],
+      "width_above": 0.5111246031514908,
+      "width_below": 0.5111246031514908
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "A dense, continuous ridge runs parallel to A, about 7 units below it."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3104130823992024,
+        "y": -6.816396408959987
+       },
+       {
+        "x": 1.6314324759977454,
+        "y": -7.497895879828642
+       },
+       {
+        "x": 2.09003160970995,
+        "y": -8.775707387707369
+       },
+       {
+        "x": 2.273471263194832,
+        "y": -9.28683199085886
+       },
+       {
+        "x": 2.777930310278257,
+        "y": -10.649830932596167
+       },
+       {
+        "x": 3.236529443990461,
+        "y": -11.970236157404186
+       }
+      ],
+      "width_above": 0.3833434523636181,
+      "width_below": 0.5111246031514908
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "The ridge is clear on both sides, but there is a slight offset or gap near x\u224822\u201324, so it is unclear whether it is one line."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.356272995770423,
+        "y": -6.00711578730346
+       },
+       {
+        "x": 1.7690122161114068,
+        "y": -6.646021541242824
+       },
+       {
+        "x": 2.3193311765660525,
+        "y": -7.242333578252896
+       },
+       {
+        "x": 2.777930310278257,
+        "y": -7.7108644644750965
+       },
+       {
+        "x": 3.2823893573616814,
+        "y": -8.136801633768005
+       }
+      ],
+      "width_above": 0.425937169292909,
+      "width_below": 0.3833434523636181
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A sparse but consistent band of points has a shallow slope (about 0.12) and sits below C, separating from it as x increases."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.03
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.1358915230811704,
+    "x_hi": 2.3193311765660525,
+    "note": "Line C has a gap and a possible offset here, so it may be two segments."
+   },
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.3104130823992024,
+    "x_hi": 1.5397126492553046,
+    "note": "Lines C and D are only about 1.5\u20132 units apart here and their points mix."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d23c63653da32b6f0ef05c064508da908ace508af79735822ea3bd7004117643",
+  "4117f7ab22f6c1dcc3d4bc7e32cc15ff89e3a68b93157202f8b552910786eda3",
+  "c52cc3c5b9660acc469067b589e3628425a1a559f4053698f6bf438bdf300800",
+  "213aebedfa8a6458d626f75471395b93d8ee7b8a8b6540d2ffe356c7596eff3a",
+  "b24a2a5b0f8f5d88731581c8324de6f2be3e5d4b90ea5d9aa5588bc136a7dd9a",
+  "5306b4eb872ad62eac643ebd5a390cd0d147fd563f3957a199f2c45d7b821c75",
+  "ae6945874fcc33936fa576248968270b8c952752b36a5337f9821508831f4425",
+  "767e793f67da3198b1f111079ff810f1a3503d5fb5645e0c6a89db3e570a7531",
+  "c06cf908569cde925b85302624bd699ff34106ca2e58f8fb75b13cdc32b07693"
+ ],
+ "usage": {
+  "input_tokens": 17180,
+  "output_tokens": 2898,
+  "requests": 3
+ },
+ "request_ids": [
+  "req_011ChgyPSaixK31Ta1pagZ1j",
+  "req_011ChgyQBvx8mSnTqGXczJ3t",
+  "req_011ChgyRHHBoK6uy1x4SLFQA"
+ ]
+}

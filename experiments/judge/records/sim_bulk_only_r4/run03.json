@@ -1,0 +1,170 @@
+{
+ "dataset": "sim:bulk_only_r4",
+ "run": 3,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "ce68eff42857286e1ee9a844640860e050bceb61d9dca441e1c8cec847ef0fa8",
+ "blind_map": {
+  "sx": 76.35720761246327,
+  "tx": 67.61472188721373,
+  "sy": -19.691270578222028,
+  "ty": 228.87284525812933
+ },
+ "box_data": [
+  -0.23758941013983226,
+  2.339712431156288,
+  1.8400968666380217,
+  11.173593250148253
+ ],
+ "box_plot": [
+  49.47305797064388,
+  246.2686297464756,
+  8.850597238464786,
+  192.6389999670215
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 1,
+      "confidence": "low",
+      "alternatives": [
+       {
+        "n_lines": 0,
+        "reason": "The dense band near y\u2248160 might just be the top of one broad cloud that ends sharply near y\u2248172, not a real ridge. If a fit finds no crest above the smooth fall-off below, there are no lines."
+       },
+       {
+        "n_lines": 2,
+        "reason": "There is a faint hint of a second weaker horizontal concentration near y\u2248140 at x\u2248130\u2013150. In the scatter view it is not clearly separate from the main band, so I do not count it."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": 105,
+            "y": 159
+           },
+           {
+            "x": 145,
+            "y": 160
+           },
+           {
+            "x": 190,
+            "y": 159
+           }
+          ],
+          "width_above": 10,
+          "width_below": 10
+         }
+        ],
+        "confidence": "low",
+        "reasoning": "A dense horizontal band at y\u2248155\u2013167, about 85 units long and about 15 wide, sits on top of a broad cloud. It looks more like the cloud's high-y edge than a narrow ridge."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.6
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 100,
+        "x_hi": 195,
+        "note": "Most points form a broad cloud spanning y\u224820\u2013175 that thins toward low y. The candidate band lies at its top, where density falls off quickly above y\u2248172."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:38:06+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 1,
+  "confidence": "low",
+  "alternatives": [
+   {
+    "n_lines": 0,
+    "reason": "The dense band near y\u2248160 might just be the top of one broad cloud that ends sharply near y\u2248172, not a real ridge. If a fit finds no crest above the smooth fall-off below, there are no lines."
+   },
+   {
+    "n_lines": 2,
+    "reason": "There is a faint hint of a second weaker horizontal concentration near y\u2248140 at x\u2248130\u2013150. In the scatter view it is not clearly separate from the main band, so I do not count it."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 0.48961033649276775,
+        "y": 3.548417304031496
+       },
+       {
+        "x": 1.0134639614578467,
+        "y": 3.4976333794478807
+       },
+       {
+        "x": 1.6027992895435603,
+        "y": 3.548417304031496
+       }
+      ],
+      "width_above": 0.5078392458361579,
+      "width_below": 0.5078392458361579
+     }
+    ],
+    "confidence": "low",
+    "reasoning": "A dense horizontal band at y\u2248155\u2013167, about 85 units long and about 15 wide, sits on top of a broad cloud. It looks more like the cloud's high-y edge than a narrow ridge."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.6
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.42412863337213286,
+    "x_hi": 1.6682809926641953,
+    "note": "Most points form a broad cloud spanning y\u224820\u2013175 that thins toward low y. The candidate band lies at its top, where density falls off quickly above y\u2248172."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "f73ef73cc3758be89455baec1310d08bcc2ef4bdc39ab6ccb74fa907711792c0",
+  "f6c99b0577d157c8c0bfe01828416314ab6d674799369a0969d3fa796e0c626d",
+  "08aa2e8af5ed1a3213d9a90eecfd0f82d4eaa84945029b11d7051077ab53c682",
+  "ed3afc925b27fd1daf49c50319efb538f8d1f0cde12732fbb86d96a068359787",
+  "38ccc3723882158afce35ee82b43d799cf07c858e6fa1028159bc8eac5df0066"
+ ],
+ "usage": {
+  "input_tokens": 12526,
+  "output_tokens": 888,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz9YAZj5XcSA1NkcKmK",
+  "req_011Chiz9t1fhEiWJJoLCDr58"
+ ]
+}

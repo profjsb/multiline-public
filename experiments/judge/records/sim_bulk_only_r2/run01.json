@@ -1,0 +1,130 @@
+{
+ "dataset": "sim:bulk_only_r2",
+ "run": 1,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "b33f180383201fe3436b39b3e19fcf7f5b9846f8eed1e0b436bd9ca1f1962a95",
+ "second_role": false,
+ "data_sha256": "e23b0e62a0623fa2413773d3d86c4f9fc681148ce34d8c3876d19f8fce7da3db",
+ "blind_map": {
+  "sx": 1.7714004773908125,
+  "tx": 22.52698625270872,
+  "sy": -3.392436324900022,
+  "ty": 51.76653596333972
+ },
+ "box_data": [
+  -0.37576238693584046,
+  2.271269315240528,
+  2.066555357829436,
+  8.97961436166656
+ ],
+ "box_plot": [
+  21.86136058110506,
+  26.550313802008894,
+  21.30376601922816,
+  44.755878500022376
+ ],
+ "bins": [
+  40,
+  80,
+  160
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 0,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 1,
+        "reason": "The whole distribution could be read as one broad, near-vertical band centred near x\u224824.3, running from y\u224823 to y\u224843. It is about 1.5\u20132 x-units wide, which on the plot is a good fraction of its length, and in the zoom it has no sharp crest. A fit that finds a narrow component well above a broad one would favour this reading."
+       },
+       {
+        "n_lines": 1,
+        "reason": "A horizontal ridge near y\u224840, across x\u224823.5\u201325, might be hiding in the dense top of the cloud. In the zoom the density at that height changes smoothly, with no narrow overdensity, so I find this unlikely."
+       }
+      ],
+      "lines": [],
+      "background": {
+       "present": true,
+       "fraction": 1.0
+      },
+      "flags": [
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 23.0,
+        "x_hi": 25.5,
+        "note": "One broad cloud that peaks near (24.3, 40). Its density falls off smoothly sideways and also downward, as a tail reaching y\u224823. In the zoom at the top I could not find a narrow straight ridge, and I did not zoom into the lower tail, which looks diffuse at full scale."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": 22.5,
+        "x_hi": 26.5,
+        "note": "At about y\u224840 the cloud reaches out sparsely to x\u224822.5 and x\u224826. These look like the cloud's wings, not a horizontal line."
+       }
+      ]
+     },
+     "zooms": 1
+    }
+   ]
+  }
+ ],
+ "started": "2026-12-05T17:37:09+00:00",
+ "status": "proposed",
+ "proposal_data": {
+  "n_lines": 0,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 1,
+    "reason": "The whole distribution could be read as one broad, near-vertical band centred near x\u224824.3, running from y\u224823 to y\u224843. It is about 1.5\u20132 x-units wide, which on the plot is a good fraction of its length, and in the zoom it has no sharp crest. A fit that finds a narrow component well above a broad one would favour this reading."
+   },
+   {
+    "n_lines": 1,
+    "reason": "A horizontal ridge near y\u224840, across x\u224823.5\u201325, might be hiding in the dense top of the cloud. In the zoom the density at that height changes smoothly, with no narrow overdensity, so I find this unlikely."
+   }
+  ],
+  "lines": [],
+  "background": {
+   "present": true,
+   "fraction": 1.0
+  },
+  "flags": [
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 0.2670281245424557,
+    "x_hi": 1.6783408298897973,
+    "note": "One broad cloud that peaks near (24.3, 40). Its density falls off smoothly sideways and also downward, as a tail reaching y\u224823. In the zoom at the top I could not find a narrow straight ridge, and I did not zoom into the lower tail, which looks diffuse at full scale."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": -0.015234416527012582,
+    "x_hi": 2.242865912028734,
+    "note": "At about y\u224840 the cloud reaches out sparsely to x\u224822.5 and x\u224826. These look like the cloud's wings, not a horizontal line."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "616926a4697ca6c8c59c4a4ad6fbd9b0c9a41535cf54d3caa2b6e37a8e19a2f4",
+  "ea925aa5eb220e675528c9618ac7e9fe2441ff2386ebeab6a2e1f3bfbd21cbb9",
+  "7ac73fffa2831dc27829d3f0fd8b25b2ca5a0a937e4194ace4f45597b6c7fb9e",
+  "3d3f8ea259be239f0356a2c0155ee3e0cbf984a58e24ab13b2a09fc260e49507",
+  "642d8d238f053256b3ac94668319eeace1ee4254bfeda6e806e5dd0f3868ed72"
+ ],
+ "usage": {
+  "input_tokens": 12447,
+  "output_tokens": 946,
+  "requests": 2
+ },
+ "request_ids": [
+  "req_011Chiz5M8SBKnbd8LsEaRA9",
+  "req_011Chiz5btgyCGqwZokgXjQj"
+ ]
+}

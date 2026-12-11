@@ -1,0 +1,678 @@
+{
+ "dataset": "sim:v7_four_lines",
+ "run": 4,
+ "model": "claude-opus-5-5",
+ "effort": "high",
+ "prompt_sha256": "64d9017aafa6b3aa2d73f082cd2e6d1a1df4ea45c01b8e4983b64e0806746636",
+ "data_sha256": "1b9b0f7fa21edcd2e2097b3bfd371a9311436458c60103bc024014d338008d2d",
+ "blind_map": {
+  "sx": 5.566921287325634,
+  "tx": -74.70048630492371,
+  "sy": -0.29760896202814424,
+  "ty": -15.932409936127975
+ },
+ "box_data": [
+  1.2498540147131163,
+  3.3578002901790946,
+  -22.453441959289854,
+  -2.7390029409938825
+ ],
+ "box_plot": [
+  -67.74264738436786,
+  -56.007876390937525,
+  -15.11725811386675,
+  -9.25006438066454
+ ],
+ "bins": [
+  40,
+  160,
+  80
+ ],
+ "rounds": [
+  {
+   "round": 0,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The bottom ridge (D) is sparse and broad. If it is diffuse background that falls off below C rather than a real crest, there would be 3 lines. A fit that shows a significant concentration along y\u2248-13.6 to -14.1 would settle this."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At the far left, x<-66, the points between y=-13.8 and -14.2 might be two separate strands (C's extension and D) or one broad smear. Better resolution there would tell."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.3,
+            "y": -12.15
+           },
+           {
+            "x": -64.5,
+            "y": -11.65
+           },
+           {
+            "x": -61.5,
+            "y": -11.2
+           },
+           {
+            "x": -58.5,
+            "y": -10.6
+           },
+           {
+            "x": -56.5,
+            "y": -10.15
+           }
+          ],
+          "width_above": 0.12,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow, continuous ridge that crosses the whole x range."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.3,
+            "y": -13.15
+           },
+           {
+            "x": -64.0,
+            "y": -12.6
+           },
+           {
+            "x": -61.5,
+            "y": -12.15
+           },
+           {
+            "x": -58.5,
+            "y": -11.75
+           },
+           {
+            "x": -56.5,
+            "y": -11.4
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It is continuous and narrow across the full range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.3,
+            "y": -13.95
+           },
+           {
+            "x": -64.8,
+            "y": -13.55
+           },
+           {
+            "x": -63.0,
+            "y": -13.3
+           },
+           {
+            "x": -61.0,
+            "y": -13.0
+           },
+           {
+            "x": -56.5,
+            "y": -12.33
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.3
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge is clear and continuous from about x=-66.5 rightward. At the far left it comes close to D."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.2,
+            "y": -14.12
+           },
+           {
+            "x": -65.0,
+            "y": -14.0
+           },
+           {
+            "x": -63.0,
+            "y": -13.83
+           },
+           {
+            "x": -60.0,
+            "y": -13.68
+           },
+           {
+            "x": -56.5,
+            "y": -13.5
+           }
+          ],
+          "width_above": 0.3,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a shallow, sparse band of points with a recognisable crest along most of x. It is denser at the left end, where it is hard to separate from C."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -67.5,
+        "x_hi": -66.0,
+        "note": "Lines C and D come within about 0.2 in y and their points mix."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -63.0,
+        "x_hi": -56.5,
+        "note": "Line D is sparse here, so its crest position is uncertain to about \u00b10.05."
+       }
+      ]
+     },
+     "zooms": 2
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": false,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": "Between x=-61.5 and x=-58.5 the line sags about 0.15 below the narrow crest. At x=-60 the points sit at y\u2248-10.80 while the line is at \u2248-10.95. Add a vertex near (-60.0,-10.80) and move the vertex at x=-58.5 up to y\u2248-10.57, so the line follows the dense strip."
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "At the left end (x<-66) the lower dashed curve, at y\u2248-14.25 for x=-67.3, lies beyond D's crest at y\u2248-14.1. There C and D are only about 0.15 apart. Pull the lower width in to the midpoint between C and D, about y\u2248-14.02 at x=-67.3 and \u2248-13.85 at x=-66, then widen it back to the current values by x\u2248-64.5."
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": false,
+      "correction": "At the left end (x<-66) the upper dashed curve, at y\u2248-13.8 for x=-67.3, lies above C's crest at y\u2248-13.95. Lower it to the C\u2013D midpoint, about y\u2248-14.02 at x=-67.3 and \u2248-13.85 at x=-66, then rejoin the current upper curve near x\u2248-64.5. D is a faint, sparse ridge, but it is real along y\u2248-14.0 (x=-65) to -13.55 (x=-56.5)."
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "There are four parallel rising ridges and all are covered. A needs a small vertex fix around x=-60. C and D converge at the far left (x<-66), where each one's dashed width oversteps the other's crest. No unlabelled ridges are visible; the remaining points are isolated background."
+   },
+   "passed": false
+  },
+  {
+   "round": 1,
+   "proposals": [
+    {
+     "proposal_raw": {
+      "n_lines": 4,
+      "confidence": "medium",
+      "alternatives": [
+       {
+        "n_lines": 3,
+        "reason": "The bottom ridge (D) is sparse. If it is diffuse background that falls off below C rather than a real crest, there would be 3 lines. A fit that shows a significant concentration along y\u2248-14.0 to -13.5 would settle this."
+       },
+       {
+        "n_lines": 5,
+        "reason": "At the far left, x<-66, the points between y=-13.8 and -14.2 might be two separate strands or one broad smear. Better resolution there would tell."
+       }
+      ],
+      "lines": [
+       {
+        "label": "A",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.3,
+            "y": -12.15
+           },
+           {
+            "x": -64.5,
+            "y": -11.65
+           },
+           {
+            "x": -61.5,
+            "y": -11.18
+           },
+           {
+            "x": -60.0,
+            "y": -10.8
+           },
+           {
+            "x": -58.5,
+            "y": -10.57
+           },
+           {
+            "x": -56.5,
+            "y": -10.15
+           }
+          ],
+          "width_above": 0.12,
+          "width_below": 0.5
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is a clear, narrow, continuous ridge that crosses the whole x range. I added a vertex at x=-60 so the line follows the crest."
+       },
+       {
+        "label": "B",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.3,
+            "y": -13.15
+           },
+           {
+            "x": -64.0,
+            "y": -12.6
+           },
+           {
+            "x": -61.5,
+            "y": -12.15
+           },
+           {
+            "x": -58.5,
+            "y": -11.75
+           },
+           {
+            "x": -56.5,
+            "y": -11.4
+           }
+          ],
+          "width_above": 0.5,
+          "width_below": 0.4
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This is the densest ridge. It is continuous and narrow across the full range."
+       },
+       {
+        "label": "C",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.3,
+            "y": -13.95
+           },
+           {
+            "x": -64.8,
+            "y": -13.55
+           },
+           {
+            "x": -63.0,
+            "y": -13.3
+           },
+           {
+            "x": -61.0,
+            "y": -13.0
+           },
+           {
+            "x": -56.5,
+            "y": -12.33
+           }
+          ],
+          "width_above": 0.4,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "high",
+        "reasoning": "This ridge is clear and continuous from about x=-66.5 rightward. At the far left it comes within about 0.15 of D, so I narrowed the lower width; the exclude flag covers that region."
+       },
+       {
+        "label": "D",
+        "traces": [
+         {
+          "panel": 0,
+          "anchors": [
+           {
+            "x": -67.2,
+            "y": -14.12
+           },
+           {
+            "x": -65.0,
+            "y": -14.0
+           },
+           {
+            "x": -63.0,
+            "y": -13.83
+           },
+           {
+            "x": -60.0,
+            "y": -13.68
+           },
+           {
+            "x": -56.5,
+            "y": -13.5
+           }
+          ],
+          "width_above": 0.2,
+          "width_below": 0.2
+         }
+        ],
+        "confidence": "medium",
+        "reasoning": "This is a shallow, sparse band of points with a recognisable crest along most of x. At the left end it is hard to separate from C."
+       }
+      ],
+      "background": {
+       "present": true,
+       "fraction": 0.05
+      },
+      "flags": [
+       {
+        "kind": "exclude",
+        "panel": 0,
+        "x_lo": -67.5,
+        "x_hi": -66.0,
+        "note": "Lines C and D are only about 0.15 apart here, with their midpoint near y\u2248-14.02 at x=-67.3 and y\u2248-13.85 at x=-66. The fixed widths cannot capture this narrowing, so the points here should not be assigned to one line or the other with confidence."
+       },
+       {
+        "kind": "other",
+        "panel": 0,
+        "x_lo": -63.0,
+        "x_hi": -56.5,
+        "note": "Line D is sparse here, so its crest position is uncertain to about \u00b10.05."
+       }
+      ]
+     },
+     "zooms": 0
+    }
+   ],
+   "verdict_raw": {
+    "lines": [
+     {
+      "label": "A",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "B",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "C",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     },
+     {
+      "label": "D",
+      "on_ridge": true,
+      "crosses_empty_space": false,
+      "widths_reach_valleys": true,
+      "correction": ""
+     }
+    ],
+    "missing_ridges": [],
+    "comment": "Four roughly parallel rising ridges are present and all four are traced. A, B and C are dense and well followed. D is sparser but continuous from (-67.3,-14.1) to (-56.6,-13.5). Its dashed curves sit at the C\u2013D midpoint above and at the fade-out below. On the left, near x=-67.3, C and D come close (y\u2248-13.9 vs -14.1), but the shared boundary near -14.0 is reasonable. The remaining points are isolated background scatter, not additional ridges."
+   },
+   "passed": true
+  }
+ ],
+ "started": "2026-12-04T16:09:42+00:00",
+ "status": "passed",
+ "proposal_data": {
+  "n_lines": 4,
+  "confidence": "medium",
+  "alternatives": [
+   {
+    "n_lines": 3,
+    "reason": "The bottom ridge (D) is sparse. If it is diffuse background that falls off below C rather than a real crest, there would be 3 lines. A fit that shows a significant concentration along y\u2248-14.0 to -13.5 would settle this."
+   },
+   {
+    "n_lines": 5,
+    "reason": "At the far left, x<-66, the points between y=-13.8 and -14.2 might be two separate strands or one broad smear. Better resolution there would tell."
+   }
+  ],
+  "lines": [
+   {
+    "label": "A",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3293678719281719,
+        "y": -12.709328073830923
+       },
+       {
+        "x": 1.83233887789063,
+        "y": -14.389385006903778
+       },
+       {
+        "x": 2.3712363842789785,
+        "y": -15.968638523992265
+       },
+       {
+        "x": 2.6406851374731533,
+        "y": -17.24548179312763
+       },
+       {
+        "x": 2.9101338906673275,
+        "y": -18.018307982341145
+       },
+       {
+        "x": 3.2693988949262263,
+        "y": -19.429555806122345
+       }
+      ],
+      "width_above": 1.6800569330728559,
+      "width_below": 0.40321366393748537
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is a clear, narrow, continuous ridge that crosses the whole x range. I added a vertex at x=-60 so the line follows the crest."
+   },
+   {
+    "label": "B",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3293678719281719,
+        "y": -9.349214207685211
+       },
+       {
+        "x": 1.922155128955355,
+        "y": -11.197276834065354
+       },
+       {
+        "x": 2.3712363842789785,
+        "y": -12.709328073830923
+       },
+       {
+        "x": 2.9101338906673275,
+        "y": -14.053373620289209
+       },
+       {
+        "x": 3.2693988949262263,
+        "y": -15.229413473440205
+       }
+      ],
+      "width_above": 1.3440455464582848,
+      "width_below": 1.6800569330728559
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This is the densest ridge. It is continuous and narrow across the full range."
+   },
+   {
+    "label": "C",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3293678719281719,
+        "y": -6.661123114768645
+       },
+       {
+        "x": 1.7784491272517957,
+        "y": -8.005168661226925
+       },
+       {
+        "x": 2.1017876310848043,
+        "y": -8.845197127763353
+       },
+       {
+        "x": 2.4610526353437034,
+        "y": -9.853231287607068
+       },
+       {
+        "x": 3.2693988949262263,
+        "y": -12.104507577924695
+       }
+      ],
+      "width_above": 0.6720227732291424,
+      "width_below": 1.3440455464582848
+     }
+    ],
+    "confidence": "high",
+    "reasoning": "This ridge is clear and continuous from about x=-66.5 rightward. At the far left it comes within about 0.15 of D, so I narrowed the lower width; the exclude flag covers that region."
+   },
+   {
+    "label": "D",
+    "traces": [
+     {
+      "panel": 0,
+      "anchors": [
+       {
+        "x": 1.3473311221411157,
+        "y": -6.089903757523874
+       },
+       {
+        "x": 1.7425226268259053,
+        "y": -6.493117421461357
+       },
+       {
+        "x": 2.1017876310848043,
+        "y": -7.064336778706128
+       },
+       {
+        "x": 2.6406851374731533,
+        "y": -7.568353858627986
+       },
+       {
+        "x": 3.2693988949262263,
+        "y": -8.173174354534213
+       }
+      ],
+      "width_above": 0.6720227732291424,
+      "width_below": 0.6720227732291424
+     }
+    ],
+    "confidence": "medium",
+    "reasoning": "This is a shallow, sparse band of points with a recognisable crest along most of x. At the left end it is hard to separate from C."
+   }
+  ],
+  "background": {
+   "present": true,
+   "fraction": 0.05
+  },
+  "flags": [
+   {
+    "kind": "exclude",
+    "panel": 0,
+    "x_lo": 1.2934413715022814,
+    "x_hi": 1.5628901246964557,
+    "note": "Lines C and D are only about 0.15 apart here, with their midpoint near y\u2248-14.02 at x=-67.3 and y\u2248-13.85 at x=-66. The fixed widths cannot capture this narrowing, so the points here should not be assigned to one line or the other with confidence."
+   },
+   {
+    "kind": "other",
+    "panel": 0,
+    "x_lo": 2.1017876310848043,
+    "x_hi": 3.2693988949262263,
+    "note": "Line D is sparse here, so its crest position is uncertain to about \u00b10.05."
+   }
+  ]
+ },
+ "picture_sha256": [
+  "d8b0b9ed219619a64524ed3088bd8f24772c8b609af3a7d1a5fc3bc3e9b52b27",
+  "e9075b0526d0ca16b4f5d378d18d5db9eade049488038e9fd1d09a61c974ef80",
+  "a0e012a0fdcdea9d16f046e8aa5e3ed28778c4daf22abf673ee0560bb8e8b461",
+  "4a3c1c6f15f5b04494c41c3efa5ec9b61c42c58666b0dff6d2c7d2a224e7745d",
+  "ca93d5cea13949c43b4240e883d139e3a7e271e3ef579943567f06808d969e0c",
+  "9e9676d431670c6921444e382a81803c4e974b15992d1e12cf0a5722f7e5de17",
+  "2fd890e5a0a3c45e456f2a3769facacc5fceca69df6e046c90f0a2239297c1ce",
+  "369875a242d5c405091bb65142bc868d2eb5b603aa111b553e85cd24e5d6d6a2",
+  "53b31dbe4ed6375167e66ea797d27a44975fd906850b955a2f625e1601531c06",
+  "28014fcf8264ee81f4f8eedc51ea738e6a5a82cf4a1a21d572181194146903ec",
+  "2fd890e5a0a3c45e456f2a3769facacc5fceca69df6e046c90f0a2239297c1ce",
+  "369875a242d5c405091bb65142bc868d2eb5b603aa111b553e85cd24e5d6d6a2",
+  "53b31dbe4ed6375167e66ea797d27a44975fd906850b955a2f625e1601531c06",
+  "28014fcf8264ee81f4f8eedc51ea738e6a5a82cf4a1a21d572181194146903ec",
+  "bf938f716f40c20245959334d1632729082225bc550a6115d4a0b17f440c2532",
+  "f326a9f274cd690aa9c0852f659b4f2e13bb58db7e78db71c69362e9981940ee",
+  "f1af63c8933c07290ec68aa5331b47ad6be3f48d0712489f80badcb0f380de76",
+  "d31fbe1d25f3c0e393b64cad64a6eaf83bf388f4e09c55496cf2128ed64fcf24"
+ ],
+ "usage": {
+  "input_tokens": 44729,
+  "output_tokens": 8185,
+  "requests": 6
+ },
+ "request_ids": [
+  "req_011ChgybdcLwrXZuo1gJKMZC",
+  "req_011ChgycP32Xzz6xW6pZxKPr",
+  "req_011Chgyd2DufUHCHaebe4YB3",
+  "req_011Chgyg1FCvyymMaSE25dpf",
+  "req_011ChgyeMCwhZKQaWm6t9qkY",
+  "req_011ChgygwZjPuWDyHtyfmiNi"
+ ]
+}
