@@ -21,6 +21,7 @@ W_COEF = 0.686
 
 __all__ = [
     "W_COEF",
+    "dedupe_ogle_matches",
     "load_ogle_lpvs",
     "load_ogle_table",
     "load_polygons",
@@ -59,6 +60,18 @@ def _label(d, names):
     return col.astype("string").str.strip().fillna("").to_numpy(object)
 
 
+def dedupe_ogle_matches(d):
+    """One row per OGLE star: its nearest cross-match counterpart.
+
+    Rows are kept in catalog order. A catalog without ``Star`` and ``angDist``
+    columns is returned unchanged.
+    """
+    if "Star" not in d.columns or "angDist" not in d.columns:
+        return d
+    nearest = d.sort_values("angDist", kind="stable").drop_duplicates("Star", keep="first")
+    return d.loc[d.index.isin(nearest.index)]
+
+
 def load_ogle_table(path, w_coef=W_COEF):
     """One row per star with a period and J, K photometry.
 
@@ -73,8 +86,13 @@ def load_ogle_table(path, w_coef=W_COEF):
     The star selection depends only on the period and the photometry, so a
     catalog without positions or types gives the same rows, with NaN
     positions and "" labels.
+
+    An OGLE star (``Star``) with more than one AllWISE counterpart within the
+    match radius appears once per counterpart; only the nearest (smallest
+    ``angDist``) is kept, before the photometry is required, so a star is
+    identified by position and never by which counterpart has J and K.
     """
-    d = pd.read_parquet(path)
+    d = dedupe_ogle_matches(pd.read_parquet(path))
     ok = d["Per1"].notna() & d["Jmag"].notna() & d["Kmag"].notna()
     ok &= d["e_Jmag"].notna() & d["e_Kmag"].notna() & (d["Per1"] > 0)
     v = d[ok]

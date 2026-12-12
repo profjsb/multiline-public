@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from multiline.ogle import W_COEF, load_ogle_lpvs, load_ogle_table
+from multiline.ogle import W_COEF, dedupe_ogle_matches, load_ogle_lpvs, load_ogle_table
 
 
 @pytest.fixture
@@ -76,6 +76,42 @@ def test_table_carries_positions_and_types(tmp_path, sp_col):
     # Without ra/dec the OGLE positions are used.
     d.drop(columns=["ra", "dec"]).to_parquet(path)
     assert (load_ogle_table(path)["ra"] == 0.0).all()
+
+
+def test_duplicate_matches_keep_the_nearest(tmp_path):
+    """A star matched to two counterparts keeps the nearest, even without J."""
+    d = pd.DataFrame(
+        {
+            "Star": ["A", "B", "A", "C", "B"],
+            "angDist": [1.5, 0.2, 0.3, 0.1, 4.0],
+            "Per1": [10.0, 20.0, 11.0, 30.0, 21.0],
+            "Jmag": [12.0, np.nan, 12.1, 11.5, 10.0],
+            "Kmag": [11.0, 9.0, 11.1, 10.5, 9.5],
+            "e_Jmag": [0.03, 0.02, 0.03, 0.02, 0.02],
+            "e_Kmag": [0.04, 0.02, 0.04, 0.02, 0.02],
+        }
+    )
+    path = tmp_path / "cat.parquet"
+    d.to_parquet(path)
+    t = load_ogle_table(path)
+    # A keeps its 0.3" match (row 2); B's nearest match has no J, so B is
+    # dropped rather than replaced by its 4" match; C is unique.
+    np.testing.assert_allclose(t["x"], np.log10([11.0, 30.0]))
+
+
+def test_real_catalogs_have_one_row_per_star():
+    root = Path(__file__).resolve().parent.parent
+    with (root / "figures_and_tables" / "runs.toml").open("rb") as f:
+        cfg = tomllib.load(f)["lmc_smc"]
+    for g in ("lmc", "smc"):
+        path = root / cfg[f"data_{g}"]
+        if not path.exists() or path.stat().st_size < 10_000:  # LFS pointer
+            pytest.skip(f"{path.name} not available")
+        raw = pd.read_parquet(path)
+        assert raw["Star"].duplicated().any()  # the catalogs do have repeats
+        kept = dedupe_ogle_matches(raw)
+        assert not kept["Star"].duplicated().any()
+        assert kept["Star"].nunique() == raw["Star"].nunique()
 
 
 def test_real_catalogs_have_positions_and_spectral_types():

@@ -1030,16 +1030,20 @@ def lmc_smc_numbers(cfg: dict, cond: dict, rep: Report) -> None:
     m["dHierOrichShift"] = fmt(hier_orich_shift, 3)
     # Monte Carlo error of that difference of posterior means (not the
     # posterior width): the primary mean from its ESS, the variant mean from
-    # the spread of its chain means.
-    chain_means = vs["d_chain_means"].values[i_ho]
-    mcse_variant = float(np.std(chain_means, ddof=1) / np.sqrt(len(chain_means)))
+    # the spread of its chain means. With two chains per variant that spread
+    # is itself very noisy, so it is pooled over the three per-sequence
+    # variants (same model, same chain length).
+    hier = np.flatnonzero(np.char.startswith(names.astype(str), "hier_"))
+    chain_means = vs["d_chain_means"].values[hier]
+    n_chains = chain_means.shape[1]
+    mcse_variant = float(np.sqrt(np.mean(np.var(chain_means, axis=1, ddof=1)) / n_chains))
     mcse_shift = float(np.hypot(d.std(ddof=1) / np.sqrt(ess), mcse_variant))
     # The text says the Monte Carlo error is far below the shift.
     rep.check(
         abs(hier_orich_shift) > 10 * mcse_shift,
         "lmc_smc: per-sequence oxygen-rich shift is not resolved by the chains",
     )
-    m["dHierOrichShiftMcse"] = fmt(mcse_shift, 3)
+    m["dHierOrichShiftMcse"] = fmt(mcse_shift, 4)
     m["dHierMcse"] = fmt(mcse_variant, 4)
     m["dLMCSMC"] = fmt(d0, 3)
     m["dLMCSMCerr"] = fmt(stat, 3)

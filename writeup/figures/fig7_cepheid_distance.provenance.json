@@ -4,10 +4,10 @@
     "data/ogle_cepheids/ogle_smc_cepheids.parquet": "7487b919a91609da8dea9e5b800a0114d4184bc8a0ed729c1a16fdd2a44004bd",
     "results/joint_cepheids.nc": "0b132acbd20243f8d0f71ccf804f73e73e38688d5349b6f7a6d88d153fec5146",
     "results/joint_cepheids_variants.nc": "486af77d3c4cc456084cf7e54ede44851747f7b9876edd4a2064835c9dbfc2eb",
-    "results/joint_ogle.nc": "6799a2ac71b3f5c61adeaddb6f290b3f481f1e732b8c0ffacb3711e63339694b",
-    "results/joint_ogle_variants.nc": "3ce1b5c97afb0e978d36ba4015c604811483675e1cba827396c4a8e25b04db7c"
+    "results/joint_ogle.nc": "0da1d7601ebb8d9276b96dd5f745dcb35c61024da3bfd5b86dc67fecd86f7a31",
+    "results/joint_ogle_variants.nc": "b2ab834d5dda1ef9cc257295aa4f9e2353a73219d3006d81a7e9e45c1f1648f2"
   },
-  "output": "ed64598bb3c01ade0ce9fb652944fc10eb7df7a734c404708ac0c05e6e61ce77",
+  "output": "af9a60a5e354b3d0849f481f2fe614c6decc2a2ad4c960dfc3dd94f798e49c95",
   "settings": {
     "cepheids.logp_min": 0.4,
     "cepheids.logp_ref": 1.0,
